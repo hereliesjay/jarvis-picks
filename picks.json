@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-11-28T23:44:08+00:00",
- "last_scan": "2026-11-28T22:25:14+00:00",
+ "updated": "2026-11-28T23:48:15+00:00",
+ "last_scan": "2026-11-28T23:48:15+00:00",
  "unit": 4.5,
  "bankroll": 222.1,
  "bank_start": 250.0,
@@ -623,7 +623,7 @@
    "on": true
   }
  },
- "watching": 82,
+ "watching": 67,
  "history": [
   {
    "type": "lean",
@@ -1559,8 +1559,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 8,
-    "prices": 138,
+    "scans": 9,
+    "prices": 143,
     "edges": 0
    },
    {
@@ -2702,18 +2702,18 @@
    "opp": "Chicago Bulls",
    "start": "2026-11-29T01:10:00+00:00",
    "book": "FanDuel",
-   "odds": 1.85,
-   "prob": 0.5314,
-   "edge": -0.0168,
+   "odds": 1.77,
+   "prob": 0.5567,
+   "edge": -0.0146,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.87,
    "tier": null,
-   "fair_odds": 1.88,
+   "fair_odds": 1.8,
    "why": [
-    "Sharp books give Indiana Pacers a 53% chance to win (Chicago Bulls 47%).",
+    "Sharp books give Indiana Pacers a 56% chance to win (Chicago Bulls 44%).",
     "Indiana Pacers: 6-13, 3-6 on the road, 111.1 pts/game, top: Pascal Siakam 22.3 PPG.",
     "Chicago Bulls: 6-12, 2-6 at home, 116.4 pts/game, top: Matas Buzelis 15.6 PPG."
    ],
@@ -2739,9 +2739,9 @@
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628526681&selectionId=237481",
    "prices": {
-    "FanDuel": 1.85,
-    "DraftKings": 1.83,
-    "theScore Bet": 1.77
+    "FanDuel": 1.77,
+    "DraftKings": 1.74,
+    "theScore Bet": 1.71
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628526681&selectionId=237481",
@@ -2763,6 +2763,11 @@
      "2026-11-28T21:00:28+00:00",
      1.85,
      0.5314
+    ],
+    [
+     "2026-11-28T23:48:15+00:00",
+     1.77,
+     0.5567
     ]
    ],
    "lag": false
@@ -2773,19 +2778,19 @@
    "pick": "Oklahoma City Thunder",
    "opp": "Milwaukee Bucks",
    "start": "2026-11-29T01:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.15,
-   "prob": 0.8447,
-   "edge": -0.0286,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "book": "DraftKings",
+   "odds": 1.16,
+   "prob": 0.8466,
+   "edge": -0.018,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.18,
    "tier": null,
    "fair_odds": 1.18,
    "why": [
-    "Sharp books give Oklahoma City Thunder a 84% chance to win (Milwaukee Bucks 13%).",
+    "Sharp books give Oklahoma City Thunder a 85% chance to win (Milwaukee Bucks 13%).",
     "Oklahoma City Thunder: 10-9, 4-7 on the road, 113.0 pts/game, top: Shai Gilgeous-Alexander 32.1 PPG.",
     "Milwaukee Bucks: 2-18, 1-9 at home, 108.5 pts/game, top: Brayden Burries 11.6 PPG."
    ],
@@ -2810,10 +2815,10 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628526689&selectionId=3319741",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87442371_3",
    "prices": {
-    "FanDuel": 1.15,
-    "DraftKings": 1.15,
+    "FanDuel": 1.14,
+    "DraftKings": 1.16,
     "theScore Bet": 1.13
    },
    "links": {
@@ -2836,6 +2841,11 @@
      "2026-11-28T21:00:28+00:00",
      1.15,
      0.8447
+    ],
+    [
+     "2026-11-28T23:48:15+00:00",
+     1.16,
+     0.8466
     ]
    ],
    "lag": false
@@ -2915,8 +2925,8 @@
    "start": "2026-11-29T01:40:00+00:00",
    "book": "DraftKings",
    "odds": 1.16,
-   "prob": 0.8392,
-   "edge": -0.0265,
+   "prob": 0.8379,
+   "edge": -0.028,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -3581,82 +3591,96 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "theScore Bet",
+   "book": "FanDuel",
    "odds": 4.06,
-   "prob": 0.2227,
-   "ev": -0.0967,
+   "prob": 0.2474,
+   "ev": 0.0058,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.87,
+   "to_win": 6.9,
    "legs": [
+    {
+     "pick": "San Francisco Dons",
+     "event": "Bethune-Cookman Wildcats @ San Francisco Dons",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.2,
+     "prob": 0.827,
+     "start": "2026-11-29T00:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183687&selectionId=690522",
+     "sid": [
+      null,
+      "690522",
+      "36370858"
+     ]
+    },
+    {
+     "pick": "Pittsburgh Panthers",
+     "event": "Pittsburgh Panthers @ California Golden Bears",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.29,
+     "prob": 0.771,
+     "start": "2026-11-29T00:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627739077&selectionId=35981654",
+     "sid": [
+      null,
+      "35981654",
+      "36350342"
+     ]
+    },
+    {
+     "pick": "Army Knights",
+     "event": "Rider Broncs @ Army Knights",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.34,
+     "prob": 0.761,
+     "start": "2026-11-29T00:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183508&selectionId=707389",
+     "sid": [
+      null,
+      "707389",
+      "36370851"
+     ]
+    },
     {
      "pick": "Southern Illinois Salukis",
      "event": "Portland St Vikings @ Southern Illinois Salukis",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.37,
+     "odds": 1.38,
      "prob": 0.715,
      "start": "2026-11-29T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8a5dcb48-b577-4525-af71-a45f88c25f95&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183453&selectionId=725097",
      "sid": [
-      "7d1adceb-6b09-4206-ae14-09dc2e4168f1",
-      "8a5dcb48-b577-4525-af71-a45f88c25f95",
-      "41e6052a-9cd4-4933-bbf3-e81a63ba7bba"
+      null,
+      "725097",
+      "36370849"
      ]
     },
     {
-     "pick": "Carolina Hurricanes",
-     "event": "Ottawa Senators @ Carolina Hurricanes",
-     "sport": "NHL",
-     "odds": 1.38,
-     "prob": 0.705,
-     "start": "2026-11-29T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fbdd81b5-f34b-429d-a570-f56480b0e3a8&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "0a7c978f-d713-4570-b099-1a9b1b1019f2",
-      "fbdd81b5-f34b-429d-a570-f56480b0e3a8",
-      "97c5bd3e-81b9-4eae-a674-89a419487cdb"
-     ]
-    },
-    {
-     "pick": "Louisville Cardinals",
-     "event": "Creighton Bluejays @ Louisville Cardinals",
+     "pick": "Minnesota Golden Gophers",
+     "event": "California Golden Bears @ Minnesota Golden Gophers",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.43,
-     "prob": 0.686,
-     "start": "2026-11-29T03:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8626be8-ecbb-4508-b9d0-478b3e8af95e&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.42,
+     "prob": 0.713,
+     "start": "2026-11-29T01:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183995&selectionId=13118",
      "sid": [
-      "b854c05d-09dc-4733-9e2c-ddbe0a9c1a02",
-      "f8626be8-ecbb-4508-b9d0-478b3e8af95e",
-      "c0f2a363-0e55-435d-8d24-c7108ba70b47"
-     ]
-    },
-    {
-     "pick": "Saint Joseph's Hawks",
-     "event": "Saint Joseph's Hawks @ Monmouth Hawks",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.5,
-     "prob": 0.644,
-     "start": "2026-11-29T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=92546656-aa1c-4a5e-b16f-203c3c4a9b44&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "184a9cac-dce6-4777-8c54-96d45b1183ff",
-      "92546656-aa1c-4a5e-b16f-203c3c4a9b44",
-      "bcece26c-934d-4685-ac67-4f528e6c406f"
+      null,
+      "13118",
+      "36370868"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8a5dcb48-b577-4525-af71-a45f88c25f95&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=fbdd81b5-f34b-429d-a570-f56480b0e3a8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f8626be8-ecbb-4508-b9d0-478b3e8af95e&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=92546656-aa1c-4a5e-b16f-203c3c4a9b44&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629183687&selectionId[0]=690522&marketId[1]=42.627739077&selectionId[1]=35981654&marketId[2]=42.629183508&selectionId[2]=707389&marketId[3]=42.629183453&selectionId[3]=725097&marketId[4]=42.629183995&selectionId[4]=13118",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 4.05,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87447982_1+0ML87449415_1+0ML87455848_1+0ML87447984_3"
+     "odds": 3.66,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87447980_1+0ML87304099_3+0ML87447983_1+0ML87447982_1+0ML87447987_1"
     },
     {
-     "book": "FanDuel",
-     "odds": 4.02,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629183453&selectionId[0]=725097&marketId[1]=42.628683946&selectionId[1]=25607&marketId[2]=42.629332745&selectionId[2]=332190&marketId[3]=42.629183211&selectionId[3]=4373143"
+     "book": "theScore Bet",
+     "odds": 3.52,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=efee256b-0412-464d-a6f2-967efc08a112&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=51cec540-d5f8-4eaa-8715-2488510dd65b&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=89f76585-a947-43dc-9b75-6332436da30b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=8a5dcb48-b577-4525-af71-a45f88c25f95&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=54b80af2-bc7b-4725-b93c-0196c955c5e1&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   },

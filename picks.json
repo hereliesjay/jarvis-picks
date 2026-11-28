@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-11-28T22:00:27+00:00",
+ "updated": "2026-11-28T22:03:56+00:00",
  "last_scan": "2026-11-28T21:00:28+00:00",
  "unit": 4.5,
- "bankroll": 220.64,
+ "bankroll": 221.48,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -113,7 +113,7 @@
    "min_odds": 1.66,
    "start": "2026-11-28T18:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -317,12 +317,12 @@
  "parlays": [],
  "record": {
   "lean": {
-   "won": 18,
+   "won": 19,
    "lost": 14,
    "push": 0,
-   "open": 9,
-   "units": -1.41,
-   "dollars": -6.32,
+   "open": 8,
+   "units": -1.24,
+   "dollars": -5.57,
    "clv": 0.0005,
    "clv_n": 25
   },
@@ -366,6 +366,16 @@
    "odds": 2.1,
    "units": 0.5,
    "status": "lost",
+   "start": "2026-11-28T18:00:00+00:00"
+  },
+  {
+   "tier": "lean",
+   "pick": "Kennesaw State Owls",
+   "event": "Kennesaw State Owls @ Western Kentucky Hilltoppers",
+   "sport": "COLLEGE FOOTBALL",
+   "odds": 1.67,
+   "units": 0.25,
+   "status": "won",
    "start": "2026-11-28T18:00:00+00:00"
   },
   {
@@ -597,22 +607,12 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-11-25T21:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Texas A&M Aggies",
-   "event": "Texas A&M Aggies @ Xavier Musketeers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.48,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-11-25T19:30:00+00:00"
   }
  ],
  "rules": {
   "americanfootball": {
-   "n": 35,
-   "roi": -0.0514,
+   "n": 36,
+   "roi": -0.0314,
    "clv": null,
    "on": true
   },
@@ -1478,8 +1478,8 @@
    "odds": 1.67,
    "units": 0.25,
    "edge": 0.01,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.167,
    "clv": null,
    "start": "2026-11-28T18:00:00+00:00"
   },

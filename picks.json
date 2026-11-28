@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-11-28T22:03:56+00:00",
+ "updated": "2026-11-28T22:10:00+00:00",
  "last_scan": "2026-11-28T21:00:28+00:00",
  "unit": 4.5,
  "bankroll": 221.48,
@@ -1607,79 +1607,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Orlando Magic @ Washington Wizards",
-   "pick": "Orlando Magic",
-   "opp": "Washington Wizards",
-   "start": "2026-11-28T22:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.52,
-   "prob": 0.6356,
-   "edge": -0.0339,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.57,
-   "why": [
-    "Sharp books give Orlando Magic a 64% chance to win (Washington Wizards 36%).",
-    "Orlando Magic: 7-10, 6-4 on the road, 107.4 pts/game, top: Franz Wagner 24.2 PPG.",
-    "Washington Wizards: 7-12, 3-6 at home, 110.6 pts/game, top: Kyshawn George 18.1 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Orlando Magic",
-     "list": [
-      "Anthony Black (G, Out)",
-      "Kevin Porter Jr. (G, Out)",
-      "Jonathan Isaac (F, Out)",
-      "Izaiyah Nelson (F, Out)"
-     ]
-    },
-    {
-     "team": "Washington Wizards",
-     "list": [
-      "Anthony Davis (F, Out)",
-      "Tristan Vukcevic (F, Out)",
-      "Reece Beekman (G, Out)",
-      "Justin Champagnie (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628526678&selectionId=237475",
-   "prices": {
-    "FanDuel": 1.52,
-    "DraftKings": 1.51,
-    "theScore Bet": 1.51
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628526678&selectionId=237475",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87442319_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=f01c03eb-2436-4cd8-8c55-264317bb8cd8&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-28T19:09:30+00:00",
-    1.61,
-    0.6009
-   ],
-   "hist": [
-    [
-     "2026-11-28T19:09:30+00:00",
-     1.61,
-     0.6009
-    ],
-    [
-     "2026-11-28T21:00:28+00:00",
-     1.52,
-     0.6356
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Bucknell Bison @ Pennsylvania Quakers",

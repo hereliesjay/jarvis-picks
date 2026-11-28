@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-11-28T19:09:30+00:00",
- "last_scan": "2026-11-28T19:09:30+00:00",
+ "updated": "2026-11-28T19:37:08+00:00",
+ "last_scan": "2026-11-28T19:37:08+00:00",
  "unit": 4.5,
  "bankroll": 221.07,
  "bank_start": 250.0,
@@ -677,7 +677,7 @@
    "on": true
   }
  },
- "watching": 105,
+ "watching": 161,
  "history": [
   {
    "type": "lean",
@@ -1625,8 +1625,8 @@
    },
    {
     "sport": "COLLEGE FOOTBALL",
-    "scans": 4,
-    "prices": 40,
+    "scans": 5,
+    "prices": 96,
     "edges": 0
    },
    {
@@ -2033,6 +2033,153 @@
    "lag": false
   },
   {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Troy Trojans @ Arkansas State Red Wolves",
+   "pick": "Arkansas State Red Wolves",
+   "opp": "Troy Trojans",
+   "start": "2026-11-28T20:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.59,
+   "prob": 0.6151,
+   "edge": -0.022,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.66,
+   "tier": null,
+   "fair_odds": 1.63,
+   "why": [
+    "Sharp books give Arkansas State Red Wolves a 62% chance to win (Troy Trojans 38%).",
+    "Arkansas State Red Wolves: 4-7, 3-2 at home.",
+    "Troy Trojans: 4-7, 1-4 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9e01adb2-a96d-4e63-a063-e1ebb52d352b&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.54,
+    "FanDuel": 1.57,
+    "theScore Bet": 1.59
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304098_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627830852&selectionId=982807",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9e01adb2-a96d-4e63-a063-e1ebb52d352b&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.59,
+    0.6151
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.59,
+     0.6151
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "South Carolina Gamecocks @ Clemson Tigers",
+   "pick": "South Carolina Gamecocks",
+   "opp": "Clemson Tigers",
+   "start": "2026-11-28T20:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.38,
+   "prob": 0.7106,
+   "edge": -0.0193,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.43,
+   "tier": null,
+   "fair_odds": 1.41,
+   "why": [
+    "Sharp books give South Carolina Gamecocks a 71% chance to win (Clemson Tigers 28%).",
+    "South Carolina Gamecocks: 6-5, 2-2 on the road.",
+    "Clemson Tigers: 7-4, 3-3 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627736990&selectionId=550999",
+   "prices": {
+    "DraftKings": 1.37,
+    "FanDuel": 1.38,
+    "theScore Bet": 1.36
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998528_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627736990&selectionId=550999",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4cbaf016-6b48-4af7-8376-c3599a982f81&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.38,
+    0.7106
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.38,
+     0.7106
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Virginia Cavaliers @ Virginia Tech Hokies",
+   "pick": "Virginia Tech Hokies",
+   "opp": "Virginia Cavaliers",
+   "start": "2026-11-28T20:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.87,
+   "prob": 0.5282,
+   "edge": -0.0122,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.89,
+   "why": [
+    "Sharp books give Virginia Tech Hokies a 53% chance to win (Virginia Cavaliers 47%).",
+    "Virginia Tech Hokies: 6-5, 3-2 at home.",
+    "Virginia Cavaliers: 6-5, 0-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a3d024e4-3d74-466c-a43e-35b7bb73003d&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.8,
+    "FanDuel": 1.82,
+    "theScore Bet": 1.87
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998544_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626083673&selectionId=484728",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a3d024e4-3d74-466c-a43e-35b7bb73003d&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.87,
+    0.5282
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.87,
+     0.5282
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "COLLEGE BASKETBALL",
    "event": "North Texas Mean Green @ Boise State Broncos",
    "pick": "Boise State Broncos",
@@ -2175,6 +2322,491 @@
      "2026-11-28T19:09:30+00:00",
      1.88,
      0.5069
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Cincinnati Bearcats @ BYU Cougars",
+   "pick": "BYU Cougars",
+   "opp": "Cincinnati Bearcats",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.12,
+   "prob": 0.88,
+   "edge": -0.0144,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.14,
+   "tier": null,
+   "fair_odds": 1.14,
+   "why": [
+    "Sharp books give BYU Cougars a 88% chance to win.",
+    "BYU Cougars: 9-2, 6-0 at home.",
+    "Cincinnati Bearcats: 6-5, 0-4 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627662643&selectionId=567122",
+   "prices": {
+    "FanDuel": 1.12,
+    "theScore Bet": 1.08,
+    "DraftKings": 1.11
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627662643&selectionId=567122",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e924ada0-10bf-4bec-9deb-505213bd0715&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304095_1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.12,
+    0.88
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.12,
+     0.88
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "UMass Minutemen @ Bowling Green Falcons",
+   "pick": "Bowling Green Falcons",
+   "opp": "UMass Minutemen",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.57,
+   "prob": 0.6202,
+   "edge": -0.0263,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.61,
+   "why": [
+    "Sharp books give Bowling Green Falcons a 62% chance to win (UMass Minutemen 38%).",
+    "Bowling Green Falcons: 3-8, 2-3 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627831479&selectionId=602699",
+   "prices": {
+    "DraftKings": 1.56,
+    "FanDuel": 1.57,
+    "theScore Bet": 1.57
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304036_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627831479&selectionId=602699",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1820eee3-9f86-44eb-ae9c-7b0b7a909baf&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.57,
+    0.6202
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.57,
+     0.6202
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Jacksonville State Gamecocks @ Delaware Blue Hens",
+   "pick": "Delaware Blue Hens",
+   "opp": "Jacksonville State Gamecocks",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.71,
+   "prob": 0.575,
+   "edge": -0.0167,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.8,
+   "tier": null,
+   "fair_odds": 1.74,
+   "why": [
+    "Sharp books give Delaware Blue Hens a 58% chance to win (Jacksonville State Gamecocks 42%).",
+    "Delaware Blue Hens: 6-5, 4-1 at home.",
+    "Jacksonville State Gamecocks: 8-3, 2-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627825924&selectionId=661910",
+   "prices": {
+    "DraftKings": 1.68,
+    "FanDuel": 1.71
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304113_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627825924&selectionId=661910"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.71,
+    0.575
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.71,
+     0.575
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Duke Blue Devils @ Wake Forest Demon Deacons",
+   "pick": "Wake Forest Demon Deacons",
+   "opp": "Duke Blue Devils",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.15,
+   "prob": 0.8529,
+   "edge": -0.0191,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.17,
+   "tier": null,
+   "fair_odds": 1.17,
+   "why": [
+    "Sharp books give Wake Forest Demon Deacons a 85% chance to win (Duke Blue Devils 12%).",
+    "Wake Forest Demon Deacons: 10-1, 4-1 at home.",
+    "Duke Blue Devils: 7-4, 3-2 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626708703&selectionId=2147633",
+   "prices": {
+    "FanDuel": 1.15,
+    "DraftKings": 1.15,
+    "theScore Bet": 1.12
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626708703&selectionId=2147633",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304063_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6fc4ab00-fde6-4100-b4b8-625111dcbbba&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.15,
+    0.8529
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.15,
+     0.8529
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Georgia Tech Yellow Jackets @ Georgia Bulldogs",
+   "pick": "Georgia Bulldogs",
+   "opp": "Georgia Tech Yellow Jackets",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.01,
+   "prob": 0.9887,
+   "edge": -0.0014,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 0.02,
+   "tier": null,
+   "fair_odds": 1.01,
+   "why": [
+    "Sharp books give Georgia Bulldogs a 99% chance to win.",
+    "Georgia Bulldogs: 10-1, 5-1 at home.",
+    "Georgia Tech Yellow Jackets: 3-8, 1-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87304091_1",
+   "prices": {
+    "theScore Bet": 1.0,
+    "DraftKings": 1.01
+   },
+   "links": {
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd04749e-c276-496b-95a8-505ea614c3cf&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304091_1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.01,
+    0.9887
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.01,
+     0.9887
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Penn State Nittany Lions @ Maryland Terrapins",
+   "pick": "Penn State Nittany Lions",
+   "opp": "Maryland Terrapins",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.29,
+   "prob": 0.7614,
+   "edge": -0.0177,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.33,
+   "tier": null,
+   "fair_odds": 1.31,
+   "why": [
+    "Sharp books give Penn State Nittany Lions a 76% chance to win (Maryland Terrapins 22%).",
+    "Penn State Nittany Lions: 6-5, 2-2 on the road.",
+    "Maryland Terrapins: 4-7, 2-4 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627732241&selectionId=1303222",
+   "prices": {
+    "FanDuel": 1.29,
+    "DraftKings": 1.29,
+    "theScore Bet": 1.26
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627732241&selectionId=1303222",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304044_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5e4cdcfe-eec1-4305-b587-e2241f745b9d&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.29,
+    0.7614
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.29,
+     0.7614
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "UTEP Miners @ Northern Illinois Huskies",
+   "pick": "Northern Illinois Huskies",
+   "opp": "UTEP Miners",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.48,
+   "prob": 0.6663,
+   "edge": -0.0139,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.54,
+   "tier": null,
+   "fair_odds": 1.5,
+   "why": [
+    "Sharp books give Northern Illinois Huskies a 67% chance to win (UTEP Miners 33%).",
+    "Northern Illinois Huskies: 0-11, 0-4 at home.",
+    "UTEP Miners: 1-10, 0-5 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627833525&selectionId=1010530",
+   "prices": {
+    "DraftKings": 1.46,
+    "FanDuel": 1.48,
+    "theScore Bet": 1.48
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304114_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627833525&selectionId=1010530",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e52ebdc1-9fed-473b-8dd7-0244163b2bef&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.48,
+    0.6663
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.48,
+     0.6663
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "SMU Mustangs @ Stanford Cardinal",
+   "pick": "SMU Mustangs",
+   "opp": "Stanford Cardinal",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.38,
+   "prob": 0.7244,
+   "edge": -0.0003,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 0.85,
+   "tier": null,
+   "fair_odds": 1.38,
+   "why": [
+    "Sharp books give SMU Mustangs a 72% chance to win (Stanford Cardinal 26%).",
+    "SMU Mustangs: 7-4, 1-3 on the road.",
+    "Stanford Cardinal: 6-5, 4-1 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627738672&selectionId=4242049",
+   "prices": {
+    "FanDuel": 1.38,
+    "DraftKings": 1.35,
+    "theScore Bet": 1.36
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627738672&selectionId=4242049",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304090_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=58965071-f7cc-4fba-b2a4-1cb67c5cf661&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.38,
+    0.7244
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.38,
+     0.7244
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Tulane Green Wave @ South Florida Bulls",
+   "pick": "South Florida Bulls",
+   "opp": "Tulane Green Wave",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.39,
+   "prob": 0.7208,
+   "edge": 0.0019,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 0.88,
+   "tier": null,
+   "fair_odds": 1.39,
+   "why": [
+    "Sharp books give South Florida Bulls a 72% chance to win (Tulane Green Wave 26%).",
+    "South Florida Bulls: 6-5, 4-2 at home.",
+    "Tulane Green Wave: 6-5, 2-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627831916&selectionId=567127",
+   "prices": {
+    "DraftKings": 1.36,
+    "FanDuel": 1.39,
+    "theScore Bet": 1.38
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304118_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627831916&selectionId=567127",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e81460b3-68b3-4b66-981a-e916a5a91826&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.39,
+    0.7208
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.39,
+     0.7208
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "USC Trojans @ UCLA Bruins",
+   "pick": "USC Trojans",
+   "opp": "UCLA Bruins",
+   "start": "2026-11-28T20:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.53,
+   "prob": 0.64,
+   "edge": -0.0208,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.6,
+   "tier": null,
+   "fair_odds": 1.56,
+   "why": [
+    "Sharp books give USC Trojans a 64% chance to win (UCLA Bruins 36%).",
+    "USC Trojans: 8-3, 2-2 on the road.",
+    "UCLA Bruins: 10-1, 6-0 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626045417&selectionId=484731",
+   "prices": {
+    "DraftKings": 1.51,
+    "FanDuel": 1.53,
+    "theScore Bet": 1.51
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998550_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626045417&selectionId=484731",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a59b02bc-06ff-4774-9ea3-3fbdfc47402b&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.53,
+    0.64
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.53,
+     0.64
     ]
    ],
    "lag": false
@@ -2569,6 +3201,55 @@
    "lag": false
   },
   {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "UAB Blazers @ North Texas Mean Green",
+   "pick": "North Texas Mean Green",
+   "opp": "UAB Blazers",
+   "start": "2026-11-28T21:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.77,
+   "prob": 0.5505,
+   "edge": -0.0257,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.82,
+   "why": [
+    "Sharp books give North Texas Mean Green a 55% chance to win (UAB Blazers 45%).",
+    "North Texas Mean Green: 7-4, 5-0 at home.",
+    "UAB Blazers: 6-5, 1-4 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=66cf26f0-4cb9-4672-908a-fb4602f9c9f3&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.76,
+    "DraftKings": 1.74,
+    "theScore Bet": 1.77
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627806837&selectionId=593458",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304059_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=66cf26f0-4cb9-4672-908a-fb4602f9c9f3&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.77,
+    0.5505
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.77,
+     0.5505
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NHL",
    "event": "Montr\u00e9al Canadiens @ Vegas Golden Knights",
    "pick": "Vegas Golden Knights",
@@ -2623,6 +3304,104 @@
      "2026-11-28T19:09:30+00:00",
      1.95,
      0.5008
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Michigan State Spartans @ Rutgers Scarlet Knights",
+   "pick": "Michigan State Spartans",
+   "opp": "Rutgers Scarlet Knights",
+   "start": "2026-11-28T21:15:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.75,
+   "prob": 0.5569,
+   "edge": -0.0255,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.8,
+   "why": [
+    "Sharp books give Michigan State Spartans a 56% chance to win (Rutgers Scarlet Knights 44%).",
+    "Michigan State Spartans: 3-8, 1-3 on the road.",
+    "Rutgers Scarlet Knights: 3-8, 1-5 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627732477&selectionId=662019",
+   "prices": {
+    "FanDuel": 1.75,
+    "DraftKings": 1.74,
+    "theScore Bet": 1.74
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627732477&selectionId=662019",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304046_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6808096c-47de-4fab-975c-78578cd9366a&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.75,
+    0.5569
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.75,
+     0.5569
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Oklahoma Sooners @ Missouri Tigers",
+   "pick": "Missouri Tigers",
+   "opp": "Oklahoma Sooners",
+   "start": "2026-11-28T21:15:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.93,
+   "prob": 0.5063,
+   "edge": -0.0229,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.98,
+   "why": [
+    "Sharp books give Missouri Tigers a 51% chance to win (Oklahoma Sooners 49%).",
+    "Missouri Tigers: 7-4, 5-1 at home.",
+    "Oklahoma Sooners: 7-4, 2-2 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87304111_1",
+   "prices": {
+    "FanDuel": 1.88,
+    "DraftKings": 1.93,
+    "theScore Bet": 1.91
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626045934&selectionId=662060",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304111_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8c8f0221-152b-4c0e-a6b7-e7746fd1a484&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.93,
+    0.5063
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.93,
+     0.5063
     ]
    ],
    "lag": false
@@ -3084,6 +3863,55 @@
    "lag": false
   },
   {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Boise State Broncos @ Colorado State Rams",
+   "pick": "Boise State Broncos",
+   "opp": "Colorado State Rams",
+   "start": "2026-11-28T23:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.06,
+   "prob": 0.9292,
+   "edge": -0.0151,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.07,
+   "tier": null,
+   "fair_odds": 1.08,
+   "why": [
+    "Sharp books give Boise State Broncos a 93% chance to win.",
+    "Boise State Broncos: 9-2, 4-1 on the road.",
+    "Colorado State Rams: 3-8, 3-3 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87373909_3",
+   "prices": {
+    "FanDuel": 1.05,
+    "DraftKings": 1.06,
+    "theScore Bet": 1.04
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627785272&selectionId=593420",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87373909_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=972ba5ac-f07c-451f-8c86-35c3b2e21774&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.06,
+    0.9292
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.06,
+     0.9292
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NBA",
    "event": "Brooklyn Nets @ Charlotte Hornets",
    "pick": "Charlotte Hornets",
@@ -3211,6 +4039,104 @@
      "2026-11-28T19:09:30+00:00",
      1.91,
      0.5138
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Kansas Jayhawks @ Oklahoma State Cowboys",
+   "pick": "Oklahoma State Cowboys",
+   "opp": "Kansas Jayhawks",
+   "start": "2026-11-28T23:15:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.47,
+   "prob": 0.6716,
+   "edge": -0.0128,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.53,
+   "tier": null,
+   "fair_odds": 1.49,
+   "why": [
+    "Sharp books give Oklahoma State Cowboys a 67% chance to win (Kansas Jayhawks 32%).",
+    "Oklahoma State Cowboys: 7-4, 4-1 at home.",
+    "Kansas Jayhawks: 4-7, 1-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ca737fc-a836-4dad-9f25-86575520f503&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.45,
+    "DraftKings": 1.44,
+    "theScore Bet": 1.47
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627743811&selectionId=673442",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304058_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ca737fc-a836-4dad-9f25-86575520f503&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.47,
+    0.6716
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.47,
+     0.6716
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "San Diego State Aztecs @ Washington State Cougars",
+   "pick": "Washington State Cougars",
+   "opp": "San Diego State Aztecs",
+   "start": "2026-11-28T23:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.64,
+   "prob": 0.6023,
+   "edge": -0.0123,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.72,
+   "tier": null,
+   "fair_odds": 1.66,
+   "why": [
+    "Sharp books give Washington State Cougars a 60% chance to win (San Diego State Aztecs 40%).",
+    "Washington State Cougars: 2-9, 2-3 at home.",
+    "San Diego State Aztecs: 6-5, 1-4 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627785148&selectionId=662041",
+   "prices": {
+    "FanDuel": 1.64,
+    "DraftKings": 1.62,
+    "theScore Bet": 1.61
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627785148&selectionId=662041",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87373922_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=886e0fec-3e44-41a4-9c8b-a2dfdb6b1fec&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.64,
+    0.6023
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.64,
+     0.6023
     ]
    ],
    "lag": false
@@ -3503,6 +4429,104 @@
      "2026-11-28T19:09:30+00:00",
      1.04,
      0.9632
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Purdue Boilermakers @ Indiana Hoosiers",
+   "pick": "Indiana Hoosiers",
+   "opp": "Purdue Boilermakers",
+   "start": "2026-11-29T00:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.04,
+   "prob": 0.9483,
+   "edge": -0.0138,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.05,
+   "tier": null,
+   "fair_odds": 1.05,
+   "why": [
+    "Sharp books give Indiana Hoosiers a 95% chance to win.",
+    "Indiana Hoosiers: 9-2, 6-1 at home.",
+    "Purdue Boilermakers: 3-8, 1-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626081020&selectionId=2039646",
+   "prices": {
+    "FanDuel": 1.04,
+    "theScore Bet": 1.03,
+    "DraftKings": 1.04
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626081020&selectionId=2039646",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5f194b48-020d-4e93-9882-f73917e307c7&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304062_1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.04,
+    0.9483
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.04,
+     0.9483
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Tennessee Volunteers @ Vanderbilt Commodores",
+   "pick": "Tennessee Volunteers",
+   "opp": "Vanderbilt Commodores",
+   "start": "2026-11-29T00:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.18,
+   "prob": 0.8305,
+   "edge": -0.02,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.2,
+   "tier": null,
+   "fair_odds": 1.2,
+   "why": [
+    "Sharp books give Tennessee Volunteers a 83% chance to win (Vanderbilt Commodores 15%).",
+    "Tennessee Volunteers: 9-2, 3-1 on the road.",
+    "Vanderbilt Commodores: 4-7, 3-3 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84998529_3",
+   "prices": {
+    "DraftKings": 1.18,
+    "FanDuel": 1.17,
+    "theScore Bet": 1.15
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998529_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626077755&selectionId=35981698",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=080ad852-7429-446b-b5cd-1c94264e1f15&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.18,
+    0.8305
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.18,
+     0.8305
     ]
    ],
    "lag": false
@@ -3944,6 +4968,153 @@
    "lag": false
   },
   {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Auburn Tigers @ Alabama Crimson Tide",
+   "pick": "Alabama Crimson Tide",
+   "opp": "Auburn Tigers",
+   "start": "2026-11-29T00:30:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.16,
+   "prob": 0.8594,
+   "edge": -0.0031,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 0.36,
+   "tier": null,
+   "fair_odds": 1.16,
+   "why": [
+    "Sharp books give Alabama Crimson Tide a 86% chance to win (Auburn Tigers 12%).",
+    "Alabama Crimson Tide: 9-2, 5-1 at home.",
+    "Auburn Tigers: 7-4, 2-2 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84998526_1",
+   "prices": {
+    "DraftKings": 1.16,
+    "FanDuel": 1.15,
+    "theScore Bet": 1.12
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998526_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626077456&selectionId=1010531",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=387828fb-005c-49e0-b70d-234e1a589dff&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.16,
+    0.8594
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.16,
+     0.8594
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Pittsburgh Panthers @ California Golden Bears",
+   "pick": "Pittsburgh Panthers",
+   "opp": "California Golden Bears",
+   "start": "2026-11-29T00:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.29,
+   "prob": 0.7712,
+   "edge": -0.0052,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.33,
+   "tier": null,
+   "fair_odds": 1.3,
+   "why": [
+    "Sharp books give Pittsburgh Panthers a 77% chance to win (California Golden Bears 21%).",
+    "Pittsburgh Panthers: 6-5, 1-3 on the road.",
+    "California Golden Bears: 3-8, 2-4 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627739077&selectionId=35981654",
+   "prices": {
+    "FanDuel": 1.29,
+    "DraftKings": 1.28,
+    "theScore Bet": 1.28
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627739077&selectionId=35981654",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304099_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=51cec540-d5f8-4eaa-8715-2488510dd65b&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.29,
+    0.7712
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.29,
+     0.7712
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Washington Huskies @ Oregon Ducks",
+   "pick": "Oregon Ducks",
+   "opp": "Washington Huskies",
+   "start": "2026-11-29T00:30:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.17,
+   "prob": 0.8368,
+   "edge": -0.0209,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.19,
+   "tier": null,
+   "fair_odds": 1.2,
+   "why": [
+    "Sharp books give Oregon Ducks a 84% chance to win (Washington Huskies 14%).",
+    "Oregon Ducks: 8-3, 5-1 at home.",
+    "Washington Huskies: 7-4, 3-1 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84998549_1",
+   "prices": {
+    "DraftKings": 1.17,
+    "FanDuel": 1.17,
+    "theScore Bet": 1.13
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998549_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627732354&selectionId=547399",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=85035d83-3055-439a-91da-c80dfd9c8bf5&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.17,
+    0.8368
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.17,
+     0.8368
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NHL",
    "event": "New York Islanders @ Philadelphia Flyers",
    "pick": "New York Islanders",
@@ -4322,6 +5493,104 @@
    "lag": false
   },
   {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Arizona State Sun Devils @ Arizona Wildcats",
+   "pick": "Arizona Wildcats",
+   "opp": "Arizona State Sun Devils",
+   "start": "2026-11-29T02:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.32,
+   "prob": 0.7372,
+   "edge": -0.027,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.36,
+   "why": [
+    "Sharp books give Arizona Wildcats a 74% chance to win (Arizona State Sun Devils 25%).",
+    "Arizona Wildcats: 8-3, 5-1 at home.",
+    "Arizona State Sun Devils: 6-5, 1-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84998531_1",
+   "prices": {
+    "DraftKings": 1.32,
+    "FanDuel": 1.31,
+    "theScore Bet": 1.31
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998531_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626083795&selectionId=36229139",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=cb9b401d-1567-4e23-ba4c-603e3c19eead&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.32,
+    0.7372
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.32,
+     0.7372
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Nevada Wolf Pack @ UNLV Rebels",
+   "pick": "UNLV Rebels",
+   "opp": "Nevada Wolf Pack",
+   "start": "2026-11-29T02:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.53,
+   "prob": 0.6415,
+   "edge": -0.0185,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.6,
+   "tier": null,
+   "fair_odds": 1.56,
+   "why": [
+    "Sharp books give UNLV Rebels a 64% chance to win (Nevada Wolf Pack 36%).",
+    "UNLV Rebels: 7-4, 3-2 at home.",
+    "Nevada Wolf Pack: 5-6, 2-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=038fd81d-0adf-4d1f-aa63-8411f0314144&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.49,
+    "FanDuel": 1.52,
+    "theScore Bet": 1.53
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304115_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627837640&selectionId=951149",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=038fd81d-0adf-4d1f-aa63-8411f0314144&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.53,
+    0.6415
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.53,
+     0.6415
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NHL",
    "event": "Anaheim Ducks @ Los Angeles Kings",
    "pick": "Los Angeles Kings",
@@ -4454,6 +5723,104 @@
    "lag": false
   },
   {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Baylor Bears @ Houston Cougars",
+   "pick": "Houston Cougars",
+   "opp": "Baylor Bears",
+   "start": "2026-11-29T02:30:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.67,
+   "prob": 0.5921,
+   "edge": -0.0113,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.75,
+   "tier": null,
+   "fair_odds": 1.69,
+   "why": [
+    "Sharp books give Houston Cougars a 59% chance to win (Baylor Bears 41%).",
+    "Houston Cougars: 8-3, 5-0 at home.",
+    "Baylor Bears: 6-5, 2-2 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8c03fcbf-20ae-4b0c-b195-c178a7d10b4a&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.62,
+    "theScore Bet": 1.67,
+    "DraftKings": 1.62
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627662877&selectionId=36045494",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8c03fcbf-20ae-4b0c-b195-c178a7d10b4a&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304061_1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.67,
+    0.5921
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.67,
+     0.5921
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Texas State Bobcats @ Utah State Aggies",
+   "pick": "Texas State Bobcats",
+   "opp": "Utah State Aggies",
+   "start": "2026-11-29T02:30:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.34,
+   "prob": 0.7162,
+   "edge": -0.0402,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.4,
+   "why": [
+    "Sharp books give Texas State Bobcats a 72% chance to win (Utah State Aggies 27%).",
+    "Texas State Bobcats: 7-4, 1-3 on the road.",
+    "Utah State Aggies: 4-7, 4-1 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87373927_3",
+   "prices": {
+    "FanDuel": 1.33,
+    "DraftKings": 1.34,
+    "theScore Bet": 1.33
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627785143&selectionId=6624048",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87373927_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0ff94112-3cd6-4358-84a3-3f2afd33cd08&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.34,
+    0.7162
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.34,
+     0.7162
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Loyola Marymount Lions @ UC San Diego Tritons",
    "pick": "UC San Diego Tritons",
@@ -4498,6 +5865,55 @@
      "2026-11-28T19:09:30+00:00",
      1.77,
      0.5461
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Oregon State Beavers @ Fresno State Bulldogs",
+   "pick": "Fresno State Bulldogs",
+   "opp": "Oregon State Beavers",
+   "start": "2026-11-29T03:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.83,
+   "prob": 0.5252,
+   "edge": -0.0389,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.9,
+   "why": [
+    "Sharp books give Fresno State Bulldogs a 53% chance to win (Oregon State Beavers 47%).",
+    "Fresno State Bulldogs: 6-5, 4-1 at home.",
+    "Oregon State Beavers: 6-5, 2-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87373928_1",
+   "prices": {
+    "FanDuel": 1.78,
+    "DraftKings": 1.83,
+    "theScore Bet": 1.83
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627785138&selectionId=621002",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87373928_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=edc3d35b-b289-4c7f-83b0-790be88a7199&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.83,
+    0.5252
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.83,
+     0.5252
     ]
    ],
    "lag": false
@@ -4617,198 +6033,55 @@
     ]
    ],
    "lag": false
-  }
- ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.01,
-   "prob": 0.2515,
-   "ev": 0.0084,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.77,
-   "legs": [
-    {
-     "pick": "San Francisco Dons",
-     "event": "Bethune-Cookman Wildcats @ San Francisco Dons",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.2,
-     "prob": 0.827,
-     "start": "2026-11-29T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183687&selectionId=690522",
-     "sid": [
-      null,
-      "690522",
-      "36370858"
-     ]
-    },
-    {
-     "pick": "Army Knights",
-     "event": "Rider Broncs @ Army Knights",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.34,
-     "prob": 0.761,
-     "start": "2026-11-29T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183508&selectionId=707389",
-     "sid": [
-      null,
-      "707389",
-      "36370851"
-     ]
-    },
-    {
-     "pick": "McNeese Cowboys",
-     "event": "McNeese Cowboys @ Louisiana Ragin' Cajuns",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.3,
-     "prob": 0.758,
-     "start": "2026-11-28T21:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629179454&selectionId=12091906",
-     "sid": [
-      null,
-      "12091906",
-      "36370790"
-     ]
-    },
-    {
-     "pick": "Lafayette Leopards",
-     "event": "Maine Black Bears @ Lafayette Leopards",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.39,
-     "prob": 0.728,
-     "start": "2026-11-28T21:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629181227&selectionId=707383",
-     "sid": [
-      null,
-      "707383",
-      "36370823"
-     ]
-    },
-    {
-     "pick": "CSU Bakersfield Roadrunners",
-     "event": "Northern Arizona Lumberjacks @ CSU Bakersfield Roadrunners",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.38,
-     "prob": 0.724,
-     "start": "2026-11-28T22:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629181895&selectionId=4542340",
-     "sid": [
-      null,
-      "4542340",
-      "36370827"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629183687&selectionId[0]=690522&marketId[1]=42.629183508&selectionId[1]=707389&marketId[2]=42.629179454&selectionId[2]=12091906&marketId[3]=42.629181227&selectionId[3]=707383&marketId[4]=42.629181895&selectionId[4]=4542340",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.58,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87447980_1+0ML87447983_1+0ML87447967_3+0ML87447972_1+0ML87447973_1"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.44,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=efee256b-0412-464d-a6f2-967efc08a112&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=89f76585-a947-43dc-9b75-6332436da30b&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=40ac5352-37e2-4f6a-8fb0-c56dc09cfef9&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=b355a6b4-45dd-4bff-b318-dc95573d7e87&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=7223d313-c282-47a7-8c3f-98b07436c567&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
   },
   {
-   "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.21,
-   "prob": 0.2326,
-   "ev": -0.021,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.22,
-   "legs": [
-    {
-     "pick": "Coastal Carolina Chanticleers",
-     "event": "Western Illinois Leathernecks @ Coastal Carolina Chanticleers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.17,
-     "prob": 0.867,
-     "start": "2026-11-28T20:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629177942&selectionId=1412232",
-     "sid": [
-      null,
-      "1412232",
-      "36370772"
-     ]
-    },
-    {
-     "pick": "Furman Paladins",
-     "event": "Austin Peay Governors @ Furman Paladins",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.33,
-     "prob": 0.74,
-     "start": "2026-11-28T21:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629180756&selectionId=718730",
-     "sid": [
-      null,
-      "718730",
-      "36370816"
-     ]
-    },
-    {
-     "pick": "Southern Illinois Salukis",
-     "event": "Portland St Vikings @ Southern Illinois Salukis",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.38,
-     "prob": 0.715,
-     "start": "2026-11-29T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183453&selectionId=725097",
-     "sid": [
-      null,
-      "725097",
-      "36370849"
-     ]
-    },
-    {
-     "pick": "Minnesota Golden Gophers",
-     "event": "California Golden Bears @ Minnesota Golden Gophers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.42,
-     "prob": 0.713,
-     "start": "2026-11-29T01:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629183995&selectionId=13118",
-     "sid": [
-      null,
-      "13118",
-      "36370868"
-     ]
-    },
-    {
-     "pick": "Charlotte Hornets",
-     "event": "Brooklyn Nets @ Charlotte Hornets",
-     "sport": "NBA",
-     "odds": 1.38,
-     "prob": 0.711,
-     "start": "2026-11-28T23:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628526693&selectionId=8622709",
-     "sid": [
-      null,
-      "8622709",
-      "36361510"
-     ]
-    }
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
+   "pick": "Hawaii Rainbow Warriors",
+   "opp": "Sacramento State Hornets",
+   "start": "2026-11-29T04:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.17,
+   "prob": 0.8331,
+   "edge": -0.0252,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.2,
+   "why": [
+    "Sharp books give Hawaii Rainbow Warriors a 83% chance to win (Sacramento State Hornets 14%).",
+    "Sacramento State Hornets: 2-9, 0-5 on the road."
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629177942&selectionId[0]=1412232&marketId[1]=42.629180756&selectionId[1]=718730&marketId[2]=42.629183453&selectionId[2]=725097&marketId[3]=42.629183995&selectionId[3]=13118&marketId[4]=42.628526693&selectionId[4]=8622709",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.9,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87447959_1+0ML87447963_1+0ML87447982_1+0ML87447987_1+0ML87442326_1"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.86,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=add0c94e-b4a3-45ec-a2e1-708d70e60beb&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=57b8362c-5b3b-4a42-89bb-e353ea1bdb91&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=8a5dcb48-b577-4525-af71-a45f88c25f95&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=54b80af2-bc7b-4725-b93c-0196c955c5e1&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=67f997a9-76eb-4a28-b8f7-e5472bc2ca3f&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87304116_1",
+   "prices": {
+    "DraftKings": 1.17,
+    "FanDuel": 1.17,
+    "theScore Bet": 1.14
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304116_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626084061&selectionId=661961",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=37fbc319-92dc-4aff-a12d-802bbe7b6994&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-28T19:37:08+00:00",
+    1.17,
+    0.8331
+   ],
+   "hist": [
+    [
+     "2026-11-28T19:37:08+00:00",
+     1.17,
+     0.8331
+    ]
+   ],
+   "lag": false
   }
- ]
+ ],
+ "big_parlays": []
 }

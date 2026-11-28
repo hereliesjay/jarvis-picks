@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-11-28T23:15:56+00:00",
+ "updated": "2026-11-28T23:30:02+00:00",
  "last_scan": "2026-11-28T22:25:14+00:00",
  "unit": 4.5,
  "bankroll": 222.1,
@@ -1589,55 +1589,6 @@
   }
  },
  "games": [
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "San Diego State Aztecs @ Washington State Cougars",
-   "pick": "Washington State Cougars",
-   "opp": "San Diego State Aztecs",
-   "start": "2026-11-28T23:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.64,
-   "prob": 0.6023,
-   "edge": -0.0123,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.72,
-   "tier": null,
-   "fair_odds": 1.66,
-   "why": [
-    "Sharp books give Washington State Cougars a 60% chance to win (San Diego State Aztecs 40%).",
-    "Washington State Cougars: 2-9, 2-3 at home.",
-    "San Diego State Aztecs: 6-5, 1-4 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627785148&selectionId=662041",
-   "prices": {
-    "FanDuel": 1.64,
-    "DraftKings": 1.62,
-    "theScore Bet": 1.61
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627785148&selectionId=662041",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87373922_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=886e0fec-3e44-41a4-9c8b-a2dfdb6b1fec&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-28T19:37:08+00:00",
-    1.64,
-    0.6023
-   ],
-   "hist": [
-    [
-     "2026-11-28T19:37:08+00:00",
-     1.64,
-     0.6023
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Rider Broncs @ Army Knights",
@@ -3713,81 +3664,67 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.04,
-   "prob": 0.2236,
-   "ev": -0.0977,
+   "odds": 4.01,
+   "prob": 0.2305,
+   "ev": -0.0748,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.83,
+   "to_win": 6.78,
    "legs": [
     {
-     "pick": "Pittsburgh Panthers",
-     "event": "Pittsburgh Panthers @ California Golden Bears",
+     "pick": "UNLV Rebels",
+     "event": "Nevada Wolf Pack @ UNLV Rebels",
      "sport": "COLLEGE FOOTBALL",
-     "odds": 1.28,
-     "prob": 0.771,
-     "start": "2026-11-29T00:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=51cec540-d5f8-4eaa-8715-2488510dd65b&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.53,
+     "prob": 0.641,
+     "start": "2026-11-29T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=038fd81d-0adf-4d1f-aa63-8411f0314144&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "1f0ba13c-c503-4086-a3ca-71e0c5937683",
-      "51cec540-d5f8-4eaa-8715-2488510dd65b",
-      "6a593b4f-00f1-427f-aee9-9b04354e3b16"
+      "a3cd5608-4863-48a8-8e1f-e801b41ff993",
+      "038fd81d-0adf-4d1f-aa63-8411f0314144",
+      "ea67675e-497c-4ac0-a356-349c211ba0a2"
      ]
     },
     {
-     "pick": "Minnesota Golden Gophers",
-     "event": "California Golden Bears @ Minnesota Golden Gophers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.36,
-     "prob": 0.713,
-     "start": "2026-11-29T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=54b80af2-bc7b-4725-b93c-0196c955c5e1&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "a88bc182-49d8-4029-a3e4-a186c50c23d4",
-      "54b80af2-bc7b-4725-b93c-0196c955c5e1",
-      "18043c0d-cecb-4b11-b664-c15bc2a55ed5"
-     ]
-    },
-    {
-     "pick": "Colorado Avalanche",
-     "event": "San Jose Sharks @ Colorado Avalanche",
+     "pick": "Edmonton Oilers",
+     "event": "Edmonton Oilers @ Seattle Kraken",
      "sport": "NHL",
-     "odds": 1.44,
-     "prob": 0.675,
-     "start": "2026-11-29T02:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=de9afd14-f2b2-43c4-affd-c4fca164bce0&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.59,
+     "prob": 0.607,
+     "start": "2026-11-29T03:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=aeb58e39-3553-4e86-8e22-b4e1f07cd009&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "2ee4177f-2ee0-4a50-83e8-99fa6ae75a50",
-      "de9afd14-f2b2-43c4-affd-c4fca164bce0",
-      "aed62781-3b34-448e-9f2b-419347ed8a4c"
+      "c87eaf4c-67c5-49df-8634-203e03cfeca5",
+      "aeb58e39-3553-4e86-8e22-b4e1f07cd009",
+      "092daf89-9f87-464e-be2e-81fde402630f"
      ]
     },
     {
-     "pick": "Washington State Cougars",
-     "event": "San Diego State Aztecs @ Washington State Cougars",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.61,
-     "prob": 0.602,
-     "start": "2026-11-28T23:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=886e0fec-3e44-41a4-9c8b-a2dfdb6b1fec&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "New York Rangers",
+     "event": "Calgary Flames @ New York Rangers",
+     "sport": "NHL",
+     "odds": 1.65,
+     "prob": 0.592,
+     "start": "2026-11-29T00:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=14ad6739-4359-415f-a9dd-b178fe195c10&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "2313be95-73dd-42b8-b39c-3a4652a79300",
-      "886e0fec-3e44-41a4-9c8b-a2dfdb6b1fec",
-      "3b271d4f-4c64-4735-8b5d-9483d9350230"
+      "ab0b4799-4858-4fb5-b866-57cfb7048605",
+      "14ad6739-4359-415f-a9dd-b178fe195c10",
+      "b5319a88-b8f1-4716-8fc1-6420ccc038a7"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=51cec540-d5f8-4eaa-8715-2488510dd65b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=54b80af2-bc7b-4725-b93c-0196c955c5e1&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=de9afd14-f2b2-43c4-affd-c4fca164bce0&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=886e0fec-3e44-41a4-9c8b-a2dfdb6b1fec&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=038fd81d-0adf-4d1f-aa63-8411f0314144&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=aeb58e39-3553-4e86-8e22-b4e1f07cd009&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=14ad6739-4359-415f-a9dd-b178fe195c10&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 4.0,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87304099_3+0ML87447987_1+0ML87449431_1+0ML87373922_1"
+     "odds": 3.84,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87304115_1+0ML87449437_3+0ML87449421_1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.3,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.627739077&selectionId[0]=35981654&marketId[1]=42.629183995&selectionId[1]=13118&marketId[2]=42.628683910&selectionId[2]=25602&marketId[3]=42.627785148&selectionId[3]=662041"
+     "odds": 3.87,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.627837640&selectionId[0]=951149&marketId[1]=42.628684185&selectionId[1]=25603&marketId[2]=42.628683992&selectionId[2]=226870"
     }
    ]
   }

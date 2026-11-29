@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-11-29T21:05:28+00:00",
+ "updated": "2026-11-29T21:10:32+00:00",
  "last_scan": "2026-11-29T21:00:24+00:00",
  "unit": 4.5,
  "bankroll": 217.11,
@@ -1695,138 +1695,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Boston Celtics @ San Antonio Spurs",
-   "pick": "San Antonio Spurs",
-   "opp": "Boston Celtics",
-   "start": "2026-11-29T21:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.59,
-   "prob": 0.6132,
-   "edge": -0.025,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.63,
-   "why": [
-    "Sharp books give San Antonio Spurs a 61% chance to win (Boston Celtics 39%).",
-    "San Antonio Spurs: 16-4, 8-1 on the road, 116.4 pts/game, top: Victor Wembanyama 30.4 PPG.",
-    "Boston Celtics: 12-7, 6-5 on the road, 110.9 pts/game, top: Jayson Tatum 26.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Tobias Harris (F, Out)",
-      "Jayden Quaintance (F, Out)"
-     ]
-    },
-    {
-     "team": "Boston Celtics",
-     "list": [
-      "Mitchell Robinson (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=67272eaf-7514-4d7b-92f4-097688417ce3&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.58,
-    "DraftKings": 1.58,
-    "theScore Bet": 1.59
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628808611&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87442380_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=67272eaf-7514-4d7b-92f4-097688417ce3&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T19:19:27+00:00",
-    1.57,
-    0.6222
-   ],
-   "hist": [
-    [
-     "2026-11-29T19:19:27+00:00",
-     1.57,
-     0.6222
-    ],
-    [
-     "2026-11-29T21:00:24+00:00",
-     1.59,
-     0.6132
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Los Angeles Lakers @ Memphis Grizzlies",
-   "pick": "Los Angeles Lakers",
-   "opp": "Memphis Grizzlies",
-   "start": "2026-11-29T21:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.51,
-   "prob": 0.6547,
-   "edge": -0.0114,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.57,
-   "tier": null,
-   "fair_odds": 1.53,
-   "why": [
-    "Sharp books give Los Angeles Lakers a 65% chance to win (Memphis Grizzlies 34%).",
-    "Los Angeles Lakers: 15-4, 7-2 on the road, 118.2 pts/game, top: Luka Doncic 36.3 PPG.",
-    "Memphis Grizzlies: 15-5, 5-4 at home, 119.8 pts/game, top: Ty Jerome 24.1 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Memphis Grizzlies",
-     "list": [
-      "Zach Edey (C, Out)",
-      "Scotty Pippen Jr. (G, Out)",
-      "Cameron Boozer (F, Out)",
-      "Jerami Grant (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628808620&selectionId=5368712",
-   "prices": {
-    "FanDuel": 1.51,
-    "DraftKings": 1.49,
-    "theScore Bet": 1.5
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628808620&selectionId=5368712",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87442379_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=65cfbadb-6fd2-4930-a8b3-f7308a968a87&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T19:19:27+00:00",
-    1.51,
-    0.6491
-   ],
-   "hist": [
-    [
-     "2026-11-29T19:19:27+00:00",
-     1.51,
-     0.6491
-    ],
-    [
-     "2026-11-29T21:00:24+00:00",
-     1.51,
-     0.6547
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NFL",
    "event": "Washington Commanders @ Arizona Cardinals",
    "pick": "Washington Commanders",
@@ -2715,39 +2583,25 @@
   {
    "label": "Safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.03,
-   "prob": 0.2345,
-   "ev": -0.0549,
+   "odds": 4.06,
+   "prob": 0.2354,
+   "ev": -0.0451,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.82,
+   "to_win": 6.88,
    "legs": [
     {
-     "pick": "Los Angeles Lakers",
-     "event": "Los Angeles Lakers @ Memphis Grizzlies",
-     "sport": "NBA",
-     "odds": 1.5,
-     "prob": 0.655,
-     "start": "2026-11-29T21:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=65cfbadb-6fd2-4930-a8b3-f7308a968a87&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Cleveland Browns",
+     "event": "Las Vegas Raiders @ Cleveland Browns",
+     "sport": "NFL",
+     "odds": 1.42,
+     "prob": 0.696,
+     "start": "2026-11-30T01:20:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=149c3465-8b00-45c2-93c7-287238ae3fff&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "e3e0fac6-90af-406e-acd5-3b7b3a27d0b9",
-      "65cfbadb-6fd2-4930-a8b3-f7308a968a87",
-      "2bcff65d-38a4-42b5-9c03-df3d59effab0"
-     ]
-    },
-    {
-     "pick": "San Antonio Spurs",
-     "event": "Boston Celtics @ San Antonio Spurs",
-     "sport": "NBA",
-     "odds": 1.59,
-     "prob": 0.613,
-     "start": "2026-11-29T21:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=67272eaf-7514-4d7b-92f4-097688417ce3&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "a05c79a5-aada-4d12-b8ec-eb93818e5858",
-      "67272eaf-7514-4d7b-92f4-097688417ce3",
-      "7110d31e-f6ca-438b-9384-fbdbf24c36b0"
+      "fd473e8a-2e9c-4bf4-be03-2b4efbdaaeb0",
+      "149c3465-8b00-45c2-93c7-287238ae3fff",
+      "000fa812-1223-445f-ab5d-1d94bb78e4d9"
      ]
     },
     {
@@ -2762,59 +2616,6 @@
       "bbeb2f48-70eb-4833-a13e-0e42cc398f0e",
       "9f988da5-28df-4404-9b91-0828edd9fa26",
       "7a98f9c5-4a24-4faf-a38e-65d7fde69d09"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=65cfbadb-6fd2-4930-a8b3-f7308a968a87&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=67272eaf-7514-4d7b-92f4-097688417ce3&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=9f988da5-28df-4404-9b91-0828edd9fa26&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.96,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87442379_3+0ML87442380_1+0ML87442386_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.96,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628808620&selectionId[0]=5368712&marketId[1]=42.628808611&selectionId[1]=237471&marketId[2]=42.628808629&selectionId[2]=237493"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.06,
-   "prob": 0.2285,
-   "ev": -0.0723,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.88,
-   "legs": [
-    {
-     "pick": "Phoenix Suns",
-     "event": "Phoenix Suns @ Utah Jazz",
-     "sport": "NBA",
-     "odds": 1.53,
-     "prob": 0.633,
-     "start": "2026-11-29T22:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=10576fc0-89ab-4506-a435-8cba7548edca&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "fff53181-99b2-4c3c-8d9e-3af599450485",
-      "10576fc0-89ab-4506-a435-8cba7548edca",
-      "5c2c7160-0d38-4d28-b7fb-7996004faf80"
-     ]
-    },
-    {
-     "pick": "Detroit Pistons",
-     "event": "Orlando Magic @ Detroit Pistons",
-     "sport": "NBA",
-     "odds": 1.57,
-     "prob": 0.623,
-     "start": "2026-11-29T23:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5ae5cb54-cb8e-40a8-942a-f191cccbc858&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "b76f6dba-6824-43a5-adcf-282a8db0ef4b",
-      "5ae5cb54-cb8e-40a8-942a-f191cccbc858",
-      "00d3d99e-d00a-4b05-9b1f-784be53dc69c"
      ]
     },
     {
@@ -2832,17 +2633,98 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=10576fc0-89ab-4506-a435-8cba7548edca&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5ae5cb54-cb8e-40a8-942a-f191cccbc858&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=491713e3-42a5-4b05-8492-92d52dc8ecb7&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=149c3465-8b00-45c2-93c7-287238ae3fff&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=9f988da5-28df-4404-9b91-0828edd9fa26&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=491713e3-42a5-4b05-8492-92d52dc8ecb7&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.98,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87442381_3+0ML87442382_1+0ML87442385_3"
+     "odds": 3.92,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695542_1+0ML87442386_1+0ML87442385_3"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 3.81,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.626289593&selectionId[0]=50209&marketId[1]=42.628808629&selectionId[1]=237493&marketId[2]=42.628808614&selectionId[2]=237492"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.05,
+   "prob": 0.2273,
+   "ev": -0.0789,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.87,
+   "legs": [
+    {
+     "pick": "Portland Trail Blazers",
+     "event": "New Orleans Pelicans @ Portland Trail Blazers",
+     "sport": "NBA",
+     "odds": 1.23,
+     "prob": 0.799,
+     "start": "2026-11-29T23:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87442384_1",
+     "sid": [
+      null,
+      "0ML87442384_1",
+      "35097400"
+     ]
+    },
+    {
+     "pick": "Boston Bruins",
+     "event": "Vancouver Canucks @ Boston Bruins",
+     "sport": "NHL",
+     "odds": 1.34,
+     "prob": 0.735,
+     "start": "2026-11-29T22:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87449439_1",
+     "sid": [
+      null,
+      "0ML87449439_1",
+      "35089976"
+     ]
+    },
+    {
+     "pick": "New York Knicks",
+     "event": "Atlanta Hawks @ New York Knicks",
+     "sport": "NBA",
+     "odds": 1.49,
+     "prob": 0.654,
+     "start": "2026-11-29T23:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87442383_1",
+     "sid": [
+      null,
+      "0ML87442383_1",
+      "35097399"
+     ]
+    },
+    {
+     "pick": "Florida Gulf Coast Eagles",
+     "event": "Florida Gulf Coast Eagles @ New Orleans Privateers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.65,
+     "prob": 0.592,
+     "start": "2026-11-29T22:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87463383_3",
+     "sid": [
+      null,
+      "0ML87463383_3",
+      "35105721"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87442384_1+0ML87449439_1+0ML87442383_1+0ML87463383_3",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 3.95,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=878e97cc-0109-4445-a2ff-49d4beea876f&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=e3788845-9cbe-4b11-9bf3-9b703bc1f102&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=790f57b2-50a5-4f40-91f9-c41d8ace2b2b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=078b2e87-8e18-4589-885a-565da8f9016d&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
      "odds": 3.94,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628808617&selectionId[0]=237487&marketId[1]=42.628808641&selectionId[1]=237474&marketId[2]=42.628808614&selectionId[2]=237492"
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628808608&selectionId[0]=237480&marketId[1]=42.628684205&selectionId[1]=25596&marketId[2]=42.628808604&selectionId[2]=237482&marketId[3]=42.629499578&selectionId[3]=3490812"
     }
    ]
   }

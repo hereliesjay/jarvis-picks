@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-11-29T01:40:59+00:00",
+ "updated": "2026-11-29T02:00:05+00:00",
  "last_scan": "2026-11-28T23:48:15+00:00",
  "unit": 4.5,
  "bankroll": 219.6,
@@ -1590,104 +1590,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Arizona State Sun Devils @ Arizona Wildcats",
-   "pick": "Arizona Wildcats",
-   "opp": "Arizona State Sun Devils",
-   "start": "2026-11-29T02:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.32,
-   "prob": 0.7372,
-   "edge": -0.027,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.36,
-   "why": [
-    "Sharp books give Arizona Wildcats a 74% chance to win (Arizona State Sun Devils 25%).",
-    "Arizona Wildcats: 8-3, 5-1 at home.",
-    "Arizona State Sun Devils: 6-5, 1-3 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84998531_1",
-   "prices": {
-    "DraftKings": 1.32,
-    "FanDuel": 1.31,
-    "theScore Bet": 1.31
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84998531_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626083795&selectionId=36229139",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=cb9b401d-1567-4e23-ba4c-603e3c19eead&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-28T19:37:08+00:00",
-    1.32,
-    0.7372
-   ],
-   "hist": [
-    [
-     "2026-11-28T19:37:08+00:00",
-     1.32,
-     0.7372
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Nevada Wolf Pack @ UNLV Rebels",
-   "pick": "UNLV Rebels",
-   "opp": "Nevada Wolf Pack",
-   "start": "2026-11-29T02:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.53,
-   "prob": 0.6415,
-   "edge": -0.0185,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.6,
-   "tier": null,
-   "fair_odds": 1.56,
-   "why": [
-    "Sharp books give UNLV Rebels a 64% chance to win (Nevada Wolf Pack 36%).",
-    "UNLV Rebels: 7-4, 3-2 at home.",
-    "Nevada Wolf Pack: 5-6, 2-3 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=038fd81d-0adf-4d1f-aa63-8411f0314144&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.49,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.53
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87304115_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627837640&selectionId=951149",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=038fd81d-0adf-4d1f-aa63-8411f0314144&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-28T19:37:08+00:00",
-    1.53,
-    0.6415
-   ],
-   "hist": [
-    [
-     "2026-11-28T19:37:08+00:00",
-     1.53,
-     0.6415
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Anaheim Ducks @ Los Angeles Kings",
    "pick": "Los Angeles Kings",
@@ -2255,87 +2157,6 @@
      "book": "FanDuel",
      "odds": 3.73,
      "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629332745&selectionId[0]=332190&marketId[1]=42.627662877&selectionId[1]=36045494&marketId[2]=42.628684169&selectionId[2]=25613"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.04,
-   "prob": 0.2188,
-   "ev": -0.1151,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.85,
-   "legs": [
-    {
-     "pick": "Hawaii Rainbow Warriors",
-     "event": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.17,
-     "prob": 0.833,
-     "start": "2026-11-29T04:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626084061&selectionId=661961",
-     "sid": [
-      null,
-      "661961",
-      "36329280"
-     ]
-    },
-    {
-     "pick": "Colorado Avalanche",
-     "event": "San Jose Sharks @ Colorado Avalanche",
-     "sport": "NHL",
-     "odds": 1.43,
-     "prob": 0.675,
-     "start": "2026-11-29T02:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628683910&selectionId=25602",
-     "sid": [
-      null,
-      "25602",
-      "36364159"
-     ]
-    },
-    {
-     "pick": "UNLV Rebels",
-     "event": "Nevada Wolf Pack @ UNLV Rebels",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.52,
-     "prob": 0.641,
-     "start": "2026-11-29T02:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627837640&selectionId=951149",
-     "sid": [
-      null,
-      "951149",
-      "36351950"
-     ]
-    },
-    {
-     "pick": "Edmonton Oilers",
-     "event": "Edmonton Oilers @ Seattle Kraken",
-     "sport": "NHL",
-     "odds": 1.59,
-     "prob": 0.607,
-     "start": "2026-11-29T03:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684185&selectionId=25603",
-     "sid": [
-      null,
-      "25603",
-      "36364173"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.626084061&selectionId[0]=661961&marketId[1]=42.628683910&selectionId[1]=25602&marketId[2]=42.627837640&selectionId[2]=951149&marketId[3]=42.628684185&selectionId[3]=25603",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.94,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87304116_1+0ML87449431_1+0ML87304115_1+0ML87449437_3"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.99,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=37fbc319-92dc-4aff-a12d-802bbe7b6994&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=de9afd14-f2b2-43c4-affd-c4fca164bce0&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=038fd81d-0adf-4d1f-aa63-8411f0314144&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=aeb58e39-3553-4e86-8e22-b4e1f07cd009&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

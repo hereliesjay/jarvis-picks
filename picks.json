@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-11-29T10:34:22+00:00",
+ "updated": "2026-11-29T19:14:08+00:00",
  "last_scan": "2026-11-29T06:00:47+00:00",
  "unit": 4.5,
- "bankroll": 218.35,
+ "bankroll": 217.11,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -14,7 +14,7 @@
    "pick": "Liverpool",
    "book": "DraftKings",
    "odds": 1.74,
-   "now_odds": 1.74,
+   "now_odds": null,
    "prob": 0.5616,
    "edge": -0.0228,
    "units": 0.25,
@@ -22,36 +22,18 @@
    "to_win": 0.83,
    "min_odds": 1.79,
    "start": "2026-11-29T12:00:00+00:00",
-   "started": false,
-   "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177580_3",
+   "started": true,
+   "status": "lost",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-11-29T06:00:47+00:00",
-   "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.71,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87177580_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626011536&selectionId=56323",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9679cf51-24ab-4546-86e5-7c2eba2ce528&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.78,
-   "now_edge": -0.0228,
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.74,
-    0.5616
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.74,
-     0.5616
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   }
@@ -80,11 +62,11 @@
   },
   "card": {
    "won": 6,
-   "lost": 9,
+   "lost": 10,
    "push": 0,
-   "open": 4,
-   "units": -0.97,
-   "dollars": -4.34,
+   "open": 3,
+   "units": -1.22,
+   "dollars": -5.47,
    "clv": 0.0244,
    "clv_n": 14
   },
@@ -100,6 +82,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Liverpool",
+   "event": "Liverpool @ Everton",
+   "sport": "SOCCER",
+   "odds": 1.74,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-11-29T12:00:00+00:00"
+  },
   {
    "tier": "lean",
    "pick": "Minnesota Golden Gophers",
@@ -339,16 +331,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-11-26T16:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Mississippi St Bulldogs",
-   "event": "Wake Forest Demon Deacons @ Mississippi St Bulldogs",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.61,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-11-26T00:30:00+00:00"
   }
  ],
  "rules": {
@@ -383,7 +365,7 @@
    "on": true
   }
  },
- "watching": 30,
+ "watching": 0,
  "history": [
   {
    "type": "lean",
@@ -1304,124 +1286,13 @@
    "odds": 1.74,
    "units": 0.25,
    "edge": -0.0228,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": null,
    "start": "2026-11-29T12:00:00+00:00"
   }
  ],
- "arbs": [
-  {
-   "event": "Tottenham Hotspur @ Sunderland",
-   "sport": "SOCCER",
-   "start": "2026-11-29T14:05:00+00:00",
-   "profit": 0.3317,
-   "sides": [
-    {
-     "pick": "Sunderland",
-     "book": "theScore Bet",
-     "odds": 4.2,
-     "share": 0.3171,
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f6042619-8524-438c-b2d9-03533951e972&odds_numerator[0]=2&odds_denominator[0]=1"
-    },
-    {
-     "pick": "Tottenham Hotspur",
-     "book": "DraftKings",
-     "odds": 1.95,
-     "share": 0.6829,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177578_3"
-    }
-   ]
-  },
-  {
-   "event": "Bournemouth @ Fulham",
-   "sport": "SOCCER",
-   "start": "2026-11-29T14:05:00+00:00",
-   "profit": 0.328,
-   "sides": [
-    {
-     "pick": "Bournemouth",
-     "book": "DraftKings",
-     "odds": 2.45,
-     "share": 0.5421,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177579_3"
-    },
-    {
-     "pick": "Fulham",
-     "book": "DraftKings",
-     "odds": 2.9,
-     "share": 0.4579,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177579_1"
-    }
-   ]
-  },
-  {
-   "event": "Manchester City @ Arsenal",
-   "sport": "SOCCER",
-   "start": "2026-11-29T16:30:00+00:00",
-   "profit": 0.2982,
-   "sides": [
-    {
-     "pick": "Arsenal",
-     "book": "DraftKings",
-     "odds": 2.0,
-     "share": 0.6491,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177574_1"
-    },
-    {
-     "pick": "Manchester City",
-     "book": "FanDuel",
-     "odds": 3.7,
-     "share": 0.3509,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626147925&selectionId=47999"
-    }
-   ]
-  },
-  {
-   "event": "Hull City @ Crystal Palace",
-   "sport": "SOCCER",
-   "start": "2026-11-29T14:05:00+00:00",
-   "profit": 0.2944,
-   "sides": [
-    {
-     "pick": "Crystal Palace",
-     "book": "DraftKings",
-     "odds": 1.95,
-     "share": 0.6638,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177572_1"
-    },
-    {
-     "pick": "Hull City",
-     "book": "DraftKings",
-     "odds": 3.85,
-     "share": 0.3362,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177572_3"
-    }
-   ]
-  },
-  {
-   "event": "Newcastle United @ Brighton and Hove Albion",
-   "sport": "SOCCER",
-   "start": "2026-11-29T14:05:00+00:00",
-   "profit": 0.2338,
-   "sides": [
-    {
-     "pick": "Brighton and Hove Albion",
-     "book": "DraftKings",
-     "odds": 1.56,
-     "share": 0.7909,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177577_1"
-    },
-    {
-     "pick": "Newcastle United",
-     "book": "FanDuel",
-     "odds": 5.9,
-     "share": 0.2091,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.625898089&selectionId=25422"
-    }
-   ]
-  }
- ],
+ "arbs": [],
  "edge_sources": {
   "sports": [
    {
@@ -1473,734 +1344,6 @@
    "theScore Bet": 1
   }
  },
- "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Dartmouth Big Green @ Appalachian St Mountaineers",
-   "pick": "Appalachian St Mountaineers",
-   "opp": "Dartmouth Big Green",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.2,
-   "prob": 0.8258,
-   "edge": -0.0091,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.22,
-   "tier": null,
-   "fair_odds": 1.21,
-   "why": [
-    "Sharp books give Appalachian St Mountaineers a 83% chance to win (Dartmouth Big Green 15%).",
-    "Dartmouth Big Green: 4-3, 2-1 on the road, 84.1 pts/game, top: Cameron McNamee 12.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629494815&selectionId=719465",
-   "prices": {
-    "FanDuel": 1.2,
-    "theScore Bet": 1.17,
-    "DraftKings": 1.19
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629494815&selectionId=719465",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=35543d45-726c-4da4-a74b-e07f2f4cadd2&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87463346_1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.2,
-    0.8258
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.2,
-     0.8258
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Memphis Tigers @ Dayton Flyers",
-   "pick": "Memphis Tigers",
-   "opp": "Dayton Flyers",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.38,
-   "prob": 0.7311,
-   "edge": 0.0089,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.85,
-   "tier": null,
-   "fair_odds": 1.37,
-   "why": [
-    "Sharp books give Memphis Tigers a 73% chance to win (Dayton Flyers 25%).",
-    "Memphis Tigers: 6-1, 0-1 on the road, 85.9 pts/game, top: Jayden Reid 23.1 PPG.",
-    "Dayton Flyers: 3-4, 2-3 at home, 76.0 pts/game, top: Aiden Derkack 15.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629495182&selectionId=119812",
-   "prices": {
-    "FanDuel": 1.38,
-    "DraftKings": 1.33,
-    "theScore Bet": 1.33
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629495182&selectionId=119812",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87463348_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ca48cdf9-c3ca-4fbf-a0c1-1405dbd87bb7&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.38,
-    0.7311
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.38,
-     0.7311
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Loyola (Chi) Ramblers @ Massachusetts Minutemen",
-   "pick": "Loyola (Chi) Ramblers",
-   "opp": "Massachusetts Minutemen",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.87,
-   "prob": 0.5289,
-   "edge": -0.011,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give Loyola (Chi) Ramblers a 53% chance to win (Massachusetts Minutemen 47%).",
-    "Massachusetts Minutemen: 3-2, 2-1 at home, 70.6 pts/game, top: Junjie Wang 15.4 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629495140&selectionId=742998",
-   "prices": {
-    "FanDuel": 1.87,
-    "DraftKings": 1.82,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629495140&selectionId=742998",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87463347_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=10c12824-7a1f-4f22-b8aa-0e32950586cb&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.87,
-    0.5289
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.87,
-     0.5289
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "Atlanta Falcons @ Minnesota Vikings",
-   "pick": "Minnesota Vikings",
-   "opp": "Atlanta Falcons",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.33,
-   "prob": 0.7421,
-   "edge": -0.013,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.37,
-   "tier": null,
-   "fair_odds": 1.35,
-   "why": [
-    "Sharp books give Minnesota Vikings a 74% chance to win (Atlanta Falcons 24%).",
-    "Minnesota Vikings: 7-3, 3-1 at home.",
-    "Atlanta Falcons: 3-7, 2-2 on the road."
-   ],
-   "injuries": [
-    {
-     "team": "Minnesota Vikings",
-     "list": [
-      "Blake Cashman (LB, Questionable)",
-      "Christian Darrisaw (OT, Out)",
-      "Harrison Smith (S, Questionable)",
-      "Isaiah Rodgers (CB, Out)"
-     ]
-    },
-    {
-     "team": "Atlanta Falcons",
-     "list": [
-      "Matthew Bergeron (G, Out)",
-      "DeMarcco Hellams (S, Out)",
-      "Billy Bowman Jr. (CB, Out)",
-      "Zachariah Branch (WR, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695591_1",
-   "prices": {
-    "DraftKings": 1.33,
-    "FanDuel": 1.3,
-    "theScore Bet": 1.31
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695591_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289644&selectionId=50191",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=71e20b1d-38e1-443f-a2c6-a75f614da9fe&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.33,
-    0.7421
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.33,
-     0.7421
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "Baltimore Ravens @ Houston Texans",
-   "pick": "Houston Texans",
-   "opp": "Baltimore Ravens",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.34,
-   "prob": 0.7351,
-   "edge": -0.015,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.38,
-   "tier": null,
-   "fair_odds": 1.36,
-   "why": [
-    "Sharp books give Houston Texans a 74% chance to win (Baltimore Ravens 25%).",
-    "Houston Texans: 4-6, 1-4 at home.",
-    "Baltimore Ravens: 4-7, 3-3 on the road."
-   ],
-   "injuries": [
-    {
-     "team": "Houston Texans",
-     "list": [
-      "Keylan Rutledge (G, Out)",
-      "Danielle Hunter (DE, Out)",
-      "Brevin Jordan (TE, Out)",
-      "Kayshon Boutte (WR, Out)"
-     ]
-    },
-    {
-     "team": "Baltimore Ravens",
-     "list": [
-      "Olaivavega Ioane (G, Out)",
-      "Nnamdi Madubuike (DT, Out)",
-      "Jaylinn Hawkins (S, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1dc15c6a-05b3-4181-88ab-646554ae2371&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.3,
-    "FanDuel": 1.33,
-    "theScore Bet": 1.34
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695455_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289603&selectionId=179823",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1dc15c6a-05b3-4181-88ab-646554ae2371&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.34,
-    0.7351
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.34,
-     0.7351
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "New Orleans Saints @ Cincinnati Bengals",
-   "pick": "Cincinnati Bengals",
-   "opp": "New Orleans Saints",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.18,
-   "prob": 0.8327,
-   "edge": -0.0174,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.2,
-   "tier": null,
-   "fair_odds": 1.2,
-   "why": [
-    "Sharp books give Cincinnati Bengals a 83% chance to win (New Orleans Saints 14%).",
-    "Cincinnati Bengals: 7-3, 3-1 at home.",
-    "New Orleans Saints: 3-7, 2-2 on the road."
-   ],
-   "injuries": [
-    {
-     "team": "Cincinnati Bengals",
-     "list": [
-      "Jalen Davis (CB, Injured Reserve)",
-      "Andrei Iosivas (WR, Questionable)",
-      "Dalton Risner (G, Out)",
-      "Tee Higgins (WR, Questionable)"
-     ]
-    },
-    {
-     "team": "New Orleans Saints",
-     "list": [
-      "Asim Richards (OT, Questionable)",
-      "Taliese Fuaga (OT, Questionable)",
-      "Noah Fant (TE, Questionable)",
-      "Juwan Johnson (TE, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695568_1",
-   "prices": {
-    "DraftKings": 1.18,
-    "FanDuel": 1.17,
-    "theScore Bet": 1.15
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695568_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289583&selectionId=50210",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=023300e9-ce0c-4633-a4e5-533e4dc31363&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.18,
-    0.8327
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.18,
-     0.8327
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "New York Giants @ Indianapolis Colts",
-   "pick": "New York Giants",
-   "opp": "Indianapolis Colts",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.41,
-   "prob": 0.7051,
-   "edge": -0.0058,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.46,
-   "tier": null,
-   "fair_odds": 1.42,
-   "why": [
-    "Sharp books give New York Giants a 71% chance to win (Indianapolis Colts 28%).",
-    "New York Giants: 6-3-1, 2-1-1 on the road.",
-    "Indianapolis Colts: 3-8, 2-3 at home."
-   ],
-   "injuries": [
-    {
-     "team": "New York Giants",
-     "list": [
-      "Elijah Campbell (S, Out)",
-      "Dru Phillips (CB, Questionable)",
-      "Shelby Harris (DT, Out)",
-      "Greg Newsome II (CB, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Indianapolis Colts",
-     "list": [
-      "Cam Taylor-Britt (CB, Questionable)",
-      "Jerry Tillery (DT, Out)",
-      "Jalen Travis (OT, Out)",
-      "Drew Ogletree (TE, Questionable)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695717_3",
-   "prices": {
-    "DraftKings": 1.41,
-    "FanDuel": 1.4,
-    "theScore Bet": 1.38
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695717_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289622&selectionId=50185",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1f7a448d-bd98-4201-afd7-1349eba9a282&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.41,
-    0.7051
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.41,
-     0.7051
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "Tennessee Titans @ Jacksonville Jaguars",
-   "pick": "Jacksonville Jaguars",
-   "opp": "Tennessee Titans",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.11,
-   "prob": 0.8883,
-   "edge": -0.014,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.12,
-   "tier": null,
-   "fair_odds": 1.13,
-   "why": [
-    "Sharp books give Jacksonville Jaguars a 89% chance to win.",
-    "Jacksonville Jaguars: 7-3, 4-1 at home.",
-    "Tennessee Titans: 1-9, 1-4 on the road."
-   ],
-   "injuries": [
-    {
-     "team": "Jacksonville Jaguars",
-     "list": [
-      "Robert Hainsey (C, Questionable)",
-      "Patrick Mekari (G, Injured Reserve)",
-      "B.J. Green II (DE, Injured Reserve)",
-      "Bhayshul Tuten (RB, Out)"
-     ]
-    },
-    {
-     "team": "Tennessee Titans",
-     "list": [
-      "Fernando Carmona (G, Injured Reserve)",
-      "Terrell Burgess (S, Out)",
-      "Cor'Dale Flott (CB, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695691_1",
-   "prices": {
-    "DraftKings": 1.11,
-    "FanDuel": 1.1,
-    "theScore Bet": 1.1
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695691_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289664&selectionId=50207",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b1f6bd3-16a4-4178-9e7d-16da6f8c46fe&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.11,
-    0.8883
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.11,
-     0.8883
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "New York Jets @ Miami Dolphins",
-   "pick": "New York Jets",
-   "opp": "Miami Dolphins",
-   "start": "2026-11-29T18:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.38,
-   "prob": 0.699,
-   "edge": -0.0354,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.43,
-   "why": [
-    "Sharp books give New York Jets a 70% chance to win (Miami Dolphins 29%).",
-    "New York Jets: 3-8, 2-4 on the road.",
-    "Miami Dolphins: 1-9, 0-4 at home."
-   ],
-   "injuries": [
-    {
-     "team": "New York Jets",
-     "list": [
-      "David Onyemata (DT, Injured Reserve)",
-      "Harrison Phillips (DT, Questionable)",
-      "Omar Cooper Jr. (WR, Out)"
-     ]
-    },
-    {
-     "team": "Miami Dolphins",
-     "list": [
-      "Ronnie Harrison Jr. (LB, Questionable)",
-      "Bradley Pinion (P, Out)",
-      "Jared Wayne (WR, Out)",
-      "JuJu Brents (CB, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ab17b9b2-3dae-458a-a969-7911728eeaf4&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.36,
-    "FanDuel": 1.37,
-    "theScore Bet": 1.38
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695619_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289633&selectionId=50202",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ab17b9b2-3dae-458a-a969-7911728eeaf4&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T06:00:47+00:00",
-    1.38,
-    0.699
-   ],
-   "hist": [
-    [
-     "2026-11-29T06:00:47+00:00",
-     1.38,
-     0.699
-    ]
-   ],
-   "lag": false
-  }
- ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.01,
-   "prob": 0.2322,
-   "ev": -0.0692,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.77,
-   "legs": [
-    {
-     "pick": "Appalachian St Mountaineers",
-     "event": "Dartmouth Big Green @ Appalachian St Mountaineers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.2,
-     "prob": 0.826,
-     "start": "2026-11-29T18:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629494815&selectionId=719465",
-     "sid": [
-      null,
-      "719465",
-      "36374676"
-     ]
-    },
-    {
-     "pick": "Minnesota Vikings",
-     "event": "Atlanta Falcons @ Minnesota Vikings",
-     "sport": "NFL",
-     "odds": 1.3,
-     "prob": 0.742,
-     "start": "2026-11-29T18:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289644&selectionId=50191",
-     "sid": [
-      null,
-      "50191",
-      "36331656"
-     ]
-    },
-    {
-     "pick": "Houston Texans",
-     "event": "Baltimore Ravens @ Houston Texans",
-     "sport": "NFL",
-     "odds": 1.33,
-     "prob": 0.735,
-     "start": "2026-11-29T18:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289603&selectionId=179823",
-     "sid": [
-      null,
-      "179823",
-      "36331650"
-     ]
-    },
-    {
-     "pick": "Memphis Tigers",
-     "event": "Memphis Tigers @ Dayton Flyers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.38,
-     "prob": 0.731,
-     "start": "2026-11-29T18:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629495182&selectionId=119812",
-     "sid": [
-      null,
-      "119812",
-      "36374690"
-     ]
-    },
-    {
-     "pick": "New York Giants",
-     "event": "New York Giants @ Indianapolis Colts",
-     "sport": "NFL",
-     "odds": 1.4,
-     "prob": 0.705,
-     "start": "2026-11-29T18:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289622&selectionId=50185",
-     "sid": [
-      null,
-      "50185",
-      "36331652"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629494815&selectionId[0]=719465&marketId[1]=42.626289644&selectionId[1]=50191&marketId[2]=42.626289603&selectionId[2]=179823&marketId[3]=42.629495182&selectionId[3]=119812&marketId[4]=42.626289622&selectionId[4]=50185",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.86,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87463346_1+0ML84695591_1+0ML84695455_1+0ML87463348_3+0ML84695717_3"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.77,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=35543d45-726c-4da4-a74b-e07f2f4cadd2&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=71e20b1d-38e1-443f-a2c6-a75f614da9fe&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=1dc15c6a-05b3-4181-88ab-646554ae2371&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ca48cdf9-c3ca-4fbf-a0c1-1405dbd87bb7&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=1f7a448d-bd98-4201-afd7-1349eba9a282&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.36,
-   "prob": 0.2068,
-   "ev": -0.0991,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.55,
-   "legs": [
-    {
-     "pick": "Cincinnati Bengals",
-     "event": "New Orleans Saints @ Cincinnati Bengals",
-     "sport": "NFL",
-     "odds": 1.18,
-     "prob": 0.833,
-     "start": "2026-11-29T18:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695568_1",
-     "sid": [
-      null,
-      "0ML84695568_1",
-      "34118135"
-     ]
-    },
-    {
-     "pick": "New York Jets",
-     "event": "New York Jets @ Miami Dolphins",
-     "sport": "NFL",
-     "odds": 1.36,
-     "prob": 0.699,
-     "start": "2026-11-29T18:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695619_3",
-     "sid": [
-      null,
-      "0ML84695619_3",
-      "34118186"
-     ]
-    },
-    {
-     "pick": "Brighton and Hove Albion",
-     "event": "Newcastle United @ Brighton and Hove Albion",
-     "sport": "SOCCER",
-     "odds": 1.56,
-     "prob": 0.633,
-     "start": "2026-11-29T14:05:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177577_1",
-     "sid": [
-      null,
-      "0ML87177577_1",
-      "34994226"
-     ]
-    },
-    {
-     "pick": "Liverpool",
-     "event": "Liverpool @ Everton",
-     "sport": "SOCCER",
-     "odds": 1.74,
-     "prob": 0.562,
-     "start": "2026-11-29T12:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87177580_3",
-     "sid": [
-      null,
-      "0ML87177580_3",
-      "34994230"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695568_1+0ML84695619_3+0ML87177577_1+0ML87177580_3",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 4.1,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=023300e9-ce0c-4633-a4e5-533e4dc31363&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ab17b9b2-3dae-458a-a969-7911728eeaf4&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f31b615e-ea2f-4ace-b13a-1da5b4ee97b4&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=9679cf51-24ab-4546-86e5-7c2eba2ce528&odds_numerator[3]=2&odds_denominator[3]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.14,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.626289583&selectionId[0]=50210&marketId[1]=42.626289633&selectionId[1]=50202&marketId[2]=42.625898089&selectionId[2]=18567&marketId[3]=42.626011536&selectionId[3]=56323"
-    }
-   ]
-  }
- ]
+ "games": [],
+ "big_parlays": []
 }

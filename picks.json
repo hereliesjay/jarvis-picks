@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-11-29T21:52:04+00:00",
+ "updated": "2026-11-29T22:00:09+00:00",
  "last_scan": "2026-11-29T21:00:24+00:00",
  "unit": 4.5,
  "bankroll": 217.11,
@@ -1695,120 +1695,6 @@
  },
  "games": [
   {
-   "sport": "NHL",
-   "event": "Vancouver Canucks @ Boston Bruins",
-   "pick": "Boston Bruins",
-   "opp": "Vancouver Canucks",
-   "start": "2026-11-29T22:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.34,
-   "prob": 0.7347,
-   "edge": -0.0155,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.38,
-   "tier": null,
-   "fair_odds": 1.36,
-   "why": [
-    "Sharp books give Boston Bruins a 73% chance to win (Vancouver Canucks 25%).",
-    "Boston Bruins: 15-9-1, 9-6-0 at home, top: Elias Lindholm 11 Goals.",
-    "Vancouver Canucks: 6-21-1, 4-11-1 on the road, top: Jake DeBrusk 9 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Boston Bruins",
-     "list": [
-      "David Pastrnak (RW, Out)"
-     ]
-    },
-    {
-     "team": "Vancouver Canucks",
-     "list": [
-      "Filip Chytil (C, Out)",
-      "Elias Pettersson (C, Injured Reserve)",
-      "Brendan Gallagher (RW, Injured Reserve)",
-      "Guillaume Brisebois (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87449439_1",
-   "prices": {
-    "DraftKings": 1.34,
-    "FanDuel": 1.32,
-    "theScore Bet": 1.34
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87449439_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684205&selectionId=25596",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e3788845-9cbe-4b11-9bf3-9b703bc1f102&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T19:19:27+00:00",
-    1.34,
-    0.7347
-   ],
-   "hist": [
-    [
-     "2026-11-29T19:19:27+00:00",
-     1.34,
-     0.7347
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Florida Gulf Coast Eagles @ New Orleans Privateers",
-   "pick": "Florida Gulf Coast Eagles",
-   "opp": "New Orleans Privateers",
-   "start": "2026-11-29T22:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.65,
-   "prob": 0.5923,
-   "edge": -0.0227,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.73,
-   "tier": null,
-   "fair_odds": 1.69,
-   "why": [
-    "Sharp books give Florida Gulf Coast Eagles a 59% chance to win (New Orleans Privateers 41%).",
-    "Florida Gulf Coast Eagles: 3-5, 0-3 on the road, 80.8 pts/game, top: Chase Konieczny 17.4 PPG.",
-    "New Orleans Privateers: 3-3, 2-1 at home, 73.5 pts/game, top: Kahlil Singleton 17.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87463383_3",
-   "prices": {
-    "FanDuel": 1.64,
-    "DraftKings": 1.65,
-    "theScore Bet": 1.61
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629499578&selectionId=3490812",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87463383_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=078b2e87-8e18-4589-885a-565da8f9016d&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-29T19:19:27+00:00",
-    1.65,
-    0.5923
-   ],
-   "hist": [
-    [
-     "2026-11-29T19:19:27+00:00",
-     1.65,
-     0.5923
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NBA",
    "event": "Phoenix Suns @ Utah Jazz",
    "pick": "Phoenix Suns",
@@ -2511,12 +2397,12 @@
   {
    "label": "Next safest 4x+",
    "book": "DraftKings",
-   "odds": 4.05,
-   "prob": 0.2273,
-   "ev": -0.0789,
+   "odds": 4.35,
+   "prob": 0.2061,
+   "ev": -0.1044,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.87,
+   "to_win": 7.53,
    "legs": [
     {
      "pick": "Portland Trail Blazers",
@@ -2530,20 +2416,6 @@
       null,
       "0ML87442384_1",
       "35097400"
-     ]
-    },
-    {
-     "pick": "Boston Bruins",
-     "event": "Vancouver Canucks @ Boston Bruins",
-     "sport": "NHL",
-     "odds": 1.34,
-     "prob": 0.735,
-     "start": "2026-11-29T22:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87449439_1",
-     "sid": [
-      null,
-      "0ML87449439_1",
-      "35089976"
      ]
     },
     {
@@ -2561,31 +2433,45 @@
      ]
     },
     {
-     "pick": "Florida Gulf Coast Eagles",
-     "event": "Florida Gulf Coast Eagles @ New Orleans Privateers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.65,
-     "prob": 0.592,
-     "start": "2026-11-29T22:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87463383_3",
+     "pick": "Phoenix Suns",
+     "event": "Phoenix Suns @ Utah Jazz",
+     "sport": "NBA",
+     "odds": 1.54,
+     "prob": 0.633,
+     "start": "2026-11-29T22:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87442381_3",
      "sid": [
       null,
-      "0ML87463383_3",
-      "35105721"
+      "0ML87442381_3",
+      "35097397"
+     ]
+    },
+    {
+     "pick": "Detroit Pistons",
+     "event": "Orlando Magic @ Detroit Pistons",
+     "sport": "NBA",
+     "odds": 1.54,
+     "prob": 0.623,
+     "start": "2026-11-29T23:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87442382_1",
+     "sid": [
+      null,
+      "0ML87442382_1",
+      "35097398"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87442384_1+0ML87449439_1+0ML87442383_1+0ML87463383_3",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87442384_1+0ML87442383_1+0ML87442381_3+0ML87442382_1",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 3.95,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=878e97cc-0109-4445-a2ff-49d4beea876f&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=e3788845-9cbe-4b11-9bf3-9b703bc1f102&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=790f57b2-50a5-4f40-91f9-c41d8ace2b2b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=078b2e87-8e18-4589-885a-565da8f9016d&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 4.4,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=878e97cc-0109-4445-a2ff-49d4beea876f&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=790f57b2-50a5-4f40-91f9-c41d8ace2b2b&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=10576fc0-89ab-4506-a435-8cba7548edca&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=5ae5cb54-cb8e-40a8-942a-f191cccbc858&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.94,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628808608&selectionId[0]=237480&marketId[1]=42.628684205&selectionId[1]=25596&marketId[2]=42.628808604&selectionId[2]=237482&marketId[3]=42.629499578&selectionId[3]=3490812"
+     "odds": 4.34,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628808608&selectionId[0]=237480&marketId[1]=42.628808604&selectionId[1]=237482&marketId[2]=42.628808617&selectionId[2]=237487&marketId[3]=42.628808641&selectionId[3]=237474"
     }
    ]
   }

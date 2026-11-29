@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-11-29T19:32:02+00:00",
- "last_scan": "2026-11-29T19:19:27+00:00",
+ "updated": "2026-11-29T19:37:07+00:00",
+ "last_scan": "2026-11-29T19:37:07+00:00",
  "unit": 4.5,
  "bankroll": 217.11,
  "bank_start": 250.0,
@@ -44,7 +44,7 @@
    "pick": "Lafayette Leopards",
    "book": "theScore Bet",
    "odds": 1.4,
-   "now_odds": 1.4,
+   "now_odds": null,
    "prob": 0.7098,
    "edge": -0.0063,
    "units": 0.25,
@@ -54,34 +54,16 @@
    "start": "2026-11-29T19:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=aa4c589a-ea08-4f79-9c97-ca921485602c&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-11-29T19:19:27+00:00",
-   "prices": {
-    "DraftKings": 1.37,
-    "FanDuel": 1.38,
-    "theScore Bet": 1.4
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87463363_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629496657&selectionId=707383",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=aa4c589a-ea08-4f79-9c97-ca921485602c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.41,
-   "now_edge": -0.0063,
-   "open": [
-    "2026-11-29T19:19:27+00:00",
-    1.4,
-    0.7098
-   ],
-   "hist": [
-    [
-     "2026-11-29T19:19:27+00:00",
-     1.4,
-     0.7098
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -701,7 +683,7 @@
    "on": true
   }
  },
- "watching": 55,
+ "watching": 58,
  "history": [
   {
    "type": "lean",
@@ -1755,8 +1737,8 @@
    },
    {
     "sport": "NFL",
-    "scans": 5,
-    "prices": 21,
+    "scans": 6,
+    "prices": 29,
     "edges": 0
    },
    {
@@ -2518,6 +2500,74 @@
    "lag": false
   },
   {
+   "sport": "NFL",
+   "event": "New England Patriots @ Los Angeles Chargers",
+   "pick": "New England Patriots",
+   "opp": "Los Angeles Chargers",
+   "start": "2026-11-29T21:05:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.57,
+   "prob": 0.6271,
+   "edge": -0.0154,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.64,
+   "tier": null,
+   "fair_odds": 1.59,
+   "why": [
+    "Sharp books give New England Patriots a 63% chance to win (Los Angeles Chargers 37%).",
+    "New England Patriots: 5-5, 2-4 on the road.",
+    "Los Angeles Chargers: 1-9, 0-5 at home."
+   ],
+   "injuries": [
+    {
+     "team": "New England Patriots",
+     "list": [
+      "Alijah Vera-Tucker (G, Questionable)",
+      "A.J. Brown (WR, Injured Reserve)",
+      "Walter Rouse (OL, Questionable)",
+      "Christian Barmore (DT, Questionable)"
+     ]
+    },
+    {
+     "team": "Los Angeles Chargers",
+     "list": [
+      "Isas Waxter (CB, Out)",
+      "Kendall Williamson (S, Questionable)",
+      "Tuli Tuipulotu (LB, Questionable)",
+      "Brenen Thompson (WR, Doubtful)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289696&selectionId=50204",
+   "prices": {
+    "DraftKings": 1.56,
+    "FanDuel": 1.57,
+    "theScore Bet": 1.53
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695588_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289696&selectionId=50204",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=583bc254-1a63-453c-98d6-fd911f62e93f&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-29T19:37:07+00:00",
+    1.57,
+    0.6271
+   ],
+   "hist": [
+    [
+     "2026-11-29T19:37:07+00:00",
+     1.57,
+     0.6271
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NBA",
    "event": "Boston Celtics @ San Antonio Spurs",
    "pick": "San Antonio Spurs",
@@ -2636,6 +2686,141 @@
      "2026-11-29T19:19:27+00:00",
      1.51,
      0.6491
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "Washington Commanders @ Arizona Cardinals",
+   "pick": "Washington Commanders",
+   "opp": "Arizona Cardinals",
+   "start": "2026-11-29T21:25:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.32,
+   "prob": 0.7317,
+   "edge": -0.0342,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.37,
+   "why": [
+    "Sharp books give Washington Commanders a 73% chance to win (Arizona Cardinals 25%).",
+    "Washington Commanders: 4-5-1, 1-3 on the road.",
+    "Arizona Cardinals: 3-8, 0-4 at home."
+   ],
+   "injuries": [
+    {
+     "team": "Washington Commanders",
+     "list": [
+      "Lucas Patrick (G, Questionable)",
+      "Amik Robertson (CB, Out)",
+      "Laremy Tunsil (OT, Injured Reserve)"
+     ]
+    },
+    {
+     "team": "Arizona Cardinals",
+     "list": [
+      "Zachary Carter (DT, Injured Reserve)",
+      "Jon Gaines II (G, Out)",
+      "Hunter Long (TE, Questionable)",
+      "Jeremiyah Love (RB, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695551_3",
+   "prices": {
+    "DraftKings": 1.32,
+    "FanDuel": 1.31,
+    "theScore Bet": 1.31
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695551_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289674&selectionId=42568622",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e29e7ee3-07aa-41a0-9410-889950851196&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-29T19:37:07+00:00",
+    1.32,
+    0.7317
+   ],
+   "hist": [
+    [
+     "2026-11-29T19:37:07+00:00",
+     1.32,
+     0.7317
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "Seattle Seahawks @ San Francisco 49ers",
+   "pick": "Seattle Seahawks",
+   "opp": "San Francisco 49ers",
+   "start": "2026-11-29T21:25:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.83,
+   "prob": 0.5227,
+   "edge": -0.0435,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.91,
+   "why": [
+    "Sharp books give Seattle Seahawks a 52% chance to win (San Francisco 49ers 48%).",
+    "Seattle Seahawks: 6-4, 2-2 on the road.",
+    "San Francisco 49ers: 9-1, 6-0 at home."
+   ],
+   "injuries": [
+    {
+     "team": "Seattle Seahawks",
+     "list": [
+      "Jarran Reed (DT, Out)",
+      "Quenton Nelson (G, Out)",
+      "Abraham Lucas (OT, Out)",
+      "George Holani (RB, Injured Reserve)"
+     ]
+    },
+    {
+     "team": "San Francisco 49ers",
+     "list": [
+      "Brock Purdy (QB, Out)",
+      "Mike Evans (WR, Questionable)",
+      "Dre Greenlaw (LB, Questionable)",
+      "Jordan Watkins (WR, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695488_3",
+   "prices": {
+    "DraftKings": 1.83,
+    "FanDuel": 1.83,
+    "theScore Bet": 1.83
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695488_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289685&selectionId=50213",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=02f5783e-ebe8-4151-84a7-9033c435c5d2&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-29T19:37:07+00:00",
+    1.83,
+    0.5227
+   ],
+   "hist": [
+    [
+     "2026-11-29T19:37:07+00:00",
+     1.83,
+     0.5227
     ]
    ],
    "lag": false
@@ -3179,6 +3364,73 @@
    "lag": false
   },
   {
+   "sport": "NFL",
+   "event": "Las Vegas Raiders @ Cleveland Browns",
+   "pick": "Cleveland Browns",
+   "opp": "Las Vegas Raiders",
+   "start": "2026-11-30T01:20:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.42,
+   "prob": 0.6959,
+   "edge": -0.0119,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.47,
+   "tier": null,
+   "fair_odds": 1.44,
+   "why": [
+    "Sharp books give Cleveland Browns a 70% chance to win (Las Vegas Raiders 29%).",
+    "Cleveland Browns: 6-4, 4-0 at home.",
+    "Las Vegas Raiders: 4-7, 3-3 on the road."
+   ],
+   "injuries": [
+    {
+     "team": "Cleveland Browns",
+     "list": [
+      "Denzel Boston (WR, Questionable)",
+      "Austin Barber (OT, Questionable)",
+      "Derek Barnett (DE, Out)"
+     ]
+    },
+    {
+     "team": "Las Vegas Raiders",
+     "list": [
+      "Brock Bowers (TE, Questionable)",
+      "Darrell Luter Jr. (CB, Out)",
+      "Jackson Powers-Johnson (G, Injured Reserve)",
+      "Tim Keenan III (DT, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=149c3465-8b00-45c2-93c7-287238ae3fff&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.39,
+    "FanDuel": 1.39,
+    "theScore Bet": 1.42
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695542_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289593&selectionId=50209",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=149c3465-8b00-45c2-93c7-287238ae3fff&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-11-29T19:37:07+00:00",
+    1.42,
+    0.6959
+   ],
+   "hist": [
+    [
+     "2026-11-29T19:37:07+00:00",
+     1.42,
+     0.6959
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NBA",
    "event": "Los Angeles Clippers @ Golden State Warriors",
    "pick": "Golden State Warriors",
@@ -3307,13 +3559,94 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.01,
-   "prob": 0.2348,
-   "ev": -0.0584,
+   "book": "theScore Bet",
+   "odds": 4.05,
+   "prob": 0.23,
+   "ev": -0.0679,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.78,
+   "to_win": 6.87,
+   "legs": [
+    {
+     "pick": "Boston Bruins",
+     "event": "Vancouver Canucks @ Boston Bruins",
+     "sport": "NHL",
+     "odds": 1.34,
+     "prob": 0.735,
+     "start": "2026-11-29T22:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e3788845-9cbe-4b11-9bf3-9b703bc1f102&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "25852f1d-6f3d-41e1-8222-debf7f0a8bf9",
+      "e3788845-9cbe-4b11-9bf3-9b703bc1f102",
+      "328804b3-4d77-4ab4-83b7-de70676d1494"
+     ]
+    },
+    {
+     "pick": "Cleveland Browns",
+     "event": "Las Vegas Raiders @ Cleveland Browns",
+     "sport": "NFL",
+     "odds": 1.42,
+     "prob": 0.696,
+     "start": "2026-11-30T01:20:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=149c3465-8b00-45c2-93c7-287238ae3fff&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "fd473e8a-2e9c-4bf4-be03-2b4efbdaaeb0",
+      "149c3465-8b00-45c2-93c7-287238ae3fff",
+      "000fa812-1223-445f-ab5d-1d94bb78e4d9"
+     ]
+    },
+    {
+     "pick": "James Madison Dukes",
+     "event": "William & Mary Tribe @ James Madison Dukes",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.42,
+     "prob": 0.687,
+     "start": "2026-11-29T21:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7cd23aee-9002-42ee-bb7b-e9dc84891dae&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "32622d47-e423-4306-bb03-e0d2b4c7a9f4",
+      "7cd23aee-9002-42ee-bb7b-e9dc84891dae",
+      "13d15d7b-f9cd-495f-b38a-ecd034d78410"
+     ]
+    },
+    {
+     "pick": "New York Knicks",
+     "event": "Atlanta Hawks @ New York Knicks",
+     "sport": "NBA",
+     "odds": 1.5,
+     "prob": 0.655,
+     "start": "2026-11-29T23:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=790f57b2-50a5-4f40-91f9-c41d8ace2b2b&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "03cd8f71-8f99-4ba7-9c77-38f7f466594b",
+      "790f57b2-50a5-4f40-91f9-c41d8ace2b2b",
+      "fcb02f33-f0fe-4f81-ba1e-8a3e241a425e"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=e3788845-9cbe-4b11-9bf3-9b703bc1f102&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=149c3465-8b00-45c2-93c7-287238ae3fff&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=7cd23aee-9002-42ee-bb7b-e9dc84891dae&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=790f57b2-50a5-4f40-91f9-c41d8ace2b2b&odds_numerator[3]=2&odds_denominator[3]=1",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.89,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87449439_1+0ML84695542_1+0ML87463381_1+0ML87442383_1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 3.91,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628684205&selectionId[0]=25596&marketId[1]=42.626289593&selectionId[1]=50209&marketId[2]=42.629499084&selectionId[2]=3487268&marketId[3]=42.628808604&selectionId[3]=237482"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.08,
+   "prob": 0.2351,
+   "ev": -0.0418,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.92,
    "legs": [
     {
      "pick": "American Eagles",
@@ -3330,31 +3663,17 @@
      ]
     },
     {
-     "pick": "Boston Bruins",
-     "event": "Vancouver Canucks @ Boston Bruins",
-     "sport": "NHL",
-     "odds": 1.32,
-     "prob": 0.735,
-     "start": "2026-11-29T22:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684205&selectionId=25596",
+     "pick": "Southern Miss Golden Eagles",
+     "event": "Grambling St Tigers @ Southern Miss Golden Eagles",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.29,
+     "prob": 0.762,
+     "start": "2026-11-29T21:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629498875&selectionId=3682479",
      "sid": [
       null,
-      "25596",
-      "36364175"
-     ]
-    },
-    {
-     "pick": "Los Angeles Lakers",
-     "event": "Los Angeles Lakers @ Memphis Grizzlies",
-     "sport": "NBA",
-     "odds": 1.51,
-     "prob": 0.649,
-     "start": "2026-11-29T21:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628808620&selectionId=5368712",
-     "sid": [
-      null,
-      "5368712",
-      "36365386"
+      "3682479",
+      "36374851"
      ]
     },
     {
@@ -3370,86 +3689,33 @@
       "37225957",
       "36374843"
      ]
+    },
+    {
+     "pick": "New England Patriots",
+     "event": "New England Patriots @ Los Angeles Chargers",
+     "sport": "NFL",
+     "odds": 1.57,
+     "prob": 0.627,
+     "start": "2026-11-29T21:05:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.626289696&selectionId=50204",
+     "sid": [
+      null,
+      "50204",
+      "36331658"
+     ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629498994&selectionId[0]=707384&marketId[1]=42.628684205&selectionId[1]=25596&marketId[2]=42.628808620&selectionId[2]=5368712&marketId[3]=42.629498602&selectionId[3]=37225957",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629498994&selectionId[0]=707384&marketId[1]=42.629498875&selectionId[1]=3682479&marketId[2]=42.629498602&selectionId[2]=37225957&marketId[3]=42.626289696&selectionId[3]=50204",
    "alts": [
     {
      "book": "DraftKings",
      "odds": 3.79,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87463373_1+0ML87449439_1+0ML87442379_3+0ML87463379_3"
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87463373_1+0ML87463372_1+0ML87463379_3+0ML84695588_3"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.79,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce092dd4-7168-4b84-a84b-e606bd982916&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=e3788845-9cbe-4b11-9bf3-9b703bc1f102&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=65cfbadb-6fd2-4930-a8b3-f7308a968a87&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=f9fc54a6-ecf1-48f0-b7a5-fd5d297c82da&odds_numerator[3]=2&odds_denominator[3]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.03,
-   "prob": 0.2405,
-   "ev": -0.0307,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.82,
-   "legs": [
-    {
-     "pick": "New York Knicks",
-     "event": "Atlanta Hawks @ New York Knicks",
-     "sport": "NBA",
-     "odds": 1.5,
-     "prob": 0.655,
-     "start": "2026-11-29T23:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=790f57b2-50a5-4f40-91f9-c41d8ace2b2b&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "03cd8f71-8f99-4ba7-9c77-38f7f466594b",
-      "790f57b2-50a5-4f40-91f9-c41d8ace2b2b",
-      "fcb02f33-f0fe-4f81-ba1e-8a3e241a425e"
-     ]
-    },
-    {
-     "pick": "Detroit Pistons",
-     "event": "Orlando Magic @ Detroit Pistons",
-     "sport": "NBA",
-     "odds": 1.59,
-     "prob": 0.634,
-     "start": "2026-11-29T23:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5ae5cb54-cb8e-40a8-942a-f191cccbc858&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "b76f6dba-6824-43a5-adcf-282a8db0ef4b",
-      "5ae5cb54-cb8e-40a8-942a-f191cccbc858",
-      "00d3d99e-d00a-4b05-9b1f-784be53dc69c"
-     ]
-    },
-    {
-     "pick": "Denver Nuggets",
-     "event": "Denver Nuggets @ Toronto Raptors",
-     "sport": "NBA",
-     "odds": 1.69,
-     "prob": 0.58,
-     "start": "2026-11-29T23:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=491713e3-42a5-4b05-8492-92d52dc8ecb7&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "b04fa357-8333-4dca-be61-06b9a28ecf0c",
-      "491713e3-42a5-4b05-8492-92d52dc8ecb7",
-      "33990373-ddbb-477e-a982-0497609049ea"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=790f57b2-50a5-4f40-91f9-c41d8ace2b2b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5ae5cb54-cb8e-40a8-942a-f191cccbc858&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=491713e3-42a5-4b05-8492-92d52dc8ecb7&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.85,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87442383_1+0ML87442382_1+0ML87442385_3"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.69,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628808604&selectionId[0]=237482&marketId[1]=42.628808641&selectionId[1]=237474&marketId[2]=42.628808614&selectionId[2]=237492"
+     "odds": 3.7,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce092dd4-7168-4b84-a84b-e606bd982916&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=7997d91f-05b7-4415-a5f1-6feb25f56cfd&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f9fc54a6-ecf1-48f0-b7a5-fd5d297c82da&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=583bc254-1a63-453c-98d6-fd911f62e93f&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-11-29T23:10:11+00:00",
+ "updated": "2026-11-29T23:13:44+00:00",
  "last_scan": "2026-11-29T22:25:55+00:00",
  "unit": 4.5,
- "bankroll": 217.6,
+ "bankroll": 220.93,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -83,7 +83,7 @@
    "min_odds": 2.1,
    "start": "2026-11-29T21:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -113,7 +113,7 @@
    "min_odds": 2.02,
    "start": "2026-11-29T21:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -143,7 +143,7 @@
    "min_odds": 1.58,
    "start": "2026-11-29T21:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -322,12 +322,12 @@
    "clv_n": 0
   },
   "card": {
-   "won": 7,
+   "won": 10,
    "lost": 10,
    "push": 0,
-   "open": 8,
-   "units": -1.12,
-   "dollars": -5.02,
+   "open": 5,
+   "units": -0.45,
+   "dollars": -2.03,
    "clv": 0.0167,
    "clv_n": 20
   },
@@ -343,6 +343,36 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "SIU-Edwardsville Cougars",
+   "event": "UTSA Roadrunners @ SIU-Edwardsville Cougars",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 2.1,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-11-29T21:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Bryant Bulldogs",
+   "event": "Iona Gaels @ Bryant Bulldogs",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 2.0,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-11-29T21:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Tarleton State Texans",
+   "event": "Tarleton State Texans @ Texas Southern Tigers",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.56,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-11-29T21:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Lafayette Leopards",
@@ -562,36 +592,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-11-26T19:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Boston College Eagles",
-   "event": "Boston College Eagles @ UCF Knights",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 2.14,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-11-26T18:30:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Maryland Terrapins",
-   "event": "Maryland Terrapins @ San Diego St Aztecs",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.53,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-11-26T18:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Purdue Boilermakers",
-   "event": "Oklahoma Sooners @ Purdue Boilermakers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.53,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-11-26T17:00:00+00:00"
   }
  ],
  "rules": {
@@ -602,9 +602,9 @@
    "on": true
   },
   "basketball": {
-   "n": 96,
-   "roi": -0.1236,
-   "clv": 0.0035,
+   "n": 99,
+   "roi": -0.093,
+   "clv": 0.0038,
    "on": true
   },
   "tennis": {
@@ -1575,8 +1575,8 @@
    "odds": 2.1,
    "units": 0.25,
    "edge": 0.0039,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.275,
    "clv": 0.0213,
    "start": "2026-11-29T21:00:00+00:00"
   },
@@ -1589,8 +1589,8 @@
    "odds": 2.0,
    "units": 0.25,
    "edge": -0.0056,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.25,
    "clv": 0.0438,
    "start": "2026-11-29T21:00:00+00:00"
   },
@@ -1603,8 +1603,8 @@
    "odds": 1.56,
    "units": 0.25,
    "edge": -0.0078,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.14,
    "clv": -0.0249,
    "start": "2026-11-29T21:00:00+00:00"
   },

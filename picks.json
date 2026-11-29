@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-11-29T02:00:05+00:00",
+ "updated": "2026-11-29T02:10:39+00:00",
  "last_scan": "2026-11-28T23:48:15+00:00",
  "unit": 4.5,
  "bankroll": 219.6,
@@ -1590,143 +1590,6 @@
  },
  "games": [
   {
-   "sport": "NHL",
-   "event": "Anaheim Ducks @ Los Angeles Kings",
-   "pick": "Los Angeles Kings",
-   "opp": "Anaheim Ducks",
-   "start": "2026-11-29T02:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.7,
-   "prob": 0.5731,
-   "edge": -0.0257,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.74,
-   "why": [
-    "Sharp books give Los Angeles Kings a 57% chance to win (Anaheim Ducks 43%).",
-    "Los Angeles Kings: 9-12-2, 2-8-0 at home, top: Artemi Panarin 8 Goals.",
-    "Anaheim Ducks: 12-14-1, 7-7-0 on the road, top: Cutter Gauthier 23 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Los Angeles Kings",
-     "list": [
-      "Erik Gustafsson (D, Injured Reserve)",
-      "Jakub Dvorak (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Anaheim Ducks",
-     "list": [
-      "A.J. Greer (LW, Injured Reserve)",
-      "Leo Carlsson (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87449433_1",
-   "prices": {
-    "DraftKings": 1.7,
-    "theScore Bet": 1.69,
-    "FanDuel": 1.67
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87449433_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1ccf3f8d-3314-459f-b08b-968fa1185895&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684169&selectionId=25613"
-   },
-   "open": [
-    "2026-11-28T19:09:30+00:00",
-    1.7,
-    0.5725
-   ],
-   "hist": [
-    [
-     "2026-11-28T19:09:30+00:00",
-     1.7,
-     0.5725
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "San Jose Sharks @ Colorado Avalanche",
-   "pick": "Colorado Avalanche",
-   "opp": "San Jose Sharks",
-   "start": "2026-11-29T02:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.44,
-   "prob": 0.6749,
-   "edge": -0.0281,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.48,
-   "why": [
-    "Sharp books give Colorado Avalanche a 67% chance to win (San Jose Sharks 32%).",
-    "Colorado Avalanche: 15-7-3, 9-1-2 at home, top: Artturi Lehkonen 17 Goals.",
-    "San Jose Sharks: 12-14-2, 5-7-1 on the road, top: Macklin Celebrini 11 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Colorado Avalanche",
-     "list": [
-      "Martin Necas (C, Out)",
-      "Nathan MacKinnon (C, Injured Reserve)",
-      "Gavin Brindley (C, Injured Reserve)",
-      "Josh Manson (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "San Jose Sharks",
-     "list": [
-      "Jacob Trouba (D, Out)",
-      "Kiefer Sherwood (LW, Injured Reserve)",
-      "Igor Chernyshov (LW, Injured Reserve)",
-      "Quentin Musty (LW, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=de9afd14-f2b2-43c4-affd-c4fca164bce0&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.42,
-    "theScore Bet": 1.44,
-    "FanDuel": 1.43
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87449431_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=de9afd14-f2b2-43c4-affd-c4fca164bce0&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628683910&selectionId=25602"
-   },
-   "open": [
-    "2026-11-28T19:09:30+00:00",
-    1.42,
-    0.6938
-   ],
-   "hist": [
-    [
-     "2026-11-28T19:09:30+00:00",
-     1.42,
-     0.6938
-    ],
-    [
-     "2026-11-28T22:25:14+00:00",
-     1.44,
-     0.6749
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE FOOTBALL",
    "event": "Baylor Bears @ Houston Cougars",
    "pick": "Houston Cougars",
@@ -2095,68 +1958,82 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "theScore Bet",
+   "book": "DraftKings",
    "odds": 4.04,
-   "prob": 0.2329,
-   "ev": -0.0601,
+   "prob": 0.2143,
+   "ev": -0.1344,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.83,
+   "to_win": 6.84,
    "legs": [
     {
-     "pick": "Louisville Cardinals",
-     "event": "Creighton Bluejays @ Louisville Cardinals",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.43,
-     "prob": 0.686,
-     "start": "2026-11-29T03:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8626be8-ecbb-4508-b9d0-478b3e8af95e&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Hawaii Rainbow Warriors",
+     "event": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.17,
+     "prob": 0.833,
+     "start": "2026-11-29T04:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87304116_1",
      "sid": [
-      "b854c05d-09dc-4733-9e2c-ddbe0a9c1a02",
-      "f8626be8-ecbb-4508-b9d0-478b3e8af95e",
-      "c0f2a363-0e55-435d-8d24-c7108ba70b47"
+      null,
+      "0ML87304116_1",
+      "35043822"
+     ]
+    },
+    {
+     "pick": "Texas State Bobcats",
+     "event": "Texas State Bobcats @ Utah State Aggies",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.34,
+     "prob": 0.716,
+     "start": "2026-11-29T02:30:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87373927_3",
+     "sid": [
+      null,
+      "0ML87373927_3",
+      "35070391"
+     ]
+    },
+    {
+     "pick": "Edmonton Oilers",
+     "event": "Edmonton Oilers @ Seattle Kraken",
+     "sport": "NHL",
+     "odds": 1.59,
+     "prob": 0.607,
+     "start": "2026-11-29T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87449437_3",
+     "sid": [
+      null,
+      "0ML87449437_3",
+      "35089973"
      ]
     },
     {
      "pick": "Houston Cougars",
      "event": "Baylor Bears @ Houston Cougars",
      "sport": "COLLEGE FOOTBALL",
-     "odds": 1.67,
+     "odds": 1.62,
      "prob": 0.592,
      "start": "2026-11-29T02:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8c03fcbf-20ae-4b0c-b195-c178a7d10b4a&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87304061_1",
      "sid": [
-      "a1c125f2-f1e6-4847-bbe3-85076958e3d9",
-      "8c03fcbf-20ae-4b0c-b195-c178a7d10b4a",
-      "ac2dfe9b-325f-4e92-9907-4813877794dc"
-     ]
-    },
-    {
-     "pick": "Los Angeles Kings",
-     "event": "Anaheim Ducks @ Los Angeles Kings",
-     "sport": "NHL",
-     "odds": 1.69,
-     "prob": 0.573,
-     "start": "2026-11-29T02:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1ccf3f8d-3314-459f-b08b-968fa1185895&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "880a672e-242b-4cc6-8630-5aa9176ad6a3",
-      "1ccf3f8d-3314-459f-b08b-968fa1185895",
-      "63f6a2df-9ec8-4ee6-96c7-256709fd36fb"
+      null,
+      "0ML87304061_1",
+      "35043798"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8626be8-ecbb-4508-b9d0-478b3e8af95e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=8c03fcbf-20ae-4b0c-b195-c178a7d10b4a&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=1ccf3f8d-3314-459f-b08b-968fa1185895&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87304116_1+0ML87373927_3+0ML87449437_3+0ML87304061_1",
    "alts": [
     {
-     "book": "DraftKings",
-     "odds": 3.91,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87455848_1+0ML87304061_1+0ML87449433_1"
+     "book": "theScore Bet",
+     "odds": 4.03,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=37fbc319-92dc-4aff-a12d-802bbe7b6994&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=0ff94112-3cd6-4358-84a3-3f2afd33cd08&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=aeb58e39-3553-4e86-8e22-b4e1f07cd009&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=8c03fcbf-20ae-4b0c-b195-c178a7d10b4a&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.73,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629332745&selectionId[0]=332190&marketId[1]=42.627662877&selectionId[1]=36045494&marketId[2]=42.628684169&selectionId[2]=25613"
+     "odds": 4.01,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.626084061&selectionId[0]=661961&marketId[1]=42.627785143&selectionId[1]=6624048&marketId[2]=42.628684185&selectionId[2]=25603&marketId[3]=42.627662877&selectionId[3]=36045494"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-11-30T02:10:18+00:00",
+ "updated": "2026-11-30T02:15:51+00:00",
  "last_scan": "2026-11-29T23:48:45+00:00",
  "unit": 4.5,
- "bankroll": 221.48,
+ "bankroll": 218.98,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -203,7 +203,7 @@
    "min_odds": 1.58,
    "start": "2026-11-29T23:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -233,7 +233,7 @@
    "min_odds": 1.53,
    "start": "2026-11-29T23:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -252,11 +252,11 @@
  "record": {
   "lean": {
    "won": 20,
-   "lost": 17,
+   "lost": 18,
    "push": 0,
-   "open": 5,
-   "units": -1.86,
-   "dollars": -8.38,
+   "open": 4,
+   "units": -2.11,
+   "dollars": -9.51,
    "clv": -0.0009,
    "clv_n": 27
   },
@@ -272,11 +272,11 @@
   },
   "card": {
    "won": 11,
-   "lost": 10,
+   "lost": 11,
    "push": 0,
-   "open": 4,
-   "units": -0.34,
-   "dollars": -1.53,
+   "open": 3,
+   "units": -0.59,
+   "dollars": -2.66,
    "clv": 0.0167,
    "clv_n": 20
   },
@@ -292,6 +292,26 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Detroit Pistons",
+   "event": "Orlando Magic @ Detroit Pistons",
+   "sport": "NBA",
+   "odds": 1.59,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-11-29T23:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "New York Knicks",
+   "event": "Atlanta Hawks @ New York Knicks",
+   "sport": "NBA",
+   "odds": 1.5,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-11-29T23:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "SIU-Edwardsville Cougars",
@@ -521,26 +541,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-11-26T21:30:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Miami Hurricanes",
-   "event": "Miami Hurricanes @ Michigan Wolverines",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.74,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-11-26T20:30:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Iowa State Cyclones",
-   "event": "Tennessee Volunteers @ Iowa State Cyclones",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.7,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-11-26T20:30:00+00:00"
   }
  ],
  "rules": {
@@ -551,9 +551,9 @@
    "on": true
   },
   "basketball": {
-   "n": 99,
-   "roi": -0.093,
-   "clv": 0.0038,
+   "n": 100,
+   "roi": -0.1021,
+   "clv": 0.0032,
    "on": true
   },
   "tennis": {
@@ -1580,8 +1580,8 @@
    "odds": 1.59,
    "units": 0.25,
    "edge": 0.0074,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0438,
    "start": "2026-11-29T23:10:00+00:00"
   },
@@ -1594,8 +1594,8 @@
    "odds": 1.5,
    "units": 0.25,
    "edge": -0.0182,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0169,
    "start": "2026-11-29T23:10:00+00:00"
   }

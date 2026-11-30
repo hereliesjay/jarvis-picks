@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-11-30T23:32:39+00:00",
- "last_scan": "2026-11-30T22:26:01+00:00",
+ "updated": "2026-11-30T23:48:55+00:00",
+ "last_scan": "2026-11-30T23:48:55+00:00",
  "unit": 4.5,
  "bankroll": 218.98,
  "bank_start": 250.0,
@@ -62,7 +62,7 @@
    "pick": "Carolina Hurricanes",
    "book": "theScore Bet",
    "odds": 1.51,
-   "now_odds": 1.5,
+   "now_odds": 1.51,
    "prob": 0.6521,
    "edge": -0.0153,
    "units": 0.25,
@@ -79,15 +79,15 @@
    "prices": {
     "FanDuel": 1.5,
     "DraftKings": 1.49,
-    "theScore Bet": 1.5
+    "theScore Bet": 1.51
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684356&selectionId=25607",
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87468581_3",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c8f8ad97-93d9-4e4b-a152-49d5481f5f44&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.56,
-   "now_edge": -0.0404,
+   "fair_odds": 1.57,
+   "now_edge": -0.037,
    "open": [
     "2026-11-30T18:59:24+00:00",
     1.51,
@@ -103,6 +103,11 @@
      "2026-11-30T22:26:01+00:00",
      1.5,
      0.6398
+    ],
+    [
+     "2026-11-30T23:48:55+00:00",
+     1.51,
+     0.6378
     ]
    ],
    "injuries": [],
@@ -1934,8 +1939,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 17,
-    "prices": 160,
+    "scans": 18,
+    "prices": 170,
     "edges": 0
    },
    {
@@ -2031,17 +2036,17 @@
    "pick": "Carolina Hurricanes",
    "opp": "New York Rangers",
    "start": "2026-12-01T00:09:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.5,
-   "prob": 0.6398,
-   "edge": -0.0404,
+   "book": "theScore Bet",
+   "odds": 1.51,
+   "prob": 0.6378,
+   "edge": -0.037,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": "card",
-   "fair_odds": 1.56,
+   "fair_odds": 1.57,
    "why": [
     "Sharp books give Carolina Hurricanes a 64% chance to win (New York Rangers 36%).",
     "Carolina Hurricanes: 20-3-3, 11-2-1 on the road, top: Sebastian Aho 14 Goals.",
@@ -2066,11 +2071,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684356&selectionId=25607",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c8f8ad97-93d9-4e4b-a152-49d5481f5f44&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "FanDuel": 1.5,
     "DraftKings": 1.49,
-    "theScore Bet": 1.5
+    "theScore Bet": 1.51
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684356&selectionId=25607",
@@ -2092,6 +2097,11 @@
      "2026-11-30T22:26:01+00:00",
      1.5,
      0.6398
+    ],
+    [
+     "2026-11-30T23:48:55+00:00",
+     1.51,
+     0.6378
     ]
    ],
    "lag": false
@@ -2237,17 +2247,17 @@
    "start": "2026-12-01T00:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.85,
-   "prob": 0.5245,
-   "edge": -0.0297,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
+   "prob": 0.5326,
+   "edge": -0.0148,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.91,
+   "fair_odds": 1.88,
    "why": [
-    "Sharp books give Pittsburgh Penguins a 52% chance to win (Columbus Blue Jackets 48%).",
+    "Sharp books give Pittsburgh Penguins a 53% chance to win (Columbus Blue Jackets 47%).",
     "Pittsburgh Penguins: 9-15-2, 5-6-1 at home, top: Tommy Novak 10 Goals.",
     "Columbus Blue Jackets: 9-14-1, 3-7-0 on the road, top: Kent Johnson 9 Goals."
    ],
@@ -2265,9 +2275,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87468585_1",
    "prices": {
-    "FanDuel": 1.83,
+    "FanDuel": 1.82,
     "DraftKings": 1.85,
-    "theScore Bet": 1.83
+    "theScore Bet": 1.8
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684362&selectionId=60106",
@@ -2289,6 +2299,11 @@
      "2026-11-30T22:26:01+00:00",
      1.85,
      0.5245
+    ],
+    [
+     "2026-11-30T23:48:55+00:00",
+     1.85,
+     0.5326
     ]
    ],
    "lag": false
@@ -2346,10 +2361,10 @@
    "pick": "Toronto Maple Leafs",
    "opp": "Philadelphia Flyers",
    "start": "2026-12-01T00:39:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.551,
-   "edge": -0.0413,
+   "book": "FanDuel",
+   "odds": 1.75,
+   "prob": 0.5519,
+   "edge": -0.0342,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -2381,9 +2396,9 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87468587_1",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684369&selectionId=25600",
    "prices": {
-    "FanDuel": 1.73,
+    "FanDuel": 1.75,
     "DraftKings": 1.74,
     "theScore Bet": 1.74
    },
@@ -2407,6 +2422,11 @@
      "2026-11-30T22:26:01+00:00",
      1.74,
      0.551
+    ],
+    [
+     "2026-11-30T23:48:55+00:00",
+     1.75,
+     0.5519
     ]
    ],
    "lag": false
@@ -2541,15 +2561,15 @@
    "start": "2026-12-01T00:40:00+00:00",
    "book": "theScore Bet",
    "odds": 1.36,
-   "prob": 0.7253,
-   "edge": -0.0136,
+   "prob": 0.7285,
+   "edge": -0.0092,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.41,
    "tier": null,
-   "fair_odds": 1.38,
+   "fair_odds": 1.37,
    "why": [
     "Sharp books give Winnipeg Jets a 73% chance to win (Chicago Blackhawks 26%).",
     "Winnipeg Jets: 14-10-4, 7-5-2 at home, top: Kyle Connor 22 Goals.",
@@ -2595,6 +2615,11 @@
      "2026-11-30T18:59:24+00:00",
      1.36,
      0.7231
+    ],
+    [
+     "2026-11-30T23:48:55+00:00",
+     1.36,
+     0.7285
     ]
    ],
    "lag": false
@@ -3096,15 +3121,15 @@
    "start": "2026-12-01T02:40:00+00:00",
    "book": "DraftKings",
    "odds": 1.83,
-   "prob": 0.5312,
-   "edge": -0.0279,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
+   "prob": 0.5337,
+   "edge": -0.0234,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.88,
+   "fair_odds": 1.87,
    "why": [
     "Sharp books give Montr\u00e9al Canadiens a 53% chance to win (Utah Mammoth 47%).",
     "Montr\u00e9al Canadiens: 14-9-4, 9-4-1 on the road, top: Cole Caufield 12 Goals.",
@@ -3135,7 +3160,7 @@
    "prices": {
     "FanDuel": 1.8,
     "DraftKings": 1.83,
-    "theScore Bet": 1.8
+    "theScore Bet": 1.83
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684386&selectionId=25598",
@@ -3239,8 +3264,8 @@
    "label": "Safest 4x+",
    "book": "FanDuel",
    "odds": 4.01,
-   "prob": 0.2409,
-   "ev": -0.034,
+   "prob": 0.2401,
+   "ev": -0.037,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.77,
@@ -3278,7 +3303,7 @@
      "event": "Carolina Hurricanes @ New York Rangers",
      "sport": "NHL",
      "odds": 1.5,
-     "prob": 0.64,
+     "prob": 0.638,
      "start": "2026-12-01T00:09:00+00:00",
      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628684356&selectionId=25607",
      "sid": [
@@ -3311,7 +3336,7 @@
     },
     {
      "book": "theScore Bet",
-     "odds": 3.67,
+     "odds": 3.69,
      "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=4015068e-d88e-4949-b479-72bd8b53e9dd&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=73a7f3a0-e29c-40ff-8aa1-0f7382f475b8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c8f8ad97-93d9-4e4b-a152-49d5481f5f44&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=52cadf7f-d2a0-4f02-891c-91a631e5181e&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
@@ -3320,8 +3345,8 @@
    "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.05,
-   "prob": 0.23,
-   "ev": -0.0694,
+   "prob": 0.2314,
+   "ev": -0.0637,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.85,
@@ -3331,7 +3356,7 @@
      "event": "Chicago Blackhawks @ Winnipeg Jets",
      "sport": "NHL",
      "odds": 1.36,
-     "prob": 0.725,
+     "prob": 0.729,
      "start": "2026-12-01T00:40:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2c7a6c7b-5533-44d1-976a-c91171c5374b&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
@@ -3359,7 +3384,7 @@
      "event": "Philadelphia Flyers @ Toronto Maple Leafs",
      "sport": "NHL",
      "odds": 1.74,
-     "prob": 0.551,
+     "prob": 0.552,
      "start": "2026-12-01T00:39:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=88707207-10f1-438c-9d41-19cb8ffe9687&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
@@ -3378,7 +3403,7 @@
     },
     {
      "book": "FanDuel",
-     "odds": 3.92,
+     "odds": 3.97,
      "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628684384&selectionId[0]=5662327&marketId[1]=42.629368737&selectionId[1]=7379341&marketId[2]=42.628684369&selectionId[2]=25600"
     }
    ]

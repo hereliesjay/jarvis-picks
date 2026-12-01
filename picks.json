@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-11-30T23:51:00+00:00",
+ "updated": "2026-12-01T00:00:53+00:00",
  "last_scan": "2026-11-30T23:48:55+00:00",
  "unit": 4.5,
  "bankroll": 218.98,
@@ -22,7 +22,7 @@
    "to_win": 0.7,
    "min_odds": 1.66,
    "start": "2026-12-01T00:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87478493_1",
@@ -1981,55 +1981,6 @@
   }
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Binghamton Bearcats @ Fairleigh Dickinson Knights",
-   "pick": "Fairleigh Dickinson Knights",
-   "opp": "Binghamton Bearcats",
-   "start": "2026-12-01T00:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.62,
-   "prob": 0.6045,
-   "edge": -0.0208,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.7,
-   "tier": "card",
-   "fair_odds": 1.65,
-   "why": [
-    "Sharp books give Fairleigh Dickinson Knights a 60% chance to win (Binghamton Bearcats 40%).",
-    "Fairleigh Dickinson Knights: 5-3, 3-0 at home, 73.9 pts/game, top: David Jevtic 12.5 PPG.",
-    "Binghamton Bearcats: 5-3, 3-3 on the road, 70.0 pts/game, top: Jeremiah Quigley 16.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87478493_1",
-   "prices": {
-    "theScore Bet": 1.61,
-    "DraftKings": 1.62,
-    "FanDuel": 1.58
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0fbee17a-cd01-455f-a8ce-a9384a5b8860&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87478493_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629731403&selectionId=3482836"
-   },
-   "open": [
-    "2026-11-30T18:59:24+00:00",
-    1.62,
-    0.6045
-   ],
-   "hist": [
-    [
-     "2026-11-30T18:59:24+00:00",
-     1.62,
-     0.6045
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "Carolina Hurricanes @ New York Rangers",

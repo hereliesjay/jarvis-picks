@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-01T01:00:58+00:00",
+ "updated": "2026-12-01T01:10:04+00:00",
  "last_scan": "2026-11-30T23:48:55+00:00",
  "unit": 4.5,
  "bankroll": 218.98,
@@ -320,7 +320,7 @@
    "to_win": 1.46,
    "min_odds": 2.33,
    "start": "2026-12-01T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629368743&selectionId=237472",
@@ -368,7 +368,7 @@
    "to_win": 0.8,
    "min_odds": 1.76,
    "start": "2026-12-01T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87455954_3",
@@ -1982,138 +1982,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Boston Celtics @ Dallas Mavericks",
-   "pick": "Boston Celtics",
-   "opp": "Dallas Mavericks",
-   "start": "2026-12-01T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.71,
-   "prob": 0.5696,
-   "edge": -0.026,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.76,
-   "why": [
-    "Sharp books give Boston Celtics a 57% chance to win (Dallas Mavericks 43%).",
-    "Boston Celtics: 12-8, 6-6 on the road, 110.7 pts/game, top: Jayson Tatum 26.7 PPG.",
-    "Dallas Mavericks: 12-7, 7-2 at home, 112.8 pts/game, top: Cooper Flagg 24.8 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Boston Celtics",
-     "list": [
-      "Paul George (F, Out)"
-     ]
-    },
-    {
-     "team": "Dallas Mavericks",
-     "list": [
-      "Caleb Martin (F, Out)",
-      "Tobi Lawal (F, Out)",
-      "Dereck Lively II (C, Out)",
-      "Sergio de Larrea (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87455954_3",
-   "prices": {
-    "FanDuel": 1.65,
-    "DraftKings": 1.71,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629368743&selectionId=60427",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87455954_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=24e21b1e-310f-4acd-859b-e84280b51397&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-30T18:59:24+00:00",
-    1.71,
-    0.5696
-   ],
-   "hist": [
-    [
-     "2026-11-30T18:59:24+00:00",
-     1.71,
-     0.5696
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "San Antonio Spurs @ Milwaukee Bucks",
-   "pick": "San Antonio Spurs",
-   "opp": "Milwaukee Bucks",
-   "start": "2026-12-01T01:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.15,
-   "prob": 0.8535,
-   "edge": -0.0185,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.17,
-   "tier": null,
-   "fair_odds": 1.17,
-   "why": [
-    "Sharp books give San Antonio Spurs a 85% chance to win.",
-    "San Antonio Spurs: 17-4, 8-1 on the road, 116.8 pts/game, top: Stephon Castle 17.2 PPG.",
-    "Milwaukee Bucks: 3-18, 2-9 at home, 109.0 pts/game, top: Tyler Herro 22.2 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Dylan Harper (G, Out)",
-      "Victor Wembanyama (F, Out)",
-      "Tobias Harris (F, Out)",
-      "Jayden Quaintance (F, Out)"
-     ]
-    },
-    {
-     "team": "Milwaukee Bucks",
-     "list": [
-      "Jaime Jaquez Jr. (F, Out)",
-      "Kasparas Jakucionis (G, Out)",
-      "Myles Turner (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7497071-28de-432d-bb08-cc36af50298f&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.14,
-    "FanDuel": 1.13,
-    "theScore Bet": 1.15
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87455955_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629368746&selectionId=237471",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7497071-28de-432d-bb08-cc36af50298f&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-11-30T18:59:24+00:00",
-    1.15,
-    0.8535
-   ],
-   "hist": [
-    [
-     "2026-11-30T18:59:24+00:00",
-     1.15,
-     0.8535
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NFL",
    "event": "Carolina Panthers @ Tampa Bay Buccaneers",
    "pick": "Tampa Bay Buccaneers",
@@ -2375,73 +2243,5 @@
    "lag": false
   }
  ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.45,
-   "prob": 0.2078,
-   "ev": -0.0757,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.76,
-   "legs": [
-    {
-     "pick": "Tampa Bay Buccaneers",
-     "event": "Carolina Panthers @ Tampa Bay Buccaneers",
-     "sport": "NFL",
-     "odds": 1.53,
-     "prob": 0.634,
-     "start": "2026-12-01T01:15:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695569_1",
-     "sid": [
-      null,
-      "0ML84695569_1",
-      "34118136"
-     ]
-    },
-    {
-     "pick": "New Orleans Pelicans",
-     "event": "New Orleans Pelicans @ Sacramento Kings",
-     "sport": "NBA",
-     "odds": 1.7,
-     "prob": 0.575,
-     "start": "2026-12-01T03:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87455959_3",
-     "sid": [
-      null,
-      "0ML87455959_3",
-      "35102739"
-     ]
-    },
-    {
-     "pick": "Boston Celtics",
-     "event": "Boston Celtics @ Dallas Mavericks",
-     "sport": "NBA",
-     "odds": 1.71,
-     "prob": 0.57,
-     "start": "2026-12-01T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87455954_3",
-     "sid": [
-      null,
-      "0ML87455954_3",
-      "35102734"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695569_1+0ML87455959_3+0ML87455954_3",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 4.5,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=52cadf7f-d2a0-4f02-891c-91a631e5181e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4898cc77-62bb-4d0e-a782-9f8456e9c06d&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=24e21b1e-310f-4acd-859b-e84280b51397&odds_numerator[2]=2&odds_denominator[2]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.35,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.626289706&selectionId[0]=50190&marketId[1]=42.629368737&selectionId[1]=7379341&marketId[2]=42.629368743&selectionId[2]=60427"
-    }
-   ]
-  }
- ]
+ "big_parlays": []
 }

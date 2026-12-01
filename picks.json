@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-01T04:45:22+00:00",
+ "updated": "2026-12-01T04:58:57+00:00",
  "last_scan": "2026-12-01T04:44:21+00:00",
  "unit": 4.5,
- "bankroll": 218.66,
+ "bankroll": 217.41,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -263,7 +263,7 @@
    "min_odds": 1.58,
    "start": "2026-12-01T01:15:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": "New injury since posted: SirVocea Dennis (Out), Easton Stick (Out), Billy Schrauth (Out), Trevor Keegan (Out) \u2014 check the price moved before betting",
@@ -318,11 +318,11 @@
  "record": {
   "lean": {
    "won": 20,
-   "lost": 18,
+   "lost": 19,
    "push": 0,
-   "open": 5,
-   "units": -2.11,
-   "dollars": -9.51,
+   "open": 4,
+   "units": -2.36,
+   "dollars": -10.63,
    "clv": -0.0006,
    "clv_n": 28
   },
@@ -358,6 +358,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Tampa Bay Buccaneers",
+   "event": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "sport": "NFL",
+   "odds": 1.57,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-01T01:15:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Dallas Mavericks",
@@ -597,22 +607,12 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-11-28T17:30:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Central Michigan Chippewas",
-   "event": "Central Michigan Chippewas @ Ball State Cardinals",
-   "sport": "COLLEGE FOOTBALL",
-   "odds": 1.59,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-11-28T17:00:00+00:00"
   }
  ],
  "rules": {
   "americanfootball": {
-   "n": 37,
-   "roi": -0.0195,
+   "n": 38,
+   "roi": -0.0453,
    "clv": null,
    "on": true
   },
@@ -1786,8 +1786,8 @@
    "odds": 1.57,
    "units": 0.25,
    "edge": -0.0046,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.007,
    "start": "2026-12-01T01:15:00+00:00"
   }

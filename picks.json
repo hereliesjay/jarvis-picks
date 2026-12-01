@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-01T04:58:57+00:00",
- "last_scan": "2026-12-01T04:44:21+00:00",
+ "updated": "2026-12-01T05:01:51+00:00",
+ "last_scan": "2026-12-01T05:01:51+00:00",
  "unit": 4.5,
  "bankroll": 217.41,
  "bank_start": 250.0,
@@ -641,7 +641,7 @@
    "on": true
   }
  },
- "watching": 2,
+ "watching": 8,
  "history": [
   {
    "type": "lean",
@@ -1845,6 +1845,130 @@
   }
  },
  "games": [
+  {
+   "sport": "TENNIS",
+   "event": "Khan Barkat vs Muhammad Shoaib (Islamabad)",
+   "pick": "Muhammad Shoaib",
+   "opp": "Khan Barkat",
+   "start": "2026-12-01T06:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.091,
+   "prob": 0.842,
+   "edge": -0.0813,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.19,
+   "why": [
+    "Sharp books give Muhammad Shoaib a 84% chance to win (Khan Barkat 13%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.091
+   },
+   "links": {},
+   "open": [
+    "2026-12-01T05:01:51+00:00",
+    1.091,
+    0.842
+   ],
+   "hist": [
+    [
+     "2026-12-01T05:01:51+00:00",
+     1.091,
+     0.842
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Nadir Mirza vs Nikita Ianin (Islamabad)",
+   "pick": "Nikita Ianin",
+   "opp": "Nadir Mirza",
+   "start": "2026-12-01T06:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.083,
+   "prob": 0.8713,
+   "edge": -0.0564,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.15,
+   "why": [
+    "Sharp books give Nikita Ianin a 87% chance to win (Nadir Mirza 10%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.083
+   },
+   "links": {},
+   "open": [
+    "2026-12-01T05:01:51+00:00",
+    1.083,
+    0.8713
+   ],
+   "hist": [
+    [
+     "2026-12-01T05:01:51+00:00",
+     1.083,
+     0.8713
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Maayan Laron vs Aditi Rawat (Gurugram)",
+   "pick": "Maayan Laron",
+   "opp": "Aditi Rawat",
+   "start": "2026-12-01T07:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.091,
+   "prob": 0.83,
+   "edge": -0.0945,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.2,
+   "why": [
+    "Sharp books give Maayan Laron a 83% chance to win (Aditi Rawat 15%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.091,
+    "FanDuel": 1.09
+   },
+   "links": {},
+   "open": [
+    "2026-12-01T05:01:51+00:00",
+    1.091,
+    0.83
+   ],
+   "hist": [
+    [
+     "2026-12-01T05:01:51+00:00",
+     1.091,
+     0.83
+    ]
+   ],
+   "lag": false
+  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "West Georgia Wolves vs Southern Indiana Screaming Eagles",

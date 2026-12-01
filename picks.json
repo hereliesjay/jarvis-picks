@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-01T04:42:57+00:00",
- "last_scan": "2026-12-01T03:00:36+00:00",
+ "updated": "2026-12-01T04:45:22+00:00",
+ "last_scan": "2026-12-01T04:44:21+00:00",
  "unit": 4.5,
  "bankroll": 218.66,
  "bank_start": 250.0,
@@ -641,7 +641,7 @@
    "on": true
   }
  },
- "watching": 8,
+ "watching": 2,
  "history": [
   {
    "type": "lean",
@@ -1844,6 +1844,55 @@
    "theScore Bet": 1
   }
  },
- "games": [],
+ "games": [
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "West Georgia Wolves vs Southern Indiana Screaming Eagles",
+   "pick": "West Georgia Wolves",
+   "opp": "Southern Indiana Screaming Eagles",
+   "start": "2026-12-01T16:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.71,
+   "prob": 0.562,
+   "edge": -0.039,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.78,
+   "why": [
+    "Sharp books give West Georgia Wolves a 56% chance to win (Southern Indiana Screaming Eagles 44%).",
+    "West Georgia Wolves: 2-6, 2-1 at home, 74.5 pts/game, top: Chas Lewless 12.1 PPG.",
+    "Southern Indiana Screaming Eagles: 2-7, 0-5 on the road, 73.6 pts/game, top: Kaden Brown 11.3 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.200359057&selectionId=63420136",
+   "prices": {
+    "FanDuel": 1.71,
+    "DraftKings": 1.676,
+    "theScore Bet": 1.667
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.200359057&selectionId=63420136",
+    "DraftKings": "https://sportsbook.draftkings.com/event/35119805?outcomes=0ML87497633_1"
+   },
+   "open": [
+    "2026-12-01T04:44:21+00:00",
+    1.71,
+    0.562
+   ],
+   "hist": [
+    [
+     "2026-12-01T04:44:21+00:00",
+     1.71,
+     0.562
+    ]
+   ],
+   "lag": false
+  }
+ ],
  "big_parlays": []
 }

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-02T22:11:51+00:00",
- "last_scan": "2026-12-02T21:00:44+00:00",
+ "updated": "2026-12-02T22:25:03+00:00",
+ "last_scan": "2026-12-02T22:25:02+00:00",
  "unit": 4.5,
  "bankroll": 221.32,
  "bank_start": 250.0,
@@ -2125,8 +2125,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 20,
-    "prices": 194,
+    "scans": 21,
+    "prices": 200,
     "edges": 0
    },
    {
@@ -4076,18 +4076,18 @@
    "opp": "Tampa Bay Lightning",
    "start": "2026-12-03T00:40:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.77,
-   "prob": 0.556,
-   "edge": -0.0158,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.87,
+   "odds": 1.74,
+   "prob": 0.5546,
+   "edge": -0.0349,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
    "tier": null,
    "fair_odds": 1.8,
    "why": [
-    "Sharp books give Montr\u00e9al Canadiens a 56% chance to win (Tampa Bay Lightning 44%).",
+    "Sharp books give Montr\u00e9al Canadiens a 55% chance to win (Tampa Bay Lightning 45%).",
     "Montr\u00e9al Canadiens: 14-9-5, 5-5-3 at home, top: Cole Caufield 12 Goals.",
     "Tampa Bay Lightning: 16-8-2, 6-4-2 on the road, top: Jake Guentzel 15 Goals."
    ],
@@ -4113,9 +4113,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4d1be15f-c14e-4eda-b505-e0d06f3e4d19&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.71,
-    "theScore Bet": 1.77
+    "DraftKings": 1.7,
+    "FanDuel": 1.72,
+    "theScore Bet": 1.74
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87468611_1",
@@ -4132,6 +4132,11 @@
      "2026-12-02T18:48:01+00:00",
      1.77,
      0.556
+    ],
+    [
+     "2026-12-02T22:25:02+00:00",
+     1.74,
+     0.5546
     ]
    ],
    "lag": false
@@ -4892,19 +4897,19 @@
    "pick": "St Louis Blues",
    "opp": "Pittsburgh Penguins",
    "start": "2026-12-03T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.559,
-   "edge": -0.0274,
+   "book": "FanDuel",
+   "odds": 1.76,
+   "prob": 0.5505,
+   "edge": -0.0312,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.79,
+   "fair_odds": 1.82,
    "why": [
-    "Sharp books give St Louis Blues a 56% chance to win (Pittsburgh Penguins 44%).",
+    "Sharp books give St Louis Blues a 55% chance to win (Pittsburgh Penguins 45%).",
     "St Louis Blues: 14-10-3, 9-4-1 at home, top: Jimmy Snuggerud 14 Goals.",
     "Pittsburgh Penguins: 9-16-2, 4-9-1 on the road, top: Tommy Novak 10 Goals."
    ],
@@ -4925,11 +4930,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87468605_1",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630253993&selectionId=25595",
    "prices": {
     "DraftKings": 1.74,
-    "FanDuel": 1.73,
-    "theScore Bet": 1.71
+    "FanDuel": 1.76,
+    "theScore Bet": 1.74
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87468605_1",
@@ -4946,6 +4951,11 @@
      "2026-12-02T18:48:01+00:00",
      1.74,
      0.559
+    ],
+    [
+     "2026-12-02T22:25:02+00:00",
+     1.76,
+     0.5505
     ]
    ],
    "lag": false
@@ -5369,15 +5379,15 @@
    "start": "2026-12-03T02:40:00+00:00",
    "book": "DraftKings",
    "odds": 1.77,
-   "prob": 0.5436,
-   "edge": -0.0378,
+   "prob": 0.5407,
+   "edge": -0.043,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.84,
+   "fair_odds": 1.85,
    "why": [
     "Sharp books give Utah Mammoth a 54% chance to win (Winnipeg Jets 46%).",
     "Utah Mammoth: 15-11-3, 8-8-1 on the road, top: Logan Cooley 15 Goals.",
@@ -5404,7 +5414,7 @@
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87468615_1",
    "prices": {
     "DraftKings": 1.77,
-    "FanDuel": 1.72,
+    "FanDuel": 1.75,
     "theScore Bet": 1.77
    },
    "links": {

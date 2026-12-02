@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-02T19:18:48+00:00",
+ "updated": "2026-12-02T19:30:58+00:00",
  "last_scan": "2026-12-02T18:48:01+00:00",
  "unit": 4.5,
  "bankroll": 221.71,
@@ -22,7 +22,7 @@
    "to_win": 1.12,
    "min_odds": 2.02,
    "start": "2026-12-02T19:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87388381_3",
@@ -70,7 +70,7 @@
    "to_win": 0.78,
    "min_odds": 1.74,
    "start": "2026-12-02T19:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87388379_1",
@@ -2150,52 +2150,7 @@
    "start": "2026-12-03T01:30:00+00:00"
   }
  ],
- "arbs": [
-  {
-   "event": "Nottingham Forest @ Hull City",
-   "sport": "SOCCER",
-   "start": "2026-12-02T19:30:00+00:00",
-   "profit": 0.322,
-   "sides": [
-    {
-     "pick": "Hull City",
-     "book": "FanDuel",
-     "odds": 3.9,
-     "share": 0.339,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627576350&selectionId=70385"
-    },
-    {
-     "pick": "Nottingham Forest",
-     "book": "DraftKings",
-     "odds": 2.0,
-     "share": 0.661,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87388381_3"
-    }
-   ]
-  },
-  {
-   "event": "Leeds United @ Manchester City",
-   "sport": "SOCCER",
-   "start": "2026-12-02T19:30:00+00:00",
-   "profit": 0.2566,
-   "sides": [
-    {
-     "pick": "Leeds United",
-     "book": "FanDuel",
-     "odds": 4.9,
-     "share": 0.2564,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627587089&selectionId=48317"
-    },
-    {
-     "pick": "Manchester City",
-     "book": "DraftKings",
-     "odds": 1.69,
-     "share": 0.7436,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87388379_1"
-    }
-   ]
-  }
- ],
+ "arbs": [],
  "edge_sources": {
   "sports": [
    {

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-02T03:00:55+00:00",
- "last_scan": "2026-12-02T02:23:56+00:00",
+ "updated": "2026-12-02T03:08:58+00:00",
+ "last_scan": "2026-12-02T03:08:58+00:00",
  "unit": 4.5,
  "bankroll": 216.62,
  "bank_start": 250.0,
@@ -314,49 +314,26 @@
    "pick": "San Diego Toreros",
    "book": "theScore Bet",
    "odds": 1.47,
-   "now_odds": 1.435,
+   "now_odds": null,
    "prob": 0.6857,
    "edge": 0.008,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.53,
-   "min_odds": 1.5,
+   "min_odds": 1.46,
    "start": "2026-12-02T02:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/d608d465-ea9b-4ffa-9bf7-ba432140b1d1/section/lines?market_selection_id[0]=MarketSelection:1c6e7224-19b1-4252-bcae-5069d13cdc9b&odds_numerator[0]=13&odds_denominator[0]=9",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-01T19:23:36+00:00",
-   "prices": {
-    "FanDuel": 1.43,
-    "DraftKings": 1.435,
-    "theScore Bet": 1.4
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.200380738&selectionId=706459",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35119848?outcomes=0ML87497676_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/d608d465-ea9b-4ffa-9bf7-ba432140b1d1/section/lines?market_selection_id[0]=MarketSelection:1c6e7224-19b1-4252-bcae-5069d13cdc9b&odds_numerator[0]=13&odds_denominator[0]=9"
-   },
-   "fair_odds": 1.5,
-   "now_edge": -0.0403,
-   "open": [
-    "2026-12-01T19:23:36+00:00",
-    1.47,
-    0.6857
-   ],
-   "hist": [
-    [
-     "2026-12-01T19:23:36+00:00",
-     1.47,
-     0.6857
-    ],
-    [
-     "2026-12-02T02:23:56+00:00",
-     1.435,
-     0.6688
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.46,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   }
@@ -714,7 +691,7 @@
    "on": true
   }
  },
- "watching": 22,
+ "watching": 2,
  "history": [
   {
    "type": "lean",
@@ -2092,19 +2069,19 @@
    "pick": "Portland Trail Blazers",
    "opp": "Minnesota Timberwolves",
    "start": "2026-12-02T04:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.621,
-   "prob": 0.6081,
-   "edge": -0.0142,
+   "book": "theScore Bet",
+   "odds": 1.606,
+   "prob": 0.6154,
+   "edge": -0.0117,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.7,
+   "to_win": 0.68,
    "tier": null,
-   "fair_odds": 1.64,
+   "fair_odds": 1.62,
    "why": [
-    "Sharp books give Portland Trail Blazers a 61% chance to win (Minnesota Timberwolves 39%).",
+    "Sharp books give Portland Trail Blazers a 62% chance to win (Minnesota Timberwolves 38%).",
     "Portland Trail Blazers: 14-6, 6-2 at home, 116.5 pts/game, top: Deni Avdija 23.9 PPG.",
     "Minnesota Timberwolves: 15-6, 6-2 on the road, 115.9 pts/game, top: Ayo Dosunmu 19.2 PPG."
    ],
@@ -2129,10 +2106,10 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/event/35109949?outcomes=0ML87473398_1",
+   "link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/483f29f6-926e-402e-ad35-2885c2608203/section/lines?market_selection_id[0]=MarketSelection:72d1b3f9-eb70-417e-ad37-e5ed46727dae&odds_numerator[0]=27&odds_denominator[0]=17",
    "prices": {
     "FanDuel": 1.6,
-    "DraftKings": 1.621,
+    "DraftKings": 1.578,
     "theScore Bet": 1.606
    },
    "links": {
@@ -2155,6 +2132,11 @@
      "2026-12-02T02:23:56+00:00",
      1.621,
      0.6081
+    ],
+    [
+     "2026-12-02T03:08:58+00:00",
+     1.606,
+     0.6154
     ]
    ],
    "lag": false

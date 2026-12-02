@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-02T20:07:48+00:00",
+ "updated": "2026-12-02T20:15:55+00:00",
  "last_scan": "2026-12-02T19:37:06+00:00",
  "unit": 4.5,
  "bankroll": 221.71,
@@ -2114,96 +2114,7 @@
    "start": "2026-12-03T01:30:00+00:00"
   }
  ],
- "arbs": [
-  {
-   "event": "Brighton and Hove Albion @ Bournemouth",
-   "sport": "SOCCER",
-   "start": "2026-12-02T20:15:00+00:00",
-   "profit": 0.3333,
-   "sides": [
-    {
-     "pick": "Bournemouth",
-     "book": "DraftKings",
-     "odds": 2.4,
-     "share": 0.5556,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87388374_1"
-    },
-    {
-     "pick": "Brighton and Hove Albion",
-     "book": "theScore Bet",
-     "odds": 3.0,
-     "share": 0.4444,
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3ff5cb49-4cdd-4aa1-af76-df84a1fd3f54&odds_numerator[0]=2&odds_denominator[0]=1"
-    }
-   ]
-  },
-  {
-   "event": "Arsenal @ Brentford",
-   "sport": "SOCCER",
-   "start": "2026-12-02T20:15:00+00:00",
-   "profit": 0.3062,
-   "sides": [
-    {
-     "pick": "Arsenal",
-     "book": "FanDuel",
-     "odds": 2.05,
-     "share": 0.6372,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627575975&selectionId=1096"
-    },
-    {
-     "pick": "Brentford",
-     "book": "FanDuel",
-     "odds": 3.6,
-     "share": 0.3628,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627575975&selectionId=78864"
-    }
-   ]
-  },
-  {
-   "event": "Everton @ Aston Villa",
-   "sport": "SOCCER",
-   "start": "2026-12-02T20:15:00+00:00",
-   "profit": 0.3055,
-   "sides": [
-    {
-     "pick": "Aston Villa",
-     "book": "DraftKings",
-     "odds": 1.95,
-     "share": 0.6695,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87388375_1"
-    },
-    {
-     "pick": "Everton",
-     "book": "DraftKings",
-     "odds": 3.95,
-     "share": 0.3305,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87388375_3"
-    }
-   ]
-  },
-  {
-   "event": "Manchester United @ Newcastle United",
-   "sport": "SOCCER",
-   "start": "2026-12-02T20:15:00+00:00",
-   "profit": 0.2777,
-   "sides": [
-    {
-     "pick": "Manchester United",
-     "book": "FanDuel",
-     "odds": 2.8,
-     "share": 0.4563,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627580793&selectionId=48351"
-    },
-    {
-     "pick": "Newcastle United",
-     "book": "FanDuel",
-     "odds": 2.35,
-     "share": 0.5437,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627580793&selectionId=25422"
-    }
-   ]
-  }
- ],
+ "arbs": [],
  "edge_sources": {
   "sports": [
    {

@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-03T04:13:55+00:00",
+ "updated": "2026-12-03T04:44:37+00:00",
  "last_scan": "2026-12-02T23:48:39+00:00",
  "unit": 4.5,
- "bankroll": 224.88,
+ "bankroll": 223.63,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -323,7 +323,7 @@
    "min_odds": 1.81,
    "start": "2026-12-03T01:30:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630329694&selectionId=3682479",
    "flag": null,
@@ -360,11 +360,11 @@
  "record": {
   "lean": {
    "won": 27,
-   "lost": 20,
+   "lost": 21,
    "push": 0,
-   "open": 6,
-   "units": -1.72,
-   "dollars": -7.73,
+   "open": 5,
+   "units": -1.97,
+   "dollars": -8.85,
    "clv": 0.0002,
    "clv_n": 34
   },
@@ -400,6 +400,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Southern Miss Golden Eagles",
+   "event": "Tulane Green Wave @ Southern Miss Golden Eagles",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.82,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-03T01:30:00+00:00"
+  },
   {
    "tier": "lean",
    "pick": "Oklahoma St Cowboys",
@@ -639,16 +649,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-11-29T23:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "SIU-Edwardsville Cougars",
-   "event": "UTSA Roadrunners @ SIU-Edwardsville Cougars",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 2.1,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-11-29T21:00:00+00:00"
   }
  ],
  "rules": {
@@ -659,9 +659,9 @@
    "on": true
   },
   "basketball": {
-   "n": 110,
-   "roi": -0.0577,
-   "clv": 0.0032,
+   "n": 111,
+   "roi": -0.0662,
+   "clv": 0.0033,
    "on": true
   },
   "tennis": {
@@ -2108,8 +2108,8 @@
    "odds": 1.82,
    "units": 0.25,
    "edge": 0.0068,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0116,
    "start": "2026-12-03T01:30:00+00:00"
   }

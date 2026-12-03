@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-03T22:49:50+00:00",
+ "updated": "2026-12-03T23:00:57+00:00",
  "last_scan": "2026-12-03T22:25:25+00:00",
  "unit": 4.5,
  "bankroll": 223.63,
@@ -22,7 +22,7 @@
    "to_win": 0.85,
    "min_odds": 1.78,
    "start": "2026-12-03T23:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630637931&selectionId=677356",
@@ -2326,55 +2326,6 @@
   }
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Princeton Tigers @ Vermont Catamounts",
-   "pick": "Princeton Tigers",
-   "opp": "Vermont Catamounts",
-   "start": "2026-12-03T23:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.76,
-   "prob": 0.5635,
-   "edge": -0.0083,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.85,
-   "tier": "card",
-   "fair_odds": 1.77,
-   "why": [
-    "Sharp books give Princeton Tigers a 56% chance to win (Vermont Catamounts 44%).",
-    "Princeton Tigers: 6-3, 0-3 on the road, 71.6 pts/game, top: Jackson Hicke 16.7 PPG.",
-    "Vermont Catamounts: 3-7, 2-1 at home, 73.9 pts/game, top: Will Davies 16.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630637931&selectionId=677356",
-   "prices": {
-    "theScore Bet": 1.71,
-    "DraftKings": 1.74,
-    "FanDuel": 1.76
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=cb293d4a-c8f0-433e-a503-99537ed5e913&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522808_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630637931&selectionId=677356"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.76,
-    0.5635
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.76,
-     0.5635
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Binghamton Bearcats @ Le Moyne Dolphins",

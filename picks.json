@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-03T00:23:11+00:00",
+ "updated": "2026-12-03T00:30:17+00:00",
  "last_scan": "2026-12-02T23:48:39+00:00",
  "unit": 4.5,
  "bankroll": 221.32,
@@ -2168,55 +2168,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Samford Bulldogs @ UAB Blazers",
-   "pick": "UAB Blazers",
-   "opp": "Samford Bulldogs",
-   "start": "2026-12-03T00:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.44,
-   "prob": 0.6832,
-   "edge": -0.0162,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.49,
-   "tier": null,
-   "fair_odds": 1.46,
-   "why": [
-    "Sharp books give UAB Blazers a 68% chance to win (Samford Bulldogs 31%).",
-    "UAB Blazers: 5-3, 4-0 at home, 81.1 pts/game, top: Deuce Jones 16.6 PPG.",
-    "Samford Bulldogs: 5-2, 2-1 on the road, 83.7 pts/game, top: Cooper Noard 15.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630329092&selectionId=715471",
-   "prices": {
-    "FanDuel": 1.44,
-    "theScore Bet": 1.43,
-    "DraftKings": 1.41
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630329092&selectionId=715471",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb026ae1-a0ae-4f4e-85db-06e426070334&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87512086_1"
-   },
-   "open": [
-    "2026-12-02T18:48:01+00:00",
-    1.44,
-    0.6832
-   ],
-   "hist": [
-    [
-     "2026-12-02T18:48:01+00:00",
-     1.44,
-     0.6832
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NBA",
    "event": "Charlotte Hornets @ Boston Celtics",
    "pick": "Boston Celtics",
@@ -4013,25 +3964,25 @@
   {
    "label": "Next safest 4x+",
    "book": "FanDuel",
-   "odds": 4.05,
-   "prob": 0.2418,
-   "ev": -0.0205,
+   "odds": 4.03,
+   "prob": 0.2365,
+   "ev": -0.0473,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.87,
+   "to_win": 6.82,
    "legs": [
     {
-     "pick": "Texas State Bobcats",
-     "event": "Louisiana Tech Bulldogs @ Texas State Bobcats",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.18,
-     "prob": 0.84,
-     "start": "2026-12-03T01:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630329426&selectionId=732114",
+     "pick": "Phoenix Suns",
+     "event": "Sacramento Kings @ Phoenix Suns",
+     "sport": "NBA",
+     "odds": 1.29,
+     "prob": 0.763,
+     "start": "2026-12-03T02:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629868249&selectionId=237487",
      "sid": [
       null,
-      "732114",
-      "36388331"
+      "237487",
+      "36381659"
      ]
     },
     {
@@ -4049,17 +4000,17 @@
      ]
     },
     {
-     "pick": "UAB Blazers",
-     "event": "Samford Bulldogs @ UAB Blazers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.44,
-     "prob": 0.683,
-     "start": "2026-12-03T00:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630329092&selectionId=715471",
+     "pick": "New York Knicks",
+     "event": "New York Knicks @ Milwaukee Bucks",
+     "sport": "NBA",
+     "odds": 1.31,
+     "prob": 0.736,
+     "start": "2026-12-03T01:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629868169&selectionId=237482",
      "sid": [
       null,
-      "715471",
-      "36388325"
+      "237482",
+      "36381655"
      ]
     },
     {
@@ -4077,17 +4028,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630329426&selectionId[0]=732114&marketId[1]=42.630393030&selectionId[1]=719466&marketId[2]=42.630329092&selectionId[2]=715471&marketId[3]=42.630329694&selectionId[3]=3682479",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629868249&selectionId[0]=237487&marketId[1]=42.630393030&selectionId[1]=719466&marketId[2]=42.629868169&selectionId[2]=237482&marketId[3]=42.630329694&selectionId[3]=3682479",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.77,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87512095_1+0ML87512096_1+0ML87512086_1+0ML87512098_1"
+     "odds": 3.92,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87489083_1+0ML87512096_1+0ML87488755_3+0ML87512098_1"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.69,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6305da45-ae01-46d1-8d32-9d4eed3ab856&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=83fa5f4c-3302-494f-b5c1-6cb7dfe9a3fa&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=fb026ae1-a0ae-4f4e-85db-06e426070334&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=5ff4d8cd-f87b-41e9-be8f-cb369680bfe5&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 3.86,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=341856d4-6c03-467f-abb6-7f17be074680&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=83fa5f4c-3302-494f-b5c1-6cb7dfe9a3fa&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=daf8e1f4-881b-46af-8c83-00b18f381130&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=5ff4d8cd-f87b-41e9-be8f-cb369680bfe5&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

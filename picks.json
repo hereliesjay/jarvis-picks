@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-03T02:00:10+00:00",
+ "updated": "2026-12-03T02:10:15+00:00",
  "last_scan": "2026-12-02T23:48:39+00:00",
  "unit": 4.5,
  "bankroll": 221.32,
@@ -2167,75 +2167,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Sacramento Kings @ Phoenix Suns",
-   "pick": "Phoenix Suns",
-   "opp": "Sacramento Kings",
-   "start": "2026-12-03T02:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.29,
-   "prob": 0.7633,
-   "edge": -0.0154,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.33,
-   "tier": null,
-   "fair_odds": 1.31,
-   "why": [
-    "Sharp books give Phoenix Suns a 76% chance to win (Sacramento Kings 22%).",
-    "Phoenix Suns: 9-11, 5-6 at home, 112.2 pts/game, top: Devin Booker 24.2 PPG.",
-    "Sacramento Kings: 2-18, 1-6 on the road, 106.5 pts/game, top: Darius Acuff Jr. 25.1 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Phoenix Suns",
-     "list": [
-      "Jalen Green (G, Out)",
-      "Mark Williams (C, Out)"
-     ]
-    },
-    {
-     "team": "Sacramento Kings",
-     "list": [
-      "Zach LaVine (G, Out)",
-      "Ben Simmons (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629868249&selectionId=237487",
-   "prices": {
-    "FanDuel": 1.29,
-    "DraftKings": 1.28,
-    "theScore Bet": 1.28
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629868249&selectionId=237487",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87489083_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=341856d4-6c03-467f-abb6-7f17be074680&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-02T18:48:01+00:00",
-    1.25,
-    0.7743
-   ],
-   "hist": [
-    [
-     "2026-12-02T18:48:01+00:00",
-     1.25,
-     0.7743
-    ],
-    [
-     "2026-12-02T21:00:44+00:00",
-     1.29,
-     0.7607
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Alabama Crimson Tide @ Miami Hurricanes",

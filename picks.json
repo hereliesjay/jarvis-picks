@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-03T20:50:11+00:00",
- "last_scan": "2026-12-03T18:48:12+00:00",
+ "updated": "2026-12-03T21:00:19+00:00",
+ "last_scan": "2026-12-03T21:00:19+00:00",
  "unit": 4.5,
  "bankroll": 223.63,
  "bank_start": 250.0,
@@ -719,7 +719,7 @@
    "on": true
   }
  },
- "watching": 78,
+ "watching": 75,
  "history": [
   {
    "type": "lean",
@@ -2285,8 +2285,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 19,
-    "prices": 295,
+    "scans": 20,
+    "prices": 301,
     "edges": 0
    },
    {
@@ -2901,15 +2901,15 @@
    "start": "2026-12-04T00:40:00+00:00",
    "book": "FanDuel",
    "odds": 1.22,
-   "prob": 0.7984,
-   "edge": -0.026,
+   "prob": 0.7958,
+   "edge": -0.0291,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.25,
+   "fair_odds": 1.26,
    "why": [
     "Sharp books give Miami Heat a 80% chance to win (Washington Wizards 18%).",
     "Miami Heat: 13-7, 7-3 at home, 118.6 pts/game, top: Giannis Antetokounmpo 28.4 PPG.",
@@ -3401,10 +3401,10 @@
    "pick": "Cleveland Cavaliers",
    "opp": "Chicago Bulls",
    "start": "2026-12-04T01:10:00+00:00",
-   "book": "DraftKings",
+   "book": "FanDuel",
    "odds": 1.58,
-   "prob": 0.6174,
-   "edge": -0.0245,
+   "prob": 0.619,
+   "edge": -0.022,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -3436,10 +3436,10 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87504102_3",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630143334&selectionId=60424",
    "prices": {
-    "FanDuel": 1.56,
-    "DraftKings": 1.58,
+    "FanDuel": 1.58,
+    "DraftKings": 1.56,
     "theScore Bet": 1.54
    },
    "links": {
@@ -4113,16 +4113,16 @@
    "opp": "Utah Jazz",
    "start": "2026-12-04T03:10:00+00:00",
    "book": "FanDuel",
-   "odds": 1.25,
-   "prob": 0.7905,
-   "edge": -0.0118,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.28,
+   "odds": 1.27,
+   "prob": 0.7881,
+   "edge": 0.0008,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 0.61,
    "tier": null,
-   "fair_odds": 1.26,
+   "fair_odds": 1.27,
    "why": [
     "Sharp books give Portland Trail Blazers a 79% chance to win (Utah Jazz 19%).",
     "Portland Trail Blazers: 14-7, 6-3 at home, 115.9 pts/game, top: Deni Avdija 23.7 PPG.",
@@ -4151,7 +4151,7 @@
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630143331&selectionId=237480",
    "prices": {
-    "FanDuel": 1.25,
+    "FanDuel": 1.27,
     "DraftKings": 1.24,
     "theScore Bet": 1.22
    },
@@ -4170,6 +4170,11 @@
      "2026-12-03T18:48:12+00:00",
      1.25,
      0.7905
+    ],
+    [
+     "2026-12-03T21:00:19+00:00",
+     1.27,
+     0.7881
     ]
    ],
    "lag": false
@@ -4417,33 +4422,33 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.08,
-   "prob": 0.2442,
-   "ev": -0.0043,
+   "odds": 4.01,
+   "prob": 0.2519,
+   "ev": 0.0105,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.92,
+   "to_win": 6.78,
    "legs": [
     {
-     "pick": "UC Santa Barbara Gauchos",
-     "event": "UC Santa Barbara Gauchos @ CSU Bakersfield Roadrunners",
+     "pick": "UC Irvine Anteaters",
+     "event": "UC Riverside Highlanders @ UC Irvine Anteaters",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.26,
-     "prob": 0.812,
-     "start": "2026-12-04T02:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630644532&selectionId=4389435",
+     "odds": 1.22,
+     "prob": 0.84,
+     "start": "2026-12-04T03:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630638505&selectionId=734340",
      "sid": [
       null,
-      "4389435",
-      "36392907"
+      "734340",
+      "36392868"
      ]
     },
     {
      "pick": "Portland Trail Blazers",
      "event": "Utah Jazz @ Portland Trail Blazers",
      "sport": "NBA",
-     "odds": 1.25,
-     "prob": 0.791,
+     "odds": 1.27,
+     "prob": 0.788,
      "start": "2026-12-04T03:10:00+00:00",
      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630143331&selectionId=237480",
      "sid": [
@@ -4495,17 +4500,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630644532&selectionId[0]=4389435&marketId[1]=42.630143331&selectionId[1]=237480&marketId[2]=42.630527895&selectionId[2]=25607&marketId[3]=42.630636938&selectionId[3]=4324485&marketId[4]=42.630697335&selectionId[4]=50590172",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630638505&selectionId[0]=734340&marketId[1]=42.630143331&selectionId[1]=237480&marketId[2]=42.630527895&selectionId[2]=25607&marketId[3]=42.630636938&selectionId[3]=4324485&marketId[4]=42.630697335&selectionId[4]=50590172",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.78,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522825_3+0ML87504103_1+0ML87513590_1+0ML87522830_3+0ML87522824_1"
+     "odds": 3.62,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522829_1+0ML87504103_1+0ML87513590_1+0ML87522830_3+0ML87522824_1"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.6,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=e0d705f5-a020-482c-8391-e4831fa8bc41&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=925329eb-679d-460d-9046-2dcff7ffaae1&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=085f71b3-fdec-4dd1-88d4-e7451f6a8351&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=eb6c8e8f-8a77-4708-abba-bc1f9db6e439&odds_numerator[4]=2&odds_denominator[4]=1"
+     "odds": 3.45,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=cd54cba0-0a39-40fc-af8a-e9ea5bdba5db&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=925329eb-679d-460d-9046-2dcff7ffaae1&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=085f71b3-fdec-4dd1-88d4-e7451f6a8351&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=eb6c8e8f-8a77-4708-abba-bc1f9db6e439&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   },

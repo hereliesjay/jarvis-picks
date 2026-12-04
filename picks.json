@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-04T01:15:05+00:00",
+ "updated": "2026-12-04T01:30:15+00:00",
  "last_scan": "2026-12-03T23:48:44+00:00",
  "unit": 4.5,
  "bankroll": 223.63,
@@ -2310,55 +2310,6 @@
  "games": [
   {
    "sport": "COLLEGE BASKETBALL",
-   "event": "Idaho State Bengals @ Southern Utah Thunderbirds",
-   "pick": "Southern Utah Thunderbirds",
-   "opp": "Idaho State Bengals",
-   "start": "2026-12-04T01:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.7,
-   "prob": 0.5775,
-   "edge": -0.0182,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.79,
-   "tier": null,
-   "fair_odds": 1.73,
-   "why": [
-    "Sharp books give Southern Utah Thunderbirds a 58% chance to win (Idaho State Bengals 42%).",
-    "Southern Utah Thunderbirds: 3-6, 3-0 at home, 87.1 pts/game, top: Jaiden Feroah 11.1 PPG.",
-    "Idaho State Bengals: 2-5, 0-5 on the road, 75.9 pts/game, top: Malachi Johnson 16.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630644298&selectionId=742256",
-   "prices": {
-    "FanDuel": 1.7,
-    "DraftKings": 1.68,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630644298&selectionId=742256",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522823_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=047632a5-96f1-43ca-bcc7-245a64bed2db&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.7,
-    0.5775
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.7,
-     0.5775
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
    "event": "Weber State Wildcats @ Utah Tech Trailblazers",
    "pick": "Utah Tech Trailblazers",
    "opp": "Weber State Wildcats",
@@ -3020,12 +2971,12 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.01,
-   "prob": 0.2515,
-   "ev": 0.0076,
+   "odds": 4.06,
+   "prob": 0.2478,
+   "ev": 0.0052,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.77,
+   "to_win": 6.88,
    "legs": [
     {
      "pick": "UC Irvine Anteaters",
@@ -3042,17 +2993,31 @@
      ]
     },
     {
-     "pick": "Utah Valley Wolverines",
-     "event": "Utah Valley Wolverines @ Long Beach St 49ers",
+     "pick": "UC Santa Barbara Gauchos",
+     "event": "UC Santa Barbara Gauchos @ CSU Bakersfield Roadrunners",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.38,
-     "prob": 0.726,
-     "start": "2026-12-04T03:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630636938&selectionId=4324485",
+     "odds": 1.26,
+     "prob": 0.812,
+     "start": "2026-12-04T02:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630644532&selectionId=4389435",
      "sid": [
       null,
-      "4324485",
-      "36392847"
+      "4389435",
+      "36392907"
+     ]
+    },
+    {
+     "pick": "Portland Trail Blazers",
+     "event": "Utah Jazz @ Portland Trail Blazers",
+     "sport": "NBA",
+     "odds": 1.24,
+     "prob": 0.79,
+     "start": "2026-12-04T03:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630143331&selectionId=237480",
+     "sid": [
+      null,
+      "237480",
+      "36385888"
      ]
     },
     {
@@ -3070,31 +3035,31 @@
      ]
     },
     {
-     "pick": "Southern Utah Thunderbirds",
-     "event": "Idaho State Bengals @ Southern Utah Thunderbirds",
+     "pick": "CSU Northridge Matadors",
+     "event": "Cal Poly Mustangs @ CSU Northridge Matadors",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.7,
-     "prob": 0.578,
-     "start": "2026-12-04T01:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630644298&selectionId=742256",
+     "odds": 1.52,
+     "prob": 0.644,
+     "start": "2026-12-04T03:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642196&selectionId=3530469",
      "sid": [
       null,
-      "742256",
-      "36392905"
+      "3530469",
+      "36392896"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630638505&selectionId[0]=734340&marketId[1]=42.630636938&selectionId[1]=4324485&marketId[2]=42.630697335&selectionId[2]=50590172&marketId[3]=42.630644298&selectionId[3]=742256",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630638505&selectionId[0]=734340&marketId[1]=42.630644532&selectionId[1]=4389435&marketId[2]=42.630143331&selectionId[2]=237480&marketId[3]=42.630697335&selectionId[3]=50590172&marketId[4]=42.630642196&selectionId[4]=3530469",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.69,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522829_1+0ML87522830_3+0ML87522824_1+0ML87522823_1"
+     "odds": 3.64,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522829_1+0ML87522825_3+0ML87504103_1+0ML87522824_1+0ML87522826_1"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.59,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=cd54cba0-0a39-40fc-af8a-e9ea5bdba5db&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=eb6c8e8f-8a77-4708-abba-bc1f9db6e439&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=047632a5-96f1-43ca-bcc7-245a64bed2db&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 3.55,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=cd54cba0-0a39-40fc-af8a-e9ea5bdba5db&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=e0d705f5-a020-482c-8391-e4831fa8bc41&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=925329eb-679d-460d-9046-2dcff7ffaae1&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=eb6c8e8f-8a77-4708-abba-bc1f9db6e439&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=c9be4464-79fa-4e37-ab78-0e67eb5019e9&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   },

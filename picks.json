@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-04T02:48:58+00:00",
+ "updated": "2026-12-04T03:00:05+00:00",
  "last_scan": "2026-12-03T23:48:44+00:00",
  "unit": 4.5,
  "bankroll": 226.15,
@@ -297,7 +297,7 @@
    "to_win": 0.57,
    "min_odds": 1.51,
    "start": "2026-12-04T03:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -2309,246 +2309,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Sacramento St Hornets @ CSU Fullerton Titans",
-   "pick": "CSU Fullerton Titans",
-   "opp": "Sacramento St Hornets",
-   "start": "2026-12-04T03:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.34,
-   "prob": 0.7282,
-   "edge": -0.0243,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.38,
-   "tier": null,
-   "fair_odds": 1.37,
-   "why": [
-    "Sharp books give CSU Fullerton Titans a 73% chance to win (Sacramento St Hornets 26%)."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87522828_1",
-   "prices": {
-    "DraftKings": 1.34,
-    "FanDuel": 1.31,
-    "theScore Bet": 1.33
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522828_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630638333&selectionId=2909534",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5005ef72-d2b7-4bb9-99a1-bfec4e5bb093&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.34,
-    0.7282
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.34,
-     0.7282
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Cal Poly Mustangs @ CSU Northridge Matadors",
-   "pick": "CSU Northridge Matadors",
-   "opp": "Cal Poly Mustangs",
-   "start": "2026-12-04T03:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.53,
-   "prob": 0.6443,
-   "edge": -0.0141,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.6,
-   "tier": null,
-   "fair_odds": 1.55,
-   "why": [
-    "Sharp books give CSU Northridge Matadors a 64% chance to win (Cal Poly Mustangs 35%).",
-    "Cal Poly Mustangs: 3-3, 1-3 on the road, 76.2 pts/game, top: Hamad Mousa 20.3 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c9be4464-79fa-4e37-ab78-0e67eb5019e9&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.49,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.53
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522826_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642196&selectionId=3530469",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c9be4464-79fa-4e37-ab78-0e67eb5019e9&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.53,
-    0.6443
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.53,
-     0.6443
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Eastern Washington Eagles @ Portland St Vikings",
-   "pick": "Portland St Vikings",
-   "opp": "Eastern Washington Eagles",
-   "start": "2026-12-04T03:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.51,
-   "prob": 0.6641,
-   "edge": 0.0028,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.15,
-   "tier": "lean",
-   "fair_odds": 1.51,
-   "why": [
-    "Sharp books give Portland St Vikings a 66% chance to win (Eastern Washington Eagles 33%).",
-    "Eastern Washington Eagles: 2-6, 1-6 on the road, 71.4 pts/game, top: Jamil Miller 11.0 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.49,
-    "theScore Bet": 1.51,
-    "FanDuel": 1.43
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522827_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630641159&selectionId=2909529"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.51,
-    0.6641
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.51,
-     0.6641
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Utah Valley Wolverines @ Long Beach St 49ers",
-   "pick": "Utah Valley Wolverines",
-   "opp": "Long Beach St 49ers",
-   "start": "2026-12-04T03:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.38,
-   "prob": 0.7259,
-   "edge": 0.0018,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.85,
-   "tier": null,
-   "fair_odds": 1.38,
-   "why": [
-    "Sharp books give Utah Valley Wolverines a 73% chance to win (Long Beach St 49ers 26%).",
-    "Utah Valley Wolverines: 5-2, 2-0 on the road, 80.6 pts/game, top: Dominick Nelson 18.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630636938&selectionId=4324485",
-   "prices": {
-    "DraftKings": 1.35,
-    "FanDuel": 1.38,
-    "theScore Bet": 1.34
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522830_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630636938&selectionId=4324485",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.38,
-    0.7259
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.38,
-     0.7259
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UC Riverside Highlanders @ UC Irvine Anteaters",
-   "pick": "UC Irvine Anteaters",
-   "opp": "UC Riverside Highlanders",
-   "start": "2026-12-04T03:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.22,
-   "prob": 0.8402,
-   "edge": 0.025,
-   "value": "value",
-   "value_txt": "Good price: pays more than its real chance",
-   "units": 3.0,
-   "stake": 13.5,
-   "to_win": 2.97,
-   "tier": null,
-   "fair_odds": 1.19,
-   "why": [
-    "Sharp books give UC Irvine Anteaters a 84% chance to win (UC Riverside Highlanders 14%).",
-    "UC Irvine Anteaters: 4-3, 3-0 at home, 78.4 pts/game, top: Jovan Jester Jr. 13.9 PPG.",
-    "UC Riverside Highlanders: 4-3, 1-2 on the road, 79.4 pts/game, top: Tony Duckett 17.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630638505&selectionId=734340",
-   "prices": {
-    "FanDuel": 1.22,
-    "theScore Bet": 1.15,
-    "DraftKings": 1.17
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630638505&selectionId=734340",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=cd54cba0-0a39-40fc-af8a-e9ea5bdba5db&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522829_1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.22,
-    0.8402
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.22,
-     0.8402
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NBA",
    "event": "Utah Jazz @ Portland Trail Blazers",
    "pick": "Portland Trail Blazers",
@@ -2873,149 +2633,82 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.01,
-   "prob": 0.2405,
-   "ev": -0.0362,
+   "book": "DraftKings",
+   "odds": 4.55,
+   "prob": 0.1902,
+   "ev": -0.1346,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.76,
+   "to_win": 7.99,
    "legs": [
     {
-     "pick": "Portland St Vikings",
-     "event": "Eastern Washington Eagles @ Portland St Vikings",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.51,
-     "prob": 0.664,
-     "start": "2026-12-04T03:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "a6a1e40a-d4f5-45ed-8ad7-195bb8612ab6",
-      "378546d7-edb9-4551-b36f-86cd9ba37dd7",
-      "51dc7c0d-8150-4abd-ad5b-f71d1d33a8c1"
-     ]
-    },
-    {
-     "pick": "Vegas Golden Knights",
-     "event": "Utah Mammoth @ Vegas Golden Knights",
-     "sport": "NHL",
-     "odds": 1.57,
-     "prob": 0.624,
+     "pick": "Portland Trail Blazers",
+     "event": "Utah Jazz @ Portland Trail Blazers",
+     "sport": "NBA",
+     "odds": 1.23,
+     "prob": 0.79,
      "start": "2026-12-04T03:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5cb1dc46-9bef-45a8-8eab-0aaaca498526&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87504103_1",
      "sid": [
-      "7ea1009c-6541-44f8-a058-554f80b12d5b",
-      "5cb1dc46-9bef-45a8-8eab-0aaaca498526",
-      "6f891a19-f79a-4740-b0b5-10201e03d42d"
-     ]
-    },
-    {
-     "pick": "Minnesota Wild",
-     "event": "Minnesota Wild @ Los Angeles Kings",
-     "sport": "NHL",
-     "odds": 1.69,
-     "prob": 0.58,
-     "start": "2026-12-04T03:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1f156305-b031-42ff-8b90-c51751bc225e&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "763288a2-af91-47c8-a354-8e435f87bc7b",
-      "1f156305-b031-42ff-8b90-c51751bc225e",
-      "5059650d-e058-4997-a505-f463e315c7fc"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5cb1dc46-9bef-45a8-8eab-0aaaca498526&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=1f156305-b031-42ff-8b90-c51751bc225e&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.85,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522827_1+0ML87513612_1+0ML87513606_3"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.7,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630641159&selectionId[0]=2909529&marketId[1]=42.630528906&selectionId[1]=13305501&marketId[2]=42.630528953&selectionId[2]=25604"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.09,
-   "prob": 0.2264,
-   "ev": -0.0739,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.95,
-   "legs": [
-    {
-     "pick": "CSU Fullerton Titans",
-     "event": "Sacramento St Hornets @ CSU Fullerton Titans",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.33,
-     "prob": 0.728,
-     "start": "2026-12-04T03:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5005ef72-d2b7-4bb9-99a1-bfec4e5bb093&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "0815f700-584b-45b2-8a16-0c39964c1e1e",
-      "5005ef72-d2b7-4bb9-99a1-bfec4e5bb093",
-      "696141c0-bb2f-4f03-9590-7dd6e4a04ab5"
-     ]
-    },
-    {
-     "pick": "Utah Valley Wolverines",
-     "event": "Utah Valley Wolverines @ Long Beach St 49ers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.34,
-     "prob": 0.726,
-     "start": "2026-12-04T03:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "b78d1098-e067-4d8e-ba7a-42cd1f6280a2",
-      "630993cf-e1e1-4b0c-adbd-2c3bf49c990c",
-      "d71e68ad-3789-4f2a-a947-eb152ad6cbb9"
+      null,
+      "0ML87504103_1",
+      "35122503"
      ]
     },
     {
      "pick": "Dallas Stars",
      "event": "Dallas Stars @ Seattle Kraken",
      "sport": "NHL",
-     "odds": 1.5,
+     "odds": 1.43,
      "prob": 0.665,
      "start": "2026-12-04T03:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87513610_3",
      "sid": [
-      "45068831-4f65-4ea4-95a7-39bc383a77c5",
-      "2e3cda7d-1620-4b22-9489-b63bfa50ed81",
-      "47c59bf9-65bd-47f9-b059-45bdea5fb8d5"
+      null,
+      "0ML87513610_3",
+      "35124725"
      ]
     },
     {
-     "pick": "CSU Northridge Matadors",
-     "event": "Cal Poly Mustangs @ CSU Northridge Matadors",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.53,
-     "prob": 0.644,
-     "start": "2026-12-04T03:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c9be4464-79fa-4e37-ab78-0e67eb5019e9&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Vegas Golden Knights",
+     "event": "Utah Mammoth @ Vegas Golden Knights",
+     "sport": "NHL",
+     "odds": 1.54,
+     "prob": 0.624,
+     "start": "2026-12-04T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87513612_1",
      "sid": [
-      "7c595f79-f074-4dde-9a42-f88bbbeb673f",
-      "c9be4464-79fa-4e37-ab78-0e67eb5019e9",
-      "a08a2f86-eccf-4bbe-a3df-785018f48d9a"
+      null,
+      "0ML87513612_1",
+      "35124817"
+     ]
+    },
+    {
+     "pick": "Minnesota Wild",
+     "event": "Minnesota Wild @ Los Angeles Kings",
+     "sport": "NHL",
+     "odds": 1.68,
+     "prob": 0.58,
+     "start": "2026-12-04T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87513606_3",
+     "sid": [
+      null,
+      "0ML87513606_3",
+      "35124559"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=5005ef72-d2b7-4bb9-99a1-bfec4e5bb093&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=c9be4464-79fa-4e37-ab78-0e67eb5019e9&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87504103_1+0ML87513610_3+0ML87513612_1+0ML87513606_3",
    "alts": [
     {
-     "book": "DraftKings",
-     "odds": 3.85,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522828_1+0ML87522830_3+0ML87513610_3+0ML87522826_1"
+     "book": "theScore Bet",
+     "odds": 4.86,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=925329eb-679d-460d-9046-2dcff7ffaae1&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=5cb1dc46-9bef-45a8-8eab-0aaaca498526&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=1f156305-b031-42ff-8b90-c51751bc225e&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.98,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630638333&selectionId[0]=2909534&marketId[1]=42.630636938&selectionId[1]=4324485&marketId[2]=42.630528917&selectionId[2]=25612&marketId[3]=42.630642196&selectionId[3]=3530469"
+     "odds": 4.65,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630143331&selectionId[0]=237480&marketId[1]=42.630528917&selectionId[1]=25612&marketId[2]=42.630528906&selectionId[2]=13305501&marketId[3]=42.630528953&selectionId[3]=25604"
     }
    ]
   }

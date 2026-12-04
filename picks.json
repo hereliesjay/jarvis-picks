@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-03T23:52:51+00:00",
+ "updated": "2026-12-04T00:00:57+00:00",
  "last_scan": "2026-12-03T23:48:44+00:00",
  "unit": 4.5,
  "bankroll": 223.63,
@@ -52,7 +52,7 @@
    "to_win": 1.41,
    "min_odds": 2.26,
    "start": "2026-12-04T00:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630641139&selectionId=728490",
@@ -2308,153 +2308,6 @@
   }
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Binghamton Bearcats @ Le Moyne Dolphins",
-   "pick": "Le Moyne Dolphins",
-   "opp": "Binghamton Bearcats",
-   "start": "2026-12-04T00:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.71,
-   "prob": 0.5566,
-   "edge": -0.0482,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.8,
-   "why": [
-    "Sharp books give Le Moyne Dolphins a 56% chance to win (Binghamton Bearcats 44%).",
-    "Le Moyne Dolphins: 4-6, 3-0 at home, 73.4 pts/game, top: Ty Francis 13.1 PPG.",
-    "Binghamton Bearcats: 5-4, 3-4 on the road, 70.0 pts/game, top: Jeremiah Quigley 16.2 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e806d158-4fb2-4156-9cf7-08fc90fb90fa&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "theScore Bet": 1.71,
-    "DraftKings": 1.7,
-    "FanDuel": 1.67
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e806d158-4fb2-4156-9cf7-08fc90fb90fa&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522810_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630641139&selectionId=62589708"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.71,
-    0.5566
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.71,
-     0.5566
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "James Madison Dukes @ Elon Phoenix",
-   "pick": "James Madison Dukes",
-   "opp": "Elon Phoenix",
-   "start": "2026-12-04T00:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.69,
-   "prob": 0.5668,
-   "edge": -0.0421,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.76,
-   "why": [
-    "Sharp books give James Madison Dukes a 57% chance to win (Elon Phoenix 43%).",
-    "James Madison Dukes: 6-2, 2-1 on the road, 85.8 pts/game, top: Brandon Lee 20.3 PPG.",
-    "Elon Phoenix: 3-5, 2-1 at home, 70.8 pts/game, top: Randall Pettus II 13.2 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bbc4559f-f173-43fb-846c-ce5a4cf7a5b4&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.68,
-    "FanDuel": 1.67,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522812_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630638166&selectionId=3487268",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bbc4559f-f173-43fb-846c-ce5a4cf7a5b4&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.69,
-    0.5668
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.69,
-     0.5668
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "South Dakota Coyotes @ North Florida Ospreys",
-   "pick": "North Florida Ospreys",
-   "opp": "South Dakota Coyotes",
-   "start": "2026-12-04T00:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.83,
-   "prob": 0.5173,
-   "edge": -0.0534,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.93,
-   "why": [
-    "Sharp books give North Florida Ospreys a 52% chance to win (South Dakota Coyotes 48%).",
-    "North Florida Ospreys: 5-4, 3-2 at home, 79.4 pts/game, top: Ayuba Bryant Jr. 11.9 PPG.",
-    "South Dakota Coyotes: 5-6, 0-2 on the road, 80.1 pts/game, top: Vince Buzelis 15.0 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e1b2575a-df9c-406f-9169-2b6fd51c5dfe&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "theScore Bet": 1.83,
-    "DraftKings": 1.82,
-    "FanDuel": 1.79
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e1b2575a-df9c-406f-9169-2b6fd51c5dfe&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522813_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630639922&selectionId=3558375"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.83,
-    0.5173
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.83,
-     0.5173
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "Columbus Blue Jackets @ Carolina Hurricanes",

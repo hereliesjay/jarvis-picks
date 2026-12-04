@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-04T05:18:38+00:00",
+ "updated": "2026-12-04T05:48:18+00:00",
  "last_scan": "2026-12-03T23:48:44+00:00",
  "unit": 4.5,
- "bankroll": 227.07,
+ "bankroll": 226.46,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -298,7 +298,7 @@
    "min_odds": 1.51,
    "start": "2026-12-04T03:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -346,7 +346,7 @@
    "min_odds": 1.51,
    "start": "2026-12-04T03:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -382,12 +382,12 @@
  "parlays": [],
  "record": {
   "lean": {
-   "won": 29,
-   "lost": 21,
+   "won": 30,
+   "lost": 22,
    "push": 0,
-   "open": 7,
-   "units": -1.69,
-   "dollars": -7.59,
+   "open": 5,
+   "units": -1.81,
+   "dollars": -8.14,
    "clv": 0.0007,
    "clv_n": 38
   },
@@ -423,6 +423,26 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Dallas Stars",
+   "event": "Dallas Stars @ Seattle Kraken",
+   "sport": "NHL",
+   "odds": 1.5,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-04T03:10:00+00:00"
+  },
+  {
+   "tier": "lean",
+   "pick": "Portland St Vikings",
+   "event": "Eastern Washington Eagles @ Portland St Vikings",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.51,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-04T03:00:00+00:00"
+  },
   {
    "tier": "lean",
    "pick": "Utah Tech Trailblazers",
@@ -652,26 +672,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-01T01:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Montana St Bobcats",
-   "event": "Montana St Bobcats @ South Dakota Coyotes",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.48,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-01T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Houston Rockets",
-   "event": "Los Angeles Lakers @ Houston Rockets",
-   "sport": "NBA",
-   "odds": 1.42,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-01T00:40:00+00:00"
   }
  ],
  "rules": {
@@ -682,8 +682,8 @@
    "on": true
   },
   "basketball": {
-   "n": 115,
-   "roi": -0.0367,
+   "n": 116,
+   "roi": -0.032,
    "clv": 0.0038,
    "on": true
   },
@@ -694,8 +694,8 @@
    "on": true
   },
   "icehockey": {
-   "n": 23,
-   "roi": -0.0683,
+   "n": 24,
+   "roi": -0.1071,
    "clv": null,
    "on": true
   },
@@ -2229,8 +2229,8 @@
    "odds": 1.51,
    "units": 0.25,
    "edge": 0.0028,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.128,
    "clv": 0.0018,
    "start": "2026-12-04T03:00:00+00:00"
   },
@@ -2243,8 +2243,8 @@
    "odds": 1.5,
    "units": 0.25,
    "edge": 0.0013,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0159,
    "start": "2026-12-04T03:10:00+00:00"
   }

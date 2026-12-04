@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-04T00:53:51+00:00",
+ "updated": "2026-12-04T01:00:57+00:00",
  "last_scan": "2026-12-03T23:48:44+00:00",
  "unit": 4.5,
  "bankroll": 223.63,
@@ -153,7 +153,7 @@
    "to_win": 0.81,
    "min_odds": 1.73,
    "start": "2026-12-04T01:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642399&selectionId=12670276",
@@ -201,7 +201,7 @@
    "to_win": 0.7,
    "min_odds": 1.65,
    "start": "2026-12-04T01:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642160&selectionId=705249",
@@ -2309,392 +2309,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Missouri St Bears @ Arkansas St Red Wolves",
-   "pick": "Arkansas St Red Wolves",
-   "opp": "Missouri St Bears",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.17,
-   "prob": 0.8408,
-   "edge": -0.0163,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.19,
-   "tier": null,
-   "fair_odds": 1.19,
-   "why": [
-    "Sharp books give Arkansas St Red Wolves a 84% chance to win (Missouri St Bears 13%)."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87522817_1",
-   "prices": {
-    "DraftKings": 1.17,
-    "theScore Bet": 1.15,
-    "FanDuel": 1.17
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522817_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=065775ba-49bd-49c7-aab2-8958b3a77029&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630697180&selectionId=715478"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.17,
-    0.8408
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.17,
-     0.8408
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Grambling St Tigers @ Howard Bison",
-   "pick": "Howard Bison",
-   "opp": "Grambling St Tigers",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.22,
-   "prob": 0.812,
-   "edge": -0.0094,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.25,
-   "tier": null,
-   "fair_odds": 1.23,
-   "why": [
-    "Sharp books give Howard Bison a 81% chance to win (Grambling St Tigers 16%).",
-    "Howard Bison: 4-4, 2-0 at home, 75.9 pts/game, top: Cedric Taylor III 17.4 PPG.",
-    "Grambling St Tigers: 4-3, 2-2 on the road, 83.9 pts/game, top: Dwayne Pierce 14.7 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642787&selectionId=731889",
-   "prices": {
-    "theScore Bet": 1.2,
-    "DraftKings": 1.21,
-    "FanDuel": 1.22
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=16f16c5e-a496-4cbf-b0ef-742222df909e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522815_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642787&selectionId=731889"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.22,
-    0.812
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.22,
-     0.812
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Idaho Vandals @ N Colorado Bears",
-   "pick": "Idaho Vandals",
-   "opp": "N Colorado Bears",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.93,
-   "prob": 0.5014,
-   "edge": -0.0323,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.99,
-   "why": [
-    "Sharp books give Idaho Vandals a 50% chance to win (N Colorado Bears 50%).",
-    "Idaho Vandals: 4-4, 0-3 on the road, 81.6 pts/game, top: Kase Wynott 18.1 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 1,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630644034&selectionId=711059",
-   "prices": {
-    "FanDuel": 1.93,
-    "DraftKings": 1.89,
-    "theScore Bet": 1.87
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630644034&selectionId=711059",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522816_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4fcb5e03-7d7a-4a7b-b900-f3ba314b6d89&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.93,
-    0.5014
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.93,
-     0.5014
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Wright St Raiders @ Milwaukee Panthers",
-   "pick": "Wright St Raiders",
-   "opp": "Milwaukee Panthers",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.62,
-   "prob": 0.6091,
-   "edge": -0.0132,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.7,
-   "tier": "card",
-   "fair_odds": 1.64,
-   "why": [
-    "Sharp books give Wright St Raiders a 61% chance to win (Milwaukee Panthers 39%).",
-    "Milwaukee Panthers: 2-6, 1-1 at home, 74.1 pts/game, top: Amare Hereford 12.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642160&selectionId=705249",
-   "prices": {
-    "DraftKings": 1.59,
-    "FanDuel": 1.62,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522822_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642160&selectionId=705249",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a807abbc-36b6-4328-842e-92723d04814b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.62,
-    0.6091
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.62,
-     0.6091
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Montana Grizzlies @ Northern Arizona Lumberjacks",
-   "pick": "Northern Arizona Lumberjacks",
-   "opp": "Montana Grizzlies",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.87,
-   "prob": 0.5196,
-   "edge": -0.0283,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.92,
-   "why": [
-    "Sharp books give Northern Arizona Lumberjacks a 52% chance to win (Montana Grizzlies 48%).",
-    "Northern Arizona Lumberjacks: 2-5, 1-0 at home, 72.1 pts/game, top: Chris Komin 18.9 PPG.",
-    "Montana Grizzlies: 3-4, 1-4 on the road, 70.9 pts/game, top: Jordan Clark 14.1 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f39d7411-17a7-47db-a2c8-eb24b8aebb13&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.83,
-    "FanDuel": 1.85,
-    "theScore Bet": 1.87
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522818_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630643434&selectionId=727607",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=f39d7411-17a7-47db-a2c8-eb24b8aebb13&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.87,
-    0.5196
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.87,
-     0.5196
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
-   "pick": "UT Rio Grande Valley Vaqueros",
-   "opp": "Nicholls St Colonels",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.72,
-   "prob": 0.5787,
-   "edge": -0.0046,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.62,
-   "tier": "lean",
-   "fair_odds": 1.73,
-   "why": [
-    "Sharp books give UT Rio Grande Valley Vaqueros a 58% chance to win (Nicholls St Colonels 42%).",
-    "UT Rio Grande Valley Vaqueros: 4-3, 1-2 on the road, 77.7 pts/game, top: Jace Posey 15.8 PPG.",
-    "Nicholls St Colonels: 2-6, 2-0 at home, 69.4 pts/game, top: AJ Dent 13.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642399&selectionId=12670276",
-   "prices": {
-    "theScore Bet": 1.71,
-    "DraftKings": 1.7,
-    "FanDuel": 1.72
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=dc7aaa78-8263-44ad-a153-95154166cc5c&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522820_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642399&selectionId=12670276"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.72,
-    0.5787
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.72,
-     0.5787
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UC Davis Aggies @ North Dakota St Bison",
-   "pick": "North Dakota St Bison",
-   "opp": "UC Davis Aggies",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.48,
-   "prob": 0.6642,
-   "edge": -0.0169,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.54,
-   "tier": null,
-   "fair_odds": 1.51,
-   "why": [
-    "Sharp books give North Dakota St Bison a 66% chance to win (UC Davis Aggies 33%).",
-    "UC Davis Aggies: 5-4, 1-0 on the road, 70.3 pts/game, top: Connor Sevilla 12.0 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ff98612-2359-4c96-b12c-fdb57f025bb2&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.46,
-    "FanDuel": 1.44,
-    "theScore Bet": 1.48
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522819_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630641557&selectionId=3755902",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ff98612-2359-4c96-b12c-fdb57f025bb2&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.48,
-    0.6642
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.48,
-     0.6642
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Washington St Cougars @ Southern Illinois Salukis",
-   "pick": "Washington St Cougars",
-   "opp": "Southern Illinois Salukis",
-   "start": "2026-12-04T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.87,
-   "prob": 0.508,
-   "edge": -0.0501,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.97,
-   "why": [
-    "Sharp books give Washington St Cougars a 51% chance to win (Southern Illinois Salukis 49%).",
-    "Southern Illinois Salukis: 3-5, 2-1 at home, 80.9 pts/game, top: Jalen Haynes 23.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630641782&selectionId=675922",
-   "prices": {
-    "DraftKings": 1.85,
-    "FanDuel": 1.87,
-    "theScore Bet": 1.83
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87522821_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630641782&selectionId=675922",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=dda88f2a-0fca-4cff-9b5a-ab23c337de41&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.87,
-    0.508
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.87,
-     0.508
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NBA",
    "event": "Cleveland Cavaliers @ Chicago Bulls",
    "pick": "Cleveland Cavaliers",
@@ -3839,55 +3453,13 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.02,
-   "prob": 0.2381,
-   "ev": -0.0422,
+   "odds": 4.01,
+   "prob": 0.2405,
+   "ev": -0.0362,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.8,
+   "to_win": 6.76,
    "legs": [
-    {
-     "pick": "Howard Bison",
-     "event": "Grambling St Tigers @ Howard Bison",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.2,
-     "prob": 0.812,
-     "start": "2026-12-04T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=16f16c5e-a496-4cbf-b0ef-742222df909e&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "b4b9dd65-75d4-40f3-9942-7194536f4bca",
-      "16f16c5e-a496-4cbf-b0ef-742222df909e",
-      "daa1638e-c942-482d-b8e9-da5928cc0ae8"
-     ]
-    },
-    {
-     "pick": "Dallas Stars",
-     "event": "Dallas Stars @ Seattle Kraken",
-     "sport": "NHL",
-     "odds": 1.5,
-     "prob": 0.665,
-     "start": "2026-12-04T03:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "45068831-4f65-4ea4-95a7-39bc383a77c5",
-      "2e3cda7d-1620-4b22-9489-b63bfa50ed81",
-      "47c59bf9-65bd-47f9-b059-45bdea5fb8d5"
-     ]
-    },
-    {
-     "pick": "North Dakota St Bison",
-     "event": "UC Davis Aggies @ North Dakota St Bison",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.48,
-     "prob": 0.664,
-     "start": "2026-12-04T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ff98612-2359-4c96-b12c-fdb57f025bb2&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "8409c9de-75b5-49bf-bdd7-5ebebc2a36b9",
-      "4ff98612-2359-4c96-b12c-fdb57f025bb2",
-      "86bf35be-d671-45ec-956b-fea0fea7754b"
-     ]
-    },
     {
      "pick": "Portland St Vikings",
      "event": "Eastern Washington Eagles @ Portland St Vikings",
@@ -3901,19 +3473,47 @@
       "378546d7-edb9-4551-b36f-86cd9ba37dd7",
       "51dc7c0d-8150-4abd-ad5b-f71d1d33a8c1"
      ]
+    },
+    {
+     "pick": "Vegas Golden Knights",
+     "event": "Utah Mammoth @ Vegas Golden Knights",
+     "sport": "NHL",
+     "odds": 1.57,
+     "prob": 0.624,
+     "start": "2026-12-04T03:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5cb1dc46-9bef-45a8-8eab-0aaaca498526&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "7ea1009c-6541-44f8-a058-554f80b12d5b",
+      "5cb1dc46-9bef-45a8-8eab-0aaaca498526",
+      "6f891a19-f79a-4740-b0b5-10201e03d42d"
+     ]
+    },
+    {
+     "pick": "Minnesota Wild",
+     "event": "Minnesota Wild @ Los Angeles Kings",
+     "sport": "NHL",
+     "odds": 1.69,
+     "prob": 0.58,
+     "start": "2026-12-04T03:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1f156305-b031-42ff-8b90-c51751bc225e&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "763288a2-af91-47c8-a354-8e435f87bc7b",
+      "1f156305-b031-42ff-8b90-c51751bc225e",
+      "5059650d-e058-4997-a505-f463e315c7fc"
+     ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=16f16c5e-a496-4cbf-b0ef-742222df909e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4ff98612-2359-4c96-b12c-fdb57f025bb2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5cb1dc46-9bef-45a8-8eab-0aaaca498526&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=1f156305-b031-42ff-8b90-c51751bc225e&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.76,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522815_1+0ML87513610_3+0ML87522819_1+0ML87522827_1"
+     "odds": 3.85,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522827_1+0ML87513612_1+0ML87513606_3"
     },
     {
      "book": "FanDuel",
-     "odds": 3.64,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630642787&selectionId[0]=731889&marketId[1]=42.630528917&selectionId[1]=25612&marketId[2]=42.630641557&selectionId[2]=3755902&marketId[3]=42.630641159&selectionId[3]=2909529"
+     "odds": 3.7,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630641159&selectionId[0]=2909529&marketId[1]=42.630528906&selectionId[1]=13305501&marketId[2]=42.630528953&selectionId[2]=25604"
     }
    ]
   }

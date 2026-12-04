@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-04T00:00:57+00:00",
+ "updated": "2026-12-04T00:10:01+00:00",
  "last_scan": "2026-12-03T23:48:44+00:00",
  "unit": 4.5,
  "bankroll": 223.63,
@@ -2309,342 +2309,6 @@
  },
  "games": [
   {
-   "sport": "NHL",
-   "event": "Columbus Blue Jackets @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes",
-   "opp": "Columbus Blue Jackets",
-   "start": "2026-12-04T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.33,
-   "prob": 0.7348,
-   "edge": -0.0227,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.37,
-   "tier": null,
-   "fair_odds": 1.36,
-   "why": [
-    "Sharp books give Carolina Hurricanes a 73% chance to win (Columbus Blue Jackets 25%).",
-    "Carolina Hurricanes: 21-3-3, 9-1-2 at home, top: Sebastian Aho 15 Goals.",
-    "Columbus Blue Jackets: 10-14-1, 4-7-0 on the road, top: Kent Johnson 9 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Carolina Hurricanes",
-     "list": [
-      "Andrei Svechnikov (LW, Out)",
-      "Nikolaj Ehlers (LW, Out)"
-     ]
-    },
-    {
-     "team": "Columbus Blue Jackets",
-     "list": [
-      "Denton Mateychuk (D, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87513590_1",
-   "prices": {
-    "DraftKings": 1.33,
-    "FanDuel": 1.33,
-    "theScore Bet": 1.33
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87513590_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630527895&selectionId=25607",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=085f71b3-fdec-4dd1-88d4-e7451f6a8351&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.34,
-    0.7341
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.34,
-     0.7341
-    ],
-    [
-     "2026-12-03T22:25:25+00:00",
-     1.33,
-     0.7348
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Colorado Avalanche @ Detroit Red Wings",
-   "pick": "Colorado Avalanche",
-   "opp": "Detroit Red Wings",
-   "start": "2026-12-04T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.5608,
-   "edge": -0.0243,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.83,
-   "tier": null,
-   "fair_odds": 1.78,
-   "why": [
-    "Sharp books give Colorado Avalanche a 56% chance to win (Detroit Red Wings 44%).",
-    "Colorado Avalanche: 17-7-3, 7-6-1 on the road, top: Artturi Lehkonen 18 Goals.",
-    "Detroit Red Wings: 10-14-3, 5-9-1 at home, top: Lucas Raymond 11 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Colorado Avalanche",
-     "list": [
-      "Fedor Svechkov (C, Out)",
-      "Mackenzie Blackwood (G, day-to-day)",
-      "Zachary L'Heureux (LW, Injured Reserve)",
-      "Martin Necas (C, Out)"
-     ]
-    },
-    {
-     "team": "Detroit Red Wings",
-     "list": [
-      "William Wallinder (D, Out)",
-      "Mason Appleton (C, Out)",
-      "Simon Edvinsson (D, Injured Reserve)",
-      "Sam Montembeault (G, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87513592_3",
-   "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.72,
-    "theScore Bet": 1.74
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87513592_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630528094&selectionId=25602",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b3ba880c-307f-4e82-859b-62f58df513eb&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.7,
-    0.5624
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.7,
-     0.5624
-    ],
-    [
-     "2026-12-03T22:25:25+00:00",
-     1.74,
-     0.5608
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Florida Panthers @ Toronto Maple Leafs",
-   "pick": "Florida Panthers",
-   "opp": "Toronto Maple Leafs",
-   "start": "2026-12-04T00:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.67,
-   "prob": 0.5848,
-   "edge": -0.0234,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.75,
-   "tier": null,
-   "fair_odds": 1.71,
-   "why": [
-    "Sharp books give Florida Panthers a 58% chance to win (Toronto Maple Leafs 42%).",
-    "Florida Panthers: 16-9-3, 9-5-3 on the road, top: Brady Tkachuk 13 Goals.",
-    "Toronto Maple Leafs: 11-14-4, 5-10-2 at home, top: Auston Matthews 14 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Florida Panthers",
-     "list": [
-      "Garnet Hathaway (RW, Out)"
-     ]
-    },
-    {
-     "team": "Toronto Maple Leafs",
-     "list": [
-      "Chris Tanev (D, Injured Reserve)",
-      "Cole McWard (D, Injured Reserve)",
-      "Marshall Rifai (D, Injured Reserve)",
-      "Cade Webber (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=53a1584d-3966-4671-ba67-00fa9f52a3b9&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.65,
-    "FanDuel": 1.64,
-    "theScore Bet": 1.67
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87513600_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630527855&selectionId=25608",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=53a1584d-3966-4671-ba67-00fa9f52a3b9&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.67,
-    0.5867
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.67,
-     0.5867
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "New Jersey Devils @ Ottawa Senators",
-   "pick": "Ottawa Senators",
-   "opp": "New Jersey Devils",
-   "start": "2026-12-04T00:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.71,
-   "prob": 0.5695,
-   "edge": -0.0262,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.76,
-   "why": [
-    "Sharp books give Ottawa Senators a 57% chance to win (New Jersey Devils 43%).",
-    "Ottawa Senators: 18-8-3, 9-2-2 at home, top: Tim Stutzle 16 Goals.",
-    "New Jersey Devils: 20-8-0, 7-5-0 on the road, top: Jack Hughes 12 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Ottawa Senators",
-     "list": [
-      "William Eklund (LW, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "New Jersey Devils",
-     "list": [
-      "Jesper Bratt (LW, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1fc55323-631d-4ffe-838a-cfba84b76527&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.7,
-    "FanDuel": 1.68,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87513596_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630528089&selectionId=25599",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1fc55323-631d-4ffe-838a-cfba84b76527&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.71,
-    0.5721
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.71,
-     0.5721
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "San Jose Sharks @ New York Rangers",
-   "pick": "New York Rangers",
-   "opp": "San Jose Sharks",
-   "start": "2026-12-04T00:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.61,
-   "prob": 0.6034,
-   "edge": -0.0285,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.66,
-   "why": [
-    "Sharp books give New York Rangers a 60% chance to win (San Jose Sharks 40%).",
-    "New York Rangers: 14-12-1, 10-4-0 at home, top: Alexis Lafreniere 10 Goals.",
-    "San Jose Sharks: 12-16-2, 5-9-1 on the road, top: Macklin Celebrini 13 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "New York Rangers",
-     "list": [
-      "Pavel Dorofeyev (RW, Out)",
-      "Gabe Perreault (RW, Injured Reserve)",
-      "Alberts Smits (D, Injured Reserve)",
-      "Aidan Thompson (C, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "San Jose Sharks",
-     "list": [
-      "Kiefer Sherwood (LW, Injured Reserve)",
-      "Igor Chernyshov (LW, Injured Reserve)",
-      "Quentin Musty (LW, Injured Reserve)",
-      "Kyle Keyser (G, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=577daf57-47bf-487d-b77c-9c2507542500&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.57,
-    "FanDuel": 1.6,
-    "theScore Bet": 1.61
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87513594_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630527977&selectionId=226870",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=577daf57-47bf-487d-b77c-9c2507542500&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-03T18:48:12+00:00",
-    1.61,
-    0.6067
-   ],
-   "hist": [
-    [
-     "2026-12-03T18:48:12+00:00",
-     1.61,
-     0.6067
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Northern Illinois Huskies @ Green Bay Phoenix",
    "pick": "Green Bay Phoenix",
@@ -4257,13 +3921,27 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.01,
-   "prob": 0.2453,
-   "ev": -0.0153,
+   "odds": 4.03,
+   "prob": 0.2397,
+   "ev": -0.0342,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.78,
+   "to_win": 6.82,
    "legs": [
+    {
+     "pick": "UC Irvine Anteaters",
+     "event": "UC Riverside Highlanders @ UC Irvine Anteaters",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.22,
+     "prob": 0.84,
+     "start": "2026-12-04T03:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630638505&selectionId=734340",
+     "sid": [
+      null,
+      "734340",
+      "36392868"
+     ]
+    },
     {
      "pick": "UC Santa Barbara Gauchos",
      "event": "UC Santa Barbara Gauchos @ CSU Bakersfield Roadrunners",
@@ -4279,31 +3957,17 @@
      ]
     },
     {
-     "pick": "Miami Heat",
-     "event": "Washington Wizards @ Miami Heat",
-     "sport": "NBA",
-     "odds": 1.24,
-     "prob": 0.793,
-     "start": "2026-12-04T00:40:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630143328&selectionId=237486",
+     "pick": "CSU Fullerton Titans",
+     "event": "Sacramento St Hornets @ CSU Fullerton Titans",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.31,
+     "prob": 0.728,
+     "start": "2026-12-04T03:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630638333&selectionId=2909534",
      "sid": [
       null,
-      "237486",
-      "36385885"
-     ]
-    },
-    {
-     "pick": "Carolina Hurricanes",
-     "event": "Columbus Blue Jackets @ Carolina Hurricanes",
-     "sport": "NHL",
-     "odds": 1.33,
-     "prob": 0.735,
-     "start": "2026-12-04T00:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630527895&selectionId=25607",
-     "sid": [
-      null,
-      "25607",
-      "36391336"
+      "2909534",
+      "36392867"
      ]
     },
     {
@@ -4321,6 +3985,59 @@
      ]
     },
     {
+     "pick": "Dallas Stars",
+     "event": "Dallas Stars @ Seattle Kraken",
+     "sport": "NHL",
+     "odds": 1.45,
+     "prob": 0.665,
+     "start": "2026-12-04T03:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630528917&selectionId=25612",
+     "sid": [
+      null,
+      "25612",
+      "36391358"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630638505&selectionId[0]=734340&marketId[1]=42.630644532&selectionId[1]=4389435&marketId[2]=42.630638333&selectionId[2]=2909534&marketId[3]=42.630636938&selectionId[3]=4324485&marketId[4]=42.630528917&selectionId[4]=25612",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.69,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522829_1+0ML87522825_3+0ML87522828_1+0ML87522830_3+0ML87513610_3"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.69,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=cd54cba0-0a39-40fc-af8a-e9ea5bdba5db&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=e0d705f5-a020-482c-8391-e4831fa8bc41&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=5005ef72-d2b7-4bb9-99a1-bfec4e5bb093&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[4]=2&odds_denominator[4]=1"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.03,
+   "prob": 0.2356,
+   "ev": -0.0497,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.83,
+   "legs": [
+    {
+     "pick": "Arkansas St Red Wolves",
+     "event": "Missouri St Bears @ Arkansas St Red Wolves",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.17,
+     "prob": 0.841,
+     "start": "2026-12-04T01:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630697180&selectionId=715478",
+     "sid": [
+      null,
+      "715478",
+      "36393312"
+     ]
+    },
+    {
      "pick": "Utah Tech Trailblazers",
      "event": "Weber State Wildcats @ Utah Tech Trailblazers",
      "sport": "COLLEGE BASKETBALL",
@@ -4333,100 +4050,47 @@
       "50590172",
       "36393316"
      ]
+    },
+    {
+     "pick": "CSU Northridge Matadors",
+     "event": "Cal Poly Mustangs @ CSU Northridge Matadors",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.52,
+     "prob": 0.644,
+     "start": "2026-12-04T03:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642196&selectionId=3530469",
+     "sid": [
+      null,
+      "3530469",
+      "36392896"
+     ]
+    },
+    {
+     "pick": "Wright St Raiders",
+     "event": "Wright St Raiders @ Milwaukee Panthers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.62,
+     "prob": 0.609,
+     "start": "2026-12-04T01:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630642160&selectionId=705249",
+     "sid": [
+      null,
+      "705249",
+      "36392895"
+     ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630644532&selectionId[0]=4389435&marketId[1]=42.630143328&selectionId[1]=237486&marketId[2]=42.630527895&selectionId[2]=25607&marketId[3]=42.630636938&selectionId[3]=4324485&marketId[4]=42.630697335&selectionId[4]=50590172",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630697180&selectionId[0]=715478&marketId[1]=42.630697335&selectionId[1]=50590172&marketId[2]=42.630642196&selectionId[2]=3530469&marketId[3]=42.630642160&selectionId[3]=705249",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.71,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522825_3+0ML87504101_1+0ML87513590_1+0ML87522830_3+0ML87522824_1"
+     "odds": 3.85,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522817_1+0ML87522824_1+0ML87522826_1+0ML87522822_3"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.6,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=e0d705f5-a020-482c-8391-e4831fa8bc41&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=6e2aa0f8-08e8-45cc-b66b-3826e089eaba&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=085f71b3-fdec-4dd1-88d4-e7451f6a8351&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=630993cf-e1e1-4b0c-adbd-2c3bf49c990c&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=eb6c8e8f-8a77-4708-abba-bc1f9db6e439&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.02,
-   "prob": 0.2381,
-   "ev": -0.0422,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.8,
-   "legs": [
-    {
-     "pick": "Howard Bison",
-     "event": "Grambling St Tigers @ Howard Bison",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.2,
-     "prob": 0.812,
-     "start": "2026-12-04T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=16f16c5e-a496-4cbf-b0ef-742222df909e&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "b4b9dd65-75d4-40f3-9942-7194536f4bca",
-      "16f16c5e-a496-4cbf-b0ef-742222df909e",
-      "daa1638e-c942-482d-b8e9-da5928cc0ae8"
-     ]
-    },
-    {
-     "pick": "Dallas Stars",
-     "event": "Dallas Stars @ Seattle Kraken",
-     "sport": "NHL",
-     "odds": 1.5,
-     "prob": 0.665,
-     "start": "2026-12-04T03:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "45068831-4f65-4ea4-95a7-39bc383a77c5",
-      "2e3cda7d-1620-4b22-9489-b63bfa50ed81",
-      "47c59bf9-65bd-47f9-b059-45bdea5fb8d5"
-     ]
-    },
-    {
-     "pick": "North Dakota St Bison",
-     "event": "UC Davis Aggies @ North Dakota St Bison",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.48,
-     "prob": 0.664,
-     "start": "2026-12-04T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ff98612-2359-4c96-b12c-fdb57f025bb2&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "8409c9de-75b5-49bf-bdd7-5ebebc2a36b9",
-      "4ff98612-2359-4c96-b12c-fdb57f025bb2",
-      "86bf35be-d671-45ec-956b-fea0fea7754b"
-     ]
-    },
-    {
-     "pick": "Portland St Vikings",
-     "event": "Eastern Washington Eagles @ Portland St Vikings",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.51,
-     "prob": 0.664,
-     "start": "2026-12-04T03:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "a6a1e40a-d4f5-45ed-8ad7-195bb8612ab6",
-      "378546d7-edb9-4551-b36f-86cd9ba37dd7",
-      "51dc7c0d-8150-4abd-ad5b-f71d1d33a8c1"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=16f16c5e-a496-4cbf-b0ef-742222df909e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=2e3cda7d-1620-4b22-9489-b63bfa50ed81&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4ff98612-2359-4c96-b12c-fdb57f025bb2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=378546d7-edb9-4551-b36f-86cd9ba37dd7&odds_numerator[3]=2&odds_denominator[3]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.76,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87522815_1+0ML87513610_3+0ML87522819_1+0ML87522827_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.64,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.630642787&selectionId[0]=731889&marketId[1]=42.630528917&selectionId[1]=25612&marketId[2]=42.630641557&selectionId[2]=3755902&marketId[3]=42.630641159&selectionId[3]=2909529"
+     "odds": 3.81,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=065775ba-49bd-49c7-aab2-8958b3a77029&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=eb6c8e8f-8a77-4708-abba-bc1f9db6e439&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c9be4464-79fa-4e37-ab78-0e67eb5019e9&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=a807abbc-36b6-4328-842e-92723d04814b&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

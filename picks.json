@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-05T01:49:56+00:00",
+ "updated": "2026-12-05T02:00:00+00:00",
  "last_scan": "2026-12-04T23:48:10+00:00",
  "unit": 4.5,
  "bankroll": 226.46,
@@ -2446,55 +2446,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "North Dakota State Bison @ New Mexico Lobos",
-   "pick": "New Mexico Lobos",
-   "opp": "North Dakota State Bison",
-   "start": "2026-12-05T02:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.28,
-   "prob": 0.766,
-   "edge": -0.0196,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.32,
-   "tier": null,
-   "fair_odds": 1.31,
-   "why": [
-    "Sharp books give New Mexico Lobos a 77% chance to win (North Dakota State Bison 21%).",
-    "New Mexico Lobos: 10-2, 5-1 at home.",
-    "North Dakota State Bison: 10-2, 4-2 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87477264_1",
-   "prices": {
-    "FanDuel": 1.25,
-    "DraftKings": 1.28,
-    "theScore Bet": 1.25
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629710921&selectionId=602744",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87477264_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fef8be06-b84a-4a93-9d2c-8eff3cb9579a&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-04T19:39:28+00:00",
-    1.28,
-    0.766
-   ],
-   "hist": [
-    [
-     "2026-12-04T19:39:28+00:00",
-     1.28,
-     0.766
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Buffalo Sabres @ Vancouver Canucks",
    "pick": "Buffalo Sabres",
@@ -2756,27 +2707,13 @@
   {
    "label": "Safest 4x+",
    "book": "DraftKings",
-   "odds": 4.18,
-   "prob": 0.2183,
-   "ev": -0.0878,
+   "odds": 4.93,
+   "prob": 0.1819,
+   "ev": -0.1036,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 7.15,
+   "to_win": 8.84,
    "legs": [
-    {
-     "pick": "New Mexico Lobos",
-     "event": "North Dakota State Bison @ New Mexico Lobos",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.28,
-     "prob": 0.766,
-     "start": "2026-12-05T02:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87477264_1",
-     "sid": [
-      null,
-      "0ML87477264_1",
-      "35111488"
-     ]
-    },
     {
      "pick": "San Antonio Spurs",
      "event": "San Antonio Spurs @ Dallas Mavericks",
@@ -2806,6 +2743,20 @@
      ]
     },
     {
+     "pick": "Buffalo Sabres",
+     "event": "Buffalo Sabres @ Vancouver Canucks",
+     "sport": "NHL",
+     "odds": 1.51,
+     "prob": 0.638,
+     "start": "2026-12-05T02:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87527004_3",
+     "sid": [
+      null,
+      "0ML87527004_3",
+      "35130424"
+     ]
+    },
+    {
      "pick": "Loyola Marymount Lions",
      "event": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
      "sport": "COLLEGE BASKETBALL",
@@ -2820,17 +2771,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87477264_1+0ML87455271_3+0ML87527006_1+0ML87540702_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87455271_3+0ML87527006_1+0ML87527004_3+0ML87540702_1",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.04,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=fef8be06-b84a-4a93-9d2c-8eff3cb9579a&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=744f6c73-7160-4f6b-80e9-cafae009ea61&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=96285582-32bf-4620-9481-06ee3a23479e&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=a51d8c8c-00b9-4e82-821c-0d073e62ecd7&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 4.88,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=744f6c73-7160-4f6b-80e9-cafae009ea61&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=96285582-32bf-4620-9481-06ee3a23479e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=391aa005-2fa9-4b50-948c-d4667612bd53&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=a51d8c8c-00b9-4e82-821c-0d073e62ecd7&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.95,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629710921&selectionId[0]=602744&marketId[1]=42.629319836&selectionId[1]=237471&marketId[2]=42.630870661&selectionId[2]=2294077&marketId[3]=42.630895274&selectionId[3]=3558390"
+     "odds": 4.8,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.629319836&selectionId[0]=237471&marketId[1]=42.630870661&selectionId[1]=2294077&marketId[2]=42.630870794&selectionId[2]=25597&marketId[3]=42.630895274&selectionId[3]=3558390"
     }
    ]
   }

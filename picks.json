@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-05T00:49:10+00:00",
+ "updated": "2026-12-05T01:00:14+00:00",
  "last_scan": "2026-12-04T23:48:10+00:00",
  "unit": 4.5,
  "bankroll": 226.46,
@@ -211,7 +211,7 @@
    "to_win": 1.1,
    "min_odds": 2.05,
    "start": "2026-12-05T01:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630894853&selectionId=675921",
@@ -264,7 +264,7 @@
    "to_win": 0.96,
    "min_odds": 1.89,
    "start": "2026-12-05T01:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 3,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629004879&selectionId=532780",
@@ -2445,212 +2445,6 @@
   }
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Bradley Braves @ North Texas Mean Green",
-   "pick": "North Texas Mean Green",
-   "opp": "Bradley Braves",
-   "start": "2026-12-05T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.29,
-   "prob": 0.7853,
-   "edge": 0.013,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.65,
-   "tier": null,
-   "fair_odds": 1.27,
-   "why": [
-    "Sharp books give North Texas Mean Green a 79% chance to win (Bradley Braves 19%).",
-    "North Texas Mean Green: 5-3, 3-1 at home, 77.4 pts/game, top: Je'Shawn Stevenson 19.2 PPG.",
-    "Bradley Braves: 4-5, 0-2 on the road, 63.8 pts/game, top: Trevon Payton 13.4 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630895120&selectionId=731890",
-   "prices": {
-    "FanDuel": 1.29,
-    "theScore Bet": 1.25,
-    "DraftKings": 1.24
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630895120&selectionId=731890",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8cda0b8a-00cc-4374-b80b-4fc5818b6a01&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87540699_1"
-   },
-   "open": [
-    "2026-12-04T19:39:28+00:00",
-    1.28,
-    0.7884
-   ],
-   "hist": [
-    [
-     "2026-12-04T19:39:28+00:00",
-     1.28,
-     0.7884
-    ],
-    [
-     "2026-12-04T22:40:20+00:00",
-     1.29,
-     0.7853
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Sam Houston St Bearkats @ Rice Owls",
-   "pick": "Sam Houston St Bearkats",
-   "opp": "Rice Owls",
-   "start": "2026-12-05T01:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.87,
-   "prob": 0.5114,
-   "edge": -0.0436,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.96,
-   "why": [
-    "Sharp books give Sam Houston St Bearkats a 51% chance to win (Rice Owls 49%).",
-    "Sam Houston St Bearkats: 4-4, 1-4 on the road, 81.9 pts/game, top: Jacobe Coleman 14.8 PPG.",
-    "Rice Owls: 6-3, 2-1 at home, 84.0 pts/game, top: Jaxson Thompson 17.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5355714f-7879-437a-8797-60a3f85c1137&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.85,
-    "theScore Bet": 1.87,
-    "DraftKings": 1.87
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630894853&selectionId=739716",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5355714f-7879-437a-8797-60a3f85c1137&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87540700_3"
-   },
-   "open": [
-    "2026-12-04T19:39:28+00:00",
-    1.87,
-    0.5032
-   ],
-   "hist": [
-    [
-     "2026-12-04T19:39:28+00:00",
-     1.87,
-     0.5032
-    ],
-    [
-     "2026-12-04T22:40:20+00:00",
-     1.87,
-     0.5114
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "San Diego State Aztecs @ Boise State Broncos",
-   "pick": "Boise State Broncos",
-   "opp": "San Diego State Aztecs",
-   "start": "2026-12-05T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.13,
-   "prob": 0.874,
-   "edge": -0.0124,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.15,
-   "tier": null,
-   "fair_odds": 1.14,
-   "why": [
-    "Sharp books give Boise State Broncos a 87% chance to win.",
-    "Boise State Broncos: 10-2, 5-1 at home.",
-    "San Diego State Aztecs: 6-6, 1-5 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627828218&selectionId=593420",
-   "prices": {
-    "FanDuel": 1.13,
-    "DraftKings": 1.12,
-    "theScore Bet": 1.1
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627828218&selectionId=593420",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87376358_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=82286c91-3ec6-481d-bd72-d6bb7f4fac10&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-04T19:39:28+00:00",
-    1.13,
-    0.874
-   ],
-   "hist": [
-    [
-     "2026-12-04T19:39:28+00:00",
-     1.13,
-     0.874
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Texas Tech Red Raiders @ Utah Utes",
-   "pick": "Utah Utes",
-   "opp": "Texas Tech Red Raiders",
-   "start": "2026-12-05T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.85,
-   "prob": 0.5303,
-   "edge": -0.0189,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give Utah Utes a 53% chance to win (Texas Tech Red Raiders 47%).",
-    "Utah Utes: 12-0, 7-0 at home.",
-    "Texas Tech Red Raiders: 11-1, 4-1 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629004879&selectionId=532780",
-   "prices": {
-    "DraftKings": 1.83,
-    "FanDuel": 1.85,
-    "theScore Bet": 1.83
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87438179_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629004879&selectionId=532780",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6f195f46-e9f4-4c3c-8ceb-6d480e33966e&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-04T19:39:28+00:00",
-    1.85,
-    0.5303
-   ],
-   "hist": [
-    [
-     "2026-12-04T19:39:28+00:00",
-     1.85,
-     0.5303
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "Chicago Blackhawks @ St Louis Blues",

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-05T18:20:32+00:00",
+ "updated": "2026-12-05T18:45:49+00:00",
  "last_scan": "2026-12-05T18:14:57+00:00",
  "unit": 4.5,
  "bankroll": 230.13,
@@ -3842,7 +3842,14 @@
     "Nashville Predators: 15-7-6, 7-3-3 on the road, top: Steven Stamkos 16 Goals.",
     "Columbus Blue Jackets: 11-14-1, 5-7-0 on the road, top: Kent Johnson 10 Goals."
    ],
-   "injuries": [],
+   "injuries": [
+    {
+     "team": "Nashville Predators",
+     "list": [
+      "Nino Niederreiter (RW, Out)"
+     ]
+    }
+   ],
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87527012_1",
    "prices": {
@@ -6431,8 +6438,8 @@
     {
      "team": "New York Rangers",
      "list": [
+      "Pavel Dorofeyev (RW, Injured Reserve)",
       "Adam Fox (D, day-to-day)",
-      "Pavel Dorofeyev (RW, day-to-day)",
       "Gabe Perreault (RW, Injured Reserve)",
       "Alberts Smits (D, Injured Reserve)"
      ]

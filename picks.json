@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-05T16:40:47+00:00",
- "last_scan": "2026-12-05T16:09:56+00:00",
+ "updated": "2026-12-05T16:48:59+00:00",
+ "last_scan": "2026-12-05T16:48:59+00:00",
  "unit": 4.5,
  "bankroll": 230.13,
  "bank_start": 250.0,
@@ -411,8 +411,8 @@
    "open": 10,
    "units": -2.06,
    "dollars": -9.27,
-   "clv": -0.001,
-   "clv_n": 39
+   "clv": -0.003,
+   "clv_n": 40
   },
   "best": {
    "won": 0,
@@ -2394,7 +2394,7 @@
    "edge": 0.0078,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": -0.0837,
    "start": "2026-12-05T17:00:00+00:00"
   },
   {
@@ -2519,8 +2519,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 24,
-    "prices": 319,
+    "scans": 25,
+    "prices": 323,
     "edges": 0
    },
    {
@@ -7304,6 +7304,65 @@
    "lag": false
   },
   {
+   "sport": "NBA",
+   "event": "Boston Celtics @ Detroit Pistons",
+   "pick": "Boston Celtics",
+   "opp": "Detroit Pistons",
+   "start": "2026-12-06T00:40:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.49,
+   "prob": 0.6571,
+   "edge": -0.0209,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.55,
+   "tier": null,
+   "fair_odds": 1.52,
+   "why": [
+    "Sharp books give Boston Celtics a 66% chance to win (Detroit Pistons 34%).",
+    "Boston Celtics: 14-8, 7-6 on the road, 111.0 pts/game, top: Jayson Tatum 26.0 PPG.",
+    "Detroit Pistons: 14-7, 6-4 at home, 111.5 pts/game, top: Duncan Robinson 16.2 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Detroit Pistons",
+     "list": [
+      "Ebuka Okorie (G, Out)",
+      "Cade Cunningham (G, Out)",
+      "Jalen Duren (C, Out)",
+      "Taurean Prince (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629308641&selectionId=60427",
+   "prices": {
+    "DraftKings": 1.46,
+    "FanDuel": 1.49,
+    "theScore Bet": 1.44
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87454412_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629308641&selectionId=60427",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a1916238-93db-47cb-bd59-3a211570e8d4&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-05T16:48:59+00:00",
+    1.49,
+    0.6571
+   ],
+   "hist": [
+    [
+     "2026-12-05T16:48:59+00:00",
+     1.49,
+     0.6571
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Middle Tennessee Blue Raiders @ Belmont Bruins",
    "pick": "Belmont Bruins",
@@ -8075,6 +8134,74 @@
      "2026-12-05T16:09:56+00:00",
      1.34,
      0.7365
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Portland Trail Blazers",
+   "opp": "Memphis Grizzlies",
+   "start": "2026-12-06T03:10:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.52,
+   "prob": 0.6357,
+   "edge": -0.0337,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.57,
+   "why": [
+    "Sharp books give Portland Trail Blazers a 64% chance to win (Memphis Grizzlies 36%).",
+    "Portland Trail Blazers: 15-7, 7-3 at home, 116.0 pts/game, top: Deni Avdija 23.9 PPG.",
+    "Memphis Grizzlies: 15-8, 10-3 on the road, 116.3 pts/game, top: Ty Jerome 22.3 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Portland Trail Blazers",
+     "list": [
+      "Yang Hansen (C, Out)",
+      "Robert Williams III (C, Out)",
+      "Jrue Holiday (G, day-to-day)",
+      "Damian Lillard (G, Out)"
+     ]
+    },
+    {
+     "team": "Memphis Grizzlies",
+     "list": [
+      "Scotty Pippen Jr. (G, Out)",
+      "Cameron Boozer (F, Out)",
+      "Jerami Grant (F, Out)",
+      "GG Jackson (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87455797_1",
+   "prices": {
+    "DraftKings": 1.52,
+    "FanDuel": 1.52,
+    "theScore Bet": 1.51
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87455797_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629319763&selectionId=237480",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0ba66bd5-c8ea-4695-996e-17bb8fbaa645&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-05T16:48:59+00:00",
+    1.52,
+    0.6357
+   ],
+   "hist": [
+    [
+     "2026-12-05T16:48:59+00:00",
+     1.52,
+     0.6357
     ]
    ],
    "lag": false

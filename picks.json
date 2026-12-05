@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-05T03:00:07+00:00",
+ "updated": "2026-12-05T03:10:12+00:00",
  "last_scan": "2026-12-04T23:48:10+00:00",
  "unit": 4.5,
  "bankroll": 226.53,
@@ -370,7 +370,7 @@
    "to_win": 0.57,
    "min_odds": 1.53,
    "start": "2026-12-05T03:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87527006_1",
@@ -2444,72 +2444,6 @@
    "theScore Bet": 1
   }
  },
- "games": [
-  {
-   "sport": "NHL",
-   "event": "Seattle Kraken @ Anaheim Ducks",
-   "pick": "Anaheim Ducks",
-   "opp": "Seattle Kraken",
-   "start": "2026-12-05T03:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.51,
-   "prob": 0.6539,
-   "edge": -0.0127,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.57,
-   "tier": "card",
-   "fair_odds": 1.53,
-   "why": [
-    "Sharp books give Anaheim Ducks a 65% chance to win (Seattle Kraken 34%).",
-    "Anaheim Ducks: 12-15-2, 5-7-2 at home, top: Cutter Gauthier 24 Goals.",
-    "Seattle Kraken: 13-11-2, 5-5-1 on the road, top: Jordan Eberle 10 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Anaheim Ducks",
-     "list": [
-      "Roger McQueen (C, Out)",
-      "A.J. Greer (LW, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Seattle Kraken",
-     "list": [
-      "Berkly Catton (C, Injured Reserve)",
-      "Bobby McMann (C, Injured Reserve)",
-      "Philipp Grubauer (G, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87527006_1",
-   "prices": {
-    "DraftKings": 1.51,
-    "FanDuel": 1.5,
-    "theScore Bet": 1.5
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87527006_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630870661&selectionId=2294077",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=96285582-32bf-4620-9481-06ee3a23479e&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-04T19:39:28+00:00",
-    1.51,
-    0.6539
-   ],
-   "hist": [
-    [
-     "2026-12-04T19:39:28+00:00",
-     1.51,
-     0.6539
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

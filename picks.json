@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-05T22:20:30+00:00",
- "last_scan": "2026-12-05T21:00:20+00:00",
+ "updated": "2026-12-05T22:25:38+00:00",
+ "last_scan": "2026-12-05T22:25:38+00:00",
  "unit": 4.5,
  "bankroll": 220.64,
  "bank_start": 250.0,
@@ -207,6 +207,59 @@
   },
   {
    "tier": "lean",
+   "sport": "NHL",
+   "event": "Tampa Bay Lightning @ Ottawa Senators",
+   "pick": "Ottawa Senators",
+   "book": "theScore Bet",
+   "odds": 1.67,
+   "now_odds": 1.67,
+   "prob": 0.5995,
+   "edge": 0.0012,
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.75,
+   "min_odds": 1.67,
+   "start": "2026-12-06T00:00:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=beafba99-f756-4156-af3f-6810b55f5b05&odds_numerator[0]=2&odds_denominator[0]=1",
+   "flag": null,
+   "posted_at": "2026-12-05T22:25:38+00:00",
+   "prices": {
+    "DraftKings": 1.62,
+    "FanDuel": 1.62,
+    "theScore Bet": 1.67
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87527016_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631124983&selectionId=25599",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=beafba99-f756-4156-af3f-6810b55f5b05&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "fair_odds": 1.67,
+   "now_edge": 0.0012,
+   "open": [
+    "2026-12-05T18:14:57+00:00",
+    1.67,
+    0.5885
+   ],
+   "hist": [
+    [
+     "2026-12-05T18:14:57+00:00",
+     1.67,
+     0.5885
+    ],
+    [
+     "2026-12-05T22:25:38+00:00",
+     1.67,
+     0.5995
+    ]
+   ],
+   "injuries": [],
+   "lag": false
+  },
+  {
+   "tier": "lean",
    "sport": "COLLEGE BASKETBALL",
    "event": "Xavier Musketeers @ Cincinnati Bearcats",
    "pick": "Cincinnati Bearcats",
@@ -312,13 +365,39 @@
    "lag": false
   }
  ],
- "parlays": [],
+ "parlays": [
+  {
+   "sport": "icehockey_nhl",
+   "label": "NHL",
+   "book": "theScore Bet",
+   "odds": 2.79,
+   "prob": 0.3553,
+   "ev": -0.0092,
+   "units": 0.5,
+   "legs": [
+    {
+     "pick": "Ottawa Senators",
+     "event": "Tampa Bay Lightning @ Ottawa Senators",
+     "odds": 1.67,
+     "start": "2026-12-06T00:00:00+00:00"
+    },
+    {
+     "pick": "Colorado Avalanche",
+     "event": "Colorado Avalanche @ New York Rangers",
+     "odds": 1.67,
+     "start": "2026-12-06T00:10:00+00:00"
+    }
+   ],
+   "stake": 2.25,
+   "to_win": 4.03
+  }
+ ],
  "record": {
   "lean": {
    "won": 31,
    "lost": 24,
    "push": 0,
-   "open": 8,
+   "open": 9,
    "units": -2.21,
    "dollars": -9.93,
    "clv": -0.002,
@@ -348,7 +427,7 @@
    "won": 1,
    "lost": 4,
    "push": 0,
-   "open": 0,
+   "open": 1,
    "units": -1.21,
    "dollars": -5.42,
    "clv": null,
@@ -639,7 +718,7 @@
    "on": true
   }
  },
- "watching": 101,
+ "watching": 81,
  "history": [
   {
    "type": "lean",
@@ -2379,6 +2458,34 @@
   },
   {
    "type": "lean",
+   "sport": "NHL",
+   "pick": "Ottawa Senators",
+   "event": "Tampa Bay Lightning @ Ottawa Senators",
+   "book": "theScore Bet",
+   "odds": 1.67,
+   "units": 0.25,
+   "edge": 0.0012,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2026-12-06T00:00:00+00:00"
+  },
+  {
+   "type": "parlay",
+   "sport": "PARLAY",
+   "pick": "2-leg parlay",
+   "event": "",
+   "book": "theScore Bet",
+   "odds": 2.789,
+   "units": 0.5,
+   "edge": 0,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2026-12-06T00:10:00+00:00"
+  },
+  {
+   "type": "lean",
    "sport": "COLLEGE BASKETBALL",
    "pick": "Cincinnati Bearcats",
    "event": "Xavier Musketeers @ Cincinnati Bearcats",
@@ -2417,8 +2524,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 28,
-    "prices": 300,
+    "scans": 29,
+    "prices": 314,
     "edges": 0
    },
    {
@@ -3267,17 +3374,17 @@
    "start": "2026-12-06T00:00:00+00:00",
    "book": "theScore Bet",
    "odds": 1.67,
-   "prob": 0.5885,
-   "edge": -0.0173,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.75,
-   "tier": null,
-   "fair_odds": 1.7,
+   "prob": 0.5995,
+   "edge": 0.0012,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 1.51,
+   "tier": "lean",
+   "fair_odds": 1.67,
    "why": [
-    "Sharp books give Ottawa Senators a 59% chance to win (Tampa Bay Lightning 41%).",
+    "Sharp books give Ottawa Senators a 60% chance to win (Tampa Bay Lightning 40%).",
     "Ottawa Senators: 18-9-3, 9-6-1 on the road, top: Tim Stutzle 16 Goals.",
     "Tampa Bay Lightning: 17-8-2, 7-4-2 on the road, top: Jake Guentzel 15 Goals."
    ],
@@ -3301,8 +3408,8 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=beafba99-f756-4156-af3f-6810b55f5b05&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.65,
-    "FanDuel": 1.65,
+    "DraftKings": 1.62,
+    "FanDuel": 1.62,
     "theScore Bet": 1.67
    },
    "links": {
@@ -3320,6 +3427,11 @@
      "2026-12-05T18:14:57+00:00",
      1.67,
      0.5885
+    ],
+    [
+     "2026-12-05T22:25:38+00:00",
+     1.67,
+     0.5995
     ]
    ],
    "lag": false
@@ -3330,10 +3442,10 @@
    "pick": "Carolina Hurricanes",
    "opp": "Toronto Maple Leafs",
    "start": "2026-12-06T00:10:00+00:00",
-   "book": "theScore Bet",
+   "book": "DraftKings",
    "odds": 1.37,
-   "prob": 0.7112,
-   "edge": -0.0256,
+   "prob": 0.7105,
+   "edge": -0.0266,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -3365,10 +3477,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b0c3bc5a-46ac-4c52-baec-0b7d4aa915fe&odds_numerator[0]=2&odds_denominator[0]=1",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87527020_1",
    "prices": {
-    "DraftKings": 1.35,
-    "FanDuel": 1.35,
+    "DraftKings": 1.37,
+    "FanDuel": 1.36,
     "theScore Bet": 1.37
    },
    "links": {
@@ -3397,18 +3509,18 @@
    "opp": "New York Rangers",
    "start": "2026-12-06T00:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.69,
-   "prob": 0.5801,
-   "edge": -0.0196,
+   "odds": 1.67,
+   "prob": 0.5925,
+   "edge": -0.0104,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.78,
+   "to_win": 0.75,
    "tier": null,
-   "fair_odds": 1.72,
+   "fair_odds": 1.69,
    "why": [
-    "Sharp books give Colorado Avalanche a 58% chance to win (New York Rangers 42%).",
+    "Sharp books give Colorado Avalanche a 59% chance to win (New York Rangers 41%).",
     "Colorado Avalanche: 18-7-3, 8-6-1 on the road, top: Artturi Lehkonen 19 Goals.",
     "New York Rangers: 15-12-1, 11-4-0 at home, top: Alexis Lafreniere 11 Goals."
    ],
@@ -3435,9 +3547,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8da6c43-1b19-4c99-bb1e-24491cb81971&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.68,
-    "FanDuel": 1.66,
-    "theScore Bet": 1.69
+    "DraftKings": 1.65,
+    "FanDuel": 1.62,
+    "theScore Bet": 1.67
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87527018_3",
@@ -3454,6 +3566,11 @@
      "2026-12-05T18:14:57+00:00",
      1.69,
      0.5801
+    ],
+    [
+     "2026-12-05T22:25:38+00:00",
+     1.67,
+     0.5925
     ]
    ],
    "lag": false
@@ -3465,18 +3582,18 @@
    "opp": "Winnipeg Jets",
    "start": "2026-12-06T00:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.67,
-   "prob": 0.5928,
-   "edge": -0.01,
+   "odds": 1.65,
+   "prob": 0.5987,
+   "edge": -0.0122,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.75,
+   "to_win": 0.73,
    "tier": null,
-   "fair_odds": 1.69,
+   "fair_odds": 1.67,
    "why": [
-    "Sharp books give Vegas Golden Knights a 59% chance to win (Winnipeg Jets 41%).",
+    "Sharp books give Vegas Golden Knights a 60% chance to win (Winnipeg Jets 40%).",
     "Vegas Golden Knights: 17-7-6, 9-4-3 at home, top: Jack Eichel 13 Goals.",
     "Winnipeg Jets: 14-11-5, 7-5-3 on the road, top: Kyle Connor 22 Goals."
    ],
@@ -3492,8 +3609,8 @@
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e2fbf528-3e8c-461a-8a1c-3aaa4a5eec21&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.62,
-    "FanDuel": 1.62,
-    "theScore Bet": 1.67
+    "FanDuel": 1.61,
+    "theScore Bet": 1.65
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87527023_1",
@@ -3510,6 +3627,11 @@
      "2026-12-05T18:14:57+00:00",
      1.67,
      0.5928
+    ],
+    [
+     "2026-12-05T22:25:38+00:00",
+     1.65,
+     0.5987
     ]
    ],
    "lag": false
@@ -3981,8 +4103,8 @@
    "start": "2026-12-06T01:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.51,
-   "prob": 0.6433,
-   "edge": -0.0286,
+   "prob": 0.6434,
+   "edge": -0.0285,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4574,16 +4696,16 @@
    "opp": "Vancouver Canucks",
    "start": "2026-12-06T03:10:00+00:00",
    "book": "DraftKings",
-   "odds": 1.27,
-   "prob": 0.773,
-   "edge": -0.0183,
+   "odds": 1.28,
+   "prob": 0.77,
+   "edge": -0.0144,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.3,
+   "to_win": 0.32,
    "tier": null,
-   "fair_odds": 1.29,
+   "fair_odds": 1.3,
    "why": [
     "Sharp books give Dallas Stars a 77% chance to win (Vancouver Canucks 21%).",
     "Dallas Stars: 17-9-2, 7-3-2 on the road, top: Jason Robertson 15 Goals.",
@@ -4611,8 +4733,8 @@
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87527026_3",
    "prices": {
-    "DraftKings": 1.27,
-    "FanDuel": 1.27,
+    "DraftKings": 1.28,
+    "FanDuel": 1.26,
     "theScore Bet": 1.25
    },
    "links": {
@@ -4630,6 +4752,11 @@
      "2026-12-05T18:14:57+00:00",
      1.27,
      0.773
+    ],
+    [
+     "2026-12-05T22:25:38+00:00",
+     1.28,
+     0.77
     ]
    ],
    "lag": false
@@ -4640,19 +4767,19 @@
    "pick": "Los Angeles Kings",
    "opp": "Utah Mammoth",
    "start": "2026-12-06T03:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.87,
-   "prob": 0.5106,
-   "edge": -0.0452,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
+   "book": "theScore Bet",
+   "odds": 1.95,
+   "prob": 0.5036,
+   "edge": -0.018,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.96,
+   "fair_odds": 1.99,
    "why": [
-    "Sharp books give Los Angeles Kings a 51% chance to win (Utah Mammoth 49%).",
+    "Sharp books give Los Angeles Kings a 50% chance to win (Utah Mammoth 50%).",
     "Los Angeles Kings: 11-13-2, 4-9-0 at home, top: Artemi Panarin 11 Goals.",
     "Utah Mammoth: 16-12-3, 8-9-1 on the road, top: Logan Cooley 16 Goals."
    ],
@@ -4675,11 +4802,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87527024_1",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fea4c89d-2730-44f7-85a7-7ece306f595a&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.87,
-    "FanDuel": 1.87,
-    "theScore Bet": 1.87
+    "FanDuel": 1.91,
+    "theScore Bet": 1.95
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87527024_1",
@@ -4696,6 +4823,11 @@
      "2026-12-05T18:14:57+00:00",
      1.87,
      0.5106
+    ],
+    [
+     "2026-12-05T22:25:38+00:00",
+     1.95,
+     0.5036
     ]
    ],
    "lag": false

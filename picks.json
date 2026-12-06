@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-06T22:00:50+00:00",
+ "updated": "2026-12-06T22:10:55+00:00",
  "last_scan": "2026-12-06T21:00:38+00:00",
  "unit": 4.5,
  "bankroll": 228.76,
@@ -130,7 +130,7 @@
    "to_win": 0.73,
    "min_odds": 1.68,
    "start": "2026-12-06T22:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -2651,133 +2651,6 @@
  "games": [
   {
    "sport": "NBA",
-   "event": "Milwaukee Bucks @ Utah Jazz",
-   "pick": "Utah Jazz",
-   "opp": "Milwaukee Bucks",
-   "start": "2026-12-06T22:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.69,
-   "prob": 0.5773,
-   "edge": -0.0243,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.78,
-   "tier": null,
-   "fair_odds": 1.73,
-   "why": [
-    "Sharp books give Utah Jazz a 58% chance to win (Milwaukee Bucks 42%).",
-    "Utah Jazz: 5-18, 2-10 at home, 108.3 pts/game, top: Keyonte George 21.0 PPG.",
-    "Milwaukee Bucks: 5-18, 1-9 on the road, 110.2 pts/game, top: Tyler Herro 21.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Utah Jazz",
-     "list": [
-      "Svi Mykhailiuk (G, Out)",
-      "Josh Green (G, Out)",
-      "Lauri Markkanen (F, Out)",
-      "Jaren Jackson Jr. (F, Out)"
-     ]
-    },
-    {
-     "team": "Milwaukee Bucks",
-     "list": [
-      "Myles Turner (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.66,
-    "DraftKings": 1.68,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765398&selectionId=237484",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87533855_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-06T18:45:45+00:00",
-    1.69,
-    0.5734
-   ],
-   "hist": [
-    [
-     "2026-12-06T18:45:45+00:00",
-     1.69,
-     0.5734
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Nashville Predators @ St Louis Blues",
-   "pick": "St Louis Blues",
-   "opp": "Nashville Predators",
-   "start": "2026-12-06T22:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.65,
-   "prob": 0.5968,
-   "edge": -0.0153,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.73,
-   "tier": "card",
-   "fair_odds": 1.68,
-   "why": [
-    "Sharp books give St Louis Blues a 60% chance to win (Nashville Predators 40%).",
-    "St Louis Blues: 15-11-3, 10-5-1 at home, top: Jimmy Snuggerud 16 Goals.",
-    "Nashville Predators: 15-8-6, 7-3-3 on the road, top: Steven Stamkos 16 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "St Louis Blues",
-     "list": [
-      "Pavel Buchnevich (LW, Out)"
-     ]
-    },
-    {
-     "team": "Nashville Predators",
-     "list": [
-      "Nino Niederreiter (RW, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.62,
-    "FanDuel": 1.62,
-    "theScore Bet": 1.65
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87558301_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631230819&selectionId=25595",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-06T18:45:45+00:00",
-    1.65,
-    0.5968
-   ],
-   "hist": [
-    [
-     "2026-12-06T18:45:45+00:00",
-     1.65,
-     0.5968
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
    "event": "Orlando Magic @ Cleveland Cavaliers",
    "pick": "Cleveland Cavaliers",
    "opp": "Orlando Magic",
@@ -3639,73 +3512,6 @@
      "book": "FanDuel",
      "odds": 3.82,
      "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631230788&selectionId[0]=25603&marketId[1]=42.631230778&selectionId[1]=25597&marketId[2]=42.631230775&selectionId[2]=2294077"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.13,
-   "prob": 0.2264,
-   "ev": -0.0656,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.04,
-   "legs": [
-    {
-     "pick": "Tennessee Volunteers",
-     "event": "NC State Wolfpack @ Tennessee Volunteers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.48,
-     "prob": 0.657,
-     "start": "2026-12-07T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=46ac19dc-3f6b-4673-9e72-f750d9b20cb3&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "21dfb24b-ef50-4806-80d5-35f491237371",
-      "46ac19dc-3f6b-4673-9e72-f750d9b20cb3",
-      "2ff045a4-52b7-4b2e-91e3-1b0240da8875"
-     ]
-    },
-    {
-     "pick": "St Louis Blues",
-     "event": "Nashville Predators @ St Louis Blues",
-     "sport": "NHL",
-     "odds": 1.65,
-     "prob": 0.597,
-     "start": "2026-12-06T22:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "ea5f96ba-3a4e-454f-94bd-0c0ed3b5b10e",
-      "95cd22f1-e0fe-41d5-b21c-f5583a63d07c",
-      "a827d4a0-0ddd-4262-9401-62732fe6e310"
-     ]
-    },
-    {
-     "pick": "Utah Jazz",
-     "event": "Milwaukee Bucks @ Utah Jazz",
-     "sport": "NBA",
-     "odds": 1.69,
-     "prob": 0.577,
-     "start": "2026-12-06T22:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "7a71ea06-4866-4060-8c49-b0d30fa498fb",
-      "8680cdba-d117-4820-af76-6e2824e9b91c",
-      "d0809c9d-a1b8-451e-a374-2a9451b54173"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=46ac19dc-3f6b-4673-9e72-f750d9b20cb3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.97,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87570915_1+0ML87558301_1+0ML87533855_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.95,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631587931&selectionId[0]=366629&marketId[1]=42.631230819&selectionId[1]=25595&marketId[2]=42.630765398&selectionId[2]=237484"
     }
    ]
   }

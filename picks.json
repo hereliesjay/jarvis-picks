@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-06T20:16:53+00:00",
+ "updated": "2026-12-06T20:30:00+00:00",
  "last_scan": "2026-12-06T19:38:33+00:00",
  "unit": 4.5,
  "bankroll": 228.24,
@@ -52,7 +52,7 @@
    "to_win": 0.57,
    "min_odds": 1.54,
    "start": "2026-12-06T20:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6ca4ab4a-18aa-481c-a948-eb7f9803727b&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -2668,55 +2668,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Brown Bears @ Central Connecticut St Blue Devils",
-   "pick": "Brown Bears",
-   "opp": "Central Connecticut St Blue Devils",
-   "start": "2026-12-06T20:30:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.51,
-   "prob": 0.6498,
-   "edge": -0.0189,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.57,
-   "tier": "card",
-   "fair_odds": 1.54,
-   "why": [
-    "Sharp books give Brown Bears a 65% chance to win (Central Connecticut St Blue Devils 35%).",
-    "Brown Bears: 4-7, 3-4 on the road, 71.5 pts/game, top: Jeremiah Jenkins 12.3 PPG.",
-    "Central Connecticut St Blue Devils: 5-4, 3-0 at home, 68.7 pts/game, top: Raphel Laurent 17.2 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6ca4ab4a-18aa-481c-a948-eb7f9803727b&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "theScore Bet": 1.51,
-    "DraftKings": 1.51,
-    "FanDuel": 1.48
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6ca4ab4a-18aa-481c-a948-eb7f9803727b&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87573659_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631596907&selectionId=684099"
-   },
-   "open": [
-    "2026-12-06T18:45:45+00:00",
-    1.51,
-    0.6498
-   ],
-   "hist": [
-    [
-     "2026-12-06T18:45:45+00:00",
-     1.51,
-     0.6498
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NBA",
    "event": "Phoenix Suns @ Houston Rockets",
    "pick": "Houston Rockets",
@@ -4326,39 +4277,53 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.06,
-   "prob": 0.2307,
-   "ev": -0.0641,
+   "odds": 4.01,
+   "prob": 0.2278,
+   "ev": -0.0857,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.88,
+   "to_win": 6.78,
    "legs": [
     {
-     "pick": "Brown Bears",
-     "event": "Brown Bears @ Central Connecticut St Blue Devils",
+     "pick": "James Madison Dukes",
+     "event": "Longwood Lancers @ James Madison Dukes",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.51,
-     "prob": 0.65,
-     "start": "2026-12-06T20:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6ca4ab4a-18aa-481c-a948-eb7f9803727b&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.18,
+     "prob": 0.82,
+     "start": "2026-12-06T21:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=cf079a9a-b9c7-4680-b86c-94bd1cd7fc7f&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "a03fc18d-b28e-4eb4-b317-2a3184dcc86f",
-      "6ca4ab4a-18aa-481c-a948-eb7f9803727b",
-      "8da34e68-1de1-4cd4-8a57-2c8df1d8d7ba"
+      "8afa6186-8c62-45bc-ba13-deec8d63f23e",
+      "cf079a9a-b9c7-4680-b86c-94bd1cd7fc7f",
+      "add23959-65ca-46ff-9b0a-a7032279a4e6"
      ]
     },
     {
-     "pick": "Buffalo Sabres",
-     "event": "Buffalo Sabres @ Seattle Kraken",
-     "sport": "NHL",
-     "odds": 1.59,
-     "prob": 0.614,
-     "start": "2026-12-07T01:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7dc63c07-c92e-41da-97bb-32666e0b9aab&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Vanderbilt Commodores",
+     "event": "Vanderbilt Commodores @ California Golden Bears",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.22,
+     "prob": 0.804,
+     "start": "2026-12-07T01:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=856337da-d243-4771-8091-0eaeb1178d27&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "57dedccc-c97d-457c-92cb-0b6d365ed5a0",
-      "7dc63c07-c92e-41da-97bb-32666e0b9aab",
-      "f263cbb7-1541-40bd-b206-5c889736df7d"
+      "01fd1779-ee5f-4d5a-9120-6c92680add0f",
+      "856337da-d243-4771-8091-0eaeb1178d27",
+      "a814c565-2805-4044-b372-9dc15c346841"
+     ]
+    },
+    {
+     "pick": "St Louis Blues",
+     "event": "Nashville Predators @ St Louis Blues",
+     "sport": "NHL",
+     "odds": 1.65,
+     "prob": 0.597,
+     "start": "2026-12-06T22:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "ea5f96ba-3a4e-454f-94bd-0c0ed3b5b10e",
+      "95cd22f1-e0fe-41d5-b21c-f5583a63d07c",
+      "a827d4a0-0ddd-4262-9401-62732fe6e310"
      ]
     },
     {
@@ -4376,17 +4341,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6ca4ab4a-18aa-481c-a948-eb7f9803727b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=7dc63c07-c92e-41da-97bb-32666e0b9aab&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f6ebd29a-f7a3-4fd8-816f-5a4e2c4606f6&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=cf079a9a-b9c7-4680-b86c-94bd1cd7fc7f&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=856337da-d243-4771-8091-0eaeb1178d27&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=f6ebd29a-f7a3-4fd8-816f-5a4e2c4606f6&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 4.06,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87573659_3+0ML87558308_3+0ML87558320_1"
+     "odds": 3.95,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87573663_1+0ML87570917_3+0ML87558301_1+0ML87558320_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.93,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631596907&selectionId[0]=684099&marketId[1]=42.631230778&selectionId[1]=25597&marketId[2]=42.631230775&selectionId[2]=2294077"
+     "odds": 3.96,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631597185&selectionId[0]=3487268&marketId[1]=42.631582943&selectionId[1]=701625&marketId[2]=42.631230819&selectionId[2]=25595&marketId[3]=42.631230775&selectionId[3]=2294077"
     }
    ]
   }

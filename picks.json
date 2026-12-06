@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-06T21:00:38+00:00",
+ "updated": "2026-12-06T21:05:43+00:00",
  "last_scan": "2026-12-06T21:00:38+00:00",
  "unit": 4.5,
  "bankroll": 228.24,
@@ -2651,142 +2651,6 @@
  "games": [
   {
    "sport": "NFL",
-   "event": "Philadelphia Eagles @ Arizona Cardinals",
-   "pick": "Philadelphia Eagles",
-   "opp": "Arizona Cardinals",
-   "start": "2026-12-06T21:05:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.48,
-   "prob": 0.6605,
-   "edge": -0.0225,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.54,
-   "tier": null,
-   "fair_odds": 1.51,
-   "why": [
-    "Sharp books give Philadelphia Eagles a 66% chance to win (Arizona Cardinals 33%).",
-    "Philadelphia Eagles: 4-7, 2-3 on the road.",
-    "Arizona Cardinals: 3-9, 0-5 at home."
-   ],
-   "injuries": [
-    {
-     "team": "Philadelphia Eagles",
-     "list": [
-      "Cole Payton (QB, Out)",
-      "Jonathan Jones (CB, Out)",
-      "Ajani Cornelius (OT, Out)",
-      "A.J. Epenesa (DE, Out)"
-     ]
-    },
-    {
-     "team": "Arizona Cardinals",
-     "list": [
-      "Jon Gaines II (G, Out)",
-      "Max Melton (CB, Out)",
-      "Eku Leota (LB, Out)",
-      "Joey Aguilar (QB, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695549_3",
-   "prices": {
-    "DraftKings": 1.48,
-    "FanDuel": 1.45,
-    "theScore Bet": 1.47
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695549_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306185&selectionId=50186",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=58a2d118-3b6f-4b5a-aa59-9b5f34a9ab9a&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-06T19:38:33+00:00",
-    1.48,
-    0.6605
-   ],
-   "hist": [
-    [
-     "2026-12-06T19:38:33+00:00",
-     1.48,
-     0.6605
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "Miami Dolphins @ Denver Broncos",
-   "pick": "Denver Broncos",
-   "opp": "Miami Dolphins",
-   "start": "2026-12-06T21:05:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.06,
-   "prob": 0.9284,
-   "edge": -0.0158,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.07,
-   "tier": null,
-   "fair_odds": 1.08,
-   "why": [
-    "Sharp books give Denver Broncos a 93% chance to win.",
-    "Denver Broncos: 8-3, 5-0 at home.",
-    "Miami Dolphins: 1-10, 1-5 on the road."
-   ],
-   "injuries": [
-    {
-     "team": "Denver Broncos",
-     "list": [
-      "Sam Ehlinger (QB, Out)",
-      "Taylor Rapp (S, Out)",
-      "Lil'Jordan Humphrey (WR, Out)",
-      "Kage Casey (OT, Out)"
-     ]
-    },
-    {
-     "team": "Miami Dolphins",
-     "list": [
-      "Willie Gay Jr. (LB, Out)",
-      "JuJu Brents (CB, Out)",
-      "Bradley Pinion (P, Out)",
-      "Jared Wayne (WR, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3d38adc7-d2c4-4628-9f54-e14dc528b5f1&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.05,
-    "FanDuel": 1.04,
-    "theScore Bet": 1.06
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695718_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306195&selectionId=50211",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=3d38adc7-d2c4-4628-9f54-e14dc528b5f1&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-06T19:38:33+00:00",
-    1.06,
-    0.9284
-   ],
-   "hist": [
-    [
-     "2026-12-06T19:38:33+00:00",
-     1.06,
-     0.9284
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
    "event": "Buffalo Bills @ New England Patriots",
    "pick": "Buffalo Bills",
    "opp": "New England Patriots",
@@ -3966,68 +3830,68 @@
   },
   {
    "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.03,
-   "prob": 0.2276,
-   "ev": -0.0834,
+   "book": "theScore Bet",
+   "odds": 4.13,
+   "prob": 0.2264,
+   "ev": -0.0656,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.81,
+   "to_win": 7.04,
    "legs": [
     {
-     "pick": "Philadelphia Eagles",
-     "event": "Philadelphia Eagles @ Arizona Cardinals",
-     "sport": "NFL",
+     "pick": "Tennessee Volunteers",
+     "event": "NC State Wolfpack @ Tennessee Volunteers",
+     "sport": "COLLEGE BASKETBALL",
      "odds": 1.48,
-     "prob": 0.66,
-     "start": "2026-12-06T21:05:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695549_3",
+     "prob": 0.657,
+     "start": "2026-12-07T00:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=46ac19dc-3f6b-4673-9e72-f750d9b20cb3&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "0ML84695549_3",
-      "34118116"
+      "21dfb24b-ef50-4806-80d5-35f491237371",
+      "46ac19dc-3f6b-4673-9e72-f750d9b20cb3",
+      "2ff045a4-52b7-4b2e-91e3-1b0240da8875"
      ]
     },
     {
      "pick": "St Louis Blues",
      "event": "Nashville Predators @ St Louis Blues",
      "sport": "NHL",
-     "odds": 1.62,
+     "odds": 1.65,
      "prob": 0.597,
      "start": "2026-12-06T22:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558301_1",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "0ML87558301_1",
-      "35142796"
+      "ea5f96ba-3a4e-454f-94bd-0c0ed3b5b10e",
+      "95cd22f1-e0fe-41d5-b21c-f5583a63d07c",
+      "a827d4a0-0ddd-4262-9401-62732fe6e310"
      ]
     },
     {
      "pick": "Utah Jazz",
      "event": "Milwaukee Bucks @ Utah Jazz",
      "sport": "NBA",
-     "odds": 1.68,
+     "odds": 1.69,
      "prob": 0.577,
      "start": "2026-12-06T22:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87533855_1",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "0ML87533855_1",
-      "35133634"
+      "7a71ea06-4866-4060-8c49-b0d30fa498fb",
+      "8680cdba-d117-4820-af76-6e2824e9b91c",
+      "d0809c9d-a1b8-451e-a374-2a9451b54173"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695549_3+0ML87558301_1+0ML87533855_1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=46ac19dc-3f6b-4673-9e72-f750d9b20cb3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
-     "book": "theScore Bet",
-     "odds": 4.1,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=58a2d118-3b6f-4b5a-aa59-9b5f34a9ab9a&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=95cd22f1-e0fe-41d5-b21c-f5583a63d07c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[2]=2&odds_denominator[2]=1"
+     "book": "DraftKings",
+     "odds": 3.97,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87570915_1+0ML87558301_1+0ML87533855_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.9,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628306185&selectionId[0]=50186&marketId[1]=42.631230819&selectionId[1]=25595&marketId[2]=42.630765398&selectionId[2]=237484"
+     "odds": 3.95,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631587931&selectionId[0]=366629&marketId[1]=42.631230819&selectionId[1]=25595&marketId[2]=42.630765398&selectionId[2]=237484"
     }
    ]
   }

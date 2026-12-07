@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-07T03:13:47+00:00",
+ "updated": "2026-12-07T03:42:34+00:00",
  "last_scan": "2026-12-06T23:48:39+00:00",
  "unit": 4.5,
- "bankroll": 229.47,
+ "bankroll": 227.83,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -201,7 +201,7 @@
    "min_odds": 1.92,
    "start": "2026-12-07T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558304_1",
    "flag": null,
@@ -254,7 +254,7 @@
    "min_odds": 1.64,
    "start": "2026-12-07T01:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558308_3",
    "flag": null,
@@ -302,7 +302,7 @@
    "min_odds": 1.73,
    "start": "2026-12-07T01:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f6ebd29a-f7a3-4fd8-816f-5a4e2c4606f6&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -363,12 +363,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 33,
-   "lost": 19,
+   "won": 34,
+   "lost": 21,
    "push": 0,
-   "open": 11,
-   "units": 0.89,
-   "dollars": 4.0,
+   "open": 8,
+   "units": 0.56,
+   "dollars": 2.53,
    "clv": -0.0099,
    "clv_n": 50
   },
@@ -386,12 +386,42 @@
  "recent": [
   {
    "tier": "card",
+   "pick": "Buffalo Sabres",
+   "event": "Buffalo Sabres @ Seattle Kraken",
+   "sport": "NHL",
+   "odds": 1.6,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-07T01:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Anaheim Ducks",
+   "event": "Winnipeg Jets @ Anaheim Ducks",
+   "sport": "NHL",
+   "odds": 1.69,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-07T01:10:00+00:00"
+  },
+  {
+   "tier": "card",
    "pick": "Edmonton Oilers",
    "event": "Edmonton Oilers @ Chicago Blackhawks",
    "sport": "NHL",
    "odds": 1.5,
    "units": 0.25,
    "status": "won",
+   "start": "2026-12-07T00:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Montr\u00e9al Canadiens",
+   "event": "Ottawa Senators @ Montr\u00e9al Canadiens",
+   "sport": "NHL",
+   "odds": 1.85,
+   "units": 0.25,
+   "status": "lost",
    "start": "2026-12-07T00:10:00+00:00"
   },
   {
@@ -603,36 +633,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-04T03:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Utah Tech Trailblazers",
-   "event": "Weber State Wildcats @ Utah Tech Trailblazers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.4,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-04T02:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "UT Rio Grande Valley Vaqueros",
-   "event": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.72,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-04T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Wright St Raiders",
-   "event": "Wright St Raiders @ Milwaukee Panthers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.62,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-04T01:00:00+00:00"
   }
  ],
  "rules": {
@@ -2540,8 +2540,8 @@
    "odds": 1.85,
    "units": 0.25,
    "edge": -0.0148,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.036,
    "start": "2026-12-07T00:10:00+00:00"
   },
@@ -2554,8 +2554,8 @@
    "odds": 1.6,
    "units": 0.25,
    "edge": -0.0181,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0495,
    "start": "2026-12-07T01:10:00+00:00"
   },
@@ -2568,8 +2568,8 @@
    "odds": 1.69,
    "units": 0.25,
    "edge": -0.0224,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.172,
    "clv": -0.0131,
    "start": "2026-12-07T01:10:00+00:00"
   }

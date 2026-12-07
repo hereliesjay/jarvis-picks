@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-07T22:01:18+00:00",
- "last_scan": "2026-12-07T21:00:41+00:00",
+ "updated": "2026-12-07T22:25:09+00:00",
+ "last_scan": "2026-12-07T22:25:09+00:00",
  "unit": 4.5,
  "bankroll": 227.83,
  "bank_start": 250.0,
@@ -62,13 +62,13 @@
    "pick": "Columbus Blue Jackets",
    "book": "DraftKings",
    "odds": 2.2,
-   "now_odds": 2.2,
+   "now_odds": 2.16,
    "prob": 0.4446,
    "edge": -0.0218,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 1.35,
-   "min_odds": 2.25,
+   "min_odds": 2.23,
    "start": "2026-12-08T00:10:00+00:00",
    "started": false,
    "status": "open",
@@ -77,17 +77,17 @@
    "flag": null,
    "posted_at": "2026-12-07T19:08:59+00:00",
    "prices": {
-    "DraftKings": 2.2,
+    "DraftKings": 2.14,
     "FanDuel": 2.16,
-    "theScore Bet": 2.2
+    "theScore Bet": 2.15
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87558312_3",
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631230743&selectionId=25592",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b21c62e2-7dcc-4170-aacd-694c97fa4641&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 2.25,
-   "now_edge": -0.0218,
+   "fair_odds": 2.22,
+   "now_edge": -0.0279,
    "open": [
     "2026-12-07T19:08:59+00:00",
     2.2,
@@ -98,6 +98,11 @@
      "2026-12-07T19:08:59+00:00",
      2.2,
      0.4446
+    ],
+    [
+     "2026-12-07T22:25:09+00:00",
+     2.16,
+     0.45
     ]
    ],
    "injuries": [],
@@ -179,7 +184,7 @@
    "posted_at": "2026-12-07T19:08:59+00:00",
    "prices": {
     "DraftKings": 1.68,
-    "FanDuel": 1.68,
+    "FanDuel": 1.67,
     "theScore Bet": 1.69
    },
    "links": {
@@ -187,8 +192,8 @@
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631230749&selectionId=25586",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=aad9b9ff-a761-4af9-88cd-e3d29fc75b73&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.74,
-   "now_edge": -0.0268,
+   "fair_odds": 1.73,
+   "now_edge": -0.0243,
    "open": [
     "2026-12-07T19:08:59+00:00",
     1.69,
@@ -2769,8 +2774,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 36,
-    "prices": 354,
+    "scans": 37,
+    "prices": 360,
     "edges": 0
    },
    {
@@ -3162,19 +3167,19 @@
    "pick": "Tampa Bay Lightning",
    "opp": "Columbus Blue Jackets",
    "start": "2026-12-08T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.71,
-   "prob": 0.5554,
-   "edge": -0.0503,
+   "book": "DraftKings",
+   "odds": 1.74,
+   "prob": 0.55,
+   "edge": -0.0431,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.8,
+   "fair_odds": 1.82,
    "why": [
-    "Sharp books give Tampa Bay Lightning a 56% chance to win (Columbus Blue Jackets 44%).",
+    "Sharp books give Tampa Bay Lightning a 55% chance to win (Columbus Blue Jackets 45%).",
     "Tampa Bay Lightning: 17-9-2, 10-4-0 at home, top: Jake Guentzel 15 Goals.",
     "Columbus Blue Jackets: 12-14-1, 6-7-0 on the road, top: Kent Johnson 10 Goals."
    ],
@@ -3190,11 +3195,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631230743&selectionId=25609",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558312_1",
    "prices": {
-    "DraftKings": 1.7,
+    "DraftKings": 1.74,
     "FanDuel": 1.71,
-    "theScore Bet": 1.71
+    "theScore Bet": 1.74
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87558312_1",
@@ -3211,6 +3216,11 @@
      "2026-12-07T19:08:59+00:00",
      1.71,
      0.5554
+    ],
+    [
+     "2026-12-07T22:25:09+00:00",
+     1.74,
+     0.55
     ]
    ],
    "lag": false
@@ -3223,15 +3233,15 @@
    "start": "2026-12-08T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.69,
-   "prob": 0.5759,
-   "edge": -0.0268,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "prob": 0.5773,
+   "edge": -0.0243,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.78,
    "tier": "card",
-   "fair_odds": 1.74,
+   "fair_odds": 1.73,
    "why": [
     "Sharp books give New Jersey Devils a 58% chance to win (New York Rangers 42%).",
     "New Jersey Devils: 22-8-0, 9-5-0 on the road, top: Jack Hughes 15 Goals.",
@@ -3261,7 +3271,7 @@
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=aad9b9ff-a761-4af9-88cd-e3d29fc75b73&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.68,
-    "FanDuel": 1.68,
+    "FanDuel": 1.67,
     "theScore Bet": 1.69
    },
    "links": {
@@ -3879,15 +3889,15 @@
    "pick": "Washington Capitals",
    "opp": "Vancouver Canucks",
    "start": "2026-12-08T02:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.35,
-   "prob": 0.726,
-   "edge": -0.0199,
+   "book": "theScore Bet",
+   "odds": 1.36,
+   "prob": 0.7251,
+   "edge": -0.0139,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.39,
+   "to_win": 0.41,
    "tier": null,
    "fair_odds": 1.38,
    "why": [
@@ -3914,11 +3924,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558314_3",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f912b5cb-fe83-4f36-970d-c774465f29f4&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.35,
-    "FanDuel": 1.34,
-    "theScore Bet": 1.34
+    "FanDuel": 1.35,
+    "theScore Bet": 1.36
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87558314_3",
@@ -3935,6 +3945,11 @@
      "2026-12-07T19:08:59+00:00",
      1.35,
      0.726
+    ],
+    [
+     "2026-12-07T22:25:09+00:00",
+     1.36,
+     0.7251
     ]
    ],
    "lag": false

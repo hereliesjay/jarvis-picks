@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-07T01:00:48+00:00",
+ "updated": "2026-12-07T01:10:52+00:00",
  "last_scan": "2026-12-06T23:48:39+00:00",
  "unit": 4.5,
  "bankroll": 228.03,
@@ -253,7 +253,7 @@
    "to_win": 0.68,
    "min_odds": 1.64,
    "start": "2026-12-07T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558308_3",
@@ -301,7 +301,7 @@
    "to_win": 0.78,
    "min_odds": 1.73,
    "start": "2026-12-07T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f6ebd29a-f7a3-4fd8-816f-5a4e2c4606f6&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -2633,126 +2633,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Winnipeg Jets @ Anaheim Ducks",
-   "pick": "Anaheim Ducks",
-   "opp": "Winnipeg Jets",
-   "start": "2026-12-07T01:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.67,
-   "prob": 0.5805,
-   "edge": -0.0306,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.72,
-   "why": [
-    "Sharp books give Anaheim Ducks a 58% chance to win (Winnipeg Jets 42%).",
-    "Anaheim Ducks: 13-15-2, 6-7-2 at home, top: Cutter Gauthier 25 Goals.",
-    "Winnipeg Jets: 14-12-5, 7-6-3 on the road, top: Kyle Connor 22 Goals."
-   ],
-   "injuries": [],
-   "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631230775&selectionId=2294077",
-   "prices": {
-    "DraftKings": 1.65,
-    "FanDuel": 1.67,
-    "theScore Bet": 1.67
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87558320_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631230775&selectionId=2294077",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=f6ebd29a-f7a3-4fd8-816f-5a4e2c4606f6&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-06T18:45:45+00:00",
-    1.69,
-    0.5785
-   ],
-   "hist": [
-    [
-     "2026-12-06T18:45:45+00:00",
-     1.69,
-     0.5785
-    ],
-    [
-     "2026-12-06T23:48:39+00:00",
-     1.67,
-     0.5805
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Buffalo Sabres @ Seattle Kraken",
-   "pick": "Buffalo Sabres",
-   "opp": "Seattle Kraken",
-   "start": "2026-12-07T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.6,
-   "prob": 0.6118,
-   "edge": -0.0211,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.68,
-   "tier": "card",
-   "fair_odds": 1.63,
-   "why": [
-    "Sharp books give Buffalo Sabres a 61% chance to win (Seattle Kraken 39%).",
-    "Buffalo Sabres: 13-11-5, 8-4-5 on the road, top: Tage Thompson 17 Goals.",
-    "Seattle Kraken: 13-12-2, 8-6-1 at home, top: Jordan Eberle 10 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Buffalo Sabres",
-     "list": [
-      "Mattias Samuelsson (D, Injured Reserve)",
-      "Noah Ostlund (C, Injured Reserve)",
-      "Tyson Kozak (C, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Seattle Kraken",
-     "list": [
-      "Berkly Catton (C, Injured Reserve)",
-      "Bobby McMann (C, Injured Reserve)",
-      "Philipp Grubauer (G, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558308_3",
-   "prices": {
-    "DraftKings": 1.6,
-    "FanDuel": 1.59,
-    "theScore Bet": 1.59
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87558308_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631230778&selectionId=25597",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=7dc63c07-c92e-41da-97bb-32666e0b9aab&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-06T18:45:45+00:00",
-    1.6,
-    0.6137
-   ],
-   "hist": [
-    [
-     "2026-12-06T18:45:45+00:00",
-     1.6,
-     0.6137
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NFL",
    "event": "Houston Texans @ Pittsburgh Steelers",

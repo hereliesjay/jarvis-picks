@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-07T02:40:52+00:00",
+ "updated": "2026-12-07T02:43:32+00:00",
  "last_scan": "2026-12-06T23:48:39+00:00",
  "unit": 4.5,
- "bankroll": 228.84,
+ "bankroll": 229.47,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -143,7 +143,7 @@
    "min_odds": 1.51,
    "start": "2026-12-07T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b421c232-0e9d-4798-8a82-f4d225a5bf5f&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -363,12 +363,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 32,
+   "won": 33,
    "lost": 19,
    "push": 0,
-   "open": 12,
-   "units": 0.76,
-   "dollars": 3.44,
+   "open": 11,
+   "units": 0.89,
+   "dollars": 4.0,
    "clv": -0.0099,
    "clv_n": 50
   },
@@ -384,6 +384,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Edmonton Oilers",
+   "event": "Edmonton Oilers @ Chicago Blackhawks",
+   "sport": "NHL",
+   "odds": 1.5,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-07T00:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "St Louis Blues",
@@ -623,16 +633,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-04T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Philadelphia Flyers",
-   "event": "New York Islanders @ Philadelphia Flyers",
-   "sport": "NHL",
-   "odds": 1.95,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-04T00:40:00+00:00"
   }
  ],
  "rules": {
@@ -655,8 +655,8 @@
    "on": true
   },
   "icehockey": {
-   "n": 26,
-   "roi": -0.0473,
+   "n": 27,
+   "roi": -0.027,
    "clv": null,
    "on": true
   },
@@ -2526,8 +2526,8 @@
    "odds": 1.5,
    "units": 0.25,
    "edge": -0.0058,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.125,
    "clv": -0.0089,
    "start": "2026-12-07T00:10:00+00:00"
   },

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-08T08:33:05+00:00",
- "last_scan": "2026-12-08T06:00:30+00:00",
+ "updated": "2026-12-08T09:01:14+00:00",
+ "last_scan": "2026-12-08T09:01:14+00:00",
  "unit": 4.5,
  "bankroll": 232.97,
  "bank_start": 250.0,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 4,
+ "watching": 17,
  "history": [
   {
    "type": "lean",
@@ -2353,7 +2353,140 @@
    "start": "2026-12-08T01:10:00+00:00"
   }
  ],
- "arbs": [],
+ "arbs": [
+  {
+   "event": "Galatasaray @ AEK Athens",
+   "sport": "SOCCER",
+   "start": "2026-12-08T20:00:00+00:00",
+   "profit": 0.3095,
+   "sides": [
+    {
+     "pick": "AEK Athens",
+     "book": "theScore Bet",
+     "odds": 2.5,
+     "share": 0.5238,
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=582cbeac-2785-4a10-a081-6421bbd2c0b4&odds_numerator[0]=2&odds_denominator[0]=1"
+    },
+    {
+     "pick": "Galatasaray",
+     "book": "FanDuel",
+     "odds": 2.75,
+     "share": 0.4762,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628706136&selectionId=2436"
+    }
+   ]
+  },
+  {
+   "event": "Paris Saint Germain @ Aston Villa",
+   "sport": "SOCCER",
+   "start": "2026-12-08T20:00:00+00:00",
+   "profit": 0.2789,
+   "sides": [
+    {
+     "pick": "Aston Villa",
+     "book": "FanDuel",
+     "odds": 3.4,
+     "share": 0.3761,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628765591&selectionId=63908"
+    },
+    {
+     "pick": "Paris Saint Germain",
+     "book": "theScore Bet",
+     "odds": 2.05,
+     "share": 0.6239,
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=177eefe6-a4c1-47cf-a415-526005c2e6a1&odds_numerator[0]=2&odds_denominator[0]=1"
+    }
+   ]
+  },
+  {
+   "event": "Manchester City @ Barcelona",
+   "sport": "SOCCER",
+   "start": "2026-12-08T20:00:00+00:00",
+   "profit": 0.2325,
+   "sides": [
+    {
+     "pick": "Barcelona",
+     "book": "theScore Bet",
+     "odds": 1.95,
+     "share": 0.6321,
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=148af7bb-52ea-45d0-800d-9ed3311454be&odds_numerator[0]=2&odds_denominator[0]=1"
+    },
+    {
+     "pick": "Manchester City",
+     "book": "DraftKings",
+     "odds": 3.35,
+     "share": 0.3679,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87425718_3"
+    }
+   ]
+  },
+  {
+   "event": "Club Brugge @ Napoli",
+   "sport": "SOCCER",
+   "start": "2026-12-08T20:00:00+00:00",
+   "profit": 0.2316,
+   "sides": [
+    {
+     "pick": "Club Brugge",
+     "book": "FanDuel",
+     "odds": 3.9,
+     "share": 0.3158,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628712006&selectionId=10762"
+    },
+    {
+     "pick": "Napoli",
+     "book": "theScore Bet",
+     "odds": 1.8,
+     "share": 0.6842,
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=efec4bf9-34db-42fc-9137-ebc38fd47a2e&odds_numerator[0]=2&odds_denominator[0]=1"
+    }
+   ]
+  },
+  {
+   "event": "RB Leipzig @ Manchester United",
+   "sport": "SOCCER",
+   "start": "2026-12-08T20:00:00+00:00",
+   "profit": 0.2257,
+   "sides": [
+    {
+     "pick": "Manchester United",
+     "book": "theScore Bet",
+     "odds": 1.95,
+     "share": 0.6286,
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=988b1932-2c48-4080-8c16-2d3e6fe8a2f8&odds_numerator[0]=2&odds_denominator[0]=1"
+    },
+    {
+     "pick": "RB Leipzig",
+     "book": "FanDuel",
+     "odds": 3.3,
+     "share": 0.3714,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628712175&selectionId=5340398"
+    }
+   ]
+  },
+  {
+   "event": "Sporting Lisbon @ AS Roma",
+   "sport": "SOCCER",
+   "start": "2026-12-08T20:00:00+00:00",
+   "profit": 0.2149,
+   "sides": [
+    {
+     "pick": "AS Roma",
+     "book": "theScore Bet",
+     "odds": 1.53,
+     "share": 0.7941,
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a2d30778-605c-40c3-9a2f-0460c486de69&odds_numerator[0]=2&odds_denominator[0]=1"
+    },
+    {
+     "pick": "Sporting Lisbon",
+     "book": "FanDuel",
+     "odds": 5.9,
+     "share": 0.2059,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628709284&selectionId=52495073"
+    }
+   ]
+  }
+ ],
  "edge_sources": {
   "sports": [
    {
@@ -2370,8 +2503,8 @@
    },
    {
     "sport": "SOCCER",
-    "scans": 3,
-    "prices": 26,
+    "scans": 4,
+    "prices": 49,
     "edges": 0
    },
    {

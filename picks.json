@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-08T00:31:24+00:00",
+ "updated": "2026-12-08T00:40:28+00:00",
  "last_scan": "2026-12-07T23:48:18+00:00",
  "unit": 4.5,
  "bankroll": 227.83,
@@ -277,7 +277,7 @@
    "to_win": 0.47,
    "min_odds": 1.5,
    "start": "2026-12-08T00:40:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631046681&selectionId=237476",
@@ -2843,80 +2843,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Charlotte Hornets @ Toronto Raptors",
-   "pick": "Toronto Raptors",
-   "opp": "Charlotte Hornets",
-   "start": "2026-12-08T00:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.45,
-   "prob": 0.6709,
-   "edge": -0.0273,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.49,
-   "why": [
-    "Sharp books give Toronto Raptors a 67% chance to win (Charlotte Hornets 32%).",
-    "Toronto Raptors: 8-13, 4-7 at home, 112.4 pts/game, top: Scottie Barnes 27.5 PPG.",
-    "Charlotte Hornets: 5-15, 1-8 on the road, 102.3 pts/game, top: Brandon Miller 19.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Toronto Raptors",
-     "list": [
-      "RJ Barrett (F, Out)",
-      "Trayce Jackson-Davis (F, Out)",
-      "Kawhi Leonard (F, Out)"
-     ]
-    },
-    {
-     "team": "Charlotte Hornets",
-     "list": [
-      "Kon Knueppel (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631046681&selectionId=237476",
-   "prices": {
-    "FanDuel": 1.45,
-    "DraftKings": 1.42,
-    "theScore Bet": 1.43
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631046681&selectionId=237476",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87563448_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=46a95a63-178c-492f-ab0c-732da4bf3d58&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-07T19:08:59+00:00",
-    1.42,
-    0.6963
-   ],
-   "hist": [
-    [
-     "2026-12-07T19:08:59+00:00",
-     1.42,
-     0.6963
-    ],
-    [
-     "2026-12-07T21:00:41+00:00",
-     1.41,
-     0.6958
-    ],
-    [
-     "2026-12-07T23:48:18+00:00",
-     1.45,
-     0.6709
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "William & Mary Tribe @ Ole Miss Rebels",
    "pick": "Ole Miss Rebels",
@@ -3303,87 +3229,5 @@
    "lag": false
   }
  ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.4,
-   "prob": 0.1932,
-   "ev": -0.1499,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.65,
-   "legs": [
-    {
-     "pick": "Washington Capitals",
-     "event": "Washington Capitals @ Vancouver Canucks",
-     "sport": "NHL",
-     "odds": 1.35,
-     "prob": 0.725,
-     "start": "2026-12-08T02:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558314_3",
-     "sid": [
-      null,
-      "0ML87558314_3",
-      "35142806"
-     ]
-    },
-    {
-     "pick": "Seattle Seahawks",
-     "event": "Dallas Cowboys @ Seattle Seahawks",
-     "sport": "NFL",
-     "odds": 1.35,
-     "prob": 0.706,
-     "start": "2026-12-08T01:15:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695453_1",
-     "sid": [
-      null,
-      "0ML84695453_1",
-      "34118020"
-     ]
-    },
-    {
-     "pick": "Toronto Raptors",
-     "event": "Charlotte Hornets @ Toronto Raptors",
-     "sport": "NBA",
-     "odds": 1.42,
-     "prob": 0.671,
-     "start": "2026-12-08T00:40:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87563448_1",
-     "sid": [
-      null,
-      "0ML87563448_1",
-      "35145312"
-     ]
-    },
-    {
-     "pick": "Golden State Warriors",
-     "event": "Golden State Warriors @ New Orleans Pelicans",
-     "sport": "NBA",
-     "odds": 1.7,
-     "prob": 0.563,
-     "start": "2026-12-08T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87564095_3",
-     "sid": [
-      null,
-      "0ML87564095_3",
-      "35145447"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87558314_3+0ML84695453_1+0ML87563448_1+0ML87564095_3",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 4.66,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=f912b5cb-fe83-4f36-970d-c774465f29f4&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=3bfd8842-8df0-46be-a8bd-7ee7694baf92&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=46a95a63-178c-492f-ab0c-732da4bf3d58&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=3e2c7fe1-a7ba-410d-b3f6-b7d6b4a8986b&odds_numerator[3]=2&odds_denominator[3]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.61,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631230731&selectionId[0]=25610&marketId[1]=42.628306236&selectionId[1]=50213&marketId[2]=42.631046681&selectionId[2]=237476&marketId[3]=42.631046753&selectionId[3]=237493"
-    }
-   ]
-  }
- ]
+ "big_parlays": []
 }

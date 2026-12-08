@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-08T23:34:18+00:00",
- "last_scan": "2026-12-08T22:25:23+00:00",
+ "updated": "2026-12-08T23:48:28+00:00",
+ "last_scan": "2026-12-08T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 231.72,
  "bank_start": 250.0,
@@ -74,7 +74,7 @@
    "pick": "UMKC Kangaroos",
    "book": "theScore Bet",
    "odds": 1.69,
-   "now_odds": 1.69,
+   "now_odds": null,
    "prob": 0.5879,
    "edge": -0.0065,
    "units": 0.25,
@@ -84,34 +84,16 @@
    "start": "2026-12-08T23:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=08be296f-1270-4a42-a81f-e4bfe70d9db2&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-08T19:29:41+00:00",
-   "prices": {
-    "FanDuel": 1.68,
-    "theScore Bet": 1.69,
-    "DraftKings": 1.65
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632009334&selectionId=284195",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=08be296f-1270-4a42-a81f-e4bfe70d9db2&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599854_1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.7,
-   "now_edge": -0.0065,
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.69,
-    0.5879
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.69,
-     0.5879
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -720,7 +702,7 @@
    "on": true
   }
  },
- "watching": 81,
+ "watching": 75,
  "history": [
   {
    "type": "lean",
@@ -2888,8 +2870,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 34,
-    "prices": 387,
+    "scans": 35,
+    "prices": 391,
     "edges": 0
    },
    {
@@ -3938,20 +3920,20 @@
    "event": "Boston Celtics @ Atlanta Hawks",
    "pick": "Boston Celtics",
    "opp": "Atlanta Hawks",
-   "start": "2026-12-09T00:10:00+00:00",
+   "start": "2026-12-09T00:15:00+00:00",
    "book": "FanDuel",
-   "odds": 1.52,
-   "prob": 0.6376,
-   "edge": -0.0308,
+   "odds": 1.5,
+   "prob": 0.6449,
+   "edge": -0.0327,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.57,
+   "fair_odds": 1.55,
    "why": [
-    "Sharp books give Boston Celtics a 64% chance to win (Atlanta Hawks 36%).",
+    "Sharp books give Boston Celtics a 64% chance to win (Atlanta Hawks 35%).",
     "Boston Celtics: 15-8, 8-6 on the road, 111.3 pts/game, top: Jayson Tatum 26.0 PPG.",
     "Atlanta Hawks: 14-8, 6-4 at home, 115.0 pts/game, top: Jalen Johnson 20.8 PPG."
    ],
@@ -3969,9 +3951,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631625800&selectionId=60427",
    "prices": {
-    "DraftKings": 1.51,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.51
+    "DraftKings": 1.49,
+    "FanDuel": 1.5,
+    "theScore Bet": 1.5
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87578074_3",
@@ -3993,6 +3975,11 @@
      "2026-12-08T20:30:26+00:00",
      1.52,
      0.6376
+    ],
+    [
+     "2026-12-08T23:48:28+00:00",
+     1.5,
+     0.6449
     ]
    ],
    "lag": false
@@ -4995,15 +4982,15 @@
    "pick": "San Antonio Spurs",
    "opp": "Memphis Grizzlies",
    "start": "2026-12-09T02:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.26,
-   "prob": 0.7813,
-   "edge": -0.0156,
+   "book": "DraftKings",
+   "odds": 1.25,
+   "prob": 0.7833,
+   "edge": -0.0209,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.29,
+   "to_win": 0.28,
    "tier": null,
    "fair_odds": 1.28,
    "why": [
@@ -5031,11 +5018,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631639657&selectionId=237471",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87578426_3",
    "prices": {
     "DraftKings": 1.25,
-    "FanDuel": 1.26,
-    "theScore Bet": 1.24
+    "FanDuel": 1.25,
+    "theScore Bet": 1.25
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87578426_3",
@@ -5052,6 +5039,11 @@
      "2026-12-08T19:29:40+00:00",
      1.26,
      0.7808
+    ],
+    [
+     "2026-12-08T23:48:28+00:00",
+     1.25,
+     0.7833
     ]
    ],
    "lag": false
@@ -5365,82 +5357,68 @@
   },
   {
    "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.02,
-   "prob": 0.2338,
-   "ev": -0.0598,
+   "book": "theScore Bet",
+   "odds": 4.0,
+   "prob": 0.2337,
+   "ev": -0.0648,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.8,
+   "to_win": 6.75,
    "legs": [
     {
-     "pick": "San Antonio Spurs",
-     "event": "San Antonio Spurs @ Memphis Grizzlies",
-     "sport": "NBA",
-     "odds": 1.26,
-     "prob": 0.781,
-     "start": "2026-12-09T02:40:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631639657&selectionId=237471",
-     "sid": [
-      null,
-      "237471",
-      "36406627"
-     ]
-    },
-    {
-     "pick": "East Tennessee St Buccaneers",
-     "event": "Presbyterian Blue Hose @ East Tennessee St Buccaneers",
+     "pick": "Montana Grizzlies",
+     "event": "South Dakota Coyotes @ Montana Grizzlies",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.4,
-     "prob": 0.718,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632020028&selectionId=728325",
+     "odds": 1.47,
+     "prob": 0.662,
+     "start": "2026-12-09T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7b35a84-39db-4640-a448-cca393727060&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "728325",
-      "36413851"
+      "3f85fb4e-3600-4133-978b-98a957ba24df",
+      "b7b35a84-39db-4640-a448-cca393727060",
+      "a7c3c11f-a96a-4215-9888-b782a6af7a93"
      ]
     },
     {
-     "pick": "Columbia Lions",
-     "event": "Hofstra Pride @ Columbia Lions",
+     "pick": "Wisconsin Badgers",
+     "event": "Purdue Boilermakers @ Wisconsin Badgers",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.5,
-     "prob": 0.654,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632011862&selectionId=4876311",
+     "odds": 1.65,
+     "prob": 0.599,
+     "start": "2026-12-09T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "4876311",
-      "36413711"
+      "3df1984f-c2d9-42b7-b53c-81dacaaea688",
+      "c633f8ee-cf54-4dcf-a750-a447393cf817",
+      "7626501e-4283-4b09-955c-7e32b65d7da2"
      ]
     },
     {
-     "pick": "Boston Celtics",
-     "event": "Boston Celtics @ Atlanta Hawks",
-     "sport": "NBA",
-     "odds": 1.52,
-     "prob": 0.638,
-     "start": "2026-12-09T00:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631625800&selectionId=60427",
+     "pick": "Minnesota Wild",
+     "event": "Edmonton Oilers @ Minnesota Wild",
+     "sport": "NHL",
+     "odds": 1.65,
+     "prob": 0.59,
+     "start": "2026-12-09T01:08:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3a06d5de-9e1e-46d9-a1db-a85ecd8c338e&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "60427",
-      "36406536"
+      "e9a7c2cb-b49e-46a1-8b6a-e7dcb47abf8b",
+      "3a06d5de-9e1e-46d9-a1db-a85ecd8c338e",
+      "6a8799df-3398-49b5-ab47-e1ba88d1b4cc"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631639657&selectionId[0]=237471&marketId[1]=42.632020028&selectionId[1]=728325&marketId[2]=42.632011862&selectionId[2]=4876311&marketId[3]=42.631625800&selectionId[3]=60427",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7b35a84-39db-4640-a448-cca393727060&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=3a06d5de-9e1e-46d9-a1db-a85ecd8c338e&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.75,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87578426_3+0ML87599871_1+0ML87599864_1+0ML87578074_3"
+     "odds": 3.83,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599890_1+0ML87599888_1+0ML87558330_1"
     },
     {
-     "book": "theScore Bet",
-     "odds": 3.82,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=946044af-23ef-45a0-9ab2-c406c8abad62&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=63828619-102d-488a-bd67-2a9aafb91582&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=c15e5f32-e9c1-438d-991b-bdb4e8f4556a&odds_numerator[3]=2&odds_denominator[3]=1"
+     "book": "FanDuel",
+     "odds": 3.92,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632016988&selectionId[0]=1095272&marketId[1]=42.632016374&selectionId[1]=352166&marketId[2]=42.631231117&selectionId[2]=25604"
     }
    ]
   }

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-08T20:00:41+00:00",
- "last_scan": "2026-12-08T19:29:40+00:00",
+ "updated": "2026-12-08T20:30:26+00:00",
+ "last_scan": "2026-12-08T20:30:26+00:00",
  "unit": 4.5,
  "bankroll": 232.97,
  "bank_start": 250.0,
@@ -14,49 +14,26 @@
    "pick": "Paris Saint Germain",
    "book": "theScore Bet",
    "odds": 2.05,
-   "now_odds": 1.95,
+   "now_odds": null,
    "prob": 0.4832,
    "edge": -0.0094,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 1.18,
-   "min_odds": 2.06,
+   "min_odds": 2.07,
    "start": "2026-12-08T20:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=177eefe6-a4c1-47cf-a415-526005c2e6a1&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-08T19:24:58+00:00",
-   "prices": {
-    "theScore Bet": 1.95,
-    "FanDuel": 1.95,
-    "DraftKings": 1.95
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=177eefe6-a4c1-47cf-a415-526005c2e6a1&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628765591&selectionId=489720",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87428997_3"
-   },
-   "fair_odds": 2.06,
-   "now_edge": -0.0527,
-   "open": [
-    "2026-12-08T09:01:14+00:00",
-    2.05,
-    0.4832
-   ],
-   "hist": [
-    [
-     "2026-12-08T09:01:14+00:00",
-     2.05,
-     0.4832
-    ],
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.95,
-     0.4858
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 2.07,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -67,49 +44,26 @@
    "pick": "AS Roma",
    "book": "theScore Bet",
    "odds": 1.53,
-   "now_odds": 1.49,
+   "now_odds": null,
    "prob": 0.6406,
    "edge": -0.0198,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.6,
-   "min_odds": 1.53,
+   "min_odds": 1.57,
    "start": "2026-12-08T20:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a2d30778-605c-40c3-9a2f-0460c486de69&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-08T19:24:58+00:00",
-   "prices": {
-    "FanDuel": 1.48,
-    "theScore Bet": 1.48,
-    "DraftKings": 1.49
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628709284&selectionId=56967",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a2d30778-605c-40c3-9a2f-0460c486de69&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87425722_1"
-   },
-   "fair_odds": 1.52,
-   "now_edge": -0.0208,
-   "open": [
-    "2026-12-08T09:01:14+00:00",
-    1.53,
-    0.6406
-   ],
-   "hist": [
-    [
-     "2026-12-08T09:01:14+00:00",
-     1.53,
-     0.6406
-    ],
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.49,
-     0.6572
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.56,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -761,7 +715,7 @@
    "on": true
   }
  },
- "watching": 95,
+ "watching": 81,
  "history": [
   {
    "type": "lean",
@@ -2929,8 +2883,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 33,
-    "prices": 383,
+    "scans": 34,
+    "prices": 387,
     "edges": 0
    },
    {
@@ -4101,10 +4055,10 @@
    "pick": "Boston Celtics",
    "opp": "Atlanta Hawks",
    "start": "2026-12-09T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.51,
-   "prob": 0.6384,
-   "edge": -0.036,
+   "book": "FanDuel",
+   "odds": 1.52,
+   "prob": 0.6376,
+   "edge": -0.0308,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4129,10 +4083,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87578074_3",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631625800&selectionId=60427",
    "prices": {
     "DraftKings": 1.51,
-    "FanDuel": 1.51,
+    "FanDuel": 1.52,
     "theScore Bet": 1.51
    },
    "links": {
@@ -4150,6 +4104,11 @@
      "2026-12-08T19:29:40+00:00",
      1.51,
      0.6384
+    ],
+    [
+     "2026-12-08T20:30:26+00:00",
+     1.52,
+     0.6376
     ]
    ],
    "lag": false
@@ -5149,8 +5108,8 @@
    "start": "2026-12-09T02:40:00+00:00",
    "book": "FanDuel",
    "odds": 1.26,
-   "prob": 0.7808,
-   "edge": -0.0161,
+   "prob": 0.7813,
+   "edge": -0.0156,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,

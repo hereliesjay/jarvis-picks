@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-08T20:32:32+00:00",
- "last_scan": "2026-12-08T20:30:26+00:00",
+ "updated": "2026-12-08T21:00:45+00:00",
+ "last_scan": "2026-12-08T21:00:45+00:00",
  "unit": 4.5,
  "bankroll": 232.97,
  "bank_start": 250.0,
@@ -185,7 +185,7 @@
    "flag": null,
    "posted_at": "2026-12-08T19:29:41+00:00",
    "prices": {
-    "FanDuel": 1.45,
+    "FanDuel": 1.44,
     "DraftKings": 1.46,
     "theScore Bet": 1.48
    },
@@ -195,7 +195,7 @@
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "fair_odds": 1.48,
-   "now_edge": -0.0026,
+   "now_edge": -0.0019,
    "open": [
     "2026-12-08T19:29:40+00:00",
     1.48,
@@ -2871,8 +2871,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 38,
-    "prices": 380,
+    "scans": 39,
+    "prices": 400,
     "edges": 0
    },
    {
@@ -3749,18 +3749,18 @@
    "opp": "New York Rangers",
    "start": "2026-12-09T00:07:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.29,
-   "prob": 0.7758,
-   "edge": 0.0008,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.65,
+   "odds": 1.25,
+   "prob": 0.79,
+   "edge": -0.0124,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.28,
    "tier": null,
-   "fair_odds": 1.29,
+   "fair_odds": 1.27,
    "why": [
-    "Sharp books give Carolina Hurricanes a 78% chance to win (New York Rangers 20%).",
+    "Sharp books give Carolina Hurricanes a 79% chance to win (New York Rangers 19%).",
     "Carolina Hurricanes: 22-4-3, 10-2-2 at home, top: Sebastian Aho 15 Goals.",
     "New York Rangers: 15-13-2, 4-8-1 on the road, top: Alexis Lafreniere 11 Goals."
    ],
@@ -3785,9 +3785,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bedc573d-5617-4bda-b955-11a07b7ee83d&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "FanDuel": 1.27,
-    "DraftKings": 1.26,
-    "theScore Bet": 1.29
+    "FanDuel": 1.24,
+    "DraftKings": 1.23,
+    "theScore Bet": 1.25
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231179&selectionId=25607",
@@ -3804,6 +3804,11 @@
      "2026-12-08T19:29:40+00:00",
      1.29,
      0.7758
+    ],
+    [
+     "2026-12-08T21:00:45+00:00",
+     1.25,
+     0.79
     ]
    ],
    "lag": false
@@ -3816,8 +3821,8 @@
    "start": "2026-12-09T00:08:00+00:00",
    "book": "DraftKings",
    "odds": 1.74,
-   "prob": 0.5555,
-   "edge": -0.0334,
+   "prob": 0.5569,
+   "edge": -0.0311,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -3847,7 +3852,7 @@
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558324_1",
    "prices": {
-    "FanDuel": 1.7,
+    "FanDuel": 1.69,
     "DraftKings": 1.74,
     "theScore Bet": 1.71
    },
@@ -3878,15 +3883,15 @@
    "start": "2026-12-09T00:09:00+00:00",
    "book": "theScore Bet",
    "odds": 1.91,
-   "prob": 0.5002,
-   "edge": -0.0447,
+   "prob": 0.5015,
+   "edge": -0.0421,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 2.0,
+   "fair_odds": 1.99,
    "why": [
     "Sharp books give Vegas Golden Knights a 50% chance to win (Montr\u00e9al Canadiens 50%).",
     "Vegas Golden Knights: 18-7-6, 8-3-3 on the road, top: Jack Eichel 13 Goals.",
@@ -3937,8 +3942,8 @@
    "start": "2026-12-09T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.54,
-   "prob": 0.64,
-   "edge": -0.0144,
+   "prob": 0.6404,
+   "edge": -0.0138,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -4001,15 +4006,15 @@
    "start": "2026-12-09T00:10:00+00:00",
    "book": "FanDuel",
    "odds": 1.79,
-   "prob": 0.5346,
-   "edge": -0.0431,
+   "prob": 0.5324,
+   "edge": -0.047,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.87,
+   "fair_odds": 1.88,
    "why": [
     "Sharp books give Winnipeg Jets a 53% chance to win (Philadelphia Flyers 47%).",
     "Winnipeg Jets: 14-13-5, 7-6-2 at home, top: Kyle Connor 22 Goals.",
@@ -4218,8 +4223,8 @@
    "start": "2026-12-09T00:40:00+00:00",
    "book": "theScore Bet",
    "odds": 1.48,
-   "prob": 0.6739,
-   "edge": -0.0026,
+   "prob": 0.6744,
+   "edge": -0.0019,
    "value": "fair",
    "value_txt": "Fair price",
    "units": 0.5,
@@ -4254,7 +4259,7 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "FanDuel": 1.45,
+    "FanDuel": 1.44,
     "DraftKings": 1.46,
     "theScore Bet": 1.48
    },
@@ -4529,8 +4534,8 @@
    "start": "2026-12-09T01:08:00+00:00",
    "book": "theScore Bet",
    "odds": 1.65,
-   "prob": 0.5921,
-   "edge": -0.0231,
+   "prob": 0.5914,
+   "edge": -0.0241,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -4596,8 +4601,8 @@
    "start": "2026-12-09T01:09:00+00:00",
    "book": "DraftKings",
    "odds": 1.87,
-   "prob": 0.5083,
-   "edge": -0.0494,
+   "prob": 0.5081,
+   "edge": -0.0499,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4662,15 +4667,15 @@
    "start": "2026-12-09T01:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.69,
-   "prob": 0.5806,
-   "edge": -0.0187,
+   "prob": 0.5789,
+   "edge": -0.0216,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.78,
    "tier": null,
-   "fair_odds": 1.72,
+   "fair_odds": 1.73,
    "why": [
     "Sharp books give Nashville Predators a 58% chance to win (Calgary Flames 42%).",
     "Nashville Predators: 15-8-7, 7-3-4 on the road, top: Steven Stamkos 17 Goals.",
@@ -4689,7 +4694,7 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2050e836-9a27-44d5-ab30-c1b3fd88bdf9&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "FanDuel": 1.66,
+    "FanDuel": 1.67,
     "DraftKings": 1.68,
     "theScore Bet": 1.69
    },
@@ -5319,15 +5324,15 @@
    "start": "2026-12-09T03:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.74,
-   "prob": 0.5675,
-   "edge": -0.0125,
+   "prob": 0.5709,
+   "edge": -0.0066,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.83,
    "tier": null,
-   "fair_odds": 1.76,
+   "fair_odds": 1.75,
    "why": [
     "Sharp books give San Jose Sharks a 57% chance to win (Seattle Kraken 43%).",
     "San Jose Sharks: 13-17-3, 6-10-2 on the road, top: Macklin Celebrini 15 Goals.",
@@ -5357,7 +5362,7 @@
    "prices": {
     "FanDuel": 1.7,
     "DraftKings": 1.74,
-    "theScore Bet": 1.74
+    "theScore Bet": 1.71
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231096&selectionId=25615",
@@ -5479,8 +5484,8 @@
    "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.03,
-   "prob": 0.2424,
-   "ev": -0.0233,
+   "prob": 0.2426,
+   "ev": -0.0226,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.82,
@@ -5537,7 +5542,7 @@
     },
     {
      "book": "FanDuel",
-     "odds": 3.97,
+     "odds": 3.94,
      "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631231145&selectionId[0]=60106&marketId[1]=42.632019015&selectionId[1]=2909588&marketId[2]=42.632016374&selectionId[2]=352166"
     }
    ]

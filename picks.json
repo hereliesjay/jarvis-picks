@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-08T22:23:17+00:00",
- "last_scan": "2026-12-08T21:00:45+00:00",
+ "updated": "2026-12-08T22:25:23+00:00",
+ "last_scan": "2026-12-08T22:25:23+00:00",
  "unit": 4.5,
  "bankroll": 231.72,
  "bank_start": 250.0,
@@ -170,13 +170,13 @@
    "pick": "Pittsburgh Penguins",
    "book": "theScore Bet",
    "odds": 1.48,
-   "now_odds": 1.48,
+   "now_odds": 1.47,
    "prob": 0.6739,
    "edge": -0.0026,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.54,
-   "min_odds": 1.49,
+   "min_odds": 1.47,
    "start": "2026-12-09T00:40:00+00:00",
    "started": false,
    "status": "open",
@@ -185,17 +185,17 @@
    "flag": null,
    "posted_at": "2026-12-08T19:29:41+00:00",
    "prices": {
-    "FanDuel": 1.44,
-    "DraftKings": 1.46,
-    "theScore Bet": 1.48
+    "FanDuel": 1.45,
+    "DraftKings": 1.42,
+    "theScore Bet": 1.47
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231145&selectionId=60106",
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87558334_1",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.48,
-   "now_edge": -0.0019,
+   "fair_odds": 1.47,
+   "now_edge": 0.0008,
    "open": [
     "2026-12-08T19:29:40+00:00",
     1.48,
@@ -206,6 +206,11 @@
      "2026-12-08T19:29:40+00:00",
      1.48,
      0.6739
+    ],
+    [
+     "2026-12-08T22:25:23+00:00",
+     1.47,
+     0.6808
     ]
    ],
    "injuries": [],
@@ -2871,8 +2876,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 39,
-    "prices": 400,
+    "scans": 40,
+    "prices": 420,
     "edges": 0
    },
    {
@@ -3750,15 +3755,15 @@
    "start": "2026-12-09T00:07:00+00:00",
    "book": "theScore Bet",
    "odds": 1.25,
-   "prob": 0.79,
-   "edge": -0.0124,
+   "prob": 0.7924,
+   "edge": -0.0096,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.28,
    "tier": null,
-   "fair_odds": 1.27,
+   "fair_odds": 1.26,
    "why": [
     "Sharp books give Carolina Hurricanes a 79% chance to win (New York Rangers 19%).",
     "Carolina Hurricanes: 22-4-3, 10-2-2 at home, top: Sebastian Aho 15 Goals.",
@@ -3818,19 +3823,19 @@
    "pick": "Florida Panthers",
    "opp": "Boston Bruins",
    "start": "2026-12-09T00:08:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.5569,
-   "edge": -0.0311,
+   "book": "theScore Bet",
+   "odds": 1.71,
+   "prob": 0.5661,
+   "edge": -0.032,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.8,
+   "fair_odds": 1.77,
    "why": [
-    "Sharp books give Florida Panthers a 56% chance to win (Boston Bruins 44%).",
+    "Sharp books give Florida Panthers a 57% chance to win (Boston Bruins 43%).",
     "Florida Panthers: 17-10-3, 7-4-0 at home, top: Brady Tkachuk 13 Goals.",
     "Boston Bruins: 17-10-1, 6-3-1 on the road, top: David Pastrnak 11 Goals."
    ],
@@ -3849,10 +3854,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558324_1",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=11d23422-47ea-4617-bfe8-39e5d1c3fa14&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "FanDuel": 1.69,
-    "DraftKings": 1.74,
+    "DraftKings": 1.7,
     "theScore Bet": 1.71
    },
    "links": {
@@ -3870,6 +3875,11 @@
      "2026-12-08T19:29:40+00:00",
      1.74,
      0.5555
+    ],
+    [
+     "2026-12-08T22:25:23+00:00",
+     1.71,
+     0.5661
     ]
    ],
    "lag": false
@@ -3882,17 +3892,17 @@
    "start": "2026-12-09T00:09:00+00:00",
    "book": "theScore Bet",
    "odds": 1.91,
-   "prob": 0.5015,
-   "edge": -0.0421,
+   "prob": 0.5055,
+   "edge": -0.0344,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.99,
+   "fair_odds": 1.98,
    "why": [
-    "Sharp books give Vegas Golden Knights a 50% chance to win (Montr\u00e9al Canadiens 50%).",
+    "Sharp books give Vegas Golden Knights a 51% chance to win (Montr\u00e9al Canadiens 49%).",
     "Vegas Golden Knights: 18-7-6, 8-3-3 on the road, top: Jack Eichel 13 Goals.",
     "Montr\u00e9al Canadiens: 15-11-5, 6-7-3 at home, top: Nick Suzuki 12 Goals."
    ],
@@ -3929,6 +3939,11 @@
      "2026-12-08T19:29:40+00:00",
      1.91,
      0.5002
+    ],
+    [
+     "2026-12-08T22:25:23+00:00",
+     1.91,
+     0.5055
     ]
    ],
    "lag": false
@@ -3941,17 +3956,17 @@
    "start": "2026-12-09T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.54,
-   "prob": 0.6404,
-   "edge": -0.0138,
+   "prob": 0.6347,
+   "edge": -0.0226,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.61,
    "tier": null,
-   "fair_odds": 1.56,
+   "fair_odds": 1.58,
    "why": [
-    "Sharp books give Ottawa Senators a 64% chance to win (Anaheim Ducks 36%).",
+    "Sharp books give Ottawa Senators a 63% chance to win (Anaheim Ducks 36%).",
     "Ottawa Senators: 20-9-3, 10-3-2 at home, top: Tim Stutzle 16 Goals.",
     "Anaheim Ducks: 14-15-2, 7-8-0 on the road, top: Cutter Gauthier 25 Goals."
    ],
@@ -3993,6 +4008,11 @@
      "2026-12-08T19:29:40+00:00",
      1.54,
      0.64
+    ],
+    [
+     "2026-12-08T22:25:23+00:00",
+     1.54,
+     0.6347
     ]
    ],
    "lag": false
@@ -4003,10 +4023,10 @@
    "pick": "Winnipeg Jets",
    "opp": "Philadelphia Flyers",
    "start": "2026-12-09T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.79,
-   "prob": 0.5324,
-   "edge": -0.047,
+   "book": "DraftKings",
+   "odds": 1.8,
+   "prob": 0.5319,
+   "edge": -0.0426,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4028,10 +4048,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231204&selectionId=5662327",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558336_1",
    "prices": {
-    "FanDuel": 1.79,
-    "DraftKings": 1.77,
+    "FanDuel": 1.78,
+    "DraftKings": 1.8,
     "theScore Bet": 1.77
    },
    "links": {
@@ -4049,6 +4069,11 @@
      "2026-12-08T19:29:40+00:00",
      1.79,
      0.5346
+    ],
+    [
+     "2026-12-08T22:25:23+00:00",
+     1.8,
+     0.5319
     ]
    ],
    "lag": false
@@ -4221,18 +4246,18 @@
    "opp": "Chicago Blackhawks",
    "start": "2026-12-09T00:40:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.48,
-   "prob": 0.6744,
-   "edge": -0.0019,
+   "odds": 1.47,
+   "prob": 0.6808,
+   "edge": 0.0008,
    "value": "fair",
    "value_txt": "Fair price",
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 1.08,
+   "to_win": 1.06,
    "tier": "lean",
-   "fair_odds": 1.48,
+   "fair_odds": 1.47,
    "why": [
-    "Sharp books give Pittsburgh Penguins a 67% chance to win (Chicago Blackhawks 32%).",
+    "Sharp books give Pittsburgh Penguins a 68% chance to win (Chicago Blackhawks 31%).",
     "Pittsburgh Penguins: 11-17-2, 6-8-1 at home, top: Tommy Novak 11 Goals.",
     "Chicago Blackhawks: 12-17-2, 4-10-1 on the road, top: Roman Kantserov 15 Goals."
    ],
@@ -4258,9 +4283,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "FanDuel": 1.44,
-    "DraftKings": 1.46,
-    "theScore Bet": 1.48
+    "FanDuel": 1.45,
+    "DraftKings": 1.42,
+    "theScore Bet": 1.47
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231145&selectionId=60106",
@@ -4277,6 +4302,11 @@
      "2026-12-08T19:29:40+00:00",
      1.48,
      0.6739
+    ],
+    [
+     "2026-12-08T22:25:23+00:00",
+     1.47,
+     0.6808
     ]
    ],
    "lag": false
@@ -4533,15 +4563,15 @@
    "start": "2026-12-09T01:08:00+00:00",
    "book": "theScore Bet",
    "odds": 1.65,
-   "prob": 0.5914,
-   "edge": -0.0241,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.73,
+   "prob": 0.5898,
+   "edge": -0.0268,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.69,
+   "fair_odds": 1.7,
    "why": [
     "Sharp books give Minnesota Wild a 59% chance to win (Edmonton Oilers 41%).",
     "Minnesota Wild: 21-5-6, 7-1-3 at home, top: Kirill Kaprizov 20 Goals.",
@@ -4600,8 +4630,8 @@
    "start": "2026-12-09T01:09:00+00:00",
    "book": "DraftKings",
    "odds": 1.87,
-   "prob": 0.5081,
-   "edge": -0.0499,
+   "prob": 0.5087,
+   "edge": -0.0487,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4666,15 +4696,15 @@
    "start": "2026-12-09T01:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.69,
-   "prob": 0.5789,
-   "edge": -0.0216,
+   "prob": 0.5803,
+   "edge": -0.0193,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.78,
    "tier": null,
-   "fair_odds": 1.73,
+   "fair_odds": 1.72,
    "why": [
     "Sharp books give Nashville Predators a 58% chance to win (Calgary Flames 42%).",
     "Nashville Predators: 15-8-7, 7-3-4 on the road, top: Steven Stamkos 17 Goals.",
@@ -5323,8 +5353,8 @@
    "start": "2026-12-09T03:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.74,
-   "prob": 0.5709,
-   "edge": -0.0066,
+   "prob": 0.5711,
+   "edge": -0.0064,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -5386,12 +5416,12 @@
   {
    "label": "Safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.02,
-   "prob": 0.242,
-   "ev": -0.0272,
+   "odds": 4.09,
+   "prob": 0.2428,
+   "ev": -0.0077,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.8,
+   "to_win": 6.94,
    "legs": [
     {
      "pick": "Saint Joseph's Hawks",
@@ -5422,31 +5452,17 @@
      ]
     },
     {
-     "pick": "UAB Blazers",
-     "event": "Belmont Bruins @ UAB Blazers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.31,
-     "prob": 0.749,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7b021c57-7da9-49d6-8177-bd1093d96901&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Carolina Hurricanes",
+     "event": "New York Rangers @ Carolina Hurricanes",
+     "sport": "NHL",
+     "odds": 1.25,
+     "prob": 0.792,
+     "start": "2026-12-09T00:07:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bedc573d-5617-4bda-b955-11a07b7ee83d&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "d1954666-699a-4709-bf90-be9ccadbad54",
-      "7b021c57-7da9-49d6-8177-bd1093d96901",
-      "f4db0c97-d50b-403d-9b65-54a0dec00b6c"
-     ]
-    },
-    {
-     "pick": "East Tennessee St Buccaneers",
-     "event": "Presbyterian Blue Hose @ East Tennessee St Buccaneers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.38,
-     "prob": 0.718,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "35e06a2d-2e0e-43da-af79-96dfb77a4147",
-      "82e1de48-1924-44f2-973d-b5e5eaf31507",
-      "f77fccb6-3901-44d9-8e1e-fbd71104efd3"
+      "ea12be9b-77b1-4667-ae8e-7887e48ce425",
+      "bedc573d-5617-4bda-b955-11a07b7ee83d",
+      "f25fe11f-0e05-48c0-b364-cd537000fb84"
      ]
     },
     {
@@ -5462,44 +5478,58 @@
       "585d7cc1-d718-4211-a544-4a84db8e79da",
       "d3f0f1f6-7a8b-4f72-aa64-c465c0a19e43"
      ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8f2756fd-cb94-48da-858c-a206e2dba765&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=6d912961-7807-40e5-b69d-5331fb8d86fc&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=7b021c57-7da9-49d6-8177-bd1093d96901&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=585d7cc1-d718-4211-a544-4a84db8e79da&odds_numerator[4]=2&odds_denominator[4]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.82,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599859_1+0ML87599892_1+0ML87599857_1+0ML87599871_1+0ML87599878_1"
     },
-    {
-     "book": "FanDuel",
-     "odds": 4.11,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632020589&selectionId[0]=4373143&marketId[1]=42.632017841&selectionId[1]=2248648&marketId[2]=42.632009847&selectionId[2]=715471&marketId[3]=42.632020028&selectionId[3]=728325&marketId[4]=42.632014838&selectionId[4]=5145603"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.03,
-   "prob": 0.2426,
-   "ev": -0.0226,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.82,
-   "legs": [
     {
      "pick": "Pittsburgh Penguins",
      "event": "Chicago Blackhawks @ Pittsburgh Penguins",
      "sport": "NHL",
-     "odds": 1.48,
-     "prob": 0.674,
+     "odds": 1.47,
+     "prob": 0.681,
      "start": "2026-12-09T00:40:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
       "cbf82e50-267d-4bf2-a4a5-d36a58ed8db3",
       "abef4d12-4dd3-4948-8c1d-765b3966a89e",
       "2445d02c-2054-4965-b22c-7a5f8e24a26f"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8f2756fd-cb94-48da-858c-a206e2dba765&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=6d912961-7807-40e5-b69d-5331fb8d86fc&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=bedc573d-5617-4bda-b955-11a07b7ee83d&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=585d7cc1-d718-4211-a544-4a84db8e79da&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[4]=2&odds_denominator[4]=1",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.74,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599859_1+0ML87599892_1+0ML87558326_1+0ML87599878_1+0ML87558334_1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.03,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632020589&selectionId[0]=4373143&marketId[1]=42.632017841&selectionId[1]=2248648&marketId[2]=42.631231179&selectionId[2]=25607&marketId[3]=42.632014838&selectionId[3]=5145603&marketId[4]=42.631231145&selectionId[4]=60106"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "theScore Bet",
+   "odds": 4.0,
+   "prob": 0.2381,
+   "ev": -0.0471,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.75,
+   "legs": [
+    {
+     "pick": "Montana Grizzlies",
+     "event": "South Dakota Coyotes @ Montana Grizzlies",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.47,
+     "prob": 0.662,
+     "start": "2026-12-09T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7b35a84-39db-4640-a448-cca393727060&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "3f85fb4e-3600-4133-978b-98a957ba24df",
+      "b7b35a84-39db-4640-a448-cca393727060",
+      "a7c3c11f-a96a-4215-9888-b782a6af7a93"
      ]
     },
     {
@@ -5531,17 +5561,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=03980b44-b7f8-4c2d-a4e6-41e10cfec31f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7b35a84-39db-4640-a448-cca393727060&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=03980b44-b7f8-4c2d-a4e6-41e10cfec31f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
      "odds": 3.71,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87558334_1+0ML87599852_1+0ML87599888_1"
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599890_1+0ML87599852_1+0ML87599888_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.94,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631231145&selectionId[0]=60106&marketId[1]=42.632019015&selectionId[1]=2909588&marketId[2]=42.632016374&selectionId[2]=352166"
+     "odds": 3.97,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632016988&selectionId[0]=1095272&marketId[1]=42.632019015&selectionId[1]=2909588&marketId[2]=42.632016374&selectionId[2]=352166"
     }
    ]
   }

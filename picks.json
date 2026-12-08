@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-08T23:09:45+00:00",
+ "updated": "2026-12-08T23:31:14+00:00",
  "last_scan": "2026-12-08T22:25:23+00:00",
  "unit": 4.5,
  "bankroll": 231.72,
@@ -82,7 +82,7 @@
    "to_win": 0.78,
    "min_odds": 1.71,
    "start": "2026-12-08T23:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=08be296f-1270-4a42-a81f-e4bfe70d9db2&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -2926,103 +2926,6 @@
  "games": [
   {
    "sport": "COLLEGE BASKETBALL",
-   "event": "Alabama Crimson Tide @ Houston Cougars",
-   "pick": "Houston Cougars",
-   "opp": "Alabama Crimson Tide",
-   "start": "2026-12-08T23:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.16,
-   "prob": 0.8565,
-   "edge": -0.0065,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.18,
-   "tier": null,
-   "fair_odds": 1.17,
-   "why": [
-    "Sharp books give Houston Cougars a 86% chance to win (Alabama Crimson Tide 12%).",
-    "Houston Cougars: 10-0, 6-0 at home, 85.7 pts/game, top: Mercy Miller 17.9 PPG.",
-    "Alabama Crimson Tide: 6-3, 0-1 on the road, 90.3 pts/game, top: Amari Allen 14.1 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632291906&selectionId=13123",
-   "prices": {
-    "FanDuel": 1.16,
-    "theScore Bet": 1.13,
-    "DraftKings": 1.15
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632291906&selectionId=13123",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5687fcdf-90a1-4de1-8d3c-77d902c64e57&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599853_1"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.16,
-    0.8565
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.16,
-     0.8565
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Denver Pioneers @ UMKC Kangaroos",
-   "pick": "UMKC Kangaroos",
-   "opp": "Denver Pioneers",
-   "start": "2026-12-08T23:30:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.69,
-   "prob": 0.5879,
-   "edge": -0.0065,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.78,
-   "tier": "card",
-   "fair_odds": 1.7,
-   "why": [
-    "Sharp books give UMKC Kangaroos a 59% chance to win (Denver Pioneers 41%).",
-    "Denver Pioneers: 2-7, 1-1 at home, 68.2 pts/game, top: Carson Johnson 16.2 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=08be296f-1270-4a42-a81f-e4bfe70d9db2&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.68,
-    "theScore Bet": 1.69,
-    "DraftKings": 1.65
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632009334&selectionId=284195",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=08be296f-1270-4a42-a81f-e4bfe70d9db2&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599854_1"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.69,
-    0.5879
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.69,
-     0.5879
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
    "event": "Albany Great Danes @ Cornell Big Red",
    "pick": "Cornell Big Red",
    "opp": "Albany Great Danes",
@@ -5463,26 +5366,12 @@
    "label": "Next safest 4x+",
    "book": "FanDuel",
    "odds": 4.02,
-   "prob": 0.2351,
-   "ev": -0.0548,
+   "prob": 0.2338,
+   "ev": -0.0598,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.8,
    "legs": [
-    {
-     "pick": "Houston Cougars",
-     "event": "Alabama Crimson Tide @ Houston Cougars",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.16,
-     "prob": 0.856,
-     "start": "2026-12-08T23:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632291906&selectionId=13123",
-     "sid": [
-      null,
-      "13123",
-      "36416922"
-     ]
-    },
     {
      "pick": "San Antonio Spurs",
      "event": "San Antonio Spurs @ Memphis Grizzlies",
@@ -5495,20 +5384,6 @@
       null,
       "237471",
       "36406627"
-     ]
-    },
-    {
-     "pick": "UAB Blazers",
-     "event": "Belmont Bruins @ UAB Blazers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.31,
-     "prob": 0.749,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632009847&selectionId=715471",
-     "sid": [
-      null,
-      "715471",
-      "36413691"
      ]
     },
     {
@@ -5538,19 +5413,33 @@
       "4876311",
       "36413711"
      ]
+    },
+    {
+     "pick": "Boston Celtics",
+     "event": "Boston Celtics @ Atlanta Hawks",
+     "sport": "NBA",
+     "odds": 1.52,
+     "prob": 0.638,
+     "start": "2026-12-09T00:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631625800&selectionId=60427",
+     "sid": [
+      null,
+      "60427",
+      "36406536"
+     ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632291906&selectionId[0]=13123&marketId[1]=42.631639657&selectionId[1]=237471&marketId[2]=42.632009847&selectionId[2]=715471&marketId[3]=42.632020028&selectionId[3]=728325&marketId[4]=42.632011862&selectionId[4]=4876311",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631639657&selectionId[0]=237471&marketId[1]=42.632020028&selectionId[1]=728325&marketId[2]=42.632011862&selectionId[2]=4876311&marketId[3]=42.631625800&selectionId[3]=60427",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.74,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599853_1+0ML87578426_3+0ML87599857_1+0ML87599871_1+0ML87599864_1"
+     "odds": 3.75,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87578426_3+0ML87599871_1+0ML87599864_1+0ML87578074_3"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.75,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=5687fcdf-90a1-4de1-8d3c-77d902c64e57&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=946044af-23ef-45a0-9ab2-c406c8abad62&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=7b021c57-7da9-49d6-8177-bd1093d96901&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=63828619-102d-488a-bd67-2a9aafb91582&odds_numerator[4]=2&odds_denominator[4]=1"
+     "odds": 3.82,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=946044af-23ef-45a0-9ab2-c406c8abad62&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=63828619-102d-488a-bd67-2a9aafb91582&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=c15e5f32-e9c1-438d-991b-bdb4e8f4556a&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

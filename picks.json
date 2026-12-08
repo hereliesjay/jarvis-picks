@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-08T01:00:39+00:00",
+ "updated": "2026-12-08T01:10:07+00:00",
  "last_scan": "2026-12-07T23:48:18+00:00",
  "unit": 4.5,
  "bankroll": 227.83,
@@ -335,7 +335,7 @@
    "to_win": 0.76,
    "min_odds": 1.78,
    "start": "2026-12-08T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631046753&selectionId=237493",
@@ -393,7 +393,7 @@
    "to_win": 0.78,
    "min_odds": 1.87,
    "start": "2026-12-08T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9dc756e0-b2b3-4285-b6a7-6d0a9b5b1ee8&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -2842,158 +2842,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Brooklyn Nets @ Chicago Bulls",
-   "pick": "Chicago Bulls",
-   "opp": "Brooklyn Nets",
-   "start": "2026-12-08T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.8,
-   "prob": 0.5366,
-   "edge": -0.0342,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.86,
-   "why": [
-    "Sharp books give Chicago Bulls a 54% chance to win (Brooklyn Nets 46%).",
-    "Chicago Bulls: 8-13, 4-7 at home, 115.7 pts/game, top: Matas Buzelis 16.4 PPG.",
-    "Brooklyn Nets: 6-15, 5-8 on the road, 110.5 pts/game, top: Julius Randle 21.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Chicago Bulls",
-     "list": [
-      "Josh Giddey (G, Out)",
-      "Norman Powell (G, Out)",
-      "Caleb Wilson (F, Out)"
-     ]
-    },
-    {
-     "team": "Brooklyn Nets",
-     "list": [
-      "Moritz Wagner (C, Out)",
-      "Nolan Traore (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87564089_1",
-   "prices": {
-    "FanDuel": 1.77,
-    "DraftKings": 1.8,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631046759&selectionId=237494",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87564089_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9dc756e0-b2b3-4285-b6a7-6d0a9b5b1ee8&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-07T19:08:59+00:00",
-    1.69,
-    0.5765
-   ],
-   "hist": [
-    [
-     "2026-12-07T19:08:59+00:00",
-     1.69,
-     0.5765
-    ],
-    [
-     "2026-12-07T21:00:41+00:00",
-     1.69,
-     0.5868
-    ],
-    [
-     "2026-12-07T23:48:18+00:00",
-     1.8,
-     0.5366
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Golden State Warriors @ New Orleans Pelicans",
-   "pick": "Golden State Warriors",
-   "opp": "New Orleans Pelicans",
-   "start": "2026-12-08T01:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.72,
-   "prob": 0.563,
-   "edge": -0.0316,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.78,
-   "why": [
-    "Sharp books give Golden State Warriors a 56% chance to win (New Orleans Pelicans 44%).",
-    "Golden State Warriors: 11-10, 2-8 on the road, 110.9 pts/game, top: Yaxel Lendeborg 19.4 PPG.",
-    "New Orleans Pelicans: 7-16, 4-9 at home, 114.2 pts/game, top: Zion Williamson 22.5 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Golden State Warriors",
-     "list": [
-      "Gary Payton II (G, Out)",
-      "Kristaps Porzingis (C, Out)",
-      "Moses Moody (G, Out)",
-      "Jimmy Butler III (F, Out)"
-     ]
-    },
-    {
-     "team": "New Orleans Pelicans",
-     "list": [
-      "Karlo Matkovic (F, Out)",
-      "Bennedict Mathurin (G, Out)",
-      "Julian Reese (F, day-to-day)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631046753&selectionId=237493",
-   "prices": {
-    "FanDuel": 1.72,
-    "DraftKings": 1.7,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631046753&selectionId=237493",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87564095_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=3e2c7fe1-a7ba-410d-b3f6-b7d6b4a8986b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-07T19:08:59+00:00",
-    1.68,
-    0.5889
-   ],
-   "hist": [
-    [
-     "2026-12-07T19:08:59+00:00",
-     1.68,
-     0.5889
-    ],
-    [
-     "2026-12-07T21:00:41+00:00",
-     1.67,
-     0.5808
-    ],
-    [
-     "2026-12-07T23:48:18+00:00",
-     1.72,
-     0.563
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NFL",
    "event": "Dallas Cowboys @ Seattle Seahawks",

@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-08T02:40:09+00:00",
+ "updated": "2026-12-08T03:05:52+00:00",
  "last_scan": "2026-12-07T23:48:18+00:00",
  "unit": 4.5,
- "bankroll": 227.83,
+ "bankroll": 232.84,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -23,7 +23,7 @@
    "min_odds": 1.75,
    "start": "2026-12-08T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631766935&selectionId=62502354",
    "flag": null,
@@ -71,7 +71,7 @@
    "min_odds": 2.23,
    "start": "2026-12-08T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558312_3",
    "flag": null,
@@ -124,7 +124,7 @@
    "min_odds": 1.67,
    "start": "2026-12-08T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 5,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87563447_1",
    "flag": null,
@@ -182,7 +182,7 @@
    "min_odds": 1.74,
    "start": "2026-12-08T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=aad9b9ff-a761-4af9-88cd-e3d29fc75b73&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -230,7 +230,7 @@
    "min_odds": 1.61,
    "start": "2026-12-08T00:30:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631767146&selectionId=4414320",
    "flag": null,
@@ -440,12 +440,12 @@
  "parlays": [],
  "record": {
   "lean": {
-   "won": 34,
+   "won": 36,
    "lost": 24,
    "push": 0,
-   "open": 8,
-   "units": -1.68,
-   "dollars": -7.57,
+   "open": 6,
+   "units": -1.34,
+   "dollars": -6.05,
    "clv": -0.0008,
    "clv_n": 47
   },
@@ -460,12 +460,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 34,
+   "won": 37,
    "lost": 21,
    "push": 0,
-   "open": 14,
-   "units": 0.56,
-   "dollars": 2.53,
+   "open": 11,
+   "units": 1.23,
+   "dollars": 5.52,
    "clv": -0.0128,
    "clv_n": 56
   },
@@ -481,6 +481,56 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Texas A&M-CC Islanders",
+   "event": "Texas A&M-CC Islanders @ New Orleans Privateers",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.6,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-08T00:30:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Columbus Blue Jackets",
+   "event": "Columbus Blue Jackets @ Tampa Bay Lightning",
+   "sport": "NHL",
+   "odds": 2.2,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-08T00:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Indiana Pacers",
+   "event": "Miami Heat @ Indiana Pacers",
+   "sport": "NBA",
+   "odds": 1.77,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-08T00:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "New Jersey Devils",
+   "event": "New Jersey Devils @ New York Rangers",
+   "sport": "NHL",
+   "odds": 1.69,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-08T00:10:00+00:00"
+  },
+  {
+   "tier": "lean",
+   "pick": "Mercyhurst Lakers",
+   "event": "Mercyhurst Lakers @ Coppin St Eagles",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.75,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-08T00:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Buffalo Sabres",
@@ -680,56 +730,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-05T01:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Canisius Golden Griffins",
-   "event": "Rider Broncs @ Canisius Golden Griffins",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.67,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-05T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Illinois Fighting Illini",
-   "event": "UConn Huskies @ Illinois Fighting Illini",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.52,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-05T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Siena Saints",
-   "event": "Merrimack Warriors @ Siena Saints",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.53,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-05T00:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Dallas Stars",
-   "event": "Dallas Stars @ Seattle Kraken",
-   "sport": "NHL",
-   "odds": 1.5,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-04T03:10:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Portland St Vikings",
-   "event": "Eastern Washington Eagles @ Portland St Vikings",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.51,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-04T03:00:00+00:00"
   }
  ],
  "rules": {
@@ -740,9 +740,9 @@
    "on": true
   },
   "basketball": {
-   "n": 129,
-   "roi": -0.0251,
-   "clv": 0.003,
+   "n": 131,
+   "roi": -0.0144,
+   "clv": 0.0027,
    "on": true
   },
   "tennis": {
@@ -2679,8 +2679,8 @@
    "odds": 1.75,
    "units": 0.25,
    "edge": 0.0049,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.188,
    "clv": -0.042,
    "start": "2026-12-08T00:00:00+00:00"
   },
@@ -2693,8 +2693,8 @@
    "odds": 2.2,
    "units": 0.25,
    "edge": -0.0218,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.3,
    "clv": -0.0182,
    "start": "2026-12-08T00:10:00+00:00"
   },
@@ -2707,8 +2707,8 @@
    "odds": 1.77,
    "units": 0.25,
    "edge": -0.0237,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.193,
    "clv": 0.0622,
    "start": "2026-12-08T00:10:00+00:00"
   },
@@ -2721,8 +2721,8 @@
    "odds": 1.69,
    "units": 0.25,
    "edge": -0.0268,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.172,
    "clv": -0.0379,
    "start": "2026-12-08T00:10:00+00:00"
   },
@@ -2735,8 +2735,8 @@
    "odds": 1.6,
    "units": 0.25,
    "edge": -0.0047,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.15,
    "clv": 0.0192,
    "start": "2026-12-08T00:30:00+00:00"
   },

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-08T19:49:34+00:00",
+ "updated": "2026-12-08T20:00:41+00:00",
  "last_scan": "2026-12-08T19:29:40+00:00",
  "unit": 4.5,
  "bankroll": 232.97,
@@ -22,7 +22,7 @@
    "to_win": 1.18,
    "min_odds": 2.06,
    "start": "2026-12-08T20:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=177eefe6-a4c1-47cf-a415-526005c2e6a1&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -75,7 +75,7 @@
    "to_win": 0.6,
    "min_odds": 1.53,
    "start": "2026-12-08T20:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a2d30778-605c-40c3-9a2f-0460c486de69&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -2906,140 +2906,7 @@
    "start": "2026-12-09T03:10:00+00:00"
   }
  ],
- "arbs": [
-  {
-   "event": "Galatasaray @ AEK Athens",
-   "sport": "SOCCER",
-   "start": "2026-12-08T20:00:00+00:00",
-   "profit": 0.3346,
-   "sides": [
-    {
-     "pick": "AEK Athens",
-     "book": "theScore Bet",
-     "odds": 2.55,
-     "share": 0.5234,
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=582cbeac-2785-4a10-a081-6421bbd2c0b4&odds_numerator[0]=2&odds_denominator[0]=1"
-    },
-    {
-     "pick": "Galatasaray",
-     "book": "DraftKings",
-     "odds": 2.8,
-     "share": 0.4766,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87425717_3"
-    }
-   ]
-  },
-  {
-   "event": "Paris Saint Germain @ Aston Villa",
-   "sport": "SOCCER",
-   "start": "2026-12-08T20:00:00+00:00",
-   "profit": 0.271,
-   "sides": [
-    {
-     "pick": "Aston Villa",
-     "book": "DraftKings",
-     "odds": 3.65,
-     "share": 0.3482,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87428997_1"
-    },
-    {
-     "pick": "Paris Saint Germain",
-     "book": "theScore Bet",
-     "odds": 1.95,
-     "share": 0.6518,
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=177eefe6-a4c1-47cf-a415-526005c2e6a1&odds_numerator[0]=2&odds_denominator[0]=1"
-    }
-   ]
-  },
-  {
-   "event": "RB Leipzig @ Manchester United",
-   "sport": "SOCCER",
-   "start": "2026-12-08T20:00:00+00:00",
-   "profit": 0.2495,
-   "sides": [
-    {
-     "pick": "Manchester United",
-     "book": "theScore Bet",
-     "odds": 2.05,
-     "share": 0.6095,
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=988b1932-2c48-4080-8c16-2d3e6fe8a2f8&odds_numerator[0]=2&odds_denominator[0]=1"
-    },
-    {
-     "pick": "RB Leipzig",
-     "book": "FanDuel",
-     "odds": 3.2,
-     "share": 0.3905,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628712175&selectionId=5340398"
-    }
-   ]
-  },
-  {
-   "event": "Manchester City @ Barcelona",
-   "sport": "SOCCER",
-   "start": "2026-12-08T20:00:00+00:00",
-   "profit": 0.2381,
-   "sides": [
-    {
-     "pick": "Barcelona",
-     "book": "theScore Bet",
-     "odds": 2.0,
-     "share": 0.619,
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=148af7bb-52ea-45d0-800d-9ed3311454be&odds_numerator[0]=2&odds_denominator[0]=1"
-    },
-    {
-     "pick": "Manchester City",
-     "book": "DraftKings",
-     "odds": 3.25,
-     "share": 0.381,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87425718_3"
-    }
-   ]
-  },
-  {
-   "event": "Club Brugge @ Napoli",
-   "sport": "SOCCER",
-   "start": "2026-12-08T20:00:00+00:00",
-   "profit": 0.2216,
-   "sides": [
-    {
-     "pick": "Club Brugge",
-     "book": "DraftKings",
-     "odds": 4.1,
-     "share": 0.2979,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87425723_3"
-    },
-    {
-     "pick": "Napoli",
-     "book": "theScore Bet",
-     "odds": 1.74,
-     "share": 0.7021,
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=efec4bf9-34db-42fc-9137-ebc38fd47a2e&odds_numerator[0]=2&odds_denominator[0]=1"
-    }
-   ]
-  },
-  {
-   "event": "Sporting Lisbon @ AS Roma",
-   "sport": "SOCCER",
-   "start": "2026-12-08T20:00:00+00:00",
-   "profit": 0.1936,
-   "sides": [
-    {
-     "pick": "AS Roma",
-     "book": "DraftKings",
-     "odds": 1.49,
-     "share": 0.8011,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87425722_1"
-    },
-    {
-     "pick": "Sporting Lisbon",
-     "book": "FanDuel",
-     "odds": 6.0,
-     "share": 0.1989,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628709284&selectionId=52495073"
-    }
-   ]
-  }
- ],
+ "arbs": [],
  "edge_sources": {
   "sports": [
    {
@@ -4198,8 +4065,7 @@
     {
      "team": "Philadelphia Flyers",
      "list": [
-      "Dan Vladar (G, Injured Reserve)",
-      "Noel Acciari (C, day-to-day)"
+      "Dan Vladar (G, Injured Reserve)"
      ]
     }
    ],
@@ -5558,25 +5424,25 @@
   {
    "label": "Safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.0,
-   "prob": 0.2474,
-   "ev": -0.0099,
+   "odds": 4.02,
+   "prob": 0.242,
+   "ev": -0.0272,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.75,
+   "to_win": 6.8,
    "legs": [
     {
-     "pick": "Bayern Munich",
-     "event": "Slavia Praha @ Bayern Munich",
-     "sport": "SOCCER",
-     "odds": 1.15,
-     "prob": 0.853,
-     "start": "2026-12-08T20:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=64c79bf1-a9f0-4cfa-9347-a3acd2133bcd&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Saint Joseph's Hawks",
+     "event": "Boston Univ. Terriers @ Saint Joseph's Hawks",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.22,
+     "prob": 0.811,
+     "start": "2026-12-09T00:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8f2756fd-cb94-48da-858c-a206e2dba765&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "3ca78589-7b65-4419-b000-dd9a32113228",
-      "64c79bf1-a9f0-4cfa-9347-a3acd2133bcd",
-      "a11163a0-0bc7-45aa-b953-a4f66df49c0e"
+      "d3ba1a04-f0d8-4575-b2f3-fb8e04c2e184",
+      "8f2756fd-cb94-48da-858c-a206e2dba765",
+      "ddb4ab60-3581-48a4-a7b0-7e83e915487b"
      ]
     },
     {
@@ -5594,17 +5460,31 @@
      ]
     },
     {
-     "pick": "Carolina Hurricanes",
-     "event": "New York Rangers @ Carolina Hurricanes",
-     "sport": "NHL",
-     "odds": 1.29,
-     "prob": 0.776,
-     "start": "2026-12-09T00:07:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bedc573d-5617-4bda-b955-11a07b7ee83d&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "UAB Blazers",
+     "event": "Belmont Bruins @ UAB Blazers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.31,
+     "prob": 0.749,
+     "start": "2026-12-09T00:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7b021c57-7da9-49d6-8177-bd1093d96901&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "ea12be9b-77b1-4667-ae8e-7887e48ce425",
-      "bedc573d-5617-4bda-b955-11a07b7ee83d",
-      "f25fe11f-0e05-48c0-b364-cd537000fb84"
+      "d1954666-699a-4709-bf90-be9ccadbad54",
+      "7b021c57-7da9-49d6-8177-bd1093d96901",
+      "f4db0c97-d50b-403d-9b65-54a0dec00b6c"
+     ]
+    },
+    {
+     "pick": "East Tennessee St Buccaneers",
+     "event": "Presbyterian Blue Hose @ East Tennessee St Buccaneers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.38,
+     "prob": 0.718,
+     "start": "2026-12-09T00:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "35e06a2d-2e0e-43da-af79-96dfb77a4147",
+      "82e1de48-1924-44f2-973d-b5e5eaf31507",
+      "f77fccb6-3901-44d9-8e1e-fbd71104efd3"
      ]
     },
     {
@@ -5620,7 +5500,32 @@
       "585d7cc1-d718-4211-a544-4a84db8e79da",
       "d3f0f1f6-7a8b-4f72-aa64-c465c0a19e43"
      ]
+    }
+   ],
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8f2756fd-cb94-48da-858c-a206e2dba765&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=6d912961-7807-40e5-b69d-5331fb8d86fc&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=7b021c57-7da9-49d6-8177-bd1093d96901&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=585d7cc1-d718-4211-a544-4a84db8e79da&odds_numerator[4]=2&odds_denominator[4]=1",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.82,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599859_1+0ML87599892_1+0ML87599857_1+0ML87599871_1+0ML87599878_1"
     },
+    {
+     "book": "FanDuel",
+     "odds": 4.11,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632020589&selectionId[0]=4373143&marketId[1]=42.632017841&selectionId[1]=2248648&marketId[2]=42.632009847&selectionId[2]=715471&marketId[3]=42.632020028&selectionId[3]=728325&marketId[4]=42.632014838&selectionId[4]=5145603"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "theScore Bet",
+   "odds": 4.03,
+   "prob": 0.2424,
+   "ev": -0.0233,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.82,
+   "legs": [
     {
      "pick": "Pittsburgh Penguins",
      "event": "Chicago Blackhawks @ Pittsburgh Penguins",
@@ -5634,114 +5539,47 @@
       "abef4d12-4dd3-4948-8c1d-765b3966a89e",
       "2445d02c-2054-4965-b22c-7a5f8e24a26f"
      ]
+    },
+    {
+     "pick": "UMBC Retrievers",
+     "event": "Bucknell Bison @ UMBC Retrievers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.65,
+     "prob": 0.601,
+     "start": "2026-12-08T23:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=03980b44-b7f8-4c2d-a4e6-41e10cfec31f&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "7b243818-5546-41c7-bbc3-0a703940c28d",
+      "03980b44-b7f8-4c2d-a4e6-41e10cfec31f",
+      "3edcd531-c5c0-40f9-88ea-dcff71fe97dd"
+     ]
+    },
+    {
+     "pick": "Wisconsin Badgers",
+     "event": "Purdue Boilermakers @ Wisconsin Badgers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.65,
+     "prob": 0.599,
+     "start": "2026-12-09T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "3df1984f-c2d9-42b7-b53c-81dacaaea688",
+      "c633f8ee-cf54-4dcf-a750-a447393cf817",
+      "7626501e-4283-4b09-955c-7e32b65d7da2"
+     ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=64c79bf1-a9f0-4cfa-9347-a3acd2133bcd&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=6d912961-7807-40e5-b69d-5331fb8d86fc&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=bedc573d-5617-4bda-b955-11a07b7ee83d&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=585d7cc1-d718-4211-a544-4a84db8e79da&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[4]=2&odds_denominator[4]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=abef4d12-4dd3-4948-8c1d-765b3966a89e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=03980b44-b7f8-4c2d-a4e6-41e10cfec31f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.75,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87425719_1+0ML87599892_1+0ML87558326_1+0ML87599878_1+0ML87558334_1"
+     "odds": 3.71,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87558334_1+0ML87599852_1+0ML87599888_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.8,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.628709752&selectionId[0]=5774350&marketId[1]=42.632017841&selectionId[1]=2248648&marketId[2]=42.631231179&selectionId[2]=25607&marketId[3]=42.632014838&selectionId[3]=5145603&marketId[4]=42.631231145&selectionId[4]=60106"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.01,
-   "prob": 0.2359,
-   "ev": -0.0538,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.78,
-   "legs": [
-    {
-     "pick": "Saint Joseph's Hawks",
-     "event": "Boston Univ. Terriers @ Saint Joseph's Hawks",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.24,
-     "prob": 0.811,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632020589&selectionId=4373143",
-     "sid": [
-      null,
-      "4373143",
-      "36413858"
-     ]
-    },
-    {
-     "pick": "San Antonio Spurs",
-     "event": "San Antonio Spurs @ Memphis Grizzlies",
-     "sport": "NBA",
-     "odds": 1.26,
-     "prob": 0.781,
-     "start": "2026-12-09T02:40:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631639657&selectionId=237471",
-     "sid": [
-      null,
-      "237471",
-      "36406627"
-     ]
-    },
-    {
-     "pick": "UAB Blazers",
-     "event": "Belmont Bruins @ UAB Blazers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.31,
-     "prob": 0.749,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632009847&selectionId=715471",
-     "sid": [
-      null,
-      "715471",
-      "36413691"
-     ]
-    },
-    {
-     "pick": "East Tennessee St Buccaneers",
-     "event": "Presbyterian Blue Hose @ East Tennessee St Buccaneers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.4,
-     "prob": 0.718,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632020028&selectionId=728325",
-     "sid": [
-      null,
-      "728325",
-      "36413851"
-     ]
-    },
-    {
-     "pick": "Manhattan Jaspers",
-     "event": "Loyola (MD) Greyhounds @ Manhattan Jaspers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.4,
-     "prob": 0.693,
-     "start": "2026-12-09T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632019604&selectionId=701495",
-     "sid": [
-      null,
-      "701495",
-      "36413830"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632020589&selectionId[0]=4373143&marketId[1]=42.631639657&selectionId[1]=237471&marketId[2]=42.632009847&selectionId[2]=715471&marketId[3]=42.632020028&selectionId[3]=728325&marketId[4]=42.632019604&selectionId[4]=701495",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.77,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599859_1+0ML87578426_3+0ML87599857_1+0ML87599871_1+0ML87599868_1"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.77,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8f2756fd-cb94-48da-858c-a206e2dba765&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=946044af-23ef-45a0-9ab2-c406c8abad62&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=7b021c57-7da9-49d6-8177-bd1093d96901&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=82e1de48-1924-44f2-973d-b5e5eaf31507&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=c0448480-d92d-471d-a28b-fd8d4830e8b5&odds_numerator[4]=2&odds_denominator[4]=1"
+     "odds": 3.97,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631231145&selectionId[0]=60106&marketId[1]=42.632019015&selectionId[1]=2909588&marketId[2]=42.632016374&selectionId[2]=352166"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-09T02:30:51+00:00",
+ "updated": "2026-12-09T02:40:58+00:00",
  "last_scan": "2026-12-08T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 231.72,
@@ -2906,78 +2906,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "San Antonio Spurs @ Memphis Grizzlies",
-   "pick": "San Antonio Spurs",
-   "opp": "Memphis Grizzlies",
-   "start": "2026-12-09T02:40:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.25,
-   "prob": 0.7833,
-   "edge": -0.0209,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.28,
-   "tier": null,
-   "fair_odds": 1.28,
-   "why": [
-    "Sharp books give San Antonio Spurs a 78% chance to win (Memphis Grizzlies 20%).",
-    "San Antonio Spurs: 19-5, 9-2 on the road, 117.8 pts/game, top: Victor Wembanyama 31.4 PPG.",
-    "Memphis Grizzlies: 16-8, 5-5 at home, 115.8 pts/game, top: Cedric Coward 15.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Luke Kornet (C, Out)",
-      "Tobias Harris (F, Out)",
-      "Jayden Quaintance (F, Out)"
-     ]
-    },
-    {
-     "team": "Memphis Grizzlies",
-     "list": [
-      "Jerami Grant (F, Out)",
-      "Ty Jerome (G, Out)",
-      "Cameron Boozer (F, Out)",
-      "GG Jackson (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87578426_3",
-   "prices": {
-    "DraftKings": 1.25,
-    "FanDuel": 1.25,
-    "theScore Bet": 1.25
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87578426_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631639657&selectionId=237471",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=946044af-23ef-45a0-9ab2-c406c8abad62&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.26,
-    0.7808
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.26,
-     0.7808
-    ],
-    [
-     "2026-12-08T23:48:28+00:00",
-     1.25,
-     0.7833
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Mercer Bears @ Arizona St Sun Devils",

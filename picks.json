@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-09T00:48:58+00:00",
+ "updated": "2026-12-09T01:00:03+00:00",
  "last_scan": "2026-12-08T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 231.72,
@@ -213,7 +213,7 @@
    "to_win": 0.93,
    "min_odds": 1.82,
    "start": "2026-12-09T01:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014347&selectionId=716826",
@@ -261,7 +261,7 @@
    "to_win": 0.53,
    "min_odds": 1.46,
    "start": "2026-12-09T01:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014838&selectionId=5145603",
@@ -2907,250 +2907,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Green Bay Phoenix @ Bradley Braves",
-   "pick": "Bradley Braves",
-   "opp": "Green Bay Phoenix",
-   "start": "2026-12-09T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.83,
-   "prob": 0.5511,
-   "edge": 0.0085,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.87,
-   "tier": "lean",
-   "fair_odds": 1.81,
-   "why": [
-    "Sharp books give Bradley Braves a 55% chance to win (Green Bay Phoenix 45%).",
-    "Bradley Braves: 4-6, 2-3 at home, 62.3 pts/game, top: Trevon Payton 13.1 PPG.",
-    "Green Bay Phoenix: 5-6, 2-4 on the road, 73.3 pts/game, top: Orlando Lovejoy 12.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014347&selectionId=716826",
-   "prices": {
-    "FanDuel": 1.83,
-    "theScore Bet": 1.77,
-    "DraftKings": 1.77
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014347&selectionId=716826",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=12a8b6c9-74c8-4ac8-9156-ce6fc3d903ed&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599876_1"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.83,
-    0.5511
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.83,
-     0.5511
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Milwaukee Panthers @ South Dakota St Jackrabbits",
-   "pick": "South Dakota St Jackrabbits",
-   "opp": "Milwaukee Panthers",
-   "start": "2026-12-09T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.47,
-   "prob": 0.6869,
-   "edge": 0.0097,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.06,
-   "tier": "lean",
-   "fair_odds": 1.46,
-   "why": [
-    "Sharp books give South Dakota St Jackrabbits a 69% chance to win (Milwaukee Panthers 30%).",
-    "Milwaukee Panthers: 2-8, 1-6 on the road, 72.6 pts/game, top: Amare Hereford 12.7 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014838&selectionId=5145603",
-   "prices": {
-    "FanDuel": 1.47,
-    "theScore Bet": 1.47,
-    "DraftKings": 1.44
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014838&selectionId=5145603",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=585d7cc1-d718-4211-a544-4a84db8e79da&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599878_1"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.47,
-    0.6869
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.47,
-     0.6869
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Nebraska Cornhuskers @ Penn State Nittany Lions",
-   "pick": "Nebraska Cornhuskers",
-   "opp": "Penn State Nittany Lions",
-   "start": "2026-12-09T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.28,
-   "prob": 0.7713,
-   "edge": -0.0128,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.32,
-   "tier": null,
-   "fair_odds": 1.3,
-   "why": [
-    "Sharp books give Nebraska Cornhuskers a 77% chance to win (Penn State Nittany Lions 21%).",
-    "Nebraska Cornhuskers: 8-1, 1-0 on the road, 85.8 pts/game, top: Pryce Sandfort 19.8 PPG.",
-    "Penn State Nittany Lions: 7-2, 6-0 at home, 82.7 pts/game, top: Ivan Juric 16.2 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632013505&selectionId=710160",
-   "prices": {
-    "FanDuel": 1.28,
-    "theScore Bet": 1.26,
-    "DraftKings": 1.27
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632013505&selectionId=710160",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=19505de8-8e7d-48f4-9156-e04268d670c7&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599879_3"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.28,
-    0.7713
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.28,
-     0.7713
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UTSA Roadrunners @ SMU Mustangs",
-   "pick": "SMU Mustangs",
-   "opp": "UTSA Roadrunners",
-   "start": "2026-12-09T01:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.04,
-   "prob": 0.9632,
-   "edge": 0.0018,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.09,
-   "tier": null,
-   "fair_odds": 1.04,
-   "why": [
-    "Sharp books give SMU Mustangs a 96% chance to win.",
-    "SMU Mustangs: 8-2, 7-0 at home, 84.9 pts/game, top: Oziyah Sellers 17.0 PPG.",
-    "UTSA Roadrunners: 4-5, 1-3 on the road, 75.1 pts/game, top: KJ Tenner 13.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 1,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87599881_1",
-   "prices": {
-    "FanDuel": 1.03,
-    "theScore Bet": 1.02,
-    "DraftKings": 1.04
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632013276&selectionId=723285",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b9f7c65e-ff40-4fba-88d2-4238677ddabc&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599881_1"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.04,
-    0.9632
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.04,
-     0.9632
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UT Rio Grande Valley Vaqueros @ Texas State Bobcats",
-   "pick": "Texas State Bobcats",
-   "opp": "UT Rio Grande Valley Vaqueros",
-   "start": "2026-12-09T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.1,
-   "prob": 0.8987,
-   "edge": -0.0114,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.11,
-   "tier": null,
-   "fair_odds": 1.11,
-   "why": [
-    "Sharp books give Texas State Bobcats a 90% chance to win.",
-    "Texas State Bobcats: 11-1, 7-0 at home, 84.6 pts/game, top: DJ Hall 14.0 PPG.",
-    "UT Rio Grande Valley Vaqueros: 6-3, 3-2 on the road, 77.7 pts/game, top: Jace Posey 15.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632021352&selectionId=732114",
-   "prices": {
-    "FanDuel": 1.1,
-    "theScore Bet": 1.08,
-    "DraftKings": 1.1
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632021352&selectionId=732114",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=40a5ec62-cc25-4781-9ce1-4215a42e4591&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87599880_1"
-   },
-   "open": [
-    "2026-12-08T19:29:40+00:00",
-    1.1,
-    0.8987
-   ],
-   "hist": [
-    [
-     "2026-12-08T19:29:40+00:00",
-     1.1,
-     0.8987
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Edmonton Oilers @ Minnesota Wild",
    "pick": "Minnesota Wild",
@@ -4015,80 +3771,13 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.0,
-   "prob": 0.2425,
-   "ev": -0.0296,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.75,
-   "legs": [
-    {
-     "pick": "South Dakota St Jackrabbits",
-     "event": "Milwaukee Panthers @ South Dakota St Jackrabbits",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.47,
-     "prob": 0.687,
-     "start": "2026-12-09T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=585d7cc1-d718-4211-a544-4a84db8e79da&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "29fad4d0-2faf-4ec0-83e9-43fc9d7aa5b7",
-      "585d7cc1-d718-4211-a544-4a84db8e79da",
-      "d3f0f1f6-7a8b-4f72-aa64-c465c0a19e43"
-     ]
-    },
-    {
-     "pick": "Wisconsin Badgers",
-     "event": "Purdue Boilermakers @ Wisconsin Badgers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.65,
-     "prob": 0.599,
-     "start": "2026-12-09T02:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "3df1984f-c2d9-42b7-b53c-81dacaaea688",
-      "c633f8ee-cf54-4dcf-a750-a447393cf817",
-      "7626501e-4283-4b09-955c-7e32b65d7da2"
-     ]
-    },
-    {
-     "pick": "Minnesota Wild",
-     "event": "Edmonton Oilers @ Minnesota Wild",
-     "sport": "NHL",
-     "odds": 1.65,
-     "prob": 0.59,
-     "start": "2026-12-09T01:08:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3a06d5de-9e1e-46d9-a1db-a85ecd8c338e&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "e9a7c2cb-b49e-46a1-8b6a-e7dcb47abf8b",
-      "3a06d5de-9e1e-46d9-a1db-a85ecd8c338e",
-      "6a8799df-3398-49b5-ab47-e1ba88d1b4cc"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=585d7cc1-d718-4211-a544-4a84db8e79da&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=3a06d5de-9e1e-46d9-a1db-a85ecd8c338e&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.78,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599878_1+0ML87599888_1+0ML87558330_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.98,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632014838&selectionId[0]=5145603&marketId[1]=42.632016374&selectionId[1]=352166&marketId[2]=42.631231117&selectionId[2]=25604"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
    "book": "DraftKings",
-   "odds": 4.0,
-   "prob": 0.2309,
-   "ev": -0.076,
+   "odds": 4.02,
+   "prob": 0.2351,
+   "ev": -0.0544,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.75,
+   "to_win": 6.8,
    "legs": [
     {
      "pick": "Colorado St Rams",
@@ -4105,59 +3794,126 @@
      ]
     },
     {
-     "pick": "USC Trojans",
-     "event": "USC Trojans @ San Diego Toreros",
+     "pick": "San Jos\u00e9 St Spartans",
+     "event": "Long Beach St 49ers @ San Jos\u00e9 St Spartans",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.16,
-     "prob": 0.848,
-     "start": "2026-12-09T02:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87599891_3",
+     "odds": 1.23,
+     "prob": 0.808,
+     "start": "2026-12-09T03:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87599892_1",
      "sid": [
       null,
-      "0ML87599891_3",
-      "35160349"
+      "0ML87599892_1",
+      "35160350"
+     ]
+    },
+    {
+     "pick": "Wisconsin Badgers",
+     "event": "Purdue Boilermakers @ Wisconsin Badgers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.62,
+     "prob": 0.599,
+     "start": "2026-12-09T02:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87599888_1",
+     "sid": [
+      null,
+      "0ML87599888_1",
+      "35160346"
+     ]
+    },
+    {
+     "pick": "San Jose Sharks",
+     "event": "Seattle Kraken @ San Jose Sharks",
+     "sport": "NHL",
+     "odds": 1.74,
+     "prob": 0.571,
+     "start": "2026-12-09T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558332_1",
+     "sid": [
+      null,
+      "0ML87558332_1",
+      "35142817"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599889_1+0ML87599892_1+0ML87599888_1+0ML87558332_1",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 3.95,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=897ce182-4e6a-4c67-9d88-46035e8ab432&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=6d912961-7807-40e5-b69d-5331fb8d86fc&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c633f8ee-cf54-4dcf-a750-a447393cf817&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=5ada6d01-18bc-428b-a081-eae51c7aa729&odds_numerator[3]=2&odds_denominator[3]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.02,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632021564&selectionId[0]=702240&marketId[1]=42.632017841&selectionId[1]=2248648&marketId[2]=42.632016374&selectionId[2]=352166&marketId[3]=42.631231096&selectionId[3]=25615"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "theScore Bet",
+   "odds": 4.1,
+   "prob": 0.2266,
+   "ev": -0.0712,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.97,
+   "legs": [
+    {
+     "pick": "Montana Grizzlies",
+     "event": "South Dakota Coyotes @ Montana Grizzlies",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.47,
+     "prob": 0.662,
+     "start": "2026-12-09T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7b35a84-39db-4640-a448-cca393727060&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "3f85fb4e-3600-4133-978b-98a957ba24df",
+      "b7b35a84-39db-4640-a448-cca393727060",
+      "a7c3c11f-a96a-4215-9888-b782a6af7a93"
+     ]
+    },
+    {
+     "pick": "Minnesota Wild",
+     "event": "Edmonton Oilers @ Minnesota Wild",
+     "sport": "NHL",
+     "odds": 1.65,
+     "prob": 0.59,
+     "start": "2026-12-09T01:08:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3a06d5de-9e1e-46d9-a1db-a85ecd8c338e&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "e9a7c2cb-b49e-46a1-8b6a-e7dcb47abf8b",
+      "3a06d5de-9e1e-46d9-a1db-a85ecd8c338e",
+      "6a8799df-3398-49b5-ab47-e1ba88d1b4cc"
      ]
     },
     {
      "pick": "Nashville Predators",
      "event": "Nashville Predators @ Calgary Flames",
      "sport": "NHL",
-     "odds": 1.68,
+     "odds": 1.69,
      "prob": 0.58,
      "start": "2026-12-09T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87558338_3",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2050e836-9a27-44d5-ab30-c1b3fd88bdf9&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "0ML87558338_3",
-      "35142815"
-     ]
-    },
-    {
-     "pick": "Bradley Braves",
-     "event": "Green Bay Phoenix @ Bradley Braves",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.77,
-     "prob": 0.551,
-     "start": "2026-12-09T01:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87599876_1",
-     "sid": [
-      null,
-      "0ML87599876_1",
-      "35160334"
+      "9379237c-2961-40fd-ba77-ff881ca4f943",
+      "2050e836-9a27-44d5-ab30-c1b3fd88bdf9",
+      "0a5ad374-aed4-4ac6-9bc0-8677a5e867c8"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599889_1+0ML87599891_3+0ML87558338_3+0ML87599876_1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b7b35a84-39db-4640-a448-cca393727060&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=3a06d5de-9e1e-46d9-a1db-a85ecd8c338e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2050e836-9a27-44d5-ab30-c1b3fd88bdf9&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
-     "book": "theScore Bet",
-     "odds": 3.85,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=897ce182-4e6a-4c67-9d88-46035e8ab432&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4792dd58-a1d5-4d8a-83f8-479a58696d72&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2050e836-9a27-44d5-ab30-c1b3fd88bdf9&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=12a8b6c9-74c8-4ac8-9156-ce6fc3d903ed&odds_numerator[3]=2&odds_denominator[3]=1"
+     "book": "DraftKings",
+     "odds": 3.97,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87599890_1+0ML87558330_1+0ML87558338_3"
     },
     {
      "book": "FanDuel",
-     "odds": 4.04,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632021564&selectionId[0]=702240&marketId[1]=42.632017543&selectionId[1]=29830&marketId[2]=42.631231129&selectionId[2]=25594&marketId[3]=42.632014347&selectionId[3]=716826"
+     "odds": 3.92,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632016988&selectionId[0]=1095272&marketId[1]=42.631231117&selectionId[1]=25604&marketId[2]=42.631231129&selectionId[2]=25594"
     }
    ]
   }

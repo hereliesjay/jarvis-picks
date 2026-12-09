@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-09T10:01:18+00:00",
+ "updated": "2026-12-09T20:54:28+00:00",
  "last_scan": "2026-12-09T09:00:17+00:00",
  "unit": 4.5,
  "bankroll": 235.62,
@@ -2479,30 +2479,7 @@
    "start": "2026-12-09T03:10:00+00:00"
   }
  ],
- "arbs": [
-  {
-   "event": "Shakhtar Donetsk @ \u0160K Slovan Bratislava",
-   "sport": "SOCCER",
-   "start": "2026-12-09T17:45:00+00:00",
-   "profit": 0.2581,
-   "sides": [
-    {
-     "pick": "Shakhtar Donetsk",
-     "book": "FanDuel",
-     "odds": 1.67,
-     "share": 0.7533,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628712401&selectionId=52495027"
-    },
-    {
-     "pick": "\u0160K Slovan Bratislava",
-     "book": "FanDuel",
-     "odds": 5.1,
-     "share": 0.2467,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628712401&selectionId=46933"
-    }
-   ]
-  }
- ],
+ "arbs": [],
  "edge_sources": {
   "sports": [
    {
@@ -2561,52 +2538,6 @@
   }
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Washington St Cougars @ Weber State Wildcats",
-   "pick": "Washington St Cougars",
-   "opp": "Weber State Wildcats",
-   "start": "2026-12-09T19:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.31,
-   "prob": 0.7512,
-   "edge": -0.0159,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.35,
-   "tier": null,
-   "fair_odds": 1.33,
-   "why": [
-    "Sharp books give Washington St Cougars a 75% chance to win (Weber State Wildcats 23%).",
-    "Weber State Wildcats: 3-7, 2-2 at home, 77.2 pts/game, top: Dylan Warlick 12.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632307778&selectionId=675922",
-   "prices": {
-    "FanDuel": 1.31,
-    "DraftKings": 1.31
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632307778&selectionId=675922",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614247_3"
-   },
-   "open": [
-    "2026-12-09T09:00:17+00:00",
-    1.31,
-    0.7512
-   ],
-   "hist": [
-    [
-     "2026-12-09T09:00:17+00:00",
-     1.31,
-     0.7512
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Denver Pioneers @ Sam Houston St Bearkats",

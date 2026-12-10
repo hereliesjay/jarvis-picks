@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-10T03:31:25+00:00",
+ "updated": "2026-12-10T04:02:12+00:00",
  "last_scan": "2026-12-09T23:48:44+00:00",
  "unit": 4.5,
- "bankroll": 236.29,
+ "bankroll": 236.97,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -71,7 +71,7 @@
    "min_odds": 1.59,
    "start": "2026-12-10T00:40:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87612275_1",
    "flag": null,
@@ -175,12 +175,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 40,
+   "won": 41,
    "lost": 23,
    "push": 0,
-   "open": 12,
-   "units": 1.14,
-   "dollars": 5.12,
+   "open": 11,
+   "units": 1.27,
+   "dollars": 5.73,
    "clv": -0.0121,
    "clv_n": 62
   },
@@ -196,6 +196,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Dallas Stars",
+   "event": "Toronto Maple Leafs @ Dallas Stars",
+   "sport": "NHL",
+   "odds": 1.54,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-10T00:40:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "New Jersey Devils",
@@ -432,16 +442,6 @@
    "event": "Bethune-Cookman Wildcats @ Marshall Thundering Herd",
    "sport": "COLLEGE BASKETBALL",
    "odds": 1.4,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-06T00:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Ottawa Senators",
-   "event": "Tampa Bay Lightning @ Ottawa Senators",
-   "sport": "NHL",
-   "odds": 1.67,
    "units": 0.25,
    "status": "won",
    "start": "2026-12-06T00:00:00+00:00"
@@ -2646,8 +2646,8 @@
    "odds": 1.54,
    "units": 0.25,
    "edge": -0.0219,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.135,
    "clv": -0.0302,
    "start": "2026-12-10T00:40:00+00:00"
   },

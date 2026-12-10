@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-10T15:08:38+00:00",
- "last_scan": "2026-12-10T14:07:16+00:00",
+ "updated": "2026-12-10T15:24:46+00:00",
+ "last_scan": "2026-12-10T15:24:46+00:00",
  "unit": 5.0,
  "bankroll": 237.56,
  "bank_start": 250.0,
@@ -225,6 +225,31 @@
    ],
    "stake": 2.5,
    "to_win": 3.7
+  },
+  {
+   "sport": "basketball_nba",
+   "label": "NBA",
+   "book": "FanDuel",
+   "odds": 2.57,
+   "prob": 0.3824,
+   "ev": -0.0158,
+   "units": 0.5,
+   "legs": [
+    {
+     "pick": "Indiana Pacers",
+     "event": "Indiana Pacers @ Washington Wizards",
+     "odds": 1.56,
+     "start": "2026-12-11T00:10:00+00:00"
+    },
+    {
+     "pick": "Oklahoma City Thunder",
+     "event": "Oklahoma City Thunder @ Phoenix Suns",
+     "odds": 1.65,
+     "start": "2026-12-11T02:10:00+00:00"
+    }
+   ],
+   "stake": 2.5,
+   "to_win": 3.92
   }
  ],
  "record": {
@@ -262,7 +287,7 @@
    "won": 3,
    "lost": 4,
    "push": 0,
-   "open": 1,
+   "open": 2,
    "units": 0.85,
    "dollars": 4.25,
    "clv": null,
@@ -553,7 +578,7 @@
    "on": true
   }
  },
- "watching": 37,
+ "watching": 61,
  "history": [
   {
    "type": "lean",
@@ -2808,6 +2833,20 @@
    "profit_u": 0.0,
    "clv": null,
    "start": "2026-12-11T00:10:00+00:00"
+  },
+  {
+   "type": "parlay",
+   "sport": "PARLAY",
+   "pick": "2-leg parlay",
+   "event": "",
+   "book": "FanDuel",
+   "odds": 2.574,
+   "units": 0.5,
+   "edge": 0,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2026-12-11T02:10:00+00:00"
   }
  ],
  "arbs": [],
@@ -2833,8 +2872,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 35,
-    "prices": 391,
+    "scans": 36,
+    "prices": 415,
     "edges": 0
    },
    {
@@ -3719,6 +3758,270 @@
    "lag": false
   },
   {
+   "sport": "NBA",
+   "event": "New York Knicks @ Charlotte Hornets",
+   "pick": "New York Knicks",
+   "opp": "Charlotte Hornets",
+   "start": "2026-12-11T00:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.53,
+   "prob": 0.6381,
+   "edge": -0.0237,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.25,
+   "to_win": 0.66,
+   "tier": null,
+   "fair_odds": 1.57,
+   "why": [
+    "Sharp books give New York Knicks a 64% chance to win (Charlotte Hornets 36%).",
+    "New York Knicks: 12-11, 5-5 on the road, 109.5 pts/game, top: Jalen Brunson 25.8 PPG.",
+    "Charlotte Hornets: 5-16, 4-7 at home, 102.7 pts/game, top: Brandon Miller 19.5 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "New York Knicks",
+     "list": [
+      "Jordan Clarkson (G, Out)",
+      "OG Anunoby (F, day-to-day)",
+      "Dalton Knecht (F, day-to-day)"
+     ]
+    },
+    {
+     "team": "Charlotte Hornets",
+     "list": [
+      "Kon Knueppel (G, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350642&selectionId=237482",
+   "prices": {
+    "FanDuel": 1.53,
+    "DraftKings": 1.51,
+    "theScore Bet": 1.51
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350642&selectionId=237482",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606039_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=49b0c59c-5055-426f-a2d6-d7757674f374&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.53,
+    0.6381
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.53,
+     0.6381
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Chicago Bulls @ Orlando Magic",
+   "pick": "Orlando Magic",
+   "opp": "Chicago Bulls",
+   "start": "2026-12-11T00:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.31,
+   "prob": 0.7401,
+   "edge": -0.0305,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.35,
+   "why": [
+    "Sharp books give Orlando Magic a 74% chance to win (Chicago Bulls 24%).",
+    "Orlando Magic: 11-10, 1-6 at home, 108.2 pts/game, top: Franz Wagner 25.2 PPG.",
+    "Chicago Bulls: 8-14, 4-6 on the road, 114.6 pts/game, top: Matas Buzelis 16.0 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Orlando Magic",
+     "list": [
+      "Izaiyah Nelson (F, Out)",
+      "Noah Penda (F, Out)",
+      "Jonathan Isaac (F, Out)",
+      "Paolo Banchero (F, Out)"
+     ]
+    },
+    {
+     "team": "Chicago Bulls",
+     "list": [
+      "Josh Giddey (G, day-to-day)",
+      "Caleb Wilson (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350666&selectionId=237475",
+   "prices": {
+    "FanDuel": 1.31,
+    "DraftKings": 1.31,
+    "theScore Bet": 1.31
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350666&selectionId=237475",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606040_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=da158cee-b75b-4368-af3d-c1e631e4dcf4&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.31,
+    0.7401
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.31,
+     0.7401
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Detroit Pistons @ Philadelphia 76ers",
+   "pick": "Philadelphia 76ers",
+   "opp": "Detroit Pistons",
+   "start": "2026-12-11T00:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.54,
+   "prob": 0.6397,
+   "edge": -0.0149,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.25,
+   "to_win": 0.68,
+   "tier": null,
+   "fair_odds": 1.56,
+   "why": [
+    "Sharp books give Philadelphia 76ers a 64% chance to win (Detroit Pistons 36%).",
+    "Philadelphia 76ers: 18-6, 10-3 at home, 112.9 pts/game, top: Tyrese Maxey 24.7 PPG.",
+    "Detroit Pistons: 14-8, 8-3 on the road, 111.1 pts/game, top: Duncan Robinson 15.8 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Philadelphia 76ers",
+     "list": [
+      "Dean Wade (F, Out)",
+      "Adem Bona (C, day-to-day)",
+      "Jaylen Brown (G, Out)",
+      "Ariel Hukporti (C, Out)"
+     ]
+    },
+    {
+     "team": "Detroit Pistons",
+     "list": [
+      "Jalen Duren (C, Out)",
+      "Javonte Green (G, Out)",
+      "Paul Reed (F, Out)",
+      "Cade Cunningham (G, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632132044&selectionId=40274538",
+   "prices": {
+    "FanDuel": 1.54,
+    "DraftKings": 1.51,
+    "theScore Bet": 1.51
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632132044&selectionId=40274538",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606041_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b329bbd8-8655-46d3-861d-03c0630ce619&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.54,
+    0.6397
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.54,
+     0.6397
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Indiana Pacers @ Washington Wizards",
+   "pick": "Indiana Pacers",
+   "opp": "Washington Wizards",
+   "start": "2026-12-11T00:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.56,
+   "prob": 0.6371,
+   "edge": -0.0061,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.25,
+   "to_win": 0.7,
+   "tier": null,
+   "fair_odds": 1.57,
+   "why": [
+    "Sharp books give Indiana Pacers a 64% chance to win (Washington Wizards 36%).",
+    "Indiana Pacers: 9-14, 5-7 on the road, 113.3 pts/game, top: Pascal Siakam 22.7 PPG.",
+    "Washington Wizards: 8-15, 3-7 at home, 110.1 pts/game, top: Anthony Davis 25.5 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Indiana Pacers",
+     "list": [
+      "Johnny Furphy (G, Out)",
+      "Quenton Jackson (G, Out)",
+      "Ben Sheppard (G, Out)"
+     ]
+    },
+    {
+     "team": "Washington Wizards",
+     "list": [
+      "Tristan Vukcevic (F, Out)",
+      "Justin Champagnie (F, Out)",
+      "Jamir Watkins (G, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350645&selectionId=237481",
+   "prices": {
+    "FanDuel": 1.56,
+    "DraftKings": 1.51,
+    "theScore Bet": 1.51
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350645&selectionId=237481",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606042_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9e9067d4-55b6-427c-87b4-b126fbb058c8&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.56,
+    0.6371
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.56,
+     0.6371
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Southern Miss Golden Eagles @ McNeese Cowboys",
    "pick": "McNeese Cowboys",
@@ -3763,6 +4066,137 @@
      "2026-12-10T14:07:16+00:00",
      1.14,
      0.8653
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "New Orleans Pelicans @ Brooklyn Nets",
+   "pick": "New Orleans Pelicans",
+   "opp": "Brooklyn Nets",
+   "start": "2026-12-11T00:40:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.96,
+   "prob": 0.5001,
+   "edge": -0.0199,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 2.0,
+   "why": [
+    "Sharp books give New Orleans Pelicans a 50% chance to win (Brooklyn Nets 50%).",
+    "New Orleans Pelicans: 7-17, 3-7 on the road, 114.4 pts/game, top: Zion Williamson 22.8 PPG.",
+    "Brooklyn Nets: 7-15, 1-7 at home, 110.9 pts/game, top: Julius Randle 22.0 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "New Orleans Pelicans",
+     "list": [
+      "Bennedict Mathurin (G, day-to-day)",
+      "Karlo Matkovic (F, day-to-day)",
+      "Julian Reese (F, day-to-day)"
+     ]
+    },
+    {
+     "team": "Brooklyn Nets",
+     "list": [
+      "Moritz Wagner (C, Out)",
+      "Nolan Traore (G, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350651&selectionId=7379341",
+   "prices": {
+    "FanDuel": 1.96,
+    "DraftKings": 1.93,
+    "theScore Bet": 1.87
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350651&selectionId=7379341",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606043_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ae212ea8-c559-49d2-ba93-afb40a451542&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.96,
+    0.5001
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.96,
+     0.5001
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Cleveland Cavaliers @ Miami Heat",
+   "pick": "Miami Heat",
+   "opp": "Cleveland Cavaliers",
+   "start": "2026-12-11T00:40:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.85,
+   "prob": 0.5307,
+   "edge": -0.0181,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.88,
+   "why": [
+    "Sharp books give Miami Heat a 53% chance to win (Cleveland Cavaliers 47%).",
+    "Miami Heat: 14-8, 8-3 at home, 118.5 pts/game, top: Giannis Antetokounmpo 28.5 PPG.",
+    "Cleveland Cavaliers: 10-13, 3-7 on the road, 116.4 pts/game, top: Donovan Mitchell 25.3 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Miami Heat",
+     "list": [
+      "Klay Thompson (G, day-to-day)",
+      "Giannis Antetokounmpo (F, day-to-day)"
+     ]
+    },
+    {
+     "team": "Cleveland Cavaliers",
+     "list": [
+      "Craig Porter Jr. (G, Out)",
+      "Meleek Thomas (G, day-to-day)",
+      "Evan Mobley (C, Out)",
+      "Norchad Omier (C, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350660&selectionId=237486",
+   "prices": {
+    "FanDuel": 1.85,
+    "DraftKings": 1.8,
+    "theScore Bet": 1.83
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350660&selectionId=237486",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606044_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b872fb3-e4a8-4ae0-bbc2-b194d0b33bf4&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.85,
+    0.5307
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.85,
+     0.5307
     ]
    ],
    "lag": false
@@ -3963,6 +4397,138 @@
    "lag": false
   },
   {
+   "sport": "NBA",
+   "event": "Portland Trail Blazers @ Dallas Mavericks",
+   "pick": "Dallas Mavericks",
+   "opp": "Portland Trail Blazers",
+   "start": "2026-12-11T01:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.85,
+   "prob": 0.5256,
+   "edge": -0.0277,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.9,
+   "why": [
+    "Sharp books give Dallas Mavericks a 53% chance to win (Portland Trail Blazers 47%).",
+    "Dallas Mavericks: 12-10, 7-5 at home, 112.0 pts/game, top: Cooper Flagg 25.2 PPG.",
+    "Portland Trail Blazers: 15-8, 8-4 on the road, 114.8 pts/game, top: Deni Avdija 23.9 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Dallas Mavericks",
+     "list": [
+      "Walter Clayton Jr. (G, day-to-day)",
+      "P.J. Washington (F, day-to-day)",
+      "Dereck Lively II (C, Out)",
+      "Tarik Biberovic (F, Out)"
+     ]
+    },
+    {
+     "team": "Portland Trail Blazers",
+     "list": [
+      "Jrue Holiday (G, Out)",
+      "Damian Lillard (G, Out)",
+      "Vit Krejci (G, Out)",
+      "Shaedon Sharpe (G, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632132041&selectionId=237472",
+   "prices": {
+    "FanDuel": 1.85,
+    "DraftKings": 1.84,
+    "theScore Bet": 1.83
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632132041&selectionId=237472",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606045_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=655edcf4-95b0-4697-ba30-ac4a2484ac5f&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.85,
+    0.5256
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.85,
+     0.5256
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Toronto Raptors @ Milwaukee Bucks",
+   "pick": "Toronto Raptors",
+   "opp": "Milwaukee Bucks",
+   "start": "2026-12-11T01:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.39,
+   "prob": 0.7122,
+   "edge": -0.01,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.25,
+   "to_win": 0.49,
+   "tier": null,
+   "fair_odds": 1.4,
+   "why": [
+    "Sharp books give Toronto Raptors a 71% chance to win (Milwaukee Bucks 27%).",
+    "Toronto Raptors: 9-13, 4-6 on the road, 112.6 pts/game, top: Scottie Barnes 29.1 PPG.",
+    "Milwaukee Bucks: 5-19, 4-9 at home, 110.2 pts/game, top: Tyler Herro 21.8 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Toronto Raptors",
+     "list": [
+      "RJ Barrett (F, Out)",
+      "Kawhi Leonard (F, Out)",
+      "Trayce Jackson-Davis (F, Out)"
+     ]
+    },
+    {
+     "team": "Milwaukee Bucks",
+     "list": [
+      "Myles Turner (C, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350648&selectionId=237476",
+   "prices": {
+    "FanDuel": 1.39,
+    "DraftKings": 1.37,
+    "theScore Bet": 1.37
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350648&selectionId=237476",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606046_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8c739b5d-bb81-4dba-850b-0b6bf1a9f685&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.39,
+    0.7122
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.39,
+     0.7122
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "COLLEGE BASKETBALL",
    "event": "CSU Fullerton Titans @ Idaho State Bengals",
    "pick": "CSU Fullerton Titans",
@@ -4009,18 +4575,361 @@
     ]
    ],
    "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Oklahoma City Thunder @ Phoenix Suns",
+   "pick": "Oklahoma City Thunder",
+   "opp": "Phoenix Suns",
+   "start": "2026-12-11T02:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.65,
+   "prob": 0.6001,
+   "edge": -0.0098,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.25,
+   "to_win": 0.81,
+   "tier": null,
+   "fair_odds": 1.67,
+   "why": [
+    "Sharp books give Oklahoma City Thunder a 60% chance to win (Phoenix Suns 40%).",
+    "Oklahoma City Thunder: 11-12, 5-8 on the road, 112.7 pts/game, top: Shai Gilgeous-Alexander 31.6 PPG.",
+    "Phoenix Suns: 10-12, 6-6 at home, 112.2 pts/game, top: Devin Booker 24.8 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Oklahoma City Thunder",
+     "list": [
+      "Jaylin Williams (F, Out)",
+      "Jalen Williams (G, Out)",
+      "Thomas Sorber (C, Out)",
+      "Cason Wallace (G, Out)"
+     ]
+    },
+    {
+     "team": "Phoenix Suns",
+     "list": [
+      "Mark Williams (C, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350663&selectionId=3319741",
+   "prices": {
+    "FanDuel": 1.65,
+    "DraftKings": 1.62,
+    "theScore Bet": 1.65
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350663&selectionId=3319741",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606047_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=84fcd22d-f462-4d52-a3e6-b87f9870a24f&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.65,
+    0.6001
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.65,
+     0.6001
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Denver Nuggets @ Golden State Warriors",
+   "pick": "Denver Nuggets",
+   "opp": "Golden State Warriors",
+   "start": "2026-12-11T03:10:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.95,
+   "prob": 0.5031,
+   "edge": -0.0189,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.99,
+   "why": [
+    "Sharp books give Denver Nuggets a 50% chance to win (Golden State Warriors 50%).",
+    "Denver Nuggets: 12-9, 6-5 on the road, 114.2 pts/game, top: Jamal Murray 26.0 PPG.",
+    "Golden State Warriors: 12-10, 9-2 at home, 111.3 pts/game, top: Yaxel Lendeborg 18.9 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Denver Nuggets",
+     "list": [
+      "Spencer Jones (F, Out)"
+     ]
+    },
+    {
+     "team": "Golden State Warriors",
+     "list": [
+      "Gary Payton II (G, day-to-day)",
+      "Kristaps Porzingis (C, Out)",
+      "Moses Moody (G, Out)",
+      "Jimmy Butler III (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b66e0dc4-b8d5-4c28-aa74-5760f286a7b2&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.89,
+    "DraftKings": 1.9,
+    "theScore Bet": 1.95
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350639&selectionId=237492",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606048_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b66e0dc4-b8d5-4c28-aa74-5760f286a7b2&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.95,
+    0.5031
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.95,
+     0.5031
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Utah Jazz @ Los Angeles Lakers",
+   "pick": "Los Angeles Lakers",
+   "opp": "Utah Jazz",
+   "start": "2026-12-11T03:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.43,
+   "prob": 0.6899,
+   "edge": -0.0134,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.25,
+   "to_win": 0.54,
+   "tier": null,
+   "fair_odds": 1.45,
+   "why": [
+    "Sharp books give Los Angeles Lakers a 69% chance to win (Utah Jazz 30%).",
+    "Los Angeles Lakers: 18-5, 8-2 at home, 117.3 pts/game, top: Austin Reaves 23.9 PPG.",
+    "Utah Jazz: 6-18, 3-8 on the road, 109.5 pts/game, top: Keyonte George 21.0 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Los Angeles Lakers",
+     "list": [
+      "Adou Thiero (F, day-to-day)",
+      "Luka Doncic (G, Out)"
+     ]
+    },
+    {
+     "team": "Utah Jazz",
+     "list": [
+      "Lauri Markkanen (F, Out)",
+      "Svi Mykhailiuk (G, Out)",
+      "Jaren Jackson Jr. (F, Out)",
+      "Josh Green (G, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350657&selectionId=5368712",
+   "prices": {
+    "FanDuel": 1.43,
+    "theScore Bet": 1.42,
+    "DraftKings": 1.4
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350657&selectionId=5368712",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e7f87081-7f88-450e-8415-45130bbc5871&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606049_1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.43,
+    0.6899
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.43,
+     0.6899
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Minnesota Timberwolves @ Sacramento Kings",
+   "pick": "Minnesota Timberwolves",
+   "opp": "Sacramento Kings",
+   "start": "2026-12-11T03:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.27,
+   "prob": 0.7807,
+   "edge": -0.0085,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.25,
+   "to_win": 0.34,
+   "tier": null,
+   "fair_odds": 1.28,
+   "why": [
+    "Sharp books give Minnesota Timberwolves a 78% chance to win (Sacramento Kings 20%).",
+    "Minnesota Timberwolves: 18-6, 8-2 on the road, 115.6 pts/game, top: Ayo Dosunmu 17.9 PPG.",
+    "Sacramento Kings: 2-20, 1-12 at home, 106.0 pts/game, top: Darius Acuff Jr. 24.9 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Minnesota Timberwolves",
+     "list": [
+      "Joan Beringer (F, day-to-day)",
+      "Terrence Shannon Jr. (G, day-to-day)",
+      "Jaylen Clark (G, Out)",
+      "LaMelo Ball (G, Out)"
+     ]
+    },
+    {
+     "team": "Sacramento Kings",
+     "list": [
+      "Zach LaVine (G, Out)",
+      "Ben Simmons (G, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350654&selectionId=237478",
+   "prices": {
+    "FanDuel": 1.27,
+    "DraftKings": 1.25,
+    "theScore Bet": 1.24
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350654&selectionId=237478",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606050_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1a8531f2-bb98-4b8c-bd3e-968fd45bf419&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-10T15:24:46+00:00",
+    1.27,
+    0.7807
+   ],
+   "hist": [
+    [
+     "2026-12-10T15:24:46+00:00",
+     1.27,
+     0.7807
+    ]
+   ],
+   "lag": false
   }
  ],
  "big_parlays": [
   {
    "label": "Safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.09,
-   "prob": 0.2406,
-   "ev": -0.0167,
+   "odds": 4.02,
+   "prob": 0.2347,
+   "ev": -0.0561,
    "units": 0.5,
    "stake": 2.5,
-   "to_win": 7.72,
+   "to_win": 7.55,
+   "legs": [
+    {
+     "pick": "Orlando Magic",
+     "event": "Chicago Bulls @ Orlando Magic",
+     "sport": "NBA",
+     "odds": 1.31,
+     "prob": 0.74,
+     "start": "2026-12-11T00:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=da158cee-b75b-4368-af3d-c1e631e4dcf4&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "ca9dee62-e457-4d1a-8285-9c084e090137",
+      "da158cee-b75b-4368-af3d-c1e631e4dcf4",
+      "33337ca0-8a62-4e64-ac5b-7b1930f6e96e"
+     ]
+    },
+    {
+     "pick": "Austin Peay Governors",
+     "event": "Air Force Falcons @ Austin Peay Governors",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.33,
+     "prob": 0.736,
+     "start": "2026-12-11T01:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=abac1d03-90de-4a78-8d96-c534c7c6818e&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "5855d523-b6de-4556-a014-28c3d5bab95d",
+      "abac1d03-90de-4a78-8d96-c534c7c6818e",
+      "0aaf320f-f430-4446-9002-3daa9606bb2f"
+     ]
+    },
+    {
+     "pick": "Winnipeg Jets",
+     "event": "Chicago Blackhawks @ Winnipeg Jets",
+     "sport": "NHL",
+     "odds": 1.47,
+     "prob": 0.682,
+     "start": "2026-12-11T00:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=044dd5e7-8f81-4c8a-a663-68b67c5e29f9&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "88ebcebf-a7ff-45a4-91df-569c582295cc",
+      "044dd5e7-8f81-4c8a-a663-68b67c5e29f9",
+      "761354e9-072c-42a5-973b-e42474dda5a8"
+     ]
+    },
+    {
+     "pick": "Florida Panthers",
+     "event": "Pittsburgh Penguins @ Florida Panthers",
+     "sport": "NHL",
+     "odds": 1.57,
+     "prob": 0.632,
+     "start": "2026-12-11T00:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b321e873-510b-4699-959a-8526906e08eb&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "8beb78dd-f864-4aac-aa1e-1ce529f1d5bd",
+      "b321e873-510b-4699-959a-8526906e08eb",
+      "36d6ca22-a4ac-4076-80ba-5a6febe3fedd"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=da158cee-b75b-4368-af3d-c1e631e4dcf4&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=abac1d03-90de-4a78-8d96-c534c7c6818e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=044dd5e7-8f81-4c8a-a663-68b67c5e29f9&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=b321e873-510b-4699-959a-8526906e08eb&odds_numerator[3]=2&odds_denominator[3]=1",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.86,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87606040_1+0ML87627289_1+0ML87614865_1+0ML87614875_1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 3.77,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631350666&selectionId[0]=237475&marketId[1]=42.632606294&selectionId[1]=673359&marketId[2]=42.631231496&selectionId[2]=5662327&marketId[3]=42.631231537&selectionId[3]=25608"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "theScore Bet",
+   "odds": 4.09,
+   "prob": 0.237,
+   "ev": -0.0303,
+   "units": 0.5,
+   "stake": 2.5,
+   "to_win": 7.73,
    "legs": [
     {
      "pick": "Merrimack Warriors",
@@ -4037,112 +4946,45 @@
      ]
     },
     {
-     "pick": "Florida Panthers",
-     "event": "Pittsburgh Penguins @ Florida Panthers",
+     "pick": "New York Islanders",
+     "event": "Calgary Flames @ New York Islanders",
      "sport": "NHL",
-     "odds": 1.57,
-     "prob": 0.632,
+     "odds": 1.61,
+     "prob": 0.609,
      "start": "2026-12-11T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b321e873-510b-4699-959a-8526906e08eb&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8547bc2e-783d-4eed-8422-ca4c600369a6&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "8beb78dd-f864-4aac-aa1e-1ce529f1d5bd",
-      "b321e873-510b-4699-959a-8526906e08eb",
-      "36d6ca22-a4ac-4076-80ba-5a6febe3fedd"
+      "9e1e9d1e-42e3-4288-a097-7c5766c486a3",
+      "8547bc2e-783d-4eed-8422-ca4c600369a6",
+      "9fc53edc-3047-4236-b13e-d14cb6087f26"
      ]
     },
     {
-     "pick": "Tampa Bay Lightning",
-     "event": "Boston Bruins @ Tampa Bay Lightning",
-     "sport": "NHL",
-     "odds": 1.69,
-     "prob": 0.588,
-     "start": "2026-12-11T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b1e9c7fd-c501-48dc-968e-7fcc71d10448&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "dc785f0b-b522-4427-a9d7-0d90115fbedd",
-      "b1e9c7fd-c501-48dc-968e-7fcc71d10448",
-      "de2248fb-2005-4a83-bbbd-c933a03a6c49"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=16fae3c4-af48-446b-8374-7700567eada6&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b321e873-510b-4699-959a-8526906e08eb&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b1e9c7fd-c501-48dc-968e-7fcc71d10448&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.94,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87627286_1+0ML87614875_1+0ML87614863_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.94,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632630998&selectionId[0]=26808803&marketId[1]=42.631231537&selectionId[1]=25608&marketId[2]=42.631231562&selectionId[2]=25609"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.05,
-   "prob": 0.237,
-   "ev": -0.0402,
-   "units": 0.5,
-   "stake": 2.5,
-   "to_win": 7.63,
-   "legs": [
-    {
-     "pick": "Winnipeg Jets",
-     "event": "Chicago Blackhawks @ Winnipeg Jets",
-     "sport": "NHL",
-     "odds": 1.47,
-     "prob": 0.682,
-     "start": "2026-12-11T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=044dd5e7-8f81-4c8a-a663-68b67c5e29f9&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "88ebcebf-a7ff-45a4-91df-569c582295cc",
-      "044dd5e7-8f81-4c8a-a663-68b67c5e29f9",
-      "761354e9-072c-42a5-973b-e42474dda5a8"
-     ]
-    },
-    {
-     "pick": "Montr\u00e9al Canadiens",
-     "event": "Anaheim Ducks @ Montr\u00e9al Canadiens",
-     "sport": "NHL",
+     "pick": "Oklahoma City Thunder",
+     "event": "Oklahoma City Thunder @ Phoenix Suns",
+     "sport": "NBA",
      "odds": 1.65,
-     "prob": 0.596,
-     "start": "2026-12-11T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fbb89cca-a8f9-4ab3-97b8-a814efd0db7e&odds_numerator[0]=2&odds_denominator[0]=1",
+     "prob": 0.6,
+     "start": "2026-12-11T02:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=84fcd22d-f462-4d52-a3e6-b87f9870a24f&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "a40064a0-6157-43fb-8f48-ef61d16f5fdc",
-      "fbb89cca-a8f9-4ab3-97b8-a814efd0db7e",
-      "f7bec56f-7051-4a88-9b54-fa977e2b8231"
-     ]
-    },
-    {
-     "pick": "Minnesota Wild",
-     "event": "Minnesota Wild @ Columbus Blue Jackets",
-     "sport": "NHL",
-     "odds": 1.67,
-     "prob": 0.583,
-     "start": "2026-12-11T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=88049314-21fa-4330-8c54-23c594f6977c&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "f861213b-99f4-4c83-aa2b-879907736dcd",
-      "88049314-21fa-4330-8c54-23c594f6977c",
-      "e150c73b-3e7a-4dc2-bb8d-d4e312995816"
+      "d1d76480-688c-4a5b-92cc-9bd026a46b12",
+      "84fcd22d-f462-4d52-a3e6-b87f9870a24f",
+      "4f4cd447-407a-46e1-9ce2-6799c9d5ffb5"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=044dd5e7-8f81-4c8a-a663-68b67c5e29f9&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=fbb89cca-a8f9-4ab3-97b8-a814efd0db7e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=88049314-21fa-4330-8c54-23c594f6977c&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=16fae3c4-af48-446b-8374-7700567eada6&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=8547bc2e-783d-4eed-8422-ca4c600369a6&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=84fcd22d-f462-4d52-a3e6-b87f9870a24f&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
      "odds": 3.89,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87614865_1+0ML87614871_1+0ML87614859_3"
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87627286_1+0ML87614861_1+0ML87606047_3"
     },
     {
      "book": "FanDuel",
-     "odds": 3.82,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631231496&selectionId[0]=5662327&marketId[1]=42.631231518&selectionId[1]=25598&marketId[2]=42.631231552&selectionId[2]=25604"
+     "odds": 3.99,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632630998&selectionId[0]=26808803&marketId[1]=42.631231508&selectionId[1]=136344&marketId[2]=42.631350663&selectionId[2]=3319741"
     }
    ]
   }

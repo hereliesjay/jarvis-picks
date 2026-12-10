@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-10T00:30:42+00:00",
+ "updated": "2026-12-10T00:40:46+00:00",
  "last_scan": "2026-12-09T23:48:44+00:00",
  "unit": 4.5,
  "bankroll": 235.62,
@@ -70,7 +70,7 @@
    "to_win": 0.61,
    "min_odds": 1.59,
    "start": "2026-12-10T00:40:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87612275_1",
@@ -2725,74 +2725,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Toronto Maple Leafs @ Dallas Stars",
-   "pick": "Dallas Stars",
-   "opp": "Toronto Maple Leafs",
-   "start": "2026-12-10T00:40:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.54,
-   "prob": 0.6312,
-   "edge": -0.0279,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.58,
-   "why": [
-    "Sharp books give Dallas Stars a 63% chance to win (Toronto Maple Leafs 37%).",
-    "Dallas Stars: 18-9-2, 10-6-0 at home, top: Jason Robertson 15 Goals.",
-    "Toronto Maple Leafs: 11-15-5, 6-4-3 on the road, top: Auston Matthews 15 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Dallas Stars",
-     "list": [
-      "Kyle Capobianco (D, Injured Reserve)",
-      "Radek Faksa (C, Injured Reserve)",
-      "Matt Duchene (C, Injured Reserve)",
-      "Lian Bichsel (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Toronto Maple Leafs",
-     "list": [
-      "Oliver Ekman-Larsson (D, Out)",
-      "Cole McWard (D, Injured Reserve)",
-      "Gavin McKenna (LW, Injured Reserve)",
-      "Chris Tanev (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87612275_1",
-   "prices": {
-    "DraftKings": 1.54,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.54
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87612275_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231084&selectionId=25612",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2483b078-9c13-45ac-8d4d-b55a6700737d&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-09T22:25:52+00:00",
-    1.54,
-    0.6351
-   ],
-   "hist": [
-    [
-     "2026-12-09T22:25:52+00:00",
-     1.54,
-     0.6351
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "San Jose Sharks @ Los Angeles Kings",

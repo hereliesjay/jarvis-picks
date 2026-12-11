@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-11T02:38:56+00:00",
+ "updated": "2026-12-11T02:40:59+00:00",
  "last_scan": "2026-12-10T23:48:38+00:00",
  "unit": 4.5,
  "bankroll": 230.64,
@@ -3275,81 +3275,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Washington Capitals @ Seattle Kraken",
-   "pick": "Washington Capitals",
-   "opp": "Seattle Kraken",
-   "start": "2026-12-11T02:40:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.52,
-   "prob": 0.6479,
-   "edge": -0.0153,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.58,
-   "tier": null,
-   "fair_odds": 1.54,
-   "why": [
-    "Sharp books give Washington Capitals a 65% chance to win (Seattle Kraken 35%).",
-    "Washington Capitals: 15-13-0, 6-6-0 on the road, top: Alex Tuch 16 Goals.",
-    "Seattle Kraken: 14-12-3, 9-6-1 at home, top: Jordan Eberle 10 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Washington Capitals",
-     "list": [
-      "Jakob Chychrun (D, Injured Reserve)",
-      "Jordan Kyrou (RW, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Seattle Kraken",
-     "list": [
-      "Mackie Samoskevich (RW, Injured Reserve)",
-      "Berkly Catton (C, Injured Reserve)",
-      "Philipp Grubauer (G, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87614877_3",
-   "prices": {
-    "DraftKings": 1.52,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.51
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614877_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231453&selectionId=25610",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=00ec634c-3b46-4899-b976-bcfe7c0c5ff3&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-10T16:48:24+00:00",
-    1.56,
-    0.6373
-   ],
-   "hist": [
-    [
-     "2026-12-10T16:48:24+00:00",
-     1.56,
-     0.6373
-    ],
-    [
-     "2026-12-10T19:37:48+00:00",
-     1.52,
-     0.6426
-    ],
-    [
-     "2026-12-10T23:48:38+00:00",
-     1.52,
-     0.6479
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Denver Nuggets @ Golden State Warriors",

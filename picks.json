@@ -1,554 +1,13 @@
 {
  "version": 25,
- "updated": "2026-12-11T05:40:37+00:00",
- "last_scan": "2026-12-10T23:48:38+00:00",
+ "updated": "2026-12-11T06:00:45+00:00",
+ "last_scan": "2026-12-11T06:00:45+00:00",
  "unit": 4.5,
  "bankroll": 226.5,
  "bank_start": 250.0,
  "unit_pct": 0.02,
- "picks": [
-  {
-   "tier": "card",
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Lamar Cardinals @ Portland Pilots",
-   "pick": "Lamar Cardinals",
-   "book": "FanDuel",
-   "odds": 1.87,
-   "now_odds": null,
-   "prob": 0.5346,
-   "edge": -0.0003,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.98,
-   "min_odds": 1.88,
-   "start": "2026-12-10T21:00:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": null,
-   "link": null,
-   "flag": null,
-   "posted_at": "2026-12-10T14:07:17+00:00",
-   "prices": {},
-   "links": {},
-   "fair_odds": 1.87,
-   "now_edge": null,
-   "open": null,
-   "hist": [],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "lean",
-   "sport": "COLLEGE BASKETBALL",
-   "event": "William & Mary Tribe @ Delaware Blue Hens",
-   "pick": "William & Mary Tribe",
-   "book": "FanDuel",
-   "odds": 1.75,
-   "now_odds": 1.75,
-   "prob": 0.5694,
-   "edge": -0.0035,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.84,
-   "min_odds": 1.78,
-   "start": "2026-12-11T00:00:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632606111&selectionId=4532870",
-   "flag": null,
-   "posted_at": "2026-12-10T14:07:17+00:00",
-   "prices": {
-    "FanDuel": 1.75,
-    "theScore Bet": 1.74,
-    "DraftKings": 1.72
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632606111&selectionId=4532870",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e0cfae48-91c2-4ff0-8bfd-4397e45b6857&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87627287_3"
-   },
-   "fair_odds": 1.77,
-   "now_edge": -0.0122,
-   "open": [
-    "2026-12-10T14:07:16+00:00",
-    1.75,
-    0.5694
-   ],
-   "hist": [
-    [
-     "2026-12-10T14:07:16+00:00",
-     1.75,
-     0.5694
-    ],
-    [
-     "2026-12-10T18:13:24+00:00",
-     1.75,
-     0.5644
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "lean",
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Vermont Catamounts @ Merrimack Warriors",
-   "pick": "Merrimack Warriors",
-   "book": "theScore Bet",
-   "odds": 1.54,
-   "now_odds": 1.51,
-   "prob": 0.6482,
-   "edge": -0.0017,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.61,
-   "min_odds": 1.54,
-   "start": "2026-12-11T00:00:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=16fae3c4-af48-446b-8374-7700567eada6&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-10T14:07:17+00:00",
-   "prices": {
-    "theScore Bet": 1.51,
-    "DraftKings": 1.5,
-    "FanDuel": 1.5
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=16fae3c4-af48-446b-8374-7700567eada6&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87627286_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632630998&selectionId=26808803"
-   },
-   "fair_odds": 1.54,
-   "now_edge": -0.0189,
-   "open": [
-    "2026-12-10T14:07:16+00:00",
-    1.54,
-    0.6482
-   ],
-   "hist": [
-    [
-     "2026-12-10T14:07:16+00:00",
-     1.54,
-     0.6482
-    ],
-    [
-     "2026-12-10T18:13:24+00:00",
-     1.51,
-     0.6497
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Mt. St. Mary's Mountaineers @ Coppin St Eagles",
-   "pick": "Coppin St Eagles",
-   "book": "FanDuel",
-   "odds": 1.94,
-   "now_odds": 1.93,
-   "prob": 0.5112,
-   "edge": -0.0082,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 1.06,
-   "min_odds": 2.03,
-   "start": "2026-12-11T00:00:00+00:00",
-   "started": true,
-   "status": "open",
-   "n_sharp": 1,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632631510&selectionId=739764",
-   "flag": null,
-   "posted_at": "2026-12-10T16:48:24+00:00",
-   "prices": {
-    "theScore Bet": 1.91,
-    "DraftKings": 1.93,
-    "FanDuel": 1.93
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=28a8dfc9-6ef6-4815-92fd-1e8273191a3e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87627285_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632631510&selectionId=739764"
-   },
-   "fair_odds": 2.03,
-   "now_edge": -0.0483,
-   "open": [
-    "2026-12-10T14:07:16+00:00",
-    1.94,
-    0.5112
-   ],
-   "hist": [
-    [
-     "2026-12-10T14:07:16+00:00",
-     1.94,
-     0.5112
-    ],
-    [
-     "2026-12-10T18:13:24+00:00",
-     1.93,
-     0.4931
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "lean",
-   "sport": "NHL",
-   "event": "Chicago Blackhawks @ Winnipeg Jets",
-   "pick": "Winnipeg Jets",
-   "book": "theScore Bet",
-   "odds": 1.47,
-   "now_odds": 1.44,
-   "prob": 0.682,
-   "edge": 0.0025,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.53,
-   "min_odds": 1.5,
-   "start": "2026-12-11T00:10:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=044dd5e7-8f81-4c8a-a663-68b67c5e29f9&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": "New injury since posted: Alex Iafallo (Out), Dylan DeMelo (Injured Reserve) \u2014 check the price moved before betting",
-   "posted_at": "2026-12-10T14:07:17+00:00",
-   "prices": {
-    "DraftKings": 1.44,
-    "FanDuel": 1.44,
-    "theScore Bet": 1.43
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614865_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231496&selectionId=5662327",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=044dd5e7-8f81-4c8a-a663-68b67c5e29f9&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.5,
-   "now_edge": -0.0387,
-   "open": [
-    "2026-12-10T14:07:16+00:00",
-    1.47,
-    0.682
-   ],
-   "hist": [
-    [
-     "2026-12-10T14:07:16+00:00",
-     1.47,
-     0.682
-    ],
-    [
-     "2026-12-10T16:48:24+00:00",
-     1.44,
-     0.6724
-    ]
-   ],
-   "injuries": [
-    {
-     "name": "Alex Iafallo",
-     "status": "Out",
-     "at": "2026-12-10T18:13:24+00:00",
-     "edge_then": 0.0025,
-     "edge_now": -0.0317
-    },
-    {
-     "name": "Dylan DeMelo",
-     "status": "Injured Reserve",
-     "at": "2026-12-10T18:13:24+00:00",
-     "edge_then": 0.0025,
-     "edge_now": -0.0317
-    }
-   ],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NBA",
-   "event": "Indiana Pacers @ Washington Wizards",
-   "pick": "Indiana Pacers",
-   "book": "FanDuel",
-   "odds": 1.56,
-   "now_odds": 1.49,
-   "prob": 0.6371,
-   "edge": -0.0061,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.63,
-   "min_odds": 1.53,
-   "start": "2026-12-11T00:10:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350645&selectionId=237481",
-   "flag": null,
-   "posted_at": "2026-12-10T16:48:24+00:00",
-   "prices": {
-    "FanDuel": 1.47,
-    "DraftKings": 1.49,
-    "theScore Bet": 1.47
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350645&selectionId=237481",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606042_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9e9067d4-55b6-427c-87b4-b126fbb058c8&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.53,
-   "now_edge": -0.0231,
-   "open": [
-    "2026-12-10T15:24:46+00:00",
-    1.56,
-    0.6371
-   ],
-   "hist": [
-    [
-     "2026-12-10T15:24:46+00:00",
-     1.56,
-     0.6371
-    ],
-    [
-     "2026-12-10T21:00:58+00:00",
-     1.5,
-     0.6544
-    ],
-    [
-     "2026-12-10T22:25:47+00:00",
-     1.49,
-     0.6556
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Anaheim Ducks @ Montr\u00e9al Canadiens",
-   "pick": "Montr\u00e9al Canadiens",
-   "book": "theScore Bet",
-   "odds": 1.65,
-   "now_odds": 1.58,
-   "prob": 0.5987,
-   "edge": -0.0121,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.73,
-   "min_odds": 1.6,
-   "start": "2026-12-11T00:10:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fbb89cca-a8f9-4ab3-97b8-a814efd0db7e&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-10T16:48:24+00:00",
-   "prices": {
-    "DraftKings": 1.56,
-    "FanDuel": 1.58,
-    "theScore Bet": 1.54
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614871_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231518&selectionId=25598",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fbb89cca-a8f9-4ab3-97b8-a814efd0db7e&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.6,
-   "now_edge": -0.0109,
-   "open": [
-    "2026-12-10T14:07:16+00:00",
-    1.65,
-    0.5957
-   ],
-   "hist": [
-    [
-     "2026-12-10T14:07:16+00:00",
-     1.65,
-     0.5957
-    ],
-    [
-     "2026-12-10T19:37:48+00:00",
-     1.59,
-     0.6147
-    ],
-    [
-     "2026-12-10T23:48:38+00:00",
-     1.58,
-     0.626
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Calgary Flames @ New York Islanders",
-   "pick": "New York Islanders",
-   "book": "theScore Bet",
-   "odds": 1.59,
-   "now_odds": 1.57,
-   "prob": 0.6205,
-   "edge": -0.0134,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.66,
-   "min_odds": 1.61,
-   "start": "2026-12-11T00:10:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8547bc2e-783d-4eed-8422-ca4c600369a6&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-10T16:48:24+00:00",
-   "prices": {
-    "DraftKings": 1.56,
-    "FanDuel": 1.55,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614861_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231508&selectionId=136344",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8547bc2e-783d-4eed-8422-ca4c600369a6&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.6,
-   "now_edge": -0.0214,
-   "open": [
-    "2026-12-10T14:07:16+00:00",
-    1.61,
-    0.6093
-   ],
-   "hist": [
-    [
-     "2026-12-10T14:07:16+00:00",
-     1.61,
-     0.6093
-    ],
-    [
-     "2026-12-10T16:48:24+00:00",
-     1.59,
-     0.6205
-    ],
-    [
-     "2026-12-10T19:37:48+00:00",
-     1.57,
-     0.6261
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "lean",
-   "sport": "NHL",
-   "event": "St Louis Blues @ Utah Mammoth",
-   "pick": "Utah Mammoth",
-   "book": "theScore Bet",
-   "odds": 1.69,
-   "now_odds": 1.69,
-   "prob": 0.595,
-   "edge": 0.0055,
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.78,
-   "min_odds": 1.69,
-   "start": "2026-12-11T02:10:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=90b25747-9fc3-426b-be7b-24da3fd64c7c&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-10T23:48:39+00:00",
-   "prices": {
-    "DraftKings": 1.65,
-    "FanDuel": 1.65,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614869_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631231490&selectionId=83920082",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=90b25747-9fc3-426b-be7b-24da3fd64c7c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.68,
-   "now_edge": 0.0055,
-   "open": [
-    "2026-12-10T16:48:24+00:00",
-    1.71,
-    0.5762
-   ],
-   "hist": [
-    [
-     "2026-12-10T16:48:24+00:00",
-     1.71,
-     0.5762
-    ],
-    [
-     "2026-12-10T19:37:48+00:00",
-     1.7,
-     0.5777
-    ],
-    [
-     "2026-12-10T23:48:38+00:00",
-     1.69,
-     0.595
-    ]
-   ],
-   "injuries": [],
-   "lag": true
-  }
- ],
- "parlays": [
-  {
-   "sport": "icehockey_nhl",
-   "label": "NHL",
-   "book": "theScore Bet",
-   "odds": 2.48,
-   "prob": 0.4009,
-   "ev": -0.0041,
-   "units": 0.5,
-   "legs": [
-    {
-     "pick": "Winnipeg Jets",
-     "event": "Chicago Blackhawks @ Winnipeg Jets",
-     "odds": 1.47,
-     "start": "2026-12-11T00:10:00+00:00"
-    },
-    {
-     "pick": "Tampa Bay Lightning",
-     "event": "Boston Bruins @ Tampa Bay Lightning",
-     "odds": 1.69,
-     "start": "2026-12-11T00:10:00+00:00"
-    }
-   ],
-   "stake": 2.25,
-   "to_win": 3.33
-  },
-  {
-   "sport": "basketball_nba",
-   "label": "NBA",
-   "book": "FanDuel",
-   "odds": 2.57,
-   "prob": 0.3824,
-   "ev": -0.0158,
-   "units": 0.5,
-   "legs": [
-    {
-     "pick": "Indiana Pacers",
-     "event": "Indiana Pacers @ Washington Wizards",
-     "odds": 1.56,
-     "start": "2026-12-11T00:10:00+00:00"
-    },
-    {
-     "pick": "Oklahoma City Thunder",
-     "event": "Oklahoma City Thunder @ Phoenix Suns",
-     "odds": 1.65,
-     "start": "2026-12-11T02:10:00+00:00"
-    }
-   ],
-   "stake": 2.25,
-   "to_win": 3.53
-  }
- ],
+ "picks": [],
+ "parlays": [],
  "record": {
   "lean": {
    "won": 39,
@@ -875,7 +334,7 @@
    "on": true
   }
  },
- "watching": 68,
+ "watching": 2,
  "history": [
   {
    "type": "lean",
@@ -3221,8 +2680,8 @@
   "sports": [
    {
     "sport": "COLLEGE BASKETBALL",
-    "scans": 37,
-    "prices": 1256,
+    "scans": 38,
+    "prices": 1258,
     "edges": 6
    },
    {
@@ -3274,6 +2733,54 @@
    "theScore Bet": 1
   }
  },
- "games": [],
+ "games": [
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Denver Pioneers @ UTSA Roadrunners",
+   "pick": "UTSA Roadrunners",
+   "opp": "Denver Pioneers",
+   "start": "2026-12-11T17:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.7,
+   "prob": 0.5678,
+   "edge": -0.0348,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.76,
+   "why": [
+    "Sharp books give UTSA Roadrunners a 57% chance to win (Denver Pioneers 43%).",
+    "UTSA Roadrunners: 4-6, 3-2 at home, 72.2 pts/game, top: KJ Tenner 12.8 PPG.",
+    "Denver Pioneers: 3-8, 2-6 on the road, 68.6 pts/game, top: Carson Johnson 17.9 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87635761_1",
+   "prices": {
+    "FanDuel": 1.68,
+    "DraftKings": 1.7
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632889503&selectionId=6827228",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87635761_1"
+   },
+   "open": [
+    "2026-12-11T06:00:45+00:00",
+    1.7,
+    0.5678
+   ],
+   "hist": [
+    [
+     "2026-12-11T06:00:45+00:00",
+     1.7,
+     0.5678
+    ]
+   ],
+   "lag": false
+  }
+ ],
  "big_parlays": []
 }

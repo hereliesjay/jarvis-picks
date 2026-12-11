@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-11T19:10:41+00:00",
+ "updated": "2026-12-11T19:32:38+00:00",
  "last_scan": "2026-12-11T18:39:46+00:00",
  "unit": 4.5,
- "bankroll": 226.5,
+ "bankroll": 225.25,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -23,7 +23,7 @@
    "min_odds": 1.88,
    "start": "2026-12-11T17:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -398,11 +398,11 @@
   },
   "card": {
    "won": 42,
-   "lost": 27,
+   "lost": 28,
    "push": 0,
-   "open": 19,
-   "units": 0.39,
-   "dollars": 1.75,
+   "open": 18,
+   "units": 0.14,
+   "dollars": 0.63,
    "clv": -0.0107,
    "clv_n": 67
   },
@@ -418,6 +418,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "UTSA Roadrunners",
+   "event": "Denver Pioneers @ UTSA Roadrunners",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.83,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-11T17:00:00+00:00"
+  },
   {
    "tier": "lean",
    "pick": "Utah Mammoth",
@@ -656,16 +666,6 @@
    "odds": 1.6,
    "units": 0.25,
    "status": "lost",
-   "start": "2026-12-07T01:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Anaheim Ducks",
-   "event": "Winnipeg Jets @ Anaheim Ducks",
-   "sport": "NHL",
-   "odds": 1.69,
-   "units": 0.25,
-   "status": "won",
    "start": "2026-12-07T01:10:00+00:00"
   }
  ],
@@ -3050,8 +3050,8 @@
    "odds": 1.83,
    "units": 0.25,
    "edge": -0.0239,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": null,
    "start": "2026-12-11T17:00:00+00:00"
   },

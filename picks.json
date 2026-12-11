@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-11T05:10:50+00:00",
+ "updated": "2026-12-11T05:40:37+00:00",
  "last_scan": "2026-12-10T23:48:38+00:00",
  "unit": 4.5,
- "bankroll": 225.64,
+ "bankroll": 226.5,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -454,7 +454,7 @@
    "min_odds": 1.69,
    "start": "2026-12-11T02:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=90b25747-9fc3-426b-be7b-24da3fd64c7c&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -551,12 +551,12 @@
  ],
  "record": {
   "lean": {
-   "won": 38,
+   "won": 39,
    "lost": 28,
    "push": 0,
-   "open": 9,
-   "units": -2.11,
-   "dollars": -9.48,
+   "open": 8,
+   "units": -1.94,
+   "dollars": -8.71,
    "clv": -0.0006,
    "clv_n": 56
   },
@@ -592,6 +592,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Utah Mammoth",
+   "event": "St Louis Blues @ Utah Mammoth",
+   "sport": "NHL",
+   "odds": 1.69,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-11T02:10:00+00:00"
+  },
   {
    "tier": "lean",
    "pick": "Winnipeg Jets",
@@ -831,16 +841,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-07T01:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Edmonton Oilers",
-   "event": "Edmonton Oilers @ Chicago Blackhawks",
-   "sport": "NHL",
-   "odds": 1.5,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-07T00:10:00+00:00"
   }
  ],
  "rules": {
@@ -863,8 +863,8 @@
    "on": true
   },
   "icehockey": {
-   "n": 30,
-   "roi": -0.026,
+   "n": 32,
+   "roi": 0.0147,
    "clv": null,
    "on": true
   },
@@ -3196,8 +3196,8 @@
    "odds": 1.69,
    "units": 0.25,
    "edge": 0.0055,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.172,
    "clv": 0.0067,
    "start": "2026-12-11T02:10:00+00:00"
   },

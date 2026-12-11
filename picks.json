@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-11T03:39:46+00:00",
+ "updated": "2026-12-11T03:41:49+00:00",
  "last_scan": "2026-12-10T23:48:38+00:00",
  "unit": 4.5,
  "bankroll": 225.64,
@@ -3274,55 +3274,6 @@
    "theScore Bet": 1
   }
  },
- "games": [
-  {
-   "sport": "NBA",
-   "event": "Houston Rockets @ Los Angeles Clippers",
-   "pick": "Houston Rockets",
-   "opp": "Los Angeles Clippers",
-   "start": "2026-12-11T03:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.25,
-   "prob": 0.783,
-   "edge": -0.0213,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.28,
-   "tier": null,
-   "fair_odds": 1.28,
-   "why": [
-    "Sharp books give Houston Rockets a 78% chance to win (Los Angeles Clippers 20%).",
-    "Houston Rockets: 18-5, 5-4 on the road, 118.4 pts/game, top: Alperen Sengun 22.7 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350696&selectionId=237488",
-   "prices": {
-    "FanDuel": 1.25,
-    "DraftKings": 1.25,
-    "theScore Bet": 1.24
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631350696&selectionId=237488",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87606051_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6e9f39ff-a88e-4207-9f67-dda20322debb&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-10T21:00:58+00:00",
-    1.25,
-    0.7838
-   ],
-   "hist": [
-    [
-     "2026-12-10T21:00:58+00:00",
-     1.25,
-     0.7838
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

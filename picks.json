@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-11T03:10:54+00:00",
+ "updated": "2026-12-11T03:39:46+00:00",
  "last_scan": "2026-12-10T23:48:38+00:00",
  "unit": 4.5,
- "bankroll": 230.64,
+ "bankroll": 225.64,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -338,7 +338,7 @@
    "min_odds": 1.6,
    "start": "2026-12-11T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fbb89cca-a8f9-4ab3-97b8-a814efd0db7e&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -396,7 +396,7 @@
    "min_odds": 1.61,
    "start": "2026-12-11T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8547bc2e-783d-4eed-8422-ca4c600369a6&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -572,21 +572,21 @@
   },
   "card": {
    "won": 42,
-   "lost": 25,
+   "lost": 27,
    "push": 0,
-   "open": 13,
-   "units": 0.89,
-   "dollars": 4.0,
+   "open": 11,
+   "units": 0.39,
+   "dollars": 1.75,
    "clv": -0.0107,
    "clv_n": 67
   },
   "parlay": {
    "won": 3,
-   "lost": 5,
+   "lost": 6,
    "push": 0,
-   "open": 1,
-   "units": 0.35,
-   "dollars": 1.57,
+   "open": 0,
+   "units": -0.15,
+   "dollars": -0.68,
    "clv": null,
    "clv_n": 0
   }
@@ -608,6 +608,26 @@
    "event": "Indiana Pacers @ Washington Wizards",
    "sport": "NBA",
    "odds": 1.56,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-11T00:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Montr\u00e9al Canadiens",
+   "event": "Anaheim Ducks @ Montr\u00e9al Canadiens",
+   "sport": "NHL",
+   "odds": 1.65,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-11T00:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "New York Islanders",
+   "event": "Calgary Flames @ New York Islanders",
+   "sport": "NHL",
+   "odds": 1.59,
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-11T00:10:00+00:00"
@@ -821,26 +841,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-07T00:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Montr\u00e9al Canadiens",
-   "event": "Ottawa Senators @ Montr\u00e9al Canadiens",
-   "sport": "NHL",
-   "odds": 1.85,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-07T00:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "St Louis Blues",
-   "event": "Nashville Predators @ St Louis Blues",
-   "sport": "NHL",
-   "odds": 1.65,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-06T22:10:00+00:00"
   }
  ],
  "rules": {
@@ -863,8 +863,8 @@
    "on": true
   },
   "icehockey": {
-   "n": 29,
-   "roi": 0.0076,
+   "n": 30,
+   "roi": -0.026,
    "clv": null,
    "on": true
   },
@@ -3154,8 +3154,8 @@
    "odds": 1.65,
    "units": 0.25,
    "edge": -0.0121,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0331,
    "start": "2026-12-11T00:10:00+00:00"
   },
@@ -3168,8 +3168,8 @@
    "odds": 1.59,
    "units": 0.25,
    "edge": -0.0134,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0066,
    "start": "2026-12-11T00:10:00+00:00"
   },
@@ -3182,8 +3182,8 @@
    "odds": 2.484,
    "units": 0.5,
    "edge": 0,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.5,
    "clv": null,
    "start": "2026-12-11T00:10:00+00:00"
   },

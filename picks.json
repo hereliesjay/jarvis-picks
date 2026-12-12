@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-12T22:15:56+00:00",
- "last_scan": "2026-12-12T21:00:27+00:00",
+ "updated": "2026-12-12T22:25:05+00:00",
+ "last_scan": "2026-12-12T22:25:05+00:00",
  "unit": 4.5,
  "bankroll": 220.37,
  "bank_start": 250.0,
@@ -194,7 +194,7 @@
    "pick": "Rutgers Scarlet Knights",
    "book": "FanDuel",
    "odds": 1.72,
-   "now_odds": 1.72,
+   "now_odds": null,
    "prob": 0.582,
    "edge": 0.0011,
    "units": 0.25,
@@ -204,34 +204,16 @@
    "start": "2026-12-12T21:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633161818&selectionId=715475",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-12T18:49:41+00:00",
-   "prices": {
-    "FanDuel": 1.72,
-    "DraftKings": 1.68,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633161818&selectionId=715475",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87649902_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=628f7098-5056-40aa-9f6c-562710116076&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.72,
-   "now_edge": 0.0011,
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.72,
-    0.582
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.72,
-     0.582
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -242,7 +224,7 @@
    "pick": "Pacific Tigers",
    "book": "FanDuel",
    "odds": 1.62,
-   "now_odds": 1.62,
+   "now_odds": null,
    "prob": 0.6192,
    "edge": 0.0031,
    "units": 0.25,
@@ -252,34 +234,16 @@
    "start": "2026-12-12T22:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633164963&selectionId=756685",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-12T18:49:41+00:00",
-   "prices": {
-    "FanDuel": 1.62,
-    "DraftKings": 1.6,
-    "theScore Bet": 1.61
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633164963&selectionId=756685",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87649907_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb6431e0-20df-4670-8014-5eea9504a73f&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.62,
-   "now_edge": 0.0031,
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.62,
-    0.6192
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.62,
-     0.6192
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.61,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   }
@@ -637,7 +601,7 @@
    "on": true
   }
  },
- "watching": 123,
+ "watching": 103,
  "history": [
   {
    "type": "lean",
@@ -3227,8 +3191,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 50,
-    "prices": 560,
+    "scans": 51,
+    "prices": 578,
     "edges": 0
    },
    {
@@ -4223,17 +4187,17 @@
    "pick": "Buffalo Sabres",
    "opp": "Anaheim Ducks",
    "start": "2026-12-13T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.77,
-   "prob": 0.5379,
-   "edge": -0.0479,
+   "book": "FanDuel",
+   "odds": 1.78,
+   "prob": 0.5425,
+   "edge": -0.0344,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.86,
+   "fair_odds": 1.84,
    "why": [
     "Sharp books give Buffalo Sabres a 54% chance to win (Anaheim Ducks 46%).",
     "Buffalo Sabres: 13-13-5, 5-8-0 at home, top: Tage Thompson 18 Goals.",
@@ -4256,10 +4220,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87651000_1",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632015087&selectionId=25597",
    "prices": {
     "DraftKings": 1.77,
-    "FanDuel": 1.77,
+    "FanDuel": 1.78,
     "theScore Bet": 1.77
    },
    "links": {
@@ -4277,6 +4241,11 @@
      "2026-12-12T18:49:40+00:00",
      1.77,
      0.5379
+    ],
+    [
+     "2026-12-12T22:25:05+00:00",
+     1.78,
+     0.5425
     ]
    ],
    "lag": false
@@ -4288,18 +4257,18 @@
    "opp": "Chicago Blackhawks",
    "start": "2026-12-13T00:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.48,
-   "prob": 0.6668,
-   "edge": -0.0132,
+   "odds": 1.5,
+   "prob": 0.661,
+   "edge": -0.0085,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.54,
+   "to_win": 0.56,
    "tier": null,
-   "fair_odds": 1.5,
+   "fair_odds": 1.51,
    "why": [
-    "Sharp books give Utah Mammoth a 67% chance to win (Chicago Blackhawks 33%).",
+    "Sharp books give Utah Mammoth a 66% chance to win (Chicago Blackhawks 33%).",
     "Utah Mammoth: 17-13-3, 8-10-1 on the road, top: Logan Cooley 17 Goals.",
     "Chicago Blackhawks: 12-19-2, 8-7-1 at home, top: Roman Kantserov 15 Goals."
    ],
@@ -4327,7 +4296,7 @@
    "prices": {
     "DraftKings": 1.46,
     "FanDuel": 1.45,
-    "theScore Bet": 1.48
+    "theScore Bet": 1.5
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651003_3",
@@ -4344,6 +4313,11 @@
      "2026-12-12T18:49:40+00:00",
      1.48,
      0.6668
+    ],
+    [
+     "2026-12-12T22:25:05+00:00",
+     1.5,
+     0.661
     ]
    ],
    "lag": false
@@ -4356,17 +4330,17 @@
    "start": "2026-12-13T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.5,
-   "prob": 0.6477,
-   "edge": -0.0284,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "prob": 0.6532,
+   "edge": -0.0202,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.56,
    "tier": null,
-   "fair_odds": 1.54,
+   "fair_odds": 1.53,
    "why": [
-    "Sharp books give Florida Panthers a 65% chance to win (Detroit Red Wings 35%).",
+    "Sharp books give Florida Panthers a 65% chance to win (Detroit Red Wings 34%).",
     "Florida Panthers: 19-10-3, 10-6-3 on the road, top: Brady Tkachuk 16 Goals.",
     "Detroit Red Wings: 10-17-4, 5-10-2 at home, top: Lucas Raymond 12 Goals."
    ],
@@ -4408,6 +4382,11 @@
      "2026-12-12T18:49:40+00:00",
      1.5,
      0.6477
+    ],
+    [
+     "2026-12-12T22:25:05+00:00",
+     1.5,
+     0.6532
     ]
    ],
    "lag": false
@@ -4420,15 +4399,15 @@
    "start": "2026-12-13T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.74,
-   "prob": 0.5625,
-   "edge": -0.0213,
+   "prob": 0.5637,
+   "edge": -0.0192,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.83,
    "tier": null,
-   "fair_odds": 1.78,
+   "fair_odds": 1.77,
    "why": [
     "Sharp books give Ottawa Senators a 56% chance to win (Edmonton Oilers 44%).",
     "Ottawa Senators: 22-9-3, 12-3-2 at home, top: Tim Stutzle 17 Goals.",
@@ -4484,17 +4463,17 @@
    "pick": "Vegas Golden Knights",
    "opp": "Toronto Maple Leafs",
    "start": "2026-12-13T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.71,
-   "prob": 0.564,
-   "edge": -0.0356,
+   "book": "theScore Bet",
+   "odds": 1.74,
+   "prob": 0.5561,
+   "edge": -0.0324,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.77,
+   "fair_odds": 1.8,
    "why": [
     "Sharp books give Vegas Golden Knights a 56% chance to win (Toronto Maple Leafs 44%).",
     "Vegas Golden Knights: 19-8-6, 9-4-3 on the road, top: Jack Eichel 13 Goals.",
@@ -4512,11 +4491,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014700&selectionId=13305501",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b61d7306-9161-43fe-8793-07d7ff1a1d89&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.7,
-    "FanDuel": 1.71,
-    "theScore Bet": 1.71
+    "FanDuel": 1.7,
+    "theScore Bet": 1.74
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651013_3",
@@ -4533,6 +4512,11 @@
      "2026-12-12T18:49:40+00:00",
      1.71,
      0.564
+    ],
+    [
+     "2026-12-12T22:25:05+00:00",
+     1.74,
+     0.5561
     ]
    ],
    "lag": false
@@ -5022,15 +5006,15 @@
    "start": "2026-12-13T01:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.54,
-   "prob": 0.6381,
-   "edge": -0.0173,
+   "prob": 0.642,
+   "edge": -0.0113,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.61,
    "tier": null,
-   "fair_odds": 1.57,
+   "fair_odds": 1.56,
    "why": [
     "Sharp books give Dallas Stars a 64% chance to win (St Louis Blues 36%).",
     "Dallas Stars: 19-9-2, 11-6-0 at home, top: Jason Robertson 16 Goals.",
@@ -5410,8 +5394,8 @@
    "start": "2026-12-13T02:10:00+00:00",
    "book": "FanDuel",
    "odds": 1.72,
-   "prob": 0.5594,
-   "edge": -0.0378,
+   "prob": 0.5586,
+   "edge": -0.0393,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -5853,16 +5837,16 @@
    "opp": "Vancouver Canucks",
    "start": "2026-12-13T03:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.4,
-   "prob": 0.7018,
-   "edge": -0.0175,
+   "odds": 1.42,
+   "prob": 0.6987,
+   "edge": -0.0078,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.45,
+   "to_win": 0.47,
    "tier": null,
-   "fair_odds": 1.42,
+   "fair_odds": 1.43,
    "why": [
     "Sharp books give Los Angeles Kings a 70% chance to win (Vancouver Canucks 29%).",
     "Los Angeles Kings: 13-14-2, 6-9-0 at home, top: Artemi Panarin 13 Goals.",
@@ -5888,9 +5872,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.38,
+    "DraftKings": 1.39,
     "FanDuel": 1.38,
-    "theScore Bet": 1.4
+    "theScore Bet": 1.42
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651015_1",
@@ -5907,6 +5891,11 @@
      "2026-12-12T18:49:40+00:00",
      1.4,
      0.7018
+    ],
+    [
+     "2026-12-12T22:25:05+00:00",
+     1.42,
+     0.6987
     ]
    ],
    "lag": false
@@ -5918,18 +5907,18 @@
    "opp": "Seattle Kraken",
    "start": "2026-12-13T03:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.67,
-   "prob": 0.5932,
-   "edge": -0.0093,
+   "odds": 1.57,
+   "prob": 0.6257,
+   "edge": -0.0177,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.75,
+   "to_win": 0.64,
    "tier": null,
-   "fair_odds": 1.69,
+   "fair_odds": 1.6,
    "why": [
-    "Sharp books give Nashville Predators a 59% chance to win (Seattle Kraken 41%).",
+    "Sharp books give Nashville Predators a 63% chance to win (Seattle Kraken 37%).",
     "Nashville Predators: 16-9-7, 8-4-4 on the road, top: Steven Stamkos 18 Goals.",
     "Seattle Kraken: 14-13-3, 9-7-1 at home, top: Jordan Eberle 10 Goals."
    ],
@@ -5945,9 +5934,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ed0d0953-ab92-4b06-bdaf-3452c1093aa7&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.62,
-    "FanDuel": 1.64,
-    "theScore Bet": 1.67
+    "DraftKings": 1.56,
+    "FanDuel": 1.56,
+    "theScore Bet": 1.57
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651017_3",
@@ -5964,6 +5953,11 @@
      "2026-12-12T18:49:40+00:00",
      1.67,
      0.5932
+    ],
+    [
+     "2026-12-12T22:25:05+00:00",
+     1.57,
+     0.6257
     ]
    ],
    "lag": false
@@ -6210,8 +6204,8 @@
    "label": "Safest 4x+",
    "book": "FanDuel",
    "odds": 4.03,
-   "prob": 0.2394,
-   "ev": -0.0345,
+   "prob": 0.2383,
+   "ev": -0.0388,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.82,
@@ -6277,7 +6271,7 @@
      "event": "Vancouver Canucks @ Los Angeles Kings",
      "sport": "NHL",
      "odds": 1.38,
-     "prob": 0.702,
+     "prob": 0.699,
      "start": "2026-12-13T03:10:00+00:00",
      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014789&selectionId=25613",
      "sid": [
@@ -6291,12 +6285,12 @@
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.82,
+     "odds": 3.85,
      "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649910_1+0ML87570946_1+0ML87649921_1+0ML87649926_1+0ML87651015_1"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.87,
+     "odds": 3.93,
      "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ee59ce28-6185-485d-868d-15477144a7d5&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=66cc8a50-872b-4269-90ac-38ba7c28c641&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=481ed495-ef05-49dc-8080-4a57e3fdfe88&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=29832324-4213-48ab-b517-4cee99200245&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
@@ -6305,8 +6299,8 @@
    "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.03,
-   "prob": 0.2373,
-   "ev": -0.0446,
+   "prob": 0.2372,
+   "ev": -0.0452,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.81,
@@ -6326,25 +6320,25 @@
      ]
     },
     {
-     "pick": "New Mexico Lobos",
-     "event": "Saint Mary's Gaels @ New Mexico Lobos",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.43,
-     "prob": 0.696,
-     "start": "2026-12-12T23:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4826d1bc-022a-4b7c-ac7b-8889bbc7fb33&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Ethyn Ewing",
+     "event": "Ethyn Ewing @ Kyler Phillips",
+     "sport": "MMA",
+     "odds": 1.42,
+     "prob": 0.7,
+     "start": "2026-12-13T01:45:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b8a30f0a-2879-450b-bd8a-bfe057f3ac18&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "21491fb3-5cf1-428a-9bff-b62b4a04884a",
-      "4826d1bc-022a-4b7c-ac7b-8889bbc7fb33",
-      "84fd8c88-ad74-4311-af44-7e76541d2342"
+      "051af6eb-3aa8-4275-9fbf-1980fc547a47",
+      "b8a30f0a-2879-450b-bd8a-bfe057f3ac18",
+      "70283261-23cf-4b7b-8c17-52ea7b40abf4"
      ]
     },
     {
      "pick": "Utah Mammoth",
      "event": "Utah Mammoth @ Chicago Blackhawks",
      "sport": "NHL",
-     "odds": 1.48,
-     "prob": 0.667,
+     "odds": 1.5,
+     "prob": 0.661,
      "start": "2026-12-13T00:10:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f966977b-1126-416c-a233-e533a6e3b41c&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
@@ -6354,31 +6348,31 @@
      ]
     },
     {
-     "pick": "UConn Huskies",
-     "event": "Kansas Jayhawks @ UConn Huskies",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.51,
-     "prob": 0.652,
-     "start": "2026-12-13T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb9be9c8-dab3-4e90-a9b1-21f80847a4b2&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Florida Panthers",
+     "event": "Florida Panthers @ Detroit Red Wings",
+     "sport": "NHL",
+     "odds": 1.5,
+     "prob": 0.653,
+     "start": "2026-12-13T00:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=cb08fcc5-3214-4d67-95aa-7678d0b403a7&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "10e506b7-bb96-4ea0-9d3f-18a45d0506bb",
-      "bb9be9c8-dab3-4e90-a9b1-21f80847a4b2",
-      "e55d4c6c-f116-4ef0-9ecd-e8b28475945f"
+      "fb26e750-f241-4f39-b761-a93a5dc21ef8",
+      "cb08fcc5-3214-4d67-95aa-7678d0b403a7",
+      "dadec952-7f9e-4b8f-a546-232ab2564e13"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=36671fb9-1c0f-433c-82ee-5c5813426996&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4826d1bc-022a-4b7c-ac7b-8889bbc7fb33&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f966977b-1126-416c-a233-e533a6e3b41c&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=bb9be9c8-dab3-4e90-a9b1-21f80847a4b2&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=36671fb9-1c0f-433c-82ee-5c5813426996&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b8a30f0a-2879-450b-bd8a-bfe057f3ac18&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f966977b-1126-416c-a233-e533a6e3b41c&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=cb08fcc5-3214-4d67-95aa-7678d0b403a7&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.85,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649913_1+0ML87649914_1+0ML87651003_3+0ML87637038_1"
+     "odds": 3.75,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649913_1+0ML87517355_3+0ML87651003_3+0ML87651009_3"
     },
     {
      "book": "FanDuel",
-     "odds": 3.87,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633156240&selectionId[0]=292295&marketId[1]=42.633158450&selectionId[1]=284243&marketId[2]=42.632014737&selectionId[2]=83920082&marketId[3]=42.632907196&selectionId[3]=332194"
+     "odds": 3.65,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633156240&selectionId[0]=292295&marketId[1]=42.631522309&selectionId[1]=91205630&marketId[2]=42.632014737&selectionId[2]=83920082&marketId[3]=42.632014678&selectionId[3]=25608"
     }
    ]
   }

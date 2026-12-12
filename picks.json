@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-12T22:10:52+00:00",
+ "updated": "2026-12-12T22:15:56+00:00",
  "last_scan": "2026-12-12T21:00:27+00:00",
  "unit": 4.5,
  "bankroll": 220.37,
@@ -3276,53 +3276,6 @@
  },
  "games": [
   {
-   "sport": "MMA",
-   "event": "Nilson Rojas @ Roque Conceicao",
-   "pick": "Roque Conceicao",
-   "opp": "Nilson Rojas",
-   "start": "2026-12-12T22:15:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.48,
-   "prob": 0.6645,
-   "edge": -0.0165,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.54,
-   "tier": null,
-   "fair_odds": 1.5,
-   "why": [
-    "Sharp books give Roque Conceicao a 66% chance to win (Nilson Rojas 33%)."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9ed32d85-1489-4633-ac64-2753a46a3032&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "theScore Bet": 1.48,
-    "DraftKings": 1.46,
-    "FanDuel": 1.44
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9ed32d85-1489-4633-ac64-2753a46a3032&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87570949_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631576759&selectionId=89601927"
-   },
-   "open": [
-    "2026-12-12T19:37:06+00:00",
-    1.48,
-    0.6645
-   ],
-   "hist": [
-    [
-     "2026-12-12T19:37:06+00:00",
-     1.48,
-     0.6645
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Montana Grizzlies @ Cal Poly Mustangs",
    "pick": "Cal Poly Mustangs",
@@ -6351,39 +6304,25 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.04,
-   "prob": 0.2343,
-   "ev": -0.0543,
+   "odds": 4.03,
+   "prob": 0.2373,
+   "ev": -0.0446,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.83,
+   "to_win": 6.81,
    "legs": [
     {
-     "pick": "Ethyn Ewing",
-     "event": "Ethyn Ewing @ Kyler Phillips",
-     "sport": "MMA",
-     "odds": 1.42,
-     "prob": 0.7,
-     "start": "2026-12-13T01:45:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b8a30f0a-2879-450b-bd8a-bfe057f3ac18&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Marquette Golden Eagles",
+     "event": "Mississippi St Bulldogs @ Marquette Golden Eagles",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.26,
+     "prob": 0.785,
+     "start": "2026-12-12T23:30:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=36671fb9-1c0f-433c-82ee-5c5813426996&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "051af6eb-3aa8-4275-9fbf-1980fc547a47",
-      "b8a30f0a-2879-450b-bd8a-bfe057f3ac18",
-      "70283261-23cf-4b7b-8c17-52ea7b40abf4"
-     ]
-    },
-    {
-     "pick": "Brandon Moreno",
-     "event": "Charles Johnson @ Brandon Moreno",
-     "sport": "MMA",
-     "odds": 1.4,
-     "prob": 0.697,
-     "start": "2026-12-13T03:15:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c246167a-8eb1-42f8-ab90-d9c86c5c8ef8&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "561ac1f7-bc1e-4aa3-a861-5d0260924276",
-      "c246167a-8eb1-42f8-ab90-d9c86c5c8ef8",
-      "57679d1d-fcff-404b-a30d-b6eb1e6eea07"
+      "62c33389-c816-492a-ab90-1a072a875b97",
+      "36671fb9-1c0f-433c-82ee-5c5813426996",
+      "db14b9b3-8da9-42c3-8e86-5cbeea1a405e"
      ]
     },
     {
@@ -6401,31 +6340,45 @@
      ]
     },
     {
-     "pick": "Kent State Golden Flashes",
-     "event": "Massachusetts Minutemen @ Kent State Golden Flashes",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.42,
-     "prob": 0.69,
-     "start": "2026-12-13T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1556032f-0022-4094-9712-c9001d7e8fed&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Utah Mammoth",
+     "event": "Utah Mammoth @ Chicago Blackhawks",
+     "sport": "NHL",
+     "odds": 1.48,
+     "prob": 0.667,
+     "start": "2026-12-13T00:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f966977b-1126-416c-a233-e533a6e3b41c&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "1b8d1ac0-0f07-45b1-9a98-4f6bf128f500",
-      "1556032f-0022-4094-9712-c9001d7e8fed",
-      "fe081c4c-36b9-4002-b9a0-76a5fcd72bc1"
+      "82570d42-e2ce-48e3-be94-8c5e0742b2ce",
+      "f966977b-1126-416c-a233-e533a6e3b41c",
+      "57323cb0-a379-42b6-908e-65fe045e1604"
+     ]
+    },
+    {
+     "pick": "UConn Huskies",
+     "event": "Kansas Jayhawks @ UConn Huskies",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.51,
+     "prob": 0.652,
+     "start": "2026-12-13T01:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb9be9c8-dab3-4e90-a9b1-21f80847a4b2&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "10e506b7-bb96-4ea0-9d3f-18a45d0506bb",
+      "bb9be9c8-dab3-4e90-a9b1-21f80847a4b2",
+      "e55d4c6c-f116-4ef0-9ecd-e8b28475945f"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b8a30f0a-2879-450b-bd8a-bfe057f3ac18&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=c246167a-8eb1-42f8-ab90-d9c86c5c8ef8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4826d1bc-022a-4b7c-ac7b-8889bbc7fb33&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=1556032f-0022-4094-9712-c9001d7e8fed&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=36671fb9-1c0f-433c-82ee-5c5813426996&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4826d1bc-022a-4b7c-ac7b-8889bbc7fb33&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f966977b-1126-416c-a233-e533a6e3b41c&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=bb9be9c8-dab3-4e90-a9b1-21f80847a4b2&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.84,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87517355_3+0ML87517356_1+0ML87649914_1+0ML87649922_1"
+     "odds": 3.85,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649913_1+0ML87649914_1+0ML87651003_3+0ML87637038_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.76,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631522309&selectionId[0]=91205630&marketId[1]=42.631522322&selectionId[1]=11860536&marketId[2]=42.633158450&selectionId[2]=284243&marketId[3]=42.633151072&selectionId[3]=671865"
+     "odds": 3.87,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633156240&selectionId[0]=292295&marketId[1]=42.633158450&selectionId[1]=284243&marketId[2]=42.632014737&selectionId[2]=83920082&marketId[3]=42.632907196&selectionId[3]=332194"
     }
    ]
   }

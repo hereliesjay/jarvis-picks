@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-12T21:51:38+00:00",
+ "updated": "2026-12-12T22:00:46+00:00",
  "last_scan": "2026-12-12T21:00:27+00:00",
  "unit": 4.5,
  "bankroll": 220.37,
@@ -250,7 +250,7 @@
    "to_win": 0.7,
    "min_odds": 1.62,
    "start": "2026-12-12T22:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633164963&selectionId=756685",
@@ -3275,151 +3275,6 @@
   }
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "East Tennessee St Buccaneers @ Jacksonville St Gamecocks",
-   "pick": "East Tennessee St Buccaneers",
-   "opp": "Jacksonville St Gamecocks",
-   "start": "2026-12-12T22:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.91,
-   "prob": 0.5014,
-   "edge": -0.0423,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.99,
-   "why": [
-    "Sharp books give East Tennessee St Buccaneers a 50% chance to win (Jacksonville St Gamecocks 50%)."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ded7fc9-60d8-4b1d-b7e8-473eb799375b&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.9,
-    "FanDuel": 1.85,
-    "theScore Bet": 1.91
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87649904_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633168054&selectionId=728325",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ded7fc9-60d8-4b1d-b7e8-473eb799375b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.91,
-    0.5014
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.91,
-     0.5014
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UNC Wilmington Seahawks @ Georgia Southern Eagles",
-   "pick": "UNC Wilmington Seahawks",
-   "opp": "Georgia Southern Eagles",
-   "start": "2026-12-12T22:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.38,
-   "prob": 0.7097,
-   "edge": -0.0206,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.43,
-   "tier": null,
-   "fair_odds": 1.41,
-   "why": [
-    "Sharp books give UNC Wilmington Seahawks a 71% chance to win (Georgia Southern Eagles 28%).",
-    "UNC Wilmington Seahawks: 10-1, 3-1 on the road, 89.4 pts/game, top: Patrick Wessler 20.7 PPG.",
-    "Georgia Southern Eagles: 5-7, 2-2 at home, 80.8 pts/game, top: Dallas Gardner 17.7 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633151929&selectionId=9068255",
-   "prices": {
-    "DraftKings": 1.37,
-    "FanDuel": 1.38,
-    "theScore Bet": 1.38
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87649906_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633151929&selectionId=9068255",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5525cac2-8290-4010-9d65-bdd95e32fe52&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.38,
-    0.7097
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.38,
-     0.7097
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Utah Valley Wolverines @ Pacific Tigers",
-   "pick": "Pacific Tigers",
-   "opp": "Utah Valley Wolverines",
-   "start": "2026-12-12T22:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.62,
-   "prob": 0.6192,
-   "edge": 0.0031,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.4,
-   "tier": "lean",
-   "fair_odds": 1.62,
-   "why": [
-    "Sharp books give Pacific Tigers a 62% chance to win (Utah Valley Wolverines 38%).",
-    "Pacific Tigers: 7-4, 4-0 at home, 74.0 pts/game, top: Jaion Pitt 14.4 PPG.",
-    "Utah Valley Wolverines: 6-3, 2-1 on the road, 79.8 pts/game, top: Dominick Nelson 19.4 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633164963&selectionId=756685",
-   "prices": {
-    "FanDuel": 1.62,
-    "DraftKings": 1.6,
-    "theScore Bet": 1.61
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633164963&selectionId=756685",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87649907_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb6431e0-20df-4670-8014-5eea9504a73f&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.62,
-    0.6192
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.62,
-     0.6192
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Milwaukee Bucks @ Memphis Grizzlies",
@@ -6474,8 +6329,8 @@
    "label": "Safest 4x+",
    "book": "FanDuel",
    "odds": 4.03,
-   "prob": 0.2421,
-   "ev": -0.0237,
+   "prob": 0.2394,
+   "ev": -0.0345,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.82,
@@ -6537,31 +6392,31 @@
      ]
     },
     {
-     "pick": "UNC Wilmington Seahawks",
-     "event": "UNC Wilmington Seahawks @ Georgia Southern Eagles",
-     "sport": "COLLEGE BASKETBALL",
+     "pick": "Los Angeles Kings",
+     "event": "Vancouver Canucks @ Los Angeles Kings",
+     "sport": "NHL",
      "odds": 1.38,
-     "prob": 0.71,
-     "start": "2026-12-12T22:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633151929&selectionId=9068255",
+     "prob": 0.702,
+     "start": "2026-12-13T03:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014789&selectionId=25613",
      "sid": [
       null,
-      "9068255",
-      "36427245"
+      "25613",
+      "36413748"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633154706&selectionId[0]=697707&marketId[1]=42.631576758&selectionId[1]=102561347&marketId[2]=42.633164587&selectionId[2]=716828&marketId[3]=42.633155718&selectionId[3]=4389435&marketId[4]=42.633151929&selectionId[4]=9068255",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633154706&selectionId[0]=697707&marketId[1]=42.631576758&selectionId[1]=102561347&marketId[2]=42.633164587&selectionId[2]=716828&marketId[3]=42.633155718&selectionId[3]=4389435&marketId[4]=42.632014789&selectionId[4]=25613",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.79,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649910_1+0ML87570946_1+0ML87649921_1+0ML87649926_1+0ML87649906_3"
+     "odds": 3.82,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649910_1+0ML87570946_1+0ML87649921_1+0ML87649926_1+0ML87651015_1"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.82,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ee59ce28-6185-485d-868d-15477144a7d5&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=66cc8a50-872b-4269-90ac-38ba7c28c641&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=481ed495-ef05-49dc-8080-4a57e3fdfe88&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=29832324-4213-48ab-b517-4cee99200245&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=5525cac2-8290-4010-9d65-bdd95e32fe52&odds_numerator[4]=2&odds_denominator[4]=1"
+     "odds": 3.87,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ee59ce28-6185-485d-868d-15477144a7d5&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=66cc8a50-872b-4269-90ac-38ba7c28c641&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=481ed495-ef05-49dc-8080-4a57e3fdfe88&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=29832324-4213-48ab-b517-4cee99200245&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   },
@@ -6569,26 +6424,12 @@
    "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.04,
-   "prob": 0.2359,
-   "ev": -0.0478,
+   "prob": 0.2343,
+   "ev": -0.0543,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.83,
    "legs": [
-    {
-     "pick": "Los Angeles Kings",
-     "event": "Vancouver Canucks @ Los Angeles Kings",
-     "sport": "NHL",
-     "odds": 1.4,
-     "prob": 0.702,
-     "start": "2026-12-13T03:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "9d73b847-8eea-45c6-bd12-b9acb9bf2cb7",
-      "b4353f5a-7897-4799-851a-234896fc1ccb",
-      "6e3ff81b-1df5-4da8-89ac-7b6da06346f2"
-     ]
-    },
     {
      "pick": "Ethyn Ewing",
      "event": "Ethyn Ewing @ Kyler Phillips",
@@ -6601,6 +6442,20 @@
       "051af6eb-3aa8-4275-9fbf-1980fc547a47",
       "b8a30f0a-2879-450b-bd8a-bfe057f3ac18",
       "70283261-23cf-4b7b-8c17-52ea7b40abf4"
+     ]
+    },
+    {
+     "pick": "Brandon Moreno",
+     "event": "Charles Johnson @ Brandon Moreno",
+     "sport": "MMA",
+     "odds": 1.4,
+     "prob": 0.697,
+     "start": "2026-12-13T03:15:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c246167a-8eb1-42f8-ab90-d9c86c5c8ef8&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "561ac1f7-bc1e-4aa3-a861-5d0260924276",
+      "c246167a-8eb1-42f8-ab90-d9c86c5c8ef8",
+      "57679d1d-fcff-404b-a30d-b6eb1e6eea07"
      ]
     },
     {
@@ -6632,17 +6487,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b8a30f0a-2879-450b-bd8a-bfe057f3ac18&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4826d1bc-022a-4b7c-ac7b-8889bbc7fb33&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=1556032f-0022-4094-9712-c9001d7e8fed&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b8a30f0a-2879-450b-bd8a-bfe057f3ac18&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=c246167a-8eb1-42f8-ab90-d9c86c5c8ef8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4826d1bc-022a-4b7c-ac7b-8889bbc7fb33&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=1556032f-0022-4094-9712-c9001d7e8fed&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.76,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87651015_1+0ML87517355_3+0ML87649914_1+0ML87649922_1"
+     "odds": 3.84,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87517355_3+0ML87517356_1+0ML87649914_1+0ML87649922_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.7,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632014789&selectionId[0]=25613&marketId[1]=42.631522309&selectionId[1]=91205630&marketId[2]=42.633158450&selectionId[2]=284243&marketId[3]=42.633151072&selectionId[3]=671865"
+     "odds": 3.76,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631522309&selectionId[0]=91205630&marketId[1]=42.631522322&selectionId[1]=11860536&marketId[2]=42.633158450&selectionId[2]=284243&marketId[3]=42.633151072&selectionId[3]=671865"
     }
    ]
   }

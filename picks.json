@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-12T00:00:12+00:00",
+ "updated": "2026-12-12T00:10:16+00:00",
  "last_scan": "2026-12-11T23:48:03+00:00",
  "unit": 4.5,
  "bankroll": 225.25,
@@ -52,7 +52,7 @@
    "to_win": 0.92,
    "min_odds": 1.87,
    "start": "2026-12-12T00:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87614881_1",
@@ -105,7 +105,7 @@
    "to_win": 0.57,
    "min_odds": 1.54,
    "start": "2026-12-12T00:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d63f5126-115b-4896-852e-1bf4a346ea73&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -3238,217 +3238,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Calgary Flames @ Philadelphia Flyers",
-   "pick": "Philadelphia Flyers",
-   "opp": "Calgary Flames",
-   "start": "2026-12-12T00:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.5,
-   "prob": 0.6529,
-   "edge": -0.0207,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.56,
-   "tier": "card",
-   "fair_odds": 1.53,
-   "why": [
-    "Sharp books give Philadelphia Flyers a 65% chance to win (Calgary Flames 34%).",
-    "Philadelphia Flyers: 10-17-6, 5-7-3 at home, top: Matvei Michkov 14 Goals.",
-    "Calgary Flames: 14-17-2, 7-9-1 on the road, top: Joel Farabee 11 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Philadelphia Flyers",
-     "list": [
-      "Porter Martone (RW, Out)",
-      "Dan Vladar (G, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Calgary Flames",
-     "list": [
-      "Jonathan Huberdeau (LW, Injured Reserve)",
-      "Brennan Othmann (LW, Injured Reserve)",
-      "Kevin Bahl (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d63f5126-115b-4896-852e-1bf4a346ea73&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.49,
-    "FanDuel": 1.49,
-    "theScore Bet": 1.5
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614883_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014979&selectionId=25589",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=d63f5126-115b-4896-852e-1bf4a346ea73&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-11T18:39:46+00:00",
-    1.51,
-    0.6512
-   ],
-   "hist": [
-    [
-     "2026-12-11T18:39:46+00:00",
-     1.51,
-     0.6512
-    ],
-    [
-     "2026-12-11T22:25:02+00:00",
-     1.5,
-     0.6529
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "New York Islanders @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes",
-   "opp": "New York Islanders",
-   "start": "2026-12-12T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.25,
-   "prob": 0.7891,
-   "edge": -0.0136,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.28,
-   "tier": null,
-   "fair_odds": 1.27,
-   "why": [
-    "Sharp books give Carolina Hurricanes a 79% chance to win (New York Islanders 19%).",
-    "Carolina Hurricanes: 23-4-3, 11-2-2 at home, top: Sebastian Aho 16 Goals.",
-    "New York Islanders: 14-11-6, 8-3-3 on the road, top: Simon Holmstrom 11 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Carolina Hurricanes",
-     "list": [
-      "Nikolaj Ehlers (LW, Out)"
-     ]
-    },
-    {
-     "team": "New York Islanders",
-     "list": [
-      "Ryan Pulock (D, Out)",
-      "Anthony Duclair (LW, Injured Reserve)",
-      "Kyle Palmieri (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87614879_1",
-   "prices": {
-    "DraftKings": 1.25,
-    "FanDuel": 1.24,
-    "theScore Bet": 1.25
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614879_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014537&selectionId=25607",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ccb52191-6691-47de-9c99-0741a05f3833&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-11T18:39:46+00:00",
-    1.26,
-    0.7849
-   ],
-   "hist": [
-    [
-     "2026-12-11T18:39:46+00:00",
-     1.26,
-     0.7849
-    ],
-    [
-     "2026-12-11T19:40:44+00:00",
-     1.25,
-     0.7855
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "New York Rangers @ Detroit Red Wings",
-   "pick": "Detroit Red Wings",
-   "opp": "New York Rangers",
-   "start": "2026-12-12T00:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.8,
-   "prob": 0.5368,
-   "edge": -0.0338,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.86,
-   "why": [
-    "Sharp books give Detroit Red Wings a 54% chance to win (New York Rangers 46%).",
-    "Detroit Red Wings: 10-17-3, 5-10-1 at home, top: Lucas Raymond 11 Goals.",
-    "New York Rangers: 15-14-2, 4-9-1 on the road, top: Alexis Lafreniere 11 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Detroit Red Wings",
-     "list": [
-      "Michael Rasmussen (C, Out)",
-      "Mason Appleton (C, Injured Reserve)",
-      "Sam Montembeault (G, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "New York Rangers",
-     "list": [
-      "Eeli Tolvanen (RW, Injured Reserve)",
-      "Pavel Dorofeyev (RW, Injured Reserve)",
-      "Gabe Perreault (RW, Injured Reserve)",
-      "Alberts Smits (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9ea1fa64-2f35-4f62-bbf8-2bbe27fa9300&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.77,
-    "FanDuel": 1.78,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87614881_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014590&selectionId=25593",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9ea1fa64-2f35-4f62-bbf8-2bbe27fa9300&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-11T18:39:46+00:00",
-    1.82,
-    0.5404
-   ],
-   "hist": [
-    [
-     "2026-12-11T18:39:46+00:00",
-     1.82,
-     0.5404
-    ],
-    [
-     "2026-12-11T22:25:02+00:00",
-     1.8,
-     0.5368
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "North Carolina Central Eagles @ Drake Bulldogs",

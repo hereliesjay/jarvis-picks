@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-13T22:21:33+00:00",
- "last_scan": "2026-12-13T21:00:52+00:00",
+ "updated": "2026-12-13T22:25:39+00:00",
+ "last_scan": "2026-12-13T22:25:39+00:00",
  "unit": 4.5,
  "bankroll": 220.62,
  "bank_start": 250.0,
@@ -149,7 +149,7 @@
    "pick": "Texas State Bobcats",
    "book": "FanDuel",
    "odds": 1.58,
-   "now_odds": 1.58,
+   "now_odds": null,
    "prob": 0.623,
    "edge": -0.0156,
    "units": 0.25,
@@ -159,34 +159,16 @@
    "start": "2026-12-13T21:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543903&selectionId=732114",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-13T18:59:43+00:00",
-   "prices": {
-    "theScore Bet": 1.54,
-    "DraftKings": 1.56,
-    "FanDuel": 1.58
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=dff8c91b-2c9d-4c43-8043-ef74bd028a50&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87665806_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543903&selectionId=732114"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.61,
-   "now_edge": -0.0156,
-   "open": [
-    "2026-12-13T18:59:43+00:00",
-    1.58,
-    0.623
-   ],
-   "hist": [
-    [
-     "2026-12-13T18:59:43+00:00",
-     1.58,
-     0.623
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -197,49 +179,26 @@
    "pick": "Indiana Pacers",
    "book": "FanDuel",
    "odds": 1.82,
-   "now_odds": 2.0,
+   "now_odds": null,
    "prob": 0.5477,
    "edge": -0.0032,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.92,
-   "min_odds": 2.06,
+   "min_odds": 1.83,
    "start": "2026-12-13T22:10:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552406&selectionId=237481",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-13T18:59:43+00:00",
-   "prices": {
-    "FanDuel": 1.94,
-    "DraftKings": 1.97,
-    "theScore Bet": 2.0
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552406&selectionId=237481",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87659105_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1f3a5c38-2eea-461d-a61a-6d9b1a1dcb8b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 2.06,
-   "now_edge": -0.0291,
-   "open": [
-    "2026-12-13T18:59:43+00:00",
-    1.82,
-    0.5477
-   ],
-   "hist": [
-    [
-     "2026-12-13T18:59:43+00:00",
-     1.82,
-     0.5477
-    ],
-    [
-     "2026-12-13T21:00:52+00:00",
-     2.0,
-     0.4855
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.83,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -250,13 +209,13 @@
    "pick": "Columbus Blue Jackets",
    "book": "theScore Bet",
    "odds": 2.15,
-   "now_odds": 2.15,
+   "now_odds": 2.12,
    "prob": 0.4563,
    "edge": -0.019,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 1.29,
-   "min_odds": 2.2,
+   "min_odds": 2.18,
    "start": "2026-12-13T23:10:00+00:00",
    "started": false,
    "status": "open",
@@ -267,15 +226,15 @@
    "prices": {
     "DraftKings": 2.1,
     "FanDuel": 2.12,
-    "theScore Bet": 2.15
+    "theScore Bet": 2.1
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651025_3",
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014877&selectionId=25592",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a59aedc-bcee-473f-80d7-573d726e665b&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 2.19,
-   "now_edge": -0.019,
+   "fair_odds": 2.18,
+   "now_edge": -0.0274,
    "open": [
     "2026-12-13T18:59:43+00:00",
     2.15,
@@ -286,6 +245,11 @@
      "2026-12-13T18:59:43+00:00",
      2.15,
      0.4563
+    ],
+    [
+     "2026-12-13T22:25:39+00:00",
+     2.12,
+     0.4588
     ]
    ],
    "injuries": [],
@@ -665,7 +629,7 @@
    "on": true
   }
  },
- "watching": 36,
+ "watching": 18,
  "history": [
   {
    "type": "lean",
@@ -3367,8 +3331,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 52,
-    "prices": 584,
+    "scans": 53,
+    "prices": 590,
     "edges": 0
    },
    {
@@ -3693,15 +3657,15 @@
    "start": "2026-12-13T23:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.77,
-   "prob": 0.5437,
-   "edge": -0.0376,
+   "prob": 0.5412,
+   "edge": -0.0421,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.84,
+   "fair_odds": 1.85,
    "why": [
     "Sharp books give New York Rangers a 54% chance to win (Columbus Blue Jackets 46%).",
     "New York Rangers: 16-14-2, 11-5-1 at home, top: Will Cuylle 12 Goals.",
@@ -3723,7 +3687,7 @@
    "prices": {
     "DraftKings": 1.77,
     "FanDuel": 1.75,
-    "theScore Bet": 1.74
+    "theScore Bet": 1.77
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651025_1",
@@ -3861,16 +3825,16 @@
    "opp": "Anaheim Ducks",
    "start": "2026-12-14T00:10:00+00:00",
    "book": "DraftKings",
-   "odds": 1.77,
-   "prob": 0.5464,
-   "edge": -0.0329,
+   "odds": 1.74,
+   "prob": 0.5541,
+   "edge": -0.0359,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.83,
+   "fair_odds": 1.8,
    "why": [
     "Sharp books give Toronto Maple Leafs a 55% chance to win (Anaheim Ducks 45%).",
     "Toronto Maple Leafs: 12-16-5, 6-11-2 at home, top: Auston Matthews 15 Goals.",
@@ -3897,9 +3861,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87651027_1",
    "prices": {
-    "DraftKings": 1.77,
-    "FanDuel": 1.77,
-    "theScore Bet": 1.77
+    "DraftKings": 1.74,
+    "FanDuel": 1.73,
+    "theScore Bet": 1.74
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651027_1",
@@ -3916,6 +3880,11 @@
      "2026-12-13T18:59:43+00:00",
      1.77,
      0.5464
+    ],
+    [
+     "2026-12-13T22:25:39+00:00",
+     1.74,
+     0.5541
     ]
    ],
    "lag": false
@@ -3977,8 +3946,8 @@
    "start": "2026-12-14T01:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.8,
-   "prob": 0.5326,
-   "edge": -0.0413,
+   "prob": 0.5312,
+   "edge": -0.0438,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4176,27 +4145,13 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.05,
-   "prob": 0.2265,
-   "ev": -0.0825,
+   "odds": 4.03,
+   "prob": 0.2286,
+   "ev": -0.0777,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.87,
+   "to_win": 6.83,
    "legs": [
-    {
-     "pick": "UCLA Bruins",
-     "event": "UCLA Bruins @ Washington Huskies",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.23,
-     "prob": 0.816,
-     "start": "2026-12-14T01:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543541&selectionId=697690",
-     "sid": [
-      null,
-      "697690",
-      "36427992"
-     ]
-    },
     {
      "pick": "San Antonio Spurs",
      "event": "Los Angeles Clippers @ San Antonio Spurs",
@@ -4212,40 +4167,45 @@
      ]
     },
     {
-     "pick": "McNeese Cowboys",
-     "event": "McNeese Cowboys @ Loyola Marymount Lions",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.56,
-     "prob": 0.627,
-     "start": "2026-12-14T00:00:06+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543639&selectionId=12091906",
+     "pick": "Buffalo Bills",
+     "event": "Buffalo Bills @ Green Bay Packers",
+     "sport": "NFL",
+     "odds": 1.69,
+     "prob": 0.58,
+     "start": "2026-12-14T01:20:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243664&selectionId=50203",
      "sid": [
       null,
-      "12091906",
-      "36427991"
+      "50203",
+      "36387058"
      ]
     },
     {
-     "pick": "New Orleans Pelicans",
-     "event": "New Orleans Pelicans @ Sacramento Kings",
-     "sport": "NBA",
-     "odds": 1.53,
-     "prob": 0.622,
-     "start": "2026-12-14T02:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552580&selectionId=7379341",
+     "pick": "Toronto Maple Leafs",
+     "event": "Anaheim Ducks @ Toronto Maple Leafs",
+     "sport": "NHL",
+     "odds": 1.73,
+     "prob": 0.554,
+     "start": "2026-12-14T00:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014913&selectionId=25600",
      "sid": [
       null,
-      "7379341",
-      "36432293"
+      "25600",
+      "36413754"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543541&selectionId[0]=697690&marketId[1]=42.633552522&selectionId[1]=237471&marketId[2]=42.633543639&selectionId[2]=12091906&marketId[3]=42.633552580&selectionId[3]=7379341",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633552522&selectionId[0]=237471&marketId[1]=42.630243664&selectionId[1]=50203&marketId[2]=42.632014913&selectionId[2]=25600",
    "alts": [
     {
      "book": "DraftKings",
      "odds": 3.95,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87665807_3+0ML87645603_1+0ML87666077_1+0ML87645604_3"
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87645603_1+0ML84695621_3+0ML87651027_1"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 4.0,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ef747923-8cbd-4c61-bfc9-a7c10255be3e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=0939c985-566e-4e41-af33-b4d84201bfda&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=be5c635c-2dbf-4fe6-8150-1f70c67b32a0&odds_numerator[2]=2&odds_denominator[2]=1"
     }
    ]
   }

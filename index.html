@@ -543,7 +543,7 @@ function whaleSection(S){
     if(g.link&&g.signal!=='pricey')c.append(goBtn(g.link,'Bet at '+g.book));
     w.append(c)});sec.append(w);
   if(tr.length){const tc=el('div','card scroll');tc.style.marginTop='.75rem';tc.append(el('div','sub','Traders being followed'));const t=el('table');const hr=el('tr');['#','Trader','All-time profit','ROI','This month'].forEach((x,i)=>hr.append(el('th',i>1?'r':null,x)));const th=el('thead');th.append(hr);t.append(th);const tb=el('tbody');
-    tr.forEach(x=>{const e=el('tr');e.append(el('td',null,String(x.rank)),el('td',null,x.name),el('td','r pos','+'+usd(x.pnl)),el('td','r',(x.roi*100).toFixed(1)+'%'),el('td','r '+(x.month>0?'pos':x.month<0?'neg':''),(x.month>=0?'+':'-')+usd(Math.abs(x.month))));tb.append(e)});t.append(tb);tc.append(t);sec.append(tc)}
+    tr.forEach(x=>{const e=el('tr');e.append(el('td',null,String(x.rank)),el('td',null,x.name),el('td','r pos','+'+usd(x.pnl)),el('td','r',(x.roi*100).toFixed(1)+'%'),el('td','r '+(x.month>0?'pos':x.month<0?'neg':''),x.month?(x.month>0?'+':'-')+usd(Math.abs(x.month)):'—'));tb.append(e)});t.append(tb);tc.append(t);sec.append(tc)}
   sec.append(el('p','note','Big winners still lose plenty of single bets, and some trade the price, not the result. Use a whale as a second opinion on a pick, not a reason on its own.'));
   S.append(sec)}
 // ---------- how it works ----------

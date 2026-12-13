@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-13T00:44:45+00:00",
+ "updated": "2026-12-13T00:46:48+00:00",
  "last_scan": "2026-12-12T23:48:23+00:00",
  "unit": 4.5,
  "bankroll": 217.39,
@@ -3240,53 +3240,6 @@
  },
  "games": [
   {
-   "sport": "MMA",
-   "event": "Cody Haddon @ Chris Gutierrez",
-   "pick": "Cody Haddon",
-   "opp": "Chris Gutierrez",
-   "start": "2026-12-13T00:45:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.27,
-   "prob": 0.7794,
-   "edge": -0.0101,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.3,
-   "tier": null,
-   "fair_odds": 1.28,
-   "why": [
-    "Sharp books give Cody Haddon a 78% chance to win (Chris Gutierrez 20%)."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631576746&selectionId=72754925",
-   "prices": {
-    "theScore Bet": 1.25,
-    "DraftKings": 1.25,
-    "FanDuel": 1.27
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=398d22f8-3f9e-4dda-9c66-0c21b84d979a&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87570948_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631576746&selectionId=72754925"
-   },
-   "open": [
-    "2026-12-12T19:37:06+00:00",
-    1.27,
-    0.7794
-   ],
-   "hist": [
-    [
-     "2026-12-12T19:37:06+00:00",
-     1.27,
-     0.7794
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Southern Illinois Salukis @ Arkansas-Little Rock Trojans",
    "pick": "Southern Illinois Salukis",
@@ -4851,27 +4804,13 @@
   {
    "label": "Next safest 4x+",
    "book": "DraftKings",
-   "odds": 4.01,
-   "prob": 0.2339,
-   "ev": -0.0633,
+   "odds": 4.03,
+   "prob": 0.2323,
+   "ev": -0.0638,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.76,
+   "to_win": 6.82,
    "legs": [
-    {
-     "pick": "Colorado Buffaloes",
-     "event": "Central Arkansas Bears @ Colorado Buffaloes",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.16,
-     "prob": 0.858,
-     "start": "2026-12-13T02:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87649927_1",
-     "sid": [
-      null,
-      "0ML87649927_1",
-      "35180177"
-     ]
-    },
     {
      "pick": "CSU Northridge Matadors",
      "event": "North Dakota Fighting Hawks @ CSU Northridge Matadors",
@@ -4887,17 +4826,17 @@
      ]
     },
     {
-     "pick": "Cody Haddon",
-     "event": "Cody Haddon @ Chris Gutierrez",
+     "pick": "King Green",
+     "event": "Jared Gordon @ King Green",
      "sport": "MMA",
-     "odds": 1.25,
-     "prob": 0.779,
-     "start": "2026-12-13T00:45:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87570948_3",
+     "odds": 1.44,
+     "prob": 0.677,
+     "start": "2026-12-13T02:45:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593571_1",
      "sid": [
       null,
-      "0ML87570948_3",
-      "35148318"
+      "0ML87593571_1",
+      "35157430"
      ]
     },
     {
@@ -4915,26 +4854,31 @@
      ]
     },
     {
-     "pick": "Murray St Racers",
-     "event": "Murray St Racers @ Santa Clara Broncos",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.54,
-     "prob": 0.638,
-     "start": "2026-12-13T04:59:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87649918_1",
+     "pick": "Nashville Predators",
+     "event": "Nashville Predators @ Seattle Kraken",
+     "sport": "NHL",
+     "odds": 1.56,
+     "prob": 0.626,
+     "start": "2026-12-13T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87651017_3",
      "sid": [
       null,
-      "0ML87649918_1",
-      "35180168"
+      "0ML87651017_3",
+      "35175579"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649927_1+0ML87649929_1+0ML87570948_3+0ML87637038_1+0ML87649918_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87649929_1+0ML87593571_1+0ML87637038_1+0ML87651017_3",
    "alts": [
     {
+     "book": "theScore Bet",
+     "odds": 3.89,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=447b3e53-c6a0-42f1-936a-1a470d882aa0&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=3d90b97b-7bc7-48d2-9c0e-89f69354185c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=bb9be9c8-dab3-4e90-a9b1-21f80847a4b2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ed0d0953-ab92-4b06-bdaf-3452c1093aa7&odds_numerator[3]=2&odds_denominator[3]=1"
+    },
+    {
      "book": "FanDuel",
-     "odds": 3.87,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633176470&selectionId[0]=697643&marketId[1]=42.633178913&selectionId[1]=3530469&marketId[2]=42.631576746&selectionId[2]=72754925&marketId[3]=42.632907196&selectionId[3]=332194&marketId[4]=42.633168011&selectionId[4]=727605"
+     "odds": 3.88,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633178913&selectionId[0]=3530469&marketId[1]=42.631799353&selectionId[1]=80736899&marketId[2]=42.632907196&selectionId[2]=332194&marketId[3]=42.632015294&selectionId[3]=25594"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-13T20:33:00+00:00",
+ "updated": "2026-12-13T20:40:05+00:00",
  "last_scan": "2026-12-13T19:37:44+00:00",
  "unit": 4.5,
  "bankroll": 221.88,
@@ -3447,73 +3447,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Toronto Raptors @ Oklahoma City Thunder",
-   "pick": "Oklahoma City Thunder",
-   "opp": "Toronto Raptors",
-   "start": "2026-12-13T20:40:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.59,
-   "prob": 0.6036,
-   "edge": -0.0403,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.66,
-   "why": [
-    "Sharp books give Oklahoma City Thunder a 60% chance to win (Toronto Raptors 40%).",
-    "Oklahoma City Thunder: 12-12, 6-4 at home, 113.1 pts/game, top: Shai Gilgeous-Alexander 31.3 PPG.",
-    "Toronto Raptors: 10-13, 5-6 on the road, 113.4 pts/game, top: Scottie Barnes 29.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Oklahoma City Thunder",
-     "list": [
-      "Isaiah Hartenstein (C, Out)",
-      "Jalen Williams (G, Out)",
-      "Thomas Sorber (C, Out)",
-      "Cason Wallace (G, Out)"
-     ]
-    },
-    {
-     "team": "Toronto Raptors",
-     "list": [
-      "Collin Murray-Boyles (F, Out)",
-      "Kawhi Leonard (F, Out)",
-      "Trayce Jackson-Davis (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0f38fcc1-52c2-4d5c-940d-500b3acff18f&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.57,
-    "DraftKings": 1.58,
-    "theScore Bet": 1.59
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552281&selectionId=3319741",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87659104_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0f38fcc1-52c2-4d5c-940d-500b3acff18f&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-13T18:59:43+00:00",
-    1.59,
-    0.6036
-   ],
-   "hist": [
-    [
-     "2026-12-13T18:59:43+00:00",
-     1.59,
-     0.6036
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Drexel Dragons @ NJIT Highlanders",
    "pick": "Drexel Dragons",
@@ -4876,63 +4809,68 @@
   },
   {
    "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.02,
-   "prob": 0.2271,
-   "ev": -0.0873,
+   "book": "theScore Bet",
+   "odds": 4.03,
+   "prob": 0.2276,
+   "ev": -0.0832,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.79,
+   "to_win": 6.81,
    "legs": [
     {
-     "pick": "McNeese Cowboys",
-     "event": "McNeese Cowboys @ Loyola Marymount Lions",
+     "pick": "Fairfield Stags",
+     "event": "Le Moyne Dolphins @ Fairfield Stags",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.56,
-     "prob": 0.627,
-     "start": "2026-12-14T00:00:06+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543639&selectionId=12091906",
-     "sid": [
-      null,
-      "12091906",
-      "36427991"
-     ]
-    },
-    {
-     "pick": "Pepperdine Waves",
-     "event": "Pepperdine Waves @ Sacramento St Hornets",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.59,
-     "prob": 0.607,
+     "odds": 1.37,
+     "prob": 0.712,
      "start": "2026-12-13T22:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633544093&selectionId=712841",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=eb4e2fa0-82bf-428a-abd4-aa796fe94fe5&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "712841",
-      "36427963"
+      "9f606898-7ca5-49dd-8d2d-e65e6dcae305",
+      "eb4e2fa0-82bf-428a-abd4-aa796fe94fe5",
+      "6ed78c1f-7aea-4500-8e6f-bf403b5eb410"
      ]
     },
     {
-     "pick": "Portland Pilots",
-     "event": "Eastern Washington Eagles @ Portland Pilots",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.62,
-     "prob": 0.597,
-     "start": "2026-12-13T21:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543231&selectionId=13129",
+     "pick": "Buffalo Bills",
+     "event": "Buffalo Bills @ Green Bay Packers",
+     "sport": "NFL",
+     "odds": 1.69,
+     "prob": 0.58,
+     "start": "2026-12-14T01:20:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0939c985-566e-4e41-af33-b4d84201bfda&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "13129",
-      "36427937"
+      "20d49cf4-2dd6-4eba-93d6-894fad4e73a0",
+      "0939c985-566e-4e41-af33-b4d84201bfda",
+      "a71e2d72-fd67-4269-864e-d90de08b75f4"
+     ]
+    },
+    {
+     "pick": "Central Connecticut St Blue Devils",
+     "event": "Central Connecticut St Blue Devils @ Loyola (MD) Greyhounds",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.74,
+     "prob": 0.551,
+     "start": "2026-12-13T22:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2460fce1-ae8f-44e3-8ab1-4d6c71914224&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "54b0214d-6767-4570-9a68-484a72ff934d",
+      "2460fce1-ae8f-44e3-8ab1-4d6c71914224",
+      "8d24736a-206a-420f-a82c-76b24d8751da"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543639&selectionId[0]=12091906&marketId[1]=42.633544093&selectionId[1]=712841&marketId[2]=42.633543231&selectionId[2]=13129",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=eb4e2fa0-82bf-428a-abd4-aa796fe94fe5&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=0939c985-566e-4e41-af33-b4d84201bfda&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2460fce1-ae8f-44e3-8ab1-4d6c71914224&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.97,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87666077_1+0ML87665799_3+0ML87665803_1"
+     "odds": 3.93,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87666075_1+0ML84695621_3+0ML87666074_3"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 3.96,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633544201&selectionId[0]=692684&marketId[1]=42.630243664&selectionId[1]=50203&marketId[2]=42.633543926&selectionId[2]=2340621"
     }
    ]
   }

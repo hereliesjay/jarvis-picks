@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-13T00:30:54+00:00",
+ "updated": "2026-12-13T00:40:59+00:00",
  "last_scan": "2026-12-12T23:48:23+00:00",
  "unit": 4.5,
  "bankroll": 217.87,
@@ -3239,83 +3239,6 @@
   }
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Orlando Magic @ Philadelphia 76ers",
-   "pick": "Philadelphia 76ers",
-   "opp": "Orlando Magic",
-   "start": "2026-12-13T00:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.79,
-   "prob": 0.5432,
-   "edge": -0.0277,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.84,
-   "why": [
-    "Sharp books give Philadelphia 76ers a 54% chance to win (Orlando Magic 46%).",
-    "Philadelphia 76ers: 18-7, 10-4 at home, 112.1 pts/game, top: Tyrese Maxey 24.5 PPG.",
-    "Orlando Magic: 11-11, 10-4 on the road, 107.9 pts/game, top: Franz Wagner 25.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Philadelphia 76ers",
-     "list": [
-      "Dean Wade (F, Out)",
-      "Jaylen Brown (G, Out)",
-      "Ariel Hukporti (C, Out)"
-     ]
-    },
-    {
-     "team": "Orlando Magic",
-     "list": [
-      "Alex Morales (G, Out)",
-      "Izaiyah Nelson (F, Out)",
-      "Noah Penda (F, Out)",
-      "Jonathan Isaac (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632456484&selectionId=40274538",
-   "prices": {
-    "FanDuel": 1.79,
-    "DraftKings": 1.78,
-    "theScore Bet": 1.77
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632456484&selectionId=40274538",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87632914_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a268b8a-9381-4f36-98ff-5d102d82b41b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.75,
-    0.5565
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.75,
-     0.5565
-    ],
-    [
-     "2026-12-12T21:00:27+00:00",
-     1.74,
-     0.555
-    ],
-    [
-     "2026-12-12T23:48:23+00:00",
-     1.79,
-     0.5432
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "MMA",
    "event": "Cody Haddon @ Chris Gutierrez",

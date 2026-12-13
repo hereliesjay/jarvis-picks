@@ -524,6 +524,28 @@ function boostSection(S){
       const lg=el('button','took-btn','Log this boost in My bets');lg.onclick=()=>{MY.push({key:'boost|'+Date.now(),pick:label()+' (boost)',event:'',sport:'BOOST',start:new Date().toISOString(),tier:'boost',odds:+odds.toFixed(3),stake:st||unitSize(),book:'',at:new Date().toISOString()});saveMy();lg.replaceWith(el('div','meta took','✓ Logged. Mark it won or lost in Results when it settles.'))};res.append(lg)}
     else res.append(el('div','meta','The boosted price is still below the fair price, so it loses money over time even though it looks bigger.'))}
   out()}
+// ---------- whale watch (Polymarket's top sports traders) ----------
+function usd(n){return '$'+Math.round(n).toLocaleString()}
+function wago(ts){const m=Math.round((Date.now()/1000-ts)/60);return m<60?m+'m ago':Math.round(m/60)+'h ago'}
+function whaleSection(S){
+  const W=(FEED&&FEED.whales)||{};const games=W.games||[];const tr=W.traders||[];
+  const sec=el('section','sec');const h=el('h3');h.append('Whale watch',el('span','c','what the best sports traders on Polymarket just bet'));sec.append(h);
+  sec.append(el('p','note','These are the 25 most profitable sports traders on Polymarket, ranked by all-time profit (not bet size). When one of them puts $500+ on a game Jarvis prices, it shows here next to your book\'s price. A whale on a side your book prices at fair or better is the signal worth acting on.'));
+  if(!games.length){const c=el('div','card');c.append(el('div','meta',W.checked?'No whale bets on upcoming games right now. Checked '+wago(W.checked)+'.':'Waiting for the first whale check.'));sec.append(c)}
+  const lab={value:['Whale + value','won'],fair:['Whale, fair price',''],pricey:['Whale, but your book is worse','lost']};
+  const w=el('div','picks');games.forEach(g=>{const c=el('div','card pick'+(g.signal==='value'?' arb':''));
+    const top=el('div');const L=lab[g.signal];top.append(el('span','badge '+L[1],L[0]),el('span','sp',g.sport+', '+until(g.start)));c.append(top);
+    c.append(el('div','pk',g.pick),el('div','meta',g.event));
+    c.append(el('div','meta',(g.n>1?g.n+' top traders':'1 top trader')+' bet '+usd(g.cash)+' on this.'+(g.pm_odds?' They paid about '+fo(g.pm_odds)+'.':'')));
+    const ul=el('div','herol');g.whales.forEach(x=>{const r=el('div','heror');const A=el('div');A.append(el('div','herop1',x.trader),el('div','herop2','#'+x.rank+' all-time, +'+usd(x.pnl)+' profit ('+(x.roi*100).toFixed(1)+'% ROI)'));
+      const B=el('div','heros');B.append(el('div',null,usd(x.cash)),el('div','herop2',wago(x.ts)));r.append(A,B,el('span'));ul.append(r)});c.append(ul);
+    const row=el('div','meta');row.append(g.book+' '+fo(g.odds)+(g.fair_odds?', sharp fair price '+fo(g.fair_odds):'')+(g.edge!=null?' ('+(g.edge>=0?'+':'')+(g.edge*100).toFixed(1)+'% edge)':''));c.append(row);
+    if(g.link&&g.signal!=='pricey')c.append(goBtn(g.link,'Bet at '+g.book));
+    w.append(c)});sec.append(w);
+  if(tr.length){const tc=el('div','card scroll');tc.style.marginTop='.75rem';tc.append(el('div','sub','Traders being followed'));const t=el('table');const hr=el('tr');['#','Trader','All-time profit','ROI','This month'].forEach((x,i)=>hr.append(el('th',i>1?'r':null,x)));const th=el('thead');th.append(hr);t.append(th);const tb=el('tbody');
+    tr.forEach(x=>{const e=el('tr');e.append(el('td',null,String(x.rank)),el('td',null,x.name),el('td','r pos','+'+usd(x.pnl)),el('td','r',(x.roi*100).toFixed(1)+'%'),el('td','r '+(x.month>0?'pos':x.month<0?'neg':''),(x.month>=0?'+':'-')+usd(Math.abs(x.month))));tb.append(e)});t.append(tb);tc.append(t);sec.append(tc)}
+  sec.append(el('p','note','Big winners still lose plenty of single bets, and some trade the price, not the result. Use a whale as a second opinion on a pick, not a reason on its own.'));
+  S.append(sec)}
 // ---------- how it works ----------
 function howSection(S){
   const sec=el('section','sec how');const h=el('h3');h.append('How Jarvis works');sec.append(h);
@@ -546,13 +568,14 @@ function group(s){s=(s||'').toUpperCase();if(s.includes('NBA'))return 'nba';if(s
 let TAB='all';
 function render(){const G=window._G;if(!G)return;
   const T=$('tabs');T.replaceChildren();const total=SPORTS.reduce((a,s)=>a+(G[s.id].games.length||(G[s.id].picks.length+G[s.id].parlays.length)),0);
-  [{id:'all',name:'All'}].concat(SPORTS.map(s=>({id:s.id,name:s.id==='nfl'?'NFL':s.id==='more'?'More':s.name})),[{id:'builder',name:'Parlay builder'},{id:'boost',name:'Boost checker'},{id:'results',name:'Results'},{id:'how',name:'How it works'}]).forEach(t=>{
-    const n=(t.id==='builder'||t.id==='boost'||t.id==='how')?'':t.id==='results'?HIST.filter(r=>r.status!=='open').length:t.id==='all'?total:G[t.id].games.length||(G[t.id].picks.length+G[t.id].parlays.length);
+  [{id:'all',name:'All'}].concat(SPORTS.map(s=>({id:s.id,name:s.id==='nfl'?'NFL':s.id==='more'?'More':s.name})),[{id:'whales',name:'Whale watch'},{id:'builder',name:'Parlay builder'},{id:'boost',name:'Boost checker'},{id:'results',name:'Results'},{id:'how',name:'How it works'}]).forEach(t=>{
+    const n=(t.id==='builder'||t.id==='boost'||t.id==='how')?'':t.id==='whales'?((FEED&&FEED.whales&&FEED.whales.games)||[]).length:t.id==='results'?HIST.filter(r=>r.status!=='open').length:t.id==='all'?total:G[t.id].games.length||(G[t.id].picks.length+G[t.id].parlays.length);
     const b=el('button','tab'+(TAB===t.id?' on':''),t.name);b.append(el('span','n',n));b.onclick=()=>{TAB=t.id;render()};T.append(b)});
   const S=$('sections');S.replaceChildren();
   $('extras').hidden=TAB!=='results';
   if(TAB==='boost'){boostSection(S);return}
   if(TAB==='how'){howSection(S);return}
+  if(TAB==='whales'){whaleSection(S);return}
   if(TAB==='results'){myBetsSection(S);renderResults(S);return}
   if(TAB==='builder'){renderBuilder(S);return}
   if(TAB==='all'){

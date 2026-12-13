@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-13T02:00:09+00:00",
+ "updated": "2026-12-13T02:10:14+00:00",
  "last_scan": "2026-12-12T23:48:23+00:00",
  "unit": 4.5,
  "bankroll": 217.39,
@@ -3240,143 +3240,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Minnesota Timberwolves @ Phoenix Suns",
-   "pick": "Minnesota Timberwolves",
-   "opp": "Phoenix Suns",
-   "start": "2026-12-13T02:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.86,
-   "prob": 0.5295,
-   "edge": -0.0151,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give Minnesota Timberwolves a 53% chance to win (Phoenix Suns 47%).",
-    "Minnesota Timberwolves: 18-7, 8-3 on the road, 115.2 pts/game, top: Ayo Dosunmu 18.0 PPG.",
-    "Phoenix Suns: 10-13, 6-7 at home, 111.9 pts/game, top: Devin Booker 24.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Minnesota Timberwolves",
-     "list": [
-      "Joan Beringer (F, Out)",
-      "Jaylen Clark (G, Out)",
-      "Terrence Shannon Jr. (G, Out)",
-      "LaMelo Ball (G, Out)"
-     ]
-    },
-    {
-     "team": "Phoenix Suns",
-     "list": [
-      "Luke Kennard (G, Out)",
-      "Mark Williams (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632456503&selectionId=237478",
-   "prices": {
-    "FanDuel": 1.86,
-    "DraftKings": 1.8,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632456503&selectionId=237478",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87633012_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=756587d3-0676-4c06-a5ec-1541675cb0b8&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.85,
-    0.5323
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.85,
-     0.5323
-    ],
-    [
-     "2026-12-12T23:48:23+00:00",
-     1.86,
-     0.5295
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Washington Capitals @ Colorado Avalanche",
-   "pick": "Colorado Avalanche",
-   "opp": "Washington Capitals",
-   "start": "2026-12-13T02:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.72,
-   "prob": 0.5586,
-   "edge": -0.0393,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.79,
-   "why": [
-    "Sharp books give Colorado Avalanche a 56% chance to win (Washington Capitals 44%).",
-    "Colorado Avalanche: 20-8-3, 10-1-2 at home, top: Artturi Lehkonen 20 Goals.",
-    "Washington Capitals: 16-13-0, 7-6-0 on the road, top: Alex Tuch 16 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Colorado Avalanche",
-     "list": [
-      "Nathan MacKinnon (C, Injured Reserve)",
-      "Zachary L'Heureux (LW, Injured Reserve)",
-      "Scott Wedgewood (G, Out)",
-      "Josh Manson (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Washington Capitals",
-     "list": [
-      "Jakob Chychrun (D, Injured Reserve)",
-      "Jordan Kyrou (RW, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014775&selectionId=25602",
-   "prices": {
-    "DraftKings": 1.7,
-    "FanDuel": 1.72,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651023_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014775&selectionId=25602",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=800058d4-2db3-413a-bd25-538d3ee44bab&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-12T18:49:40+00:00",
-    1.72,
-    0.5594
-   ],
-   "hist": [
-    [
-     "2026-12-12T18:49:40+00:00",
-     1.72,
-     0.5594
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "MMA",
    "event": "Christopher Ewert @ Damian Pinas",
    "pick": "Damian Pinas",
@@ -4134,73 +3997,6 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.01,
-   "prob": 0.2278,
-   "ev": -0.0871,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.76,
-   "legs": [
-    {
-     "pick": "Los Angeles Kings",
-     "event": "Vancouver Canucks @ Los Angeles Kings",
-     "sport": "NHL",
-     "odds": 1.42,
-     "prob": 0.699,
-     "start": "2026-12-13T03:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "9d73b847-8eea-45c6-bd12-b9acb9bf2cb7",
-      "b4353f5a-7897-4799-851a-234896fc1ccb",
-      "6e3ff81b-1df5-4da8-89ac-7b6da06346f2"
-     ]
-    },
-    {
-     "pick": "Charles Oliveira",
-     "event": "Diego Lopes @ Charles Oliveira",
-     "sport": "MMA",
-     "odds": 1.65,
-     "prob": 0.584,
-     "start": "2026-12-13T04:15:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c81a5d7d-7453-488f-bfdd-c5f1e3a1ab04&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "a9e1ab58-ad8a-40bd-8dbd-3c643ca46643",
-      "c81a5d7d-7453-488f-bfdd-c5f1e3a1ab04",
-      "9292b1e3-555d-4785-b5b7-04e7b9b9ac5b"
-     ]
-    },
-    {
-     "pick": "Colorado Avalanche",
-     "event": "Washington Capitals @ Colorado Avalanche",
-     "sport": "NHL",
-     "odds": 1.71,
-     "prob": 0.559,
-     "start": "2026-12-13T02:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=800058d4-2db3-413a-bd25-538d3ee44bab&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "0b960a05-cd7e-4732-8517-8d2069ed0caa",
-      "800058d4-2db3-413a-bd25-538d3ee44bab",
-      "280944b3-b22a-4991-8eb1-3fca155e2c6b"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=c81a5d7d-7453-488f-bfdd-c5f1e3a1ab04&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=800058d4-2db3-413a-bd25-538d3ee44bab&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.83,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87651015_1+0ML86591674_1+0ML87651023_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.99,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632014789&selectionId[0]=25613&marketId[1]=42.617827896&selectionId[1]=4867822&marketId[2]=42.632014775&selectionId[2]=25602"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
    "book": "DraftKings",
    "odds": 4.02,
    "prob": 0.2275,
@@ -4272,6 +4068,87 @@
      "book": "FanDuel",
      "odds": 3.85,
      "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633178913&selectionId[0]=3530469&marketId[1]=42.631522322&selectionId[1]=11860536&marketId[2]=42.633168011&selectionId[2]=727605&marketId[3]=42.617827911&selectionId[3]=21722486"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.5,
+   "prob": 0.1984,
+   "ev": -0.1079,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 7.87,
+   "legs": [
+    {
+     "pick": "Los Angeles Kings",
+     "event": "Vancouver Canucks @ Los Angeles Kings",
+     "sport": "NHL",
+     "odds": 1.39,
+     "prob": 0.699,
+     "start": "2026-12-13T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87651015_1",
+     "sid": [
+      null,
+      "0ML87651015_1",
+      "35175578"
+     ]
+    },
+    {
+     "pick": "King Green",
+     "event": "Jared Gordon @ King Green",
+     "sport": "MMA",
+     "odds": 1.44,
+     "prob": 0.677,
+     "start": "2026-12-13T02:45:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593571_1",
+     "sid": [
+      null,
+      "0ML87593571_1",
+      "35157430"
+     ]
+    },
+    {
+     "pick": "Denver Nuggets",
+     "event": "Denver Nuggets @ Utah Jazz",
+     "sport": "NBA",
+     "odds": 1.44,
+     "prob": 0.67,
+     "start": "2026-12-13T02:40:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87633013_3",
+     "sid": [
+      null,
+      "0ML87633013_3",
+      "35173530"
+     ]
+    },
+    {
+     "pick": "Nashville Predators",
+     "event": "Nashville Predators @ Seattle Kraken",
+     "sport": "NHL",
+     "odds": 1.56,
+     "prob": 0.626,
+     "start": "2026-12-13T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87651017_3",
+     "sid": [
+      null,
+      "0ML87651017_3",
+      "35175579"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87651015_1+0ML87593571_1+0ML87633013_3+0ML87651017_3",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 4.59,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b4353f5a-7897-4799-851a-234896fc1ccb&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=3d90b97b-7bc7-48d2-9c0e-89f69354185c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=bacd8c27-4b1c-4546-9de9-120d72eafdfe&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ed0d0953-ab92-4b06-bdaf-3452c1093aa7&odds_numerator[3]=2&odds_denominator[3]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.5,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632014789&selectionId[0]=25613&marketId[1]=42.631799353&selectionId[1]=80736899&marketId[2]=42.632456493&selectionId[2]=237492&marketId[3]=42.632015294&selectionId[3]=25594"
     }
    ]
   }

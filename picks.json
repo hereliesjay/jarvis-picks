@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-13T20:02:39+00:00",
+ "updated": "2026-12-13T20:10:43+00:00",
  "last_scan": "2026-12-13T19:37:44+00:00",
  "unit": 4.5,
  "bankroll": 221.88,
@@ -3447,72 +3447,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Boston Celtics @ Brooklyn Nets",
-   "pick": "Boston Celtics",
-   "opp": "Brooklyn Nets",
-   "start": "2026-12-13T20:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.37,
-   "prob": 0.719,
-   "edge": -0.015,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.42,
-   "tier": null,
-   "fair_odds": 1.39,
-   "why": [
-    "Sharp books give Boston Celtics a 72% chance to win (Brooklyn Nets 27%).",
-    "Boston Celtics: 16-8, 7-2 at home, 111.3 pts/game, top: Jayson Tatum 26.3 PPG.",
-    "Brooklyn Nets: 8-15, 6-8 on the road, 111.3 pts/game, top: Julius Randle 22.4 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Boston Celtics",
-     "list": [
-      "Neemias Queta (C, Out)",
-      "Paul George (F, Out)",
-      "Payton Pritchard (G, Out)"
-     ]
-    },
-    {
-     "team": "Brooklyn Nets",
-     "list": [
-      "Grant Nelson (F, Out)",
-      "Moritz Wagner (C, Out)",
-      "Nolan Traore (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87659029_3",
-   "prices": {
-    "FanDuel": 1.36,
-    "DraftKings": 1.37,
-    "theScore Bet": 1.36
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633551990&selectionId=60427",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87659029_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2771114d-7c36-4b40-8853-975b23535855&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-13T18:59:43+00:00",
-    1.37,
-    0.719
-   ],
-   "hist": [
-    [
-     "2026-12-13T18:59:43+00:00",
-     1.37,
-     0.719
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "LSU Tigers @ Houston Cougars",
    "pick": "Houston Cougars",
@@ -4924,41 +4858,80 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.12,
-   "prob": 0.2293,
-   "ev": -0.0545,
+   "odds": 4.04,
+   "prob": 0.2336,
+   "ev": -0.0555,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 7.03,
+   "to_win": 6.85,
    "legs": [
     {
-     "pick": "UCLA Bruins",
-     "event": "UCLA Bruins @ Washington Huskies",
+     "pick": "Texas State Bobcats",
+     "event": "Texas State Bobcats @ North Texas Mean Green",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.23,
-     "prob": 0.816,
-     "start": "2026-12-14T01:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543541&selectionId=697690",
+     "odds": 1.58,
+     "prob": 0.623,
+     "start": "2026-12-13T21:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543903&selectionId=732114",
      "sid": [
       null,
-      "697690",
-      "36427992"
+      "732114",
+      "36427959"
      ]
     },
     {
-     "pick": "Boston Celtics",
-     "event": "Boston Celtics @ Brooklyn Nets",
-     "sport": "NBA",
-     "odds": 1.36,
-     "prob": 0.719,
-     "start": "2026-12-13T20:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633551990&selectionId=60427",
+     "pick": "Drexel Dragons",
+     "event": "Drexel Dragons @ NJIT Highlanders",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.58,
+     "prob": 0.613,
+     "start": "2026-12-13T21:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543870&selectionId=754279",
      "sid": [
       null,
-      "60427",
-      "36432287"
+      "754279",
+      "36427946"
      ]
     },
+    {
+     "pick": "Vermont Catamounts",
+     "event": "Northeastern Huskies @ Vermont Catamounts",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.62,
+     "prob": 0.612,
+     "start": "2026-12-13T21:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543175&selectionId=723288",
+     "sid": [
+      null,
+      "723288",
+      "36427936"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543903&selectionId[0]=732114&marketId[1]=42.633543870&selectionId[1]=754279&marketId[2]=42.633543175&selectionId[2]=723288",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.82,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87665806_3+0ML87666071_3+0ML87666073_1"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.89,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=dff8c91b-2c9d-4c43-8043-ef74bd028a50&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=c5a7d3ba-b204-4ec9-baeb-c381eb6d0800&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ddb030aa-d6eb-484e-bb36-3382f2661bb6&odds_numerator[2]=2&odds_denominator[2]=1"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.02,
+   "prob": 0.2271,
+   "ev": -0.0873,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.79,
+   "legs": [
     {
      "pick": "McNeese Cowboys",
      "event": "McNeese Cowboys @ Loyola Marymount Lions",
@@ -4974,93 +4947,40 @@
      ]
     },
     {
-     "pick": "Texas State Bobcats",
-     "event": "Texas State Bobcats @ North Texas Mean Green",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.58,
-     "prob": 0.623,
-     "start": "2026-12-13T21:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543903&selectionId=732114",
-     "sid": [
-      null,
-      "732114",
-      "36427959"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543541&selectionId[0]=697690&marketId[1]=42.633551990&selectionId[1]=60427&marketId[2]=42.633543639&selectionId[2]=12091906&marketId[3]=42.633543903&selectionId[3]=732114",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.98,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87665807_3+0ML87659029_3+0ML87666077_1+0ML87665806_3"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.02,
-   "prob": 0.2275,
-   "ev": -0.0855,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.79,
-   "legs": [
-    {
-     "pick": "Drexel Dragons",
-     "event": "Drexel Dragons @ NJIT Highlanders",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.57,
-     "prob": 0.613,
-     "start": "2026-12-13T21:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c5a7d3ba-b204-4ec9-baeb-c381eb6d0800&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "778bc79c-abb5-42a7-b562-8605a9d95fbf",
-      "c5a7d3ba-b204-4ec9-baeb-c381eb6d0800",
-      "4ea7a35e-3760-400e-bf4c-176588b35b48"
-     ]
-    },
-    {
-     "pick": "Vermont Catamounts",
-     "event": "Northeastern Huskies @ Vermont Catamounts",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.61,
-     "prob": 0.612,
-     "start": "2026-12-13T21:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ddb030aa-d6eb-484e-bb36-3382f2661bb6&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "a2071b8b-e1eb-4742-a842-5ef541d16dca",
-      "ddb030aa-d6eb-484e-bb36-3382f2661bb6",
-      "0d340a99-5449-4f3b-8f6f-f669e44f4be9"
-     ]
-    },
-    {
      "pick": "Pepperdine Waves",
      "event": "Pepperdine Waves @ Sacramento St Hornets",
      "sport": "COLLEGE BASKETBALL",
      "odds": 1.59,
      "prob": 0.607,
      "start": "2026-12-13T22:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1d21bf2e-2ec4-4ab4-9ad0-c60567a69384&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633544093&selectionId=712841",
      "sid": [
-      "706f3cfe-129c-4e64-aafd-2c568c02cbff",
-      "1d21bf2e-2ec4-4ab4-9ad0-c60567a69384",
-      "b4d72c7c-18e5-441f-895a-ea9924498917"
+      null,
+      "712841",
+      "36427963"
+     ]
+    },
+    {
+     "pick": "Portland Pilots",
+     "event": "Eastern Washington Eagles @ Portland Pilots",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.62,
+     "prob": 0.597,
+     "start": "2026-12-13T21:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543231&selectionId=13129",
+     "sid": [
+      null,
+      "13129",
+      "36427937"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=c5a7d3ba-b204-4ec9-baeb-c381eb6d0800&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ddb030aa-d6eb-484e-bb36-3382f2661bb6&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=1d21bf2e-2ec4-4ab4-9ad0-c60567a69384&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543639&selectionId[0]=12091906&marketId[1]=42.633544093&selectionId[1]=712841&marketId[2]=42.633543231&selectionId[2]=13129",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.92,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87666071_3+0ML87666073_1+0ML87665799_3"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.07,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543870&selectionId[0]=754279&marketId[1]=42.633543175&selectionId[1]=723288&marketId[2]=42.633544093&selectionId[2]=712841"
+     "odds": 3.97,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87666077_1+0ML87665799_3+0ML87665803_1"
     }
    ]
   }

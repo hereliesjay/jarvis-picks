@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-13T21:30:59+00:00",
+ "updated": "2026-12-13T21:40:21+00:00",
  "last_scan": "2026-12-13T21:00:52+00:00",
  "unit": 4.5,
  "bankroll": 220.62,
@@ -3415,10 +3415,239 @@
   }
  },
  "whales": {
-  "games": [],
-  "traders": [],
-  "checked": null,
-  "n_bets": 0
+  "games": [
+   {
+    "key": "da1f721bc9aa6db90dd73d1f7796417b|Indiana Pacers",
+    "sport": "NBA",
+    "event": "Detroit Pistons @ Indiana Pacers",
+    "pick": "Indiana Pacers",
+    "start": "2026-12-13T22:10:00+00:00",
+    "book": "theScore Bet",
+    "odds": 2.0,
+    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1f3a5c38-2eea-461d-a61a-6d9b1a1dcb8b&odds_numerator[0]=2&odds_denominator[0]=1",
+    "edge": -0.0291,
+    "fair_odds": 2.06,
+    "pm_odds": 2.04,
+    "cash": 120280,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 9208020,
+      "roi": 0.0197,
+      "month": 0,
+      "cash": 120280,
+      "ts": 1797196534
+     }
+    ]
+   }
+  ],
+  "traders": [
+   {
+    "name": "swisstony",
+    "rank": 1,
+    "pnl": 18482406,
+    "vol": 1850584186,
+    "roi": 0.01,
+    "month": 0
+   },
+   {
+    "name": "RN1",
+    "rank": 2,
+    "pnl": 12657167,
+    "vol": 1470244723,
+    "roi": 0.0086,
+    "month": 0
+   },
+   {
+    "name": "kch123",
+    "rank": 3,
+    "pnl": 11449802,
+    "vol": 292445592,
+    "roi": 0.0392,
+    "month": 0
+   },
+   {
+    "name": "BreakTheBank",
+    "rank": 4,
+    "pnl": 9208020,
+    "vol": 467161345,
+    "roi": 0.0197,
+    "month": 0
+   },
+   {
+    "name": "mintblade",
+    "rank": 5,
+    "pnl": 9110690,
+    "vol": 17759922,
+    "roi": 0.513,
+    "month": 0
+   },
+   {
+    "name": "fishalive",
+    "rank": 6,
+    "pnl": 8998447,
+    "vol": 13281460,
+    "roi": 0.6775,
+    "month": 0
+   },
+   {
+    "name": "frostrizz",
+    "rank": 7,
+    "pnl": 8801838,
+    "vol": 23091318,
+    "roi": 0.3812,
+    "month": 0
+   },
+   {
+    "name": "sparklingwater123",
+    "rank": 8,
+    "pnl": 8350188,
+    "vol": 19001699,
+    "roi": 0.4394,
+    "month": 0
+   },
+   {
+    "name": "GRIMDRIP",
+    "rank": 9,
+    "pnl": 7512275,
+    "vol": 13603969,
+    "roi": 0.5522,
+    "month": 0
+   },
+   {
+    "name": "DEEDDIT",
+    "rank": 10,
+    "pnl": 7469951,
+    "vol": 72132443,
+    "roi": 0.1036,
+    "month": 0
+   },
+   {
+    "name": "endlessFate",
+    "rank": 11,
+    "pnl": 7249616,
+    "vol": 26282165,
+    "roi": 0.2758,
+    "month": 0
+   },
+   {
+    "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+    "rank": 12,
+    "pnl": 6208156,
+    "vol": 1363511142,
+    "roi": 0.0046,
+    "month": 3917263
+   },
+   {
+    "name": "beachboy4",
+    "rank": 13,
+    "pnl": 5833300,
+    "vol": 238876940,
+    "roi": 0.0244,
+    "month": 0
+   },
+   {
+    "name": "KeyTransporter",
+    "rank": 14,
+    "pnl": 5711460,
+    "vol": 20086062,
+    "roi": 0.2843,
+    "month": 0
+   },
+   {
+    "name": "gmanas",
+    "rank": 15,
+    "pnl": 4691022,
+    "vol": 488323047,
+    "roi": 0.0096,
+    "month": 0
+   },
+   {
+    "name": "0x006cc834Cc092684F1B56626E23BEdB3835c16ea-1729683673397",
+    "rank": 16,
+    "pnl": 4682938,
+    "vol": 62968832,
+    "roi": 0.0744,
+    "month": 0
+   },
+   {
+    "name": "432614799197",
+    "rank": 17,
+    "pnl": 4526176,
+    "vol": 185491942,
+    "roi": 0.0244,
+    "month": 0
+   },
+   {
+    "name": "sainttroplay",
+    "rank": 18,
+    "pnl": 4420553,
+    "vol": 12348296,
+    "roi": 0.358,
+    "month": 0
+   },
+   {
+    "name": "vito3corleone",
+    "rank": 19,
+    "pnl": 4328171,
+    "vol": 17115021,
+    "roi": 0.2529,
+    "month": 0
+   },
+   {
+    "name": "Allezpapa",
+    "rank": 20,
+    "pnl": 4149050,
+    "vol": 54987268,
+    "roi": 0.0755,
+    "month": 0
+   },
+   {
+    "name": "Flaznorp",
+    "rank": 21,
+    "pnl": 4063600,
+    "vol": 799598982,
+    "roi": 0.0051,
+    "month": 2093172
+   },
+   {
+    "name": "DrPufferfish",
+    "rank": 22,
+    "pnl": 3897328,
+    "vol": 247711981,
+    "roi": 0.0157,
+    "month": 0
+   },
+   {
+    "name": "primm",
+    "rank": 23,
+    "pnl": 3864684,
+    "vol": 77301122,
+    "roi": 0.05,
+    "month": 397212
+   },
+   {
+    "name": "Inaccuratestake",
+    "rank": 24,
+    "pnl": 3849969,
+    "vol": 27234759,
+    "roi": 0.1414,
+    "month": 0
+   },
+   {
+    "name": "reachingthesky",
+    "rank": 25,
+    "pnl": 3742635,
+    "vol": 13750267,
+    "roi": 0.2722,
+    "month": 0
+   }
+  ],
+  "checked": 1797198002.5915122,
+  "n_bets": 12
  },
  "games": [
   {

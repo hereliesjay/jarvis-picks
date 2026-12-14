@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-14T22:14:54+00:00",
- "last_scan": "2026-12-14T21:00:30+00:00",
+ "updated": "2026-12-14T22:26:02+00:00",
+ "last_scan": "2026-12-14T22:26:02+00:00",
  "unit": 4.5,
  "bankroll": 219.25,
  "bank_start": 250.0,
@@ -3576,8 +3576,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 55,
-    "prices": 602,
+    "scans": 56,
+    "prices": 610,
     "edges": 0
    },
    {
@@ -3935,8 +3935,8 @@
    "start": "2026-12-15T00:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.82,
-   "prob": 0.5289,
-   "edge": -0.0374,
+   "prob": 0.5292,
+   "edge": -0.0368,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4254,17 +4254,17 @@
    "pick": "Montr\u00e9al Canadiens",
    "opp": "Edmonton Oilers",
    "start": "2026-12-15T00:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.88,
-   "prob": 0.5105,
-   "edge": -0.0403,
+   "book": "DraftKings",
+   "odds": 1.87,
+   "prob": 0.513,
+   "edge": -0.0407,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.96,
+   "fair_odds": 1.95,
    "why": [
     "Sharp books give Montr\u00e9al Canadiens a 51% chance to win (Edmonton Oilers 49%).",
     "Montr\u00e9al Canadiens: 16-12-6, 6-8-4 at home, top: Cole Caufield 13 Goals.",
@@ -4290,10 +4290,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632646675&selectionId=25598",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87675862_1",
    "prices": {
     "DraftKings": 1.87,
-    "FanDuel": 1.88,
+    "FanDuel": 1.8,
     "theScore Bet": 1.87
    },
    "links": {
@@ -4311,6 +4311,11 @@
      "2026-12-14T19:09:45+00:00",
      1.88,
      0.5105
+    ],
+    [
+     "2026-12-14T22:26:02+00:00",
+     1.87,
+     0.513
     ]
    ],
    "lag": false
@@ -4867,18 +4872,18 @@
    "opp": "Utah Mammoth",
    "start": "2026-12-15T02:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.69,
-   "prob": 0.5845,
-   "edge": -0.0121,
+   "odds": 1.67,
+   "prob": 0.5911,
+   "edge": -0.0128,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.78,
+   "to_win": 0.75,
    "tier": null,
-   "fair_odds": 1.71,
+   "fair_odds": 1.69,
    "why": [
-    "Sharp books give Colorado Avalanche a 58% chance to win (Utah Mammoth 42%).",
+    "Sharp books give Colorado Avalanche a 59% chance to win (Utah Mammoth 41%).",
     "Colorado Avalanche: 20-9-3, 10-2-2 at home, top: Artturi Lehkonen 20 Goals.",
     "Utah Mammoth: 18-13-3, 9-3-2 at home, top: Logan Cooley 17 Goals."
    ],
@@ -4903,9 +4908,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6dab5c09-899c-4342-be8d-504c1d6e0575&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.68,
-    "FanDuel": 1.68,
-    "theScore Bet": 1.69
+    "DraftKings": 1.65,
+    "FanDuel": 1.62,
+    "theScore Bet": 1.67
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87675864_1",
@@ -4922,6 +4927,11 @@
      "2026-12-14T19:09:45+00:00",
      1.69,
      0.5845
+    ],
+    [
+     "2026-12-14T22:26:02+00:00",
+     1.67,
+     0.5911
     ]
    ],
    "lag": false
@@ -5172,17 +5182,17 @@
    "start": "2026-12-15T03:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.48,
-   "prob": 0.6656,
-   "edge": -0.0149,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.54,
+   "prob": 0.6586,
+   "edge": -0.0252,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.5,
+   "fair_odds": 1.52,
    "why": [
-    "Sharp books give San Jose Sharks a 67% chance to win (Vancouver Canucks 33%).",
+    "Sharp books give San Jose Sharks a 66% chance to win (Vancouver Canucks 34%).",
     "San Jose Sharks: 15-18-3, 9-7-1 at home, top: Macklin Celebrini 15 Goals.",
     "Vancouver Canucks: 7-26-2, 5-12-2 on the road, top: Jonathan Lekkerimaki 10 Goals."
    ],
@@ -5227,6 +5237,11 @@
      "2026-12-14T19:09:45+00:00",
      1.48,
      0.6656
+    ],
+    [
+     "2026-12-14T22:26:02+00:00",
+     1.48,
+     0.6586
     ]
    ],
    "lag": false
@@ -5306,8 +5321,8 @@
    "label": "Safest 4x+",
    "book": "theScore Bet",
    "odds": 4.02,
-   "prob": 0.2379,
-   "ev": -0.0426,
+   "prob": 0.2354,
+   "ev": -0.0526,
    "units": 0.5,
    "stake": 2.25,
    "to_win": 6.8,
@@ -5317,7 +5332,7 @@
      "event": "Vancouver Canucks @ San Jose Sharks",
      "sport": "NHL",
      "odds": 1.48,
-     "prob": 0.666,
+     "prob": 0.659,
      "start": "2026-12-15T03:10:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2ed99d4d-067b-4cc6-bffe-fb2619cf6323&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [

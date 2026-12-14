@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-14T00:00:45+00:00",
+ "updated": "2026-12-14T00:05:17+00:00",
  "last_scan": "2026-12-13T23:48:37+00:00",
  "unit": 4.5,
  "bankroll": 220.0,
@@ -3356,7 +3356,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "ad23131e87eabaccf5cc629e9f93d8e3|Los Angeles Clippers",
+    "sport": "NBA",
+    "event": "Los Angeles Clippers @ San Antonio Spurs",
+    "pick": "Los Angeles Clippers",
+    "start": "2026-12-14T00:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 4.4,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552522&selectionId=6023845",
+    "edge": -0.1617,
+    "fair_odds": 5.25,
+    "pm_odds": 4.76,
+    "cash": 591,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 21,
+      "pnl": 4063600,
+      "roi": 0.0051,
+      "month": 2093172,
+      "cash": 591,
+      "ts": 1797206365
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -3559,7 +3587,7 @@
     "month": 0
    }
   ],
-  "checked": 1797205451.99834,
+  "checked": 1797206689.318321,
   "n_bets": 15
  },
  "games": [
@@ -3786,7 +3814,6 @@
     {
      "team": "St Louis Blues",
      "list": [
-      "Robert Thomas (C, day-to-day)",
       "Tyler Tucker (D, Injured Reserve)",
       "Dillon Dube (C, Injured Reserve)"
      ]

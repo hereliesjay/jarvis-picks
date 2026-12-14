@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-14T00:05:17+00:00",
+ "updated": "2026-12-14T00:10:23+00:00",
  "last_scan": "2026-12-13T23:48:37+00:00",
  "unit": 4.5,
  "bankroll": 220.0,
@@ -3356,35 +3356,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "ad23131e87eabaccf5cc629e9f93d8e3|Los Angeles Clippers",
-    "sport": "NBA",
-    "event": "Los Angeles Clippers @ San Antonio Spurs",
-    "pick": "Los Angeles Clippers",
-    "start": "2026-12-14T00:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 4.4,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552522&selectionId=6023845",
-    "edge": -0.1617,
-    "fair_odds": 5.25,
-    "pm_odds": 4.76,
-    "cash": 591,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 21,
-      "pnl": 4063600,
-      "roi": 0.0051,
-      "month": 2093172,
-      "cash": 591,
-      "ts": 1797206365
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -3591,145 +3563,6 @@
   "n_bets": 15
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Los Angeles Clippers @ San Antonio Spurs",
-   "pick": "San Antonio Spurs",
-   "opp": "Los Angeles Clippers",
-   "start": "2026-12-14T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.23,
-   "prob": 0.7878,
-   "edge": -0.031,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.27,
-   "why": [
-    "Sharp books give San Antonio Spurs a 79% chance to win (Los Angeles Clippers 19%).",
-    "San Antonio Spurs: 20-5, 10-3 at home, 117.4 pts/game, top: Victor Wembanyama 31.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Dylan Harper (G, Out)",
-      "De'Aaron Fox (G, Out)",
-      "Keldon Johnson (F, Out)",
-      "Jayden Quaintance (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552522&selectionId=237471",
-   "prices": {
-    "FanDuel": 1.23,
-    "DraftKings": 1.23,
-    "theScore Bet": 1.22
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552522&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87645603_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ef747923-8cbd-4c61-bfc9-a7c10255be3e&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-13T18:59:43+00:00",
-    1.36,
-    0.7161
-   ],
-   "hist": [
-    [
-     "2026-12-13T18:59:43+00:00",
-     1.36,
-     0.7161
-    ],
-    [
-     "2026-12-13T21:00:52+00:00",
-     1.38,
-     0.7116
-    ],
-    [
-     "2026-12-13T23:48:37+00:00",
-     1.23,
-     0.7878
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Anaheim Ducks @ Toronto Maple Leafs",
-   "pick": "Toronto Maple Leafs",
-   "opp": "Anaheim Ducks",
-   "start": "2026-12-14T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.5541,
-   "edge": -0.0359,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.8,
-   "why": [
-    "Sharp books give Toronto Maple Leafs a 55% chance to win (Anaheim Ducks 45%).",
-    "Toronto Maple Leafs: 12-16-5, 6-11-2 at home, top: Auston Matthews 15 Goals.",
-    "Anaheim Ducks: 15-16-3, 8-9-1 on the road, top: Cutter Gauthier 27 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Toronto Maple Leafs",
-     "list": [
-      "Oliver Ekman-Larsson (D, Injured Reserve)",
-      "Chris Tanev (D, Injured Reserve)",
-      "Marshall Rifai (D, Injured Reserve)",
-      "Cade Webber (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Anaheim Ducks",
-     "list": [
-      "Troy Terry (RW, Out)",
-      "Tim Washe (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87651027_1",
-   "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.73,
-    "theScore Bet": 1.74
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87651027_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014913&selectionId=25600",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=be5c635c-2dbf-4fe6-8150-1f70c67b32a0&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-13T18:59:43+00:00",
-    1.77,
-    0.5464
-   ],
-   "hist": [
-    [
-     "2026-12-13T18:59:43+00:00",
-     1.77,
-     0.5464
-    ],
-    [
-     "2026-12-13T22:25:39+00:00",
-     1.74,
-     0.5541
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "UCLA Bruins @ Washington Huskies",
@@ -3986,87 +3819,5 @@
    "lag": false
   }
  ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.08,
-   "prob": 0.2246,
-   "ev": -0.083,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.94,
-   "legs": [
-    {
-     "pick": "UCLA Bruins",
-     "event": "UCLA Bruins @ Washington Huskies",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.23,
-     "prob": 0.816,
-     "start": "2026-12-14T01:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543541&selectionId=697690",
-     "sid": [
-      null,
-      "697690",
-      "36427992"
-     ]
-    },
-    {
-     "pick": "San Antonio Spurs",
-     "event": "Los Angeles Clippers @ San Antonio Spurs",
-     "sport": "NBA",
-     "odds": 1.23,
-     "prob": 0.788,
-     "start": "2026-12-14T00:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552522&selectionId=237471",
-     "sid": [
-      null,
-      "237471",
-      "36432292"
-     ]
-    },
-    {
-     "pick": "New Orleans Pelicans",
-     "event": "New Orleans Pelicans @ Sacramento Kings",
-     "sport": "NBA",
-     "odds": 1.56,
-     "prob": 0.63,
-     "start": "2026-12-14T02:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552580&selectionId=7379341",
-     "sid": [
-      null,
-      "7379341",
-      "36432293"
-     ]
-    },
-    {
-     "pick": "Toronto Maple Leafs",
-     "event": "Anaheim Ducks @ Toronto Maple Leafs",
-     "sport": "NHL",
-     "odds": 1.73,
-     "prob": 0.554,
-     "start": "2026-12-14T00:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014913&selectionId=25600",
-     "sid": [
-      null,
-      "25600",
-      "36413754"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543541&selectionId[0]=697690&marketId[1]=42.633552522&selectionId[1]=237471&marketId[2]=42.633552580&selectionId[2]=7379341&marketId[3]=42.632014913&selectionId[3]=25600",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.99,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87665807_3+0ML87645603_1+0ML87645604_3+0ML87651027_1"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.83,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb5d4be4-a697-44f3-a67a-46e05beb7d8f&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ef747923-8cbd-4c61-bfc9-a7c10255be3e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=303cb200-7f97-44ad-a993-04d21b7a25a2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=be5c635c-2dbf-4fe6-8150-1f70c67b32a0&odds_numerator[3]=2&odds_denominator[3]=1"
-    }
-   ]
-  }
- ]
+ "big_parlays": []
 }

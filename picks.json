@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-14T21:53:38+00:00",
+ "updated": "2026-12-14T22:03:22+00:00",
  "last_scan": "2026-12-14T21:00:30+00:00",
  "unit": 4.5,
- "bankroll": 221.75,
+ "bankroll": 219.25,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -53,7 +53,7 @@
    "min_odds": 1.6,
    "start": "2026-12-14T19:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -83,7 +83,7 @@
    "min_odds": 1.96,
    "start": "2026-12-14T20:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -431,11 +431,11 @@
   },
   "card": {
    "won": 51,
-   "lost": 37,
+   "lost": 39,
    "push": 0,
-   "open": 17,
-   "units": -0.45,
-   "dollars": -2.03,
+   "open": 15,
+   "units": -0.95,
+   "dollars": -4.28,
    "clv": -0.013,
    "clv_n": 84
   },
@@ -451,6 +451,26 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Tottenham Hotspur",
+   "event": "Tottenham Hotspur @ Hull City",
+   "sport": "SOCCER",
+   "odds": 1.91,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-14T20:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Ottawa Senators",
+   "event": "Buffalo Sabres @ Ottawa Senators",
+   "sport": "NHL",
+   "odds": 1.59,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-14T19:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Queens University Royals",
@@ -680,26 +700,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-12T00:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "UTSA Roadrunners",
-   "event": "Denver Pioneers @ UTSA Roadrunners",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.83,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-11T17:00:00+00:00"
-  },
-  {
-   "tier": "lean",
-   "pick": "Utah Mammoth",
-   "event": "St Louis Blues @ Utah Mammoth",
-   "sport": "NHL",
-   "odds": 1.69,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-11T02:10:00+00:00"
   }
  ],
  "rules": {
@@ -722,8 +722,8 @@
    "on": true
   },
   "icehockey": {
-   "n": 34,
-   "roi": 0.0041,
+   "n": 35,
+   "roi": -0.0246,
    "clv": null,
    "on": true
   },
@@ -3447,8 +3447,8 @@
    "odds": 1.59,
    "units": 0.25,
    "edge": -0.0056,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0889,
    "start": "2026-12-14T19:10:00+00:00"
   },
@@ -3461,8 +3461,8 @@
    "odds": 1.91,
    "units": 0.25,
    "edge": -0.0241,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0442,
    "start": "2026-12-14T20:00:00+00:00"
   },

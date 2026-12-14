@@ -1,12 +1,61 @@
 {
  "version": 25,
- "updated": "2026-12-14T07:57:32+00:00",
- "last_scan": "2026-12-14T07:18:18+00:00",
+ "updated": "2026-12-14T08:04:38+00:00",
+ "last_scan": "2026-12-14T08:04:38+00:00",
  "unit": 4.5,
  "bankroll": 221.2,
  "bank_start": 250.0,
  "unit_pct": 0.02,
- "picks": [],
+ "picks": [
+  {
+   "tier": "card",
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Queens University Royals @ Sacred Heart Pioneers",
+   "pick": "Queens University Royals",
+   "book": "theScore Bet",
+   "odds": 1.44,
+   "now_odds": 1.44,
+   "prob": 0.6777,
+   "edge": -0.0241,
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.49,
+   "min_odds": 1.48,
+   "start": "2026-12-14T16:00:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 1,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=af857a5c-5ffc-4ce0-9eea-c58bbcb661f4&odds_numerator[0]=2&odds_denominator[0]=1",
+   "flag": null,
+   "posted_at": "2026-12-14T08:04:38+00:00",
+   "prices": {
+    "theScore Bet": 1.44,
+    "DraftKings": 1.44,
+    "FanDuel": 1.44
+   },
+   "links": {
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=af857a5c-5ffc-4ce0-9eea-c58bbcb661f4&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87677117_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633783394&selectionId=50343690"
+   },
+   "fair_odds": 1.48,
+   "now_edge": -0.0241,
+   "open": [
+    "2026-12-14T06:00:59+00:00",
+    1.44,
+    0.6777
+   ],
+   "hist": [
+    [
+     "2026-12-14T06:00:59+00:00",
+     1.44,
+     0.6777
+    ]
+   ],
+   "injuries": [],
+   "lag": false
+  }
+ ],
  "parlays": [],
  "record": {
   "lean": {
@@ -33,7 +82,7 @@
    "won": 50,
    "lost": 37,
    "push": 0,
-   "open": 11,
+   "open": 12,
    "units": -0.56,
    "dollars": -2.52,
    "clv": -0.0128,
@@ -334,7 +383,7 @@
    "on": true
   }
  },
- "watching": 4,
+ "watching": 7,
  "history": [
   {
    "type": "lean",
@@ -3023,6 +3072,20 @@
    "profit_u": 0.14,
    "clv": -0.0202,
    "start": "2026-12-14T00:00:06+00:00"
+  },
+  {
+   "type": "card",
+   "sport": "COLLEGE BASKETBALL",
+   "pick": "Queens University Royals",
+   "event": "Queens University Royals @ Sacred Heart Pioneers",
+   "book": "theScore Bet",
+   "odds": 1.44,
+   "units": 0.25,
+   "edge": -0.0241,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2026-12-14T16:00:00+00:00"
   }
  ],
  "arbs": [],
@@ -3066,8 +3129,8 @@
    },
    {
     "sport": "SOCCER",
-    "scans": 11,
-    "prices": 94,
+    "scans": 12,
+    "prices": 97,
     "edges": 0
    },
    {
@@ -3306,7 +3369,7 @@
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.49,
-   "tier": null,
+   "tier": "card",
    "fair_odds": 1.48,
    "why": [
     "Sharp books give Queens University Royals a 68% chance to win (Sacred Heart Pioneers 31%).",

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-13T23:50:40+00:00",
+ "updated": "2026-12-14T00:00:45+00:00",
  "last_scan": "2026-12-13T23:48:37+00:00",
  "unit": 4.5,
  "bankroll": 220.0,
@@ -247,7 +247,7 @@
    "to_win": 0.63,
    "min_odds": 1.6,
    "start": "2026-12-14T00:00:06+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543639&selectionId=12091906",
@@ -3564,53 +3564,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "McNeese Cowboys @ Loyola Marymount Lions",
-   "pick": "McNeese Cowboys",
-   "opp": "Loyola Marymount Lions",
-   "start": "2026-12-14T00:00:06+00:00",
-   "book": "FanDuel",
-   "odds": 1.56,
-   "prob": 0.6272,
-   "edge": -0.0216,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.63,
-   "tier": "card",
-   "fair_odds": 1.59,
-   "why": [
-    "Sharp books give McNeese Cowboys a 63% chance to win (Loyola Marymount Lions 37%).",
-    "McNeese Cowboys: 7-2, 5-0 at home, 83.9 pts/game, top: Larry Johnson 24.6 PPG.",
-    "Loyola Marymount Lions: 6-6, 0-3 on the road, 77.6 pts/game, top: Jevon Porter 14.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543639&selectionId=12091906",
-   "prices": {
-    "FanDuel": 1.56,
-    "DraftKings": 1.54
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543639&selectionId=12091906",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87666077_1"
-   },
-   "open": [
-    "2026-12-13T18:59:43+00:00",
-    1.56,
-    0.6272
-   ],
-   "hist": [
-    [
-     "2026-12-13T18:59:43+00:00",
-     1.56,
-     0.6272
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NBA",
    "event": "Los Angeles Clippers @ San Antonio Spurs",
    "pick": "San Antonio Spurs",
@@ -3898,10 +3851,10 @@
     {
      "team": "Green Bay Packers",
      "list": [
-      "Josh Jacobs (RB, Questionable)",
       "Jacob Monk (C, Questionable)",
-      "Jonathan Ford (DT, Questionable)",
-      "Sean Rhyan (G, Questionable)"
+      "Sean Rhyan (G, Questionable)",
+      "Aaron Banks (G, Questionable)",
+      "Collin Oliver (DE, Injured Reserve)"
      ]
     }
    ],
@@ -4010,13 +3963,41 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.11,
-   "prob": 0.2292,
-   "ev": -0.0575,
+   "odds": 4.08,
+   "prob": 0.2246,
+   "ev": -0.083,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 7.0,
+   "to_win": 6.94,
    "legs": [
+    {
+     "pick": "UCLA Bruins",
+     "event": "UCLA Bruins @ Washington Huskies",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.23,
+     "prob": 0.816,
+     "start": "2026-12-14T01:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543541&selectionId=697690",
+     "sid": [
+      null,
+      "697690",
+      "36427992"
+     ]
+    },
+    {
+     "pick": "San Antonio Spurs",
+     "event": "Los Angeles Clippers @ San Antonio Spurs",
+     "sport": "NBA",
+     "odds": 1.23,
+     "prob": 0.788,
+     "start": "2026-12-14T00:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633552522&selectionId=237471",
+     "sid": [
+      null,
+      "237471",
+      "36432292"
+     ]
+    },
     {
      "pick": "New Orleans Pelicans",
      "event": "New Orleans Pelicans @ Sacramento Kings",
@@ -4032,40 +4013,31 @@
      ]
     },
     {
-     "pick": "McNeese Cowboys",
-     "event": "McNeese Cowboys @ Loyola Marymount Lions",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.56,
-     "prob": 0.627,
-     "start": "2026-12-14T00:00:06+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633543639&selectionId=12091906",
+     "pick": "Toronto Maple Leafs",
+     "event": "Anaheim Ducks @ Toronto Maple Leafs",
+     "sport": "NHL",
+     "odds": 1.73,
+     "prob": 0.554,
+     "start": "2026-12-14T00:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014913&selectionId=25600",
      "sid": [
       null,
-      "12091906",
-      "36427991"
-     ]
-    },
-    {
-     "pick": "Buffalo Bills",
-     "event": "Buffalo Bills @ Green Bay Packers",
-     "sport": "NFL",
-     "odds": 1.69,
-     "prob": 0.58,
-     "start": "2026-12-14T01:20:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243664&selectionId=50203",
-     "sid": [
-      null,
-      "50203",
-      "36387058"
+      "25600",
+      "36413754"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633552580&selectionId[0]=7379341&marketId[1]=42.633543639&selectionId[1]=12091906&marketId[2]=42.630243664&selectionId[2]=50203",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633543541&selectionId[0]=697690&marketId[1]=42.633552522&selectionId[1]=237471&marketId[2]=42.633552580&selectionId[2]=7379341&marketId[3]=42.632014913&selectionId[3]=25600",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.96,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87645604_3+0ML87666077_1+0ML84695621_3"
+     "odds": 3.99,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87665807_3+0ML87645603_1+0ML87645604_3+0ML87651027_1"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.83,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb5d4be4-a697-44f3-a67a-46e05beb7d8f&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ef747923-8cbd-4c61-bfc9-a7c10255be3e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=303cb200-7f97-44ad-a993-04d21b7a25a2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=be5c635c-2dbf-4fe6-8150-1f70c67b32a0&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

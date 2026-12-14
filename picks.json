@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-14T19:35:36+00:00",
- "last_scan": "2026-12-14T19:09:45+00:00",
+ "updated": "2026-12-14T19:37:42+00:00",
+ "last_scan": "2026-12-14T19:37:42+00:00",
  "unit": 4.5,
  "bankroll": 221.75,
  "bank_start": 250.0,
@@ -44,49 +44,26 @@
    "pick": "Ottawa Senators",
    "book": "theScore Bet",
    "odds": 1.59,
-   "now_odds": 1.69,
+   "now_odds": null,
    "prob": 0.6254,
    "edge": -0.0056,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.66,
-   "min_odds": 1.74,
+   "min_odds": 1.6,
    "start": "2026-12-14T19:10:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a3817a94-cfda-4199-82e0-2e903ec399d8&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-14T19:04:42+00:00",
-   "prices": {
-    "DraftKings": 1.68,
-    "FanDuel": 1.66,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87675854_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632014821&selectionId=25599",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a3817a94-cfda-4199-82e0-2e903ec399d8&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.74,
-   "now_edge": -0.0261,
-   "open": [
-    "2026-12-14T07:18:18+00:00",
-    1.59,
-    0.6254
-   ],
-   "hist": [
-    [
-     "2026-12-14T07:18:18+00:00",
-     1.59,
-     0.6254
-    ],
-    [
-     "2026-12-14T19:09:45+00:00",
-     1.69,
-     0.5763
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.6,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -97,13 +74,13 @@
    "pick": "Tottenham Hotspur",
    "book": "DraftKings",
    "odds": 1.91,
-   "now_odds": 1.91,
+   "now_odds": 1.83,
    "prob": 0.5109,
    "edge": -0.0241,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 1.02,
-   "min_odds": 1.96,
+   "min_odds": 1.88,
    "start": "2026-12-14T20:00:00+00:00",
    "started": false,
    "status": "open",
@@ -112,17 +89,17 @@
    "flag": null,
    "posted_at": "2026-12-14T19:04:42+00:00",
    "prices": {
-    "FanDuel": 1.87,
-    "DraftKings": 1.91,
-    "theScore Bet": 1.87
+    "FanDuel": 1.8,
+    "DraftKings": 1.83,
+    "theScore Bet": 1.8
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630672387&selectionId=48224",
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87530979_3",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bc52a8cc-b3d0-4c11-aa20-5a958b806a8e&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.96,
-   "now_edge": -0.0241,
+   "fair_odds": 1.88,
+   "now_edge": -0.0245,
    "open": [
     "2026-12-14T08:04:38+00:00",
     1.91,
@@ -133,6 +110,11 @@
      "2026-12-14T08:04:38+00:00",
      1.91,
      0.5109
+    ],
+    [
+     "2026-12-14T19:37:42+00:00",
+     1.83,
+     0.5331
     ]
    ],
    "injuries": [],
@@ -757,7 +739,7 @@
    "on": true
   }
  },
- "watching": 51,
+ "watching": 49,
  "history": [
   {
    "type": "lean",
@@ -3629,8 +3611,8 @@
    },
    {
     "sport": "SOCCER",
-    "scans": 12,
-    "prices": 97,
+    "scans": 13,
+    "prices": 100,
     "edges": 0
    },
    {

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-14T01:10:03+00:00",
+ "updated": "2026-12-14T01:20:08+00:00",
  "last_scan": "2026-12-13T23:48:37+00:00",
  "unit": 4.5,
  "bankroll": 221.75,
@@ -3563,74 +3563,6 @@
   "n_bets": 16
  },
  "games": [
-  {
-   "sport": "NFL",
-   "event": "Buffalo Bills @ Green Bay Packers",
-   "pick": "Buffalo Bills",
-   "opp": "Green Bay Packers",
-   "start": "2026-12-14T01:20:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.69,
-   "prob": 0.5797,
-   "edge": -0.0203,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.78,
-   "tier": null,
-   "fair_odds": 1.72,
-   "why": [
-    "Sharp books give Buffalo Bills a 58% chance to win (Green Bay Packers 42%).",
-    "Buffalo Bills: 10-2, 5-1 on the road.",
-    "Green Bay Packers: 7-5, 3-2 at home."
-   ],
-   "injuries": [
-    {
-     "team": "Buffalo Bills",
-     "list": [
-      "Greg Rousseau (LB, Out)",
-      "Landon Jackson (DE, Out)",
-      "Jalon Kilgore (S, Out)",
-      "Skyler Bell (WR, Out)"
-     ]
-    },
-    {
-     "team": "Green Bay Packers",
-     "list": [
-      "Aaron Banks (G, Out)",
-      "MarShawn Lloyd (RB, Out)",
-      "Skyy Moore (WR, Out)",
-      "Benjamin St-Juste (CB, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243664&selectionId=50203",
-   "prices": {
-    "DraftKings": 1.67,
-    "FanDuel": 1.69,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695621_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243664&selectionId=50203",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0939c985-566e-4e41-af33-b4d84201bfda&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-13T19:37:44+00:00",
-    1.69,
-    0.5797
-   ],
-   "hist": [
-    [
-     "2026-12-13T19:37:44+00:00",
-     1.69,
-     0.5797
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "New Orleans Pelicans @ Sacramento Kings",

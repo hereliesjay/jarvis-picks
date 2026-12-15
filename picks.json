@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-15T06:04:45+00:00",
+ "updated": "2026-12-15T06:07:25+00:00",
  "last_scan": "2026-12-14T23:48:57+00:00",
  "unit": 4.5,
- "bankroll": 215.91,
+ "bankroll": 214.66,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -333,7 +333,7 @@
    "min_odds": 1.97,
    "start": "2026-12-15T03:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633801251&selectionId=712840",
    "flag": null,
@@ -441,11 +441,11 @@
   },
   "card": {
    "won": 54,
-   "lost": 39,
+   "lost": 40,
    "push": 0,
-   "open": 12,
-   "units": -0.37,
-   "dollars": -1.65,
+   "open": 11,
+   "units": -0.62,
+   "dollars": -2.78,
    "clv": -0.0128,
    "clv_n": 88
   },
@@ -461,6 +461,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Arizona St Sun Devils",
+   "event": "Arizona St Sun Devils @ Oregon St Beavers",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.94,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-15T03:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Minnesota Timberwolves",
@@ -697,16 +707,6 @@
    "event": "Wyoming Cowboys @ Colorado St Rams",
    "sport": "COLLEGE BASKETBALL",
    "odds": 1.93,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Tennessee Volunteers",
-   "event": "Tennessee Volunteers @ Purdue Boilermakers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.67,
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-12T01:00:00+00:00"
@@ -3555,8 +3555,8 @@
    "odds": 1.94,
    "units": 0.25,
    "edge": -0.0117,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0113,
    "start": "2026-12-15T03:00:00+00:00"
   },

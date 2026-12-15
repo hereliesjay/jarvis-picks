@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-15T00:44:29+00:00",
+ "updated": "2026-12-15T00:57:55+00:00",
  "last_scan": "2026-12-14T23:48:57+00:00",
  "unit": 4.5,
  "bankroll": 219.25,
@@ -3647,7 +3647,7 @@
     "edge": -0.0067,
     "fair_odds": 1.37,
     "pm_odds": 1.39,
-    "cash": 32280,
+    "cash": 32354,
     "n": 1,
     "signal": "fair",
     "whales": [
@@ -3657,8 +3657,35 @@
       "pnl": 5617920,
       "roi": 0.0041,
       "month": 3465516,
-      "cash": 32280,
-      "ts": 1797294602
+      "cash": 32354,
+      "ts": 1797295650
+     }
+    ]
+   },
+   {
+    "key": "288428111619a0d62ffbfe45224bf9f9|Golden State Warriors",
+    "sport": "NBA",
+    "event": "Golden State Warriors @ Memphis Grizzlies",
+    "pick": "Golden State Warriors",
+    "start": "2026-12-15T01:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.94,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633557119&selectionId=237493",
+    "edge": -0.0306,
+    "fair_odds": 2.0,
+    "pm_odds": 2.08,
+    "cash": 1304,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 20,
+      "pnl": 4171681,
+      "roi": 0.0052,
+      "month": 1259165,
+      "cash": 1304,
+      "ts": 1797296054
      }
     ]
    }
@@ -3865,8 +3892,8 @@
     "month": 0
    }
   ],
-  "checked": 1797295013.799149,
-  "n_bets": 8
+  "checked": 1797296254.8410692,
+  "n_bets": 9
  },
  "games": [
   {

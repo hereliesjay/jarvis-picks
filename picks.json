@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-15T01:38:28+00:00",
+ "updated": "2026-12-15T01:40:31+00:00",
  "last_scan": "2026-12-14T23:48:57+00:00",
  "unit": 4.5,
  "bankroll": 219.25,
@@ -160,7 +160,7 @@
    "to_win": 0.75,
    "min_odds": 1.82,
    "start": "2026-12-15T01:40:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=572ddcc1-528e-4478-b13d-0858ec44d97b&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -3870,80 +3870,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "New York Knicks @ Houston Rockets",
-   "pick": "Houston Rockets",
-   "opp": "New York Knicks",
-   "start": "2026-12-15T01:40:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.77,
-   "prob": 0.5522,
-   "edge": -0.0225,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.87,
-   "tier": "lean",
-   "fair_odds": 1.81,
-   "why": [
-    "Sharp books give Houston Rockets a 55% chance to win (New York Knicks 45%).",
-    "Houston Rockets: 19-6, 13-1 at home, 118.3 pts/game, top: Kevin Durant 21.5 PPG.",
-    "New York Knicks: 13-12, 6-6 on the road, 109.2 pts/game, top: Jalen Brunson 25.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Houston Rockets",
-     "list": [
-      "Alperen Sengun (C, Out)",
-      "Fred VanVleet (G, Out)"
-     ]
-    },
-    {
-     "team": "New York Knicks",
-     "list": [
-      "Miles McBride (G, Out)",
-      "Jordan Clarkson (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=572ddcc1-528e-4478-b13d-0858ec44d97b&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.75,
-    "DraftKings": 1.75,
-    "theScore Bet": 1.77
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633557110&selectionId=237488",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87659115_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=572ddcc1-528e-4478-b13d-0858ec44d97b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-14T19:09:45+00:00",
-    1.67,
-    0.5965
-   ],
-   "hist": [
-    [
-     "2026-12-14T19:09:45+00:00",
-     1.67,
-     0.5965
-    ],
-    [
-     "2026-12-14T21:00:30+00:00",
-     1.69,
-     0.5846
-    ],
-    [
-     "2026-12-14T23:48:57+00:00",
-     1.77,
-     0.5522
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Cal Baptist Lancers @ UC Davis Aggies",
    "pick": "UC Davis Aggies",
@@ -4554,12 +4480,12 @@
   {
    "label": "Safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.02,
-   "prob": 0.2384,
-   "ev": -0.0415,
+   "odds": 4.05,
+   "prob": 0.2356,
+   "ev": -0.0466,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.8,
+   "to_win": 6.85,
    "legs": [
     {
      "pick": "Los Angeles Lakers",
@@ -4576,87 +4502,6 @@
      ]
     },
     {
-     "pick": "Colorado Avalanche",
-     "event": "Utah Mammoth @ Colorado Avalanche",
-     "sport": "NHL",
-     "odds": 1.67,
-     "prob": 0.591,
-     "start": "2026-12-15T02:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6dab5c09-899c-4342-be8d-504c1d6e0575&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "7583a74d-ef32-4ee9-98dc-a4aa097d2a77",
-      "6dab5c09-899c-4342-be8d-504c1d6e0575",
-      "b59ffeb8-a6b1-4581-8b14-2d3a29bc1e5e"
-     ]
-    },
-    {
-     "pick": "Houston Rockets",
-     "event": "New York Knicks @ Houston Rockets",
-     "sport": "NBA",
-     "odds": 1.77,
-     "prob": 0.552,
-     "start": "2026-12-15T01:40:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=572ddcc1-528e-4478-b13d-0858ec44d97b&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "ea263659-2e6c-4ebc-8028-5b47c6d4d0b0",
-      "572ddcc1-528e-4478-b13d-0858ec44d97b",
-      "32e3224b-5339-4943-806f-f6c12087ab32"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=d3b8c07a-70f3-4532-b203-44809efd05bf&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=6dab5c09-899c-4342-be8d-504c1d6e0575&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=572ddcc1-528e-4478-b13d-0858ec44d97b&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.9,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87659146_1+0ML87675864_1+0ML87659115_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.86,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633557113&selectionId[0]=5368712&marketId[1]=42.632646746&selectionId[1]=25602&marketId[2]=42.633557110&selectionId[2]=237488"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.03,
-   "prob": 0.2288,
-   "ev": -0.0784,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.81,
-   "legs": [
-    {
-     "pick": "Minnesota Timberwolves",
-     "event": "Minnesota Timberwolves @ Utah Jazz",
-     "sport": "NBA",
-     "odds": 1.5,
-     "prob": 0.65,
-     "start": "2026-12-15T02:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=04aa12d3-9be2-49e2-a8c5-903b2bc2b189&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "6dfc273d-53dd-4122-ab1e-1509fd22b2db",
-      "04aa12d3-9be2-49e2-a8c5-903b2bc2b189",
-      "0782f582-92ae-44b3-a9c8-1b44b36afabf"
-     ]
-    },
-    {
-     "pick": "Santa Clara Broncos",
-     "event": "McNeese Cowboys @ Santa Clara Broncos",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.57,
-     "prob": 0.614,
-     "start": "2026-12-15T02:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3251e429-5819-4edd-821c-2a65382f105f&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "f0bb0368-a71f-40de-a1c0-605535e7f7e7",
-      "3251e429-5819-4edd-821c-2a65382f105f",
-      "347bc989-4340-48d3-a37d-7d4fb66288d7"
-     ]
-    },
-    {
      "pick": "UC Davis Aggies",
      "event": "Cal Baptist Lancers @ UC Davis Aggies",
      "sport": "COLLEGE BASKETBALL",
@@ -4669,19 +4514,114 @@
       "e96716ad-fbb6-4685-adca-4cab293fa295",
       "1bb9a290-bd28-403c-9d78-661fc3e69d65"
      ]
+    },
+    {
+     "pick": "Utah Tech Trailblazers",
+     "event": "Denver Pioneers @ Utah Tech Trailblazers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.74,
+     "prob": 0.563,
+     "start": "2026-12-15T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8aed7859-14e5-46a4-8ef4-a22ee48c2814&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "cf78a7ff-3b9f-4b64-b77a-2690f911fcf1",
+      "8aed7859-14e5-46a4-8ef4-a22ee48c2814",
+      "5dcba2db-05dc-4c05-8731-ed512672b09b"
+     ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=04aa12d3-9be2-49e2-a8c5-903b2bc2b189&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=3251e429-5819-4edd-821c-2a65382f105f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=e96716ad-fbb6-4685-adca-4cab293fa295&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=d3b8c07a-70f3-4532-b203-44809efd05bf&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=e96716ad-fbb6-4685-adca-4cab293fa295&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=8aed7859-14e5-46a4-8ef4-a22ee48c2814&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.84,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87659145_3+0ML87677115_3+0ML87675880_1"
+     "odds": 3.83,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87659146_1+0ML87675880_1+0ML87675882_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.91,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633557107&selectionId[0]=237478&marketId[1]=42.633800642&selectionId[1]=708789&marketId[2]=42.633800361&selectionId[2]=5145586"
+     "odds": 3.97,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633557113&selectionId[0]=5368712&marketId[1]=42.633800361&selectionId[1]=5145586&marketId[2]=42.633804871&selectionId[2]=50590172"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 5.6,
+   "prob": 0.1554,
+   "ev": -0.1298,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 10.35,
+   "legs": [
+    {
+     "pick": "San Jose Sharks",
+     "event": "Vancouver Canucks @ San Jose Sharks",
+     "sport": "NHL",
+     "odds": 1.46,
+     "prob": 0.659,
+     "start": "2026-12-15T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87675866_1",
+     "sid": [
+      null,
+      "0ML87675866_1",
+      "35186101"
+     ]
+    },
+    {
+     "pick": "Minnesota Timberwolves",
+     "event": "Minnesota Timberwolves @ Utah Jazz",
+     "sport": "NBA",
+     "odds": 1.5,
+     "prob": 0.65,
+     "start": "2026-12-15T02:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87659145_3",
+     "sid": [
+      null,
+      "0ML87659145_3",
+      "35183920"
+     ]
+    },
+    {
+     "pick": "Santa Clara Broncos",
+     "event": "McNeese Cowboys @ Santa Clara Broncos",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.55,
+     "prob": 0.614,
+     "start": "2026-12-15T02:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87677115_3",
+     "sid": [
+      null,
+      "0ML87677115_3",
+      "35191759"
+     ]
+    },
+    {
+     "pick": "Colorado Avalanche",
+     "event": "Utah Mammoth @ Colorado Avalanche",
+     "sport": "NHL",
+     "odds": 1.65,
+     "prob": 0.591,
+     "start": "2026-12-15T02:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87675864_1",
+     "sid": [
+      null,
+      "0ML87675864_1",
+      "35186100"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87675866_1+0ML87659145_3+0ML87677115_3+0ML87675864_1",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 5.82,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=2ed99d4d-067b-4cc6-bffe-fb2619cf6323&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=04aa12d3-9be2-49e2-a8c5-903b2bc2b189&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=3251e429-5819-4edd-821c-2a65382f105f&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=6dab5c09-899c-4342-be8d-504c1d6e0575&odds_numerator[3]=2&odds_denominator[3]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 5.53,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632646791&selectionId[0]=25615&marketId[1]=42.633557107&selectionId[1]=237478&marketId[2]=42.633800642&selectionId[2]=708789&marketId[3]=42.632646746&selectionId[3]=25602"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-15T05:03:27+00:00",
+ "updated": "2026-12-15T05:06:12+00:00",
  "last_scan": "2026-12-14T23:48:57+00:00",
  "unit": 4.5,
- "bankroll": 217.7,
+ "bankroll": 215.91,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -275,7 +275,7 @@
    "min_odds": 1.54,
    "start": "2026-12-15T02:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=04aa12d3-9be2-49e2-a8c5-903b2bc2b189&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -440,27 +440,37 @@
    "clv_n": 1
   },
   "card": {
-   "won": 53,
+   "won": 54,
    "lost": 39,
    "push": 0,
-   "open": 13,
-   "units": -0.51,
-   "dollars": -2.3,
+   "open": 12,
+   "units": -0.37,
+   "dollars": -1.65,
    "clv": -0.0128,
    "clv_n": 88
   },
   "parlay": {
    "won": 4,
-   "lost": 7,
+   "lost": 8,
    "push": 0,
-   "open": 1,
-   "units": 0.08,
-   "dollars": 0.38,
+   "open": 0,
+   "units": -0.42,
+   "dollars": -1.87,
    "clv": null,
    "clv_n": 0
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Minnesota Timberwolves",
+   "event": "Minnesota Timberwolves @ Utah Jazz",
+   "sport": "NBA",
+   "odds": 1.57,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-15T02:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Utah Tech Trailblazers",
@@ -700,16 +710,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-12T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Memphis Tigers",
-   "event": "Grand Canyon Antelopes @ Memphis Tigers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.77,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-12T01:00:00+00:00"
   }
  ],
  "rules": {
@@ -720,9 +720,9 @@
    "on": true
   },
   "basketball": {
-   "n": 153,
-   "roi": -0.0787,
-   "clv": -0.0003,
+   "n": 154,
+   "roi": -0.0745,
+   "clv": -0.0001,
    "on": false
   },
   "tennis": {
@@ -3527,8 +3527,8 @@
    "odds": 1.57,
    "units": 0.25,
    "edge": -0.0083,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.143,
    "clv": 0.0258,
    "start": "2026-12-15T02:10:00+00:00"
   },
@@ -3569,8 +3569,8 @@
    "odds": 2.501,
    "units": 0.5,
    "edge": 0,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.5,
    "clv": null,
    "start": "2026-12-15T03:10:00+00:00"
   }

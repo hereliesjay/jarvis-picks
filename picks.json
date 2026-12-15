@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-15T20:31:18+00:00",
- "last_scan": "2026-12-15T19:49:55+00:00",
+ "updated": "2026-12-15T20:50:54+00:00",
+ "last_scan": "2026-12-15T20:50:53+00:00",
  "unit": 4.5,
  "bankroll": 214.66,
  "bank_start": 250.0,
@@ -356,7 +356,7 @@
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.54,
-   "min_odds": 1.5,
+   "min_odds": 1.49,
    "start": "2026-12-16T01:11:00+00:00",
    "started": false,
    "status": "open",
@@ -374,8 +374,8 @@
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87672016_3",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=134c3747-ae0c-4b71-b7c2-906232fda4da&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.49,
-   "now_edge": -0.0142,
+   "fair_odds": 1.48,
+   "now_edge": -0.0096,
    "open": [
     "2026-12-15T18:49:10+00:00",
     1.48,
@@ -3736,8 +3736,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 53,
-    "prices": 619,
+    "scans": 54,
+    "prices": 623,
     "edges": 0
    },
    {
@@ -5433,15 +5433,15 @@
    "start": "2026-12-16T01:11:00+00:00",
    "book": "theScore Bet",
    "odds": 1.47,
-   "prob": 0.6706,
-   "edge": -0.0142,
+   "prob": 0.6737,
+   "edge": -0.0096,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.53,
    "tier": "card",
-   "fair_odds": 1.49,
+   "fair_odds": 1.48,
    "why": [
     "Sharp books give San Antonio Spurs a 67% chance to win (Cleveland Cavaliers 32%).",
     "San Antonio Spurs: 21-5, 10-2 on the road, 117.2 pts/game, top: Victor Wembanyama 32.2 PPG.",
@@ -5978,8 +5978,8 @@
    "start": "2026-12-16T04:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.78,
-   "prob": 0.5406,
-   "edge": -0.0377,
+   "prob": 0.5395,
+   "edge": -0.0397,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -6002,9 +6002,9 @@
     {
      "team": "Portland Trail Blazers",
      "list": [
+      "Damian Lillard (G, Out)",
       "Yang Hansen (C, Out)",
       "Jrue Holiday (G, Out)",
-      "Damian Lillard (G, Out)",
       "Toumani Camara (F, day-to-day)"
      ]
     }
@@ -6014,7 +6014,7 @@
    "prices": {
     "DraftKings": 1.78,
     "theScore Bet": 1.74,
-    "FanDuel": 1.75
+    "FanDuel": 1.77
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87672017_3",

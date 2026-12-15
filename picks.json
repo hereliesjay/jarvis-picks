@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-15T03:05:26+00:00",
+ "updated": "2026-12-15T03:12:22+00:00",
  "last_scan": "2026-12-14T23:48:57+00:00",
  "unit": 4.5,
  "bankroll": 220.5,
@@ -3634,35 +3634,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "d14b3874b13c4a8222d11b881936eb0f|Los Angeles Lakers",
-    "sport": "NBA",
-    "event": "New Orleans Pelicans @ Los Angeles Lakers",
-    "pick": "Los Angeles Lakers",
-    "start": "2026-12-15T03:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 1.36,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633557113&selectionId=5368712",
-    "edge": -0.0067,
-    "fair_odds": 1.37,
-    "pm_odds": 1.39,
-    "cash": 69838,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 14,
-      "pnl": 5639214,
-      "roi": 0.0041,
-      "month": 3087786,
-      "cash": 69838,
-      "ts": 1797303396
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -3868,153 +3840,6 @@
   "checked": 1797303613.1878333,
   "n_bets": 12
  },
- "games": [
-  {
-   "sport": "NHL",
-   "event": "Vancouver Canucks @ San Jose Sharks",
-   "pick": "San Jose Sharks",
-   "opp": "Vancouver Canucks",
-   "start": "2026-12-15T03:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.48,
-   "prob": 0.6586,
-   "edge": -0.0252,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.52,
-   "why": [
-    "Sharp books give San Jose Sharks a 66% chance to win (Vancouver Canucks 34%).",
-    "San Jose Sharks: 15-18-3, 9-7-1 at home, top: Macklin Celebrini 15 Goals.",
-    "Vancouver Canucks: 7-26-2, 5-12-2 on the road, top: Jonathan Lekkerimaki 10 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "San Jose Sharks",
-     "list": [
-      "Igor Chernyshov (LW, Injured Reserve)",
-      "Tyler Toffoli (C, Out)",
-      "Quentin Musty (LW, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Vancouver Canucks",
-     "list": [
-      "Jake DeBrusk (LW, Injured Reserve)",
-      "Zeev Buium (D, Injured Reserve)",
-      "Filip Chytil (C, Injured Reserve)",
-      "Guillaume Brisebois (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2ed99d4d-067b-4cc6-bffe-fb2619cf6323&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.46,
-    "FanDuel": 1.45,
-    "theScore Bet": 1.48
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87675866_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632646791&selectionId=25615",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2ed99d4d-067b-4cc6-bffe-fb2619cf6323&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-14T19:09:45+00:00",
-    1.48,
-    0.6656
-   ],
-   "hist": [
-    [
-     "2026-12-14T19:09:45+00:00",
-     1.48,
-     0.6656
-    ],
-    [
-     "2026-12-14T22:26:02+00:00",
-     1.48,
-     0.6586
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "New Orleans Pelicans @ Los Angeles Lakers",
-   "pick": "Los Angeles Lakers",
-   "opp": "New Orleans Pelicans",
-   "start": "2026-12-15T03:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.36,
-   "prob": 0.7304,
-   "edge": -0.0067,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.41,
-   "tier": null,
-   "fair_odds": 1.37,
-   "why": [
-    "Sharp books give Los Angeles Lakers a 73% chance to win (New Orleans Pelicans 25%).",
-    "Los Angeles Lakers: 18-6, 8-3 at home, 117.4 pts/game, top: Austin Reaves 24.5 PPG.",
-    "New Orleans Pelicans: 8-18, 4-8 on the road, 114.7 pts/game, top: Zion Williamson 23.1 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Los Angeles Lakers",
-     "list": [
-      "Luka Doncic (G, Out)",
-      "Bronny James (G, Out)"
-     ]
-    },
-    {
-     "team": "New Orleans Pelicans",
-     "list": [
-      "Bennedict Mathurin (G, Out)",
-      "Karlo Matkovic (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633557113&selectionId=5368712",
-   "prices": {
-    "FanDuel": 1.36,
-    "DraftKings": 1.35,
-    "theScore Bet": 1.36
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633557113&selectionId=5368712",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87659146_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=d3b8c07a-70f3-4532-b203-44809efd05bf&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-14T19:09:45+00:00",
-    1.38,
-    0.7165
-   ],
-   "hist": [
-    [
-     "2026-12-14T19:09:45+00:00",
-     1.38,
-     0.7165
-    ],
-    [
-     "2026-12-14T21:00:30+00:00",
-     1.36,
-     0.7194
-    ],
-    [
-     "2026-12-14T23:48:57+00:00",
-     1.36,
-     0.7304
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

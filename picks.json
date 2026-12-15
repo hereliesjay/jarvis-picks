@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-15T22:25:34+00:00",
+ "updated": "2026-12-15T22:30:39+00:00",
  "last_scan": "2026-12-15T22:25:34+00:00",
  "unit": 4.5,
  "bankroll": 214.66,
@@ -22,7 +22,7 @@
    "to_win": 0.61,
    "min_odds": 1.56,
    "start": "2026-12-15T22:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 3,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631814075&selectionId=612810",
@@ -3985,55 +3985,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Kennesaw State Owls @ Tulsa Golden Hurricane",
-   "pick": "Tulsa Golden Hurricane",
-   "opp": "Kennesaw State Owls",
-   "start": "2026-12-15T22:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.54,
-   "prob": 0.6439,
-   "edge": -0.0083,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.61,
-   "tier": "card",
-   "fair_odds": 1.55,
-   "why": [
-    "Sharp books give Tulsa Golden Hurricane a 64% chance to win (Kennesaw State Owls 35%).",
-    "Tulsa Golden Hurricane: 7-5, 4-2 at home.",
-    "Kennesaw State Owls: 6-6, 3-3 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631814075&selectionId=612810",
-   "prices": {
-    "FanDuel": 1.54,
-    "theScore Bet": 1.54,
-    "DraftKings": 1.52
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631814075&selectionId=612810",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=502bb58a-f506-40de-9aad-ce2f89fa57da&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87593733_1"
-   },
-   "open": [
-    "2026-12-15T18:49:10+00:00",
-    1.54,
-    0.6439
-   ],
-   "hist": [
-    [
-     "2026-12-15T18:49:10+00:00",
-     1.54,
-     0.6439
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Stony Brook Seawolves @ Ohio State Buckeyes",
    "pick": "Ohio State Buckeyes",
@@ -6048,68 +5999,82 @@
   },
   {
    "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.06,
-   "prob": 0.2331,
-   "ev": -0.0524,
+   "book": "theScore Bet",
+   "odds": 4.03,
+   "prob": 0.2294,
+   "ev": -0.0758,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.9,
+   "to_win": 6.82,
    "legs": [
     {
-     "pick": "Tulsa Golden Hurricane",
-     "event": "Kennesaw State Owls @ Tulsa Golden Hurricane",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.54,
-     "prob": 0.644,
-     "start": "2026-12-15T22:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631814075&selectionId=612810",
-     "sid": [
-      null,
-      "612810",
-      "36409442"
-     ]
-    },
-    {
-     "pick": "Drake Bulldogs",
-     "event": "Drake Bulldogs @ Evansville Purple Aces",
+     "pick": "East Tennessee St Buccaneers",
+     "event": "Northern Kentucky Norse @ East Tennessee St Buccaneers",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.59,
-     "prob": 0.623,
-     "start": "2026-12-16T01:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634009141&selectionId=735897",
+     "odds": 1.25,
+     "prob": 0.773,
+     "start": "2026-12-16T00:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb2315f3-d691-4869-b6d8-e0232321b40f&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "735897",
-      "36439032"
+      "9d9d22d9-d362-43b8-8117-748c5ca3ec41",
+      "fb2315f3-d691-4869-b6d8-e0232321b40f",
+      "635c2818-b649-48f9-84c1-8d64a577e450"
      ]
     },
     {
-     "pick": "Buffalo Sabres",
-     "event": "Calgary Flames @ Buffalo Sabres",
+     "pick": "Carolina Hurricanes",
+     "event": "Carolina Hurricanes @ Columbus Blue Jackets",
      "sport": "NHL",
-     "odds": 1.66,
-     "prob": 0.581,
+     "odds": 1.4,
+     "prob": 0.707,
      "start": "2026-12-16T00:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632647089&selectionId=25597",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e2404363-838c-464f-ace1-078a87c88d7d&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "25597",
-      "36420799"
+      "ca32b315-d5d0-43cc-a589-80e0367beb07",
+      "e2404363-838c-464f-ace1-078a87c88d7d",
+      "eb304c23-a9bc-4baa-8477-759475403a2b"
+     ]
+    },
+    {
+     "pick": "St. Thomas (MN) Tommies",
+     "event": "UC San Diego Tritons @ St. Thomas (MN) Tommies",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.43,
+     "prob": 0.692,
+     "start": "2026-12-16T01:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=067b226c-1a08-40ae-88ec-9b951fd4c916&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "c9aa924c-0122-4636-9fd8-a258c7df7d84",
+      "067b226c-1a08-40ae-88ec-9b951fd4c916",
+      "be61f7e5-b4d8-4fcb-ba34-87666e1f5edb"
+     ]
+    },
+    {
+     "pick": "South Carolina Gamecocks",
+     "event": "Clemson Tigers @ South Carolina Gamecocks",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.61,
+     "prob": 0.607,
+     "start": "2026-12-16T02:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=454eb796-d362-4a5f-b175-822a76e42606&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "d49f44c8-6877-496b-ac04-d962cbca68e6",
+      "454eb796-d362-4a5f-b175-822a76e42606",
+      "a80064f9-a413-41c9-89ce-c379973343a1"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631814075&selectionId[0]=612810&marketId[1]=42.634009141&selectionId[1]=735897&marketId[2]=42.632647089&selectionId[2]=25597",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb2315f3-d691-4869-b6d8-e0232321b40f&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=e2404363-838c-464f-ace1-078a87c88d7d&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=067b226c-1a08-40ae-88ec-9b951fd4c916&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=454eb796-d362-4a5f-b175-822a76e42606&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.91,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87593733_1+0ML87691106_3+0ML87691277_1"
+     "odds": 3.87,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87691099_1+0ML87691275_3+0ML87691113_1+0ML87691117_1"
     },
     {
-     "book": "theScore Bet",
-     "odds": 3.99,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=502bb58a-f506-40de-9aad-ce2f89fa57da&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b5a165d8-7d35-482e-93a0-232719f21159&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=64bacd56-7ef4-458f-bac7-e95acca57708&odds_numerator[2]=2&odds_denominator[2]=1"
+     "book": "FanDuel",
+     "odds": 4.0,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634009763&selectionId[0]=728325&marketId[1]=42.632646892&selectionId[1]=25607&marketId[2]=42.634008460&selectionId[2]=50026764&marketId[3]=42.633979284&selectionId[3]=705560"
     }
    ]
   }

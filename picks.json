@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-16T04:04:08+00:00",
+ "updated": "2026-12-16T04:10:11+00:00",
  "last_scan": "2026-12-15T23:48:28+00:00",
  "unit": 4.0,
  "bankroll": 210.99,
@@ -3774,71 +3774,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "bade1318616ed803656414ff90a37fb5|Denver Nuggets",
-    "sport": "NBA",
-    "event": "Denver Nuggets @ Portland Trail Blazers",
-    "pick": "Denver Nuggets",
-    "start": "2026-12-16T04:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 1.79,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633647486&selectionId=237492",
-    "edge": -0.0274,
-    "fair_odds": 1.84,
-    "pm_odds": 1.92,
-    "cash": 155406,
-    "n": 2,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 14,
-      "pnl": 5096306,
-      "roi": 0.0037,
-      "month": 3118206,
-      "cash": 153928,
-      "ts": 1797393821
-     },
-     {
-      "trader": "Flaznorp",
-      "rank": 18,
-      "pnl": 4466799,
-      "roi": 0.0056,
-      "month": 351589,
-      "cash": 1478,
-      "ts": 1797393132
-     }
-    ]
-   },
-   {
-    "key": "bade1318616ed803656414ff90a37fb5|Portland Trail Blazers",
-    "sport": "NBA",
-    "event": "Denver Nuggets @ Portland Trail Blazers",
-    "pick": "Portland Trail Blazers",
-    "start": "2026-12-16T04:10:00+00:00",
-    "book": "theScore Bet",
-    "odds": 2.1,
-    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a7e5cc8-a9bc-43aa-88d9-0720d0630584&odds_numerator[0]=2&odds_denominator[0]=1",
-    "edge": -0.041,
-    "fair_odds": 2.19,
-    "pm_odds": 2.22,
-    "cash": 77569,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "BreakTheBank",
-      "rank": 4,
-      "pnl": 11104807,
-      "roi": 0.0236,
-      "month": 0,
-      "cash": 77569,
-      "ts": 1797393590
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4044,77 +3980,6 @@
   "checked": 1797393818.4107018,
   "n_bets": 12
  },
- "games": [
-  {
-   "sport": "NBA",
-   "event": "Denver Nuggets @ Portland Trail Blazers",
-   "pick": "Denver Nuggets",
-   "opp": "Portland Trail Blazers",
-   "start": "2026-12-16T04:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.79,
-   "prob": 0.5433,
-   "edge": -0.0274,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.84,
-   "why": [
-    "Sharp books give Denver Nuggets a 54% chance to win (Portland Trail Blazers 46%).",
-    "Denver Nuggets: 13-10, 7-6 on the road, 115.3 pts/game, top: Jamal Murray 25.9 PPG.",
-    "Portland Trail Blazers: 15-10, 7-5 at home, 114.0 pts/game, top: Deni Avdija 24.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Denver Nuggets",
-     "list": [
-      "Spencer Jones (F, Out)"
-     ]
-    },
-    {
-     "team": "Portland Trail Blazers",
-     "list": [
-      "Damian Lillard (G, Out)",
-      "Yang Hansen (C, Out)",
-      "Jrue Holiday (G, Out)",
-      "Vit Krejci (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633647486&selectionId=237492",
-   "prices": {
-    "DraftKings": 1.78,
-    "theScore Bet": 1.77,
-    "FanDuel": 1.79
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87672017_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=41497dac-956c-456e-8a58-32e29a74b9c2&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633647486&selectionId=237492"
-   },
-   "open": [
-    "2026-12-15T18:49:10+00:00",
-    1.78,
-    0.5405
-   ],
-   "hist": [
-    [
-     "2026-12-15T18:49:10+00:00",
-     1.78,
-     0.5405
-    ],
-    [
-     "2026-12-15T22:25:34+00:00",
-     1.79,
-     0.5433
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

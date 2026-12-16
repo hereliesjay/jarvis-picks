@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-16T21:44:01+00:00",
+ "updated": "2026-12-16T22:04:07+00:00",
  "last_scan": "2026-12-16T21:01:44+00:00",
  "unit": 4.0,
  "bankroll": 211.59,
@@ -3909,9 +3909,9 @@
     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a29bc6c3-b46c-444e-ac99-8c2ccca280b2&odds_numerator[0]=2&odds_denominator[0]=1",
     "edge": -0.0181,
     "fair_odds": 1.68,
-    "pm_odds": 1.72,
-    "cash": 60653,
-    "n": 2,
+    "pm_odds": 1.75,
+    "cash": 229000,
+    "n": 1,
     "signal": "fair",
     "whales": [
      {
@@ -3920,17 +3920,8 @@
       "pnl": 5361002,
       "roi": 0.0039,
       "month": 3419506,
-      "cash": 58000,
-      "ts": 1797457386
-     },
-     {
-      "trader": "Flaznorp",
-      "rank": 18,
-      "pnl": 4501432,
-      "roi": 0.0056,
-      "month": 603297,
-      "cash": 2653,
-      "ts": 1797457386
+      "cash": 229000,
+      "ts": 1797457439
      }
     ]
    }
@@ -4137,8 +4128,8 @@
     "month": 0
    }
   ],
-  "checked": 1797457422.8406227,
-  "n_bets": 4
+  "checked": 1797458628.9934318,
+  "n_bets": 3
  },
  "games": [
   {
@@ -5416,7 +5407,7 @@
     {
      "team": "Golden State Warriors",
      "list": [
-      "Stephen Curry (G, day-to-day)",
+      "Stephen Curry (G, Out)",
       "Draymond Green (F, day-to-day)",
       "Moses Moody (G, Out)",
       "Jimmy Butler III (F, Out)"
@@ -5631,10 +5622,10 @@
     {
      "team": "Dallas Mavericks",
      "list": [
+      "Tobi Lawal (F, Out)",
       "Jett Howard (G, Out)",
       "Sergio de Larrea (F, Out)",
-      "P.J. Washington (F, Out)",
-      "Dereck Lively II (C, Out)"
+      "P.J. Washington (F, Out)"
      ]
     },
     {
@@ -6194,10 +6185,10 @@
     {
      "team": "Memphis Grizzlies",
      "list": [
+      "Quinten Post (C, day-to-day)",
       "Karim Lopez (F, Out)",
       "Lawson Lovering (C, day-to-day)",
-      "Ty Jerome (G, Out)",
-      "Cameron Boozer (F, Out)"
+      "Ty Jerome (G, Out)"
      ]
     }
    ],

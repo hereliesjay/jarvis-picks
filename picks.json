@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-16T01:10:43+00:00",
+ "updated": "2026-12-16T01:12:46+00:00",
  "last_scan": "2026-12-15T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 214.66,
@@ -355,7 +355,7 @@
    "to_win": 0.54,
    "min_odds": 1.49,
    "start": "2026-12-16T01:11:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87672016_3",
@@ -3774,35 +3774,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "e57194a2289b9f9bbc6466242a468a0b|San Antonio Spurs",
-    "sport": "NBA",
-    "event": "San Antonio Spurs @ Cleveland Cavaliers",
-    "pick": "San Antonio Spurs",
-    "start": "2026-12-16T01:11:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.45,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87672016_3",
-    "edge": -0.0222,
-    "fair_odds": 1.48,
-    "pm_odds": 1.72,
-    "cash": 1648,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 18,
-      "pnl": 4466799,
-      "roi": 0.0056,
-      "month": 351589,
-      "cash": 1648,
-      "ts": 1797382518
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4009,81 +3981,6 @@
   "n_bets": 7
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "San Antonio Spurs @ Cleveland Cavaliers",
-   "pick": "San Antonio Spurs",
-   "opp": "Cleveland Cavaliers",
-   "start": "2026-12-16T01:11:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.45,
-   "prob": 0.6743,
-   "edge": -0.0222,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.51,
-   "tier": "card",
-   "fair_odds": 1.48,
-   "why": [
-    "Sharp books give San Antonio Spurs a 67% chance to win (Cleveland Cavaliers 32%).",
-    "San Antonio Spurs: 21-5, 10-2 on the road, 117.2 pts/game, top: Victor Wembanyama 32.2 PPG.",
-    "Cleveland Cavaliers: 10-15, 3-8 on the road, 114.9 pts/game, top: Donovan Mitchell 25.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Dylan Harper (G, Out)",
-      "Luke Kornet (C, Out)",
-      "Jayden Quaintance (F, Out)",
-      "De'Aaron Fox (G, Out)"
-     ]
-    },
-    {
-     "team": "Cleveland Cavaliers",
-     "list": [
-      "Nae'Qwan Tomlin (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87672016_3",
-   "prices": {
-    "FanDuel": 1.44,
-    "DraftKings": 1.45,
-    "theScore Bet": 1.44
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633647489&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87672016_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=134c3747-ae0c-4b71-b7c2-906232fda4da&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-15T18:49:10+00:00",
-    1.48,
-    0.6688
-   ],
-   "hist": [
-    [
-     "2026-12-15T18:49:10+00:00",
-     1.48,
-     0.6688
-    ],
-    [
-     "2026-12-15T19:49:55+00:00",
-     1.47,
-     0.6706
-    ],
-    [
-     "2026-12-15T22:25:34+00:00",
-     1.45,
-     0.6743
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Sam Houston St Bearkats @ Omaha Mavericks",

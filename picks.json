@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-16T03:03:16+00:00",
+ "updated": "2026-12-16T03:22:56+00:00",
  "last_scan": "2026-12-15T23:48:28+00:00",
  "unit": 4.0,
  "bankroll": 211.59,
@@ -3774,7 +3774,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "bade1318616ed803656414ff90a37fb5|Portland Trail Blazers",
+    "sport": "NBA",
+    "event": "Denver Nuggets @ Portland Trail Blazers",
+    "pick": "Portland Trail Blazers",
+    "start": "2026-12-16T04:10:00+00:00",
+    "book": "theScore Bet",
+    "odds": 2.1,
+    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a7e5cc8-a9bc-43aa-88d9-0720d0630584&odds_numerator[0]=2&odds_denominator[0]=1",
+    "edge": -0.041,
+    "fair_odds": 2.19,
+    "pm_odds": 2.22,
+    "cash": 75434,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 11104807,
+      "roi": 0.0236,
+      "month": 0,
+      "cash": 75434,
+      "ts": 1797391329
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -3977,8 +4005,8 @@
     "month": 0
    }
   ],
-  "checked": 1797390117.0255296,
-  "n_bets": 9
+  "checked": 1797391341.7033546,
+  "n_bets": 8
  },
  "games": [
   {

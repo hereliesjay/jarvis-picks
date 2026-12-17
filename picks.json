@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-17T03:53:40+00:00",
+ "updated": "2026-12-17T03:57:36+00:00",
  "last_scan": "2026-12-16T23:48:54+00:00",
  "unit": 4.0,
- "bankroll": 208.38,
+ "bankroll": 208.75,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -215,7 +215,7 @@
    "min_odds": 1.65,
    "start": "2026-12-17T00:30:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 3,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593725_3",
    "flag": null,
@@ -263,7 +263,7 @@
    "min_odds": 1.69,
    "start": "2026-12-17T00:40:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87704940_1",
    "flag": null,
@@ -316,7 +316,7 @@
    "min_odds": 2.24,
    "start": "2026-12-17T00:40:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=faffe20e-168a-4661-aba9-1899520ee04f&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -436,12 +436,12 @@
  ],
  "record": {
   "lean": {
-   "won": 40,
+   "won": 41,
    "lost": 34,
    "push": 0,
-   "open": 10,
-   "units": -3.28,
-   "dollars": -13.12,
+   "open": 9,
+   "units": -3.11,
+   "dollars": -12.44,
    "clv": -0.0024,
    "clv_n": 61
   },
@@ -456,12 +456,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 60,
-   "lost": 45,
+   "won": 61,
+   "lost": 46,
    "push": 0,
-   "open": 14,
-   "units": -1.13,
-   "dollars": -4.5,
+   "open": 12,
+   "units": -1.22,
+   "dollars": -4.88,
    "clv": -0.0169,
    "clv_n": 102
   },
@@ -477,6 +477,36 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Philadelphia Flyers",
+   "event": "New York Rangers @ Philadelphia Flyers",
+   "sport": "NHL",
+   "odds": 1.68,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-17T00:40:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Toronto Raptors",
+   "event": "San Antonio Spurs @ Toronto Raptors",
+   "sport": "NBA",
+   "odds": 1.67,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-17T00:40:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Fresno State Bulldogs",
+   "event": "Fresno State Bulldogs @ South Alabama Jaguars",
+   "sport": "COLLEGE FOOTBALL",
+   "odds": 1.62,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-17T00:30:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "West Florida Argonauts",
@@ -696,36 +726,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-13T23:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Indiana Pacers",
-   "event": "Detroit Pistons @ Indiana Pacers",
-   "sport": "NBA",
-   "odds": 1.82,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-13T22:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Texas State Bobcats",
-   "event": "Texas State Bobcats @ North Texas Mean Green",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.58,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-13T21:30:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Vermont Catamounts",
-   "event": "Northeastern Huskies @ Vermont Catamounts",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.62,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-13T21:00:00+00:00"
   }
  ],
  "rules": {
@@ -736,9 +736,9 @@
    "on": true
   },
   "basketball": {
-   "n": 160,
-   "roi": -0.0716,
-   "clv": -0.0004,
+   "n": 161,
+   "roi": -0.0773,
+   "clv": -0.0027,
    "on": false
   },
   "tennis": {
@@ -748,8 +748,8 @@
    "on": true
   },
   "icehockey": {
-   "n": 37,
-   "roi": -0.0773,
+   "n": 39,
+   "roi": -0.0387,
    "clv": null,
    "on": true
   },
@@ -3781,8 +3781,8 @@
    "odds": 1.62,
    "units": 0.25,
    "edge": -0.0134,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.155,
    "clv": -0.0718,
    "start": "2026-12-17T00:30:00+00:00"
   },
@@ -3795,8 +3795,8 @@
    "odds": 1.68,
    "units": 0.25,
    "edge": 0.0,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.17,
    "clv": 0.0055,
    "start": "2026-12-17T00:40:00+00:00"
   },
@@ -3809,8 +3809,8 @@
    "odds": 1.67,
    "units": 0.25,
    "edge": 0.0058,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.2853,
    "start": "2026-12-17T00:40:00+00:00"
   },

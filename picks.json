@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-17T00:28:50+00:00",
+ "updated": "2026-12-17T00:30:54+00:00",
  "last_scan": "2026-12-16T23:48:54+00:00",
  "unit": 4.0,
  "bankroll": 211.59,
@@ -214,7 +214,7 @@
    "to_win": 0.62,
    "min_odds": 1.65,
    "start": "2026-12-17T00:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 3,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593725_3",
@@ -442,8 +442,8 @@
    "open": 10,
    "units": -3.28,
    "dollars": -13.12,
-   "clv": -0.0025,
-   "clv_n": 60
+   "clv": -0.0024,
+   "clv_n": 61
   },
   "best": {
    "won": 0,
@@ -462,8 +462,8 @@
    "open": 18,
    "units": -0.48,
    "dollars": -1.93,
-   "clv": -0.0141,
-   "clv_n": 100
+   "clv": -0.0168,
+   "clv_n": 101
   },
   "parlay": {
    "won": 4,
@@ -3797,7 +3797,7 @@
    "edge": 0.0,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": 0.0055,
    "start": "2026-12-17T00:40:00+00:00"
   },
   {
@@ -3811,7 +3811,7 @@
    "edge": 0.0058,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": -0.2853,
    "start": "2026-12-17T00:40:00+00:00"
   },
   {
@@ -4137,152 +4137,6 @@
   "n_bets": 5
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "South Carolina St Bulldogs @ Chattanooga Mocs",
-   "pick": "Chattanooga Mocs",
-   "opp": "South Carolina St Bulldogs",
-   "start": "2026-12-17T00:30:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.11,
-   "prob": 0.8968,
-   "edge": -0.0045,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.22,
-   "tier": null,
-   "fair_odds": 1.12,
-   "why": [
-    "Sharp books give Chattanooga Mocs a 90% chance to win.",
-    "Chattanooga Mocs: 7-4, 5-2 at home, 84.6 pts/game, top: Kobe McDowell-White 14.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87710474_1",
-   "prices": {
-    "FanDuel": 1.1,
-    "DraftKings": 1.11,
-    "theScore Bet": 1.08
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634281833&selectionId=1095877",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87710474_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1bd97fc6-569d-4ba0-8093-3a11bb5cff63&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-16T18:59:45+00:00",
-    1.11,
-    0.8968
-   ],
-   "hist": [
-    [
-     "2026-12-16T18:59:45+00:00",
-     1.11,
-     0.8968
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Lipscomb Bisons @ Western Kentucky Hilltoppers",
-   "pick": "Western Kentucky Hilltoppers",
-   "opp": "Lipscomb Bisons",
-   "start": "2026-12-17T00:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.08,
-   "prob": 0.932,
-   "edge": 0.0066,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.16,
-   "tier": null,
-   "fair_odds": 1.07,
-   "why": [
-    "Sharp books give Western Kentucky Hilltoppers a 93% chance to win.",
-    "Western Kentucky Hilltoppers: 7-4, 5-0 at home, 79.4 pts/game, top: Teagan Moore 20.2 PPG.",
-    "Lipscomb Bisons: 5-8, 1-7 on the road, 76.8 pts/game, top: Mateo Esmeraldo 12.3 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634282034&selectionId=716828",
-   "prices": {
-    "FanDuel": 1.08,
-    "DraftKings": 1.07,
-    "theScore Bet": 1.05
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634282034&selectionId=716828",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87710477_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9f80d90d-4fde-43d3-904b-3569b09b2b96&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-16T18:59:45+00:00",
-    1.08,
-    0.932
-   ],
-   "hist": [
-    [
-     "2026-12-16T18:59:45+00:00",
-     1.08,
-     0.932
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Fresno State Bulldogs @ South Alabama Jaguars",
-   "pick": "Fresno State Bulldogs",
-   "opp": "South Alabama Jaguars",
-   "start": "2026-12-17T00:30:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.62,
-   "prob": 0.609,
-   "edge": -0.0134,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.62,
-   "tier": "card",
-   "fair_odds": 1.64,
-   "why": [
-    "Sharp books give Fresno State Bulldogs a 61% chance to win (South Alabama Jaguars 39%).",
-    "Fresno State Bulldogs: 6-6, 4-2 at home.",
-    "South Alabama Jaguars: 7-5, 2-4 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593725_3",
-   "prices": {
-    "FanDuel": 1.6,
-    "theScore Bet": 1.59,
-    "DraftKings": 1.62
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632048783&selectionId=621002",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=40e15700-235e-41ca-8d8e-807edc497b8b&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87593725_3"
-   },
-   "open": [
-    "2026-12-16T18:59:45+00:00",
-    1.62,
-    0.609
-   ],
-   "hist": [
-    [
-     "2026-12-16T18:59:45+00:00",
-     1.62,
-     0.609
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Dallas Mavericks @ Brooklyn Nets",
@@ -5692,94 +5546,13 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.01,
-   "prob": 0.2347,
-   "ev": -0.0586,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.02,
-   "legs": [
-    {
-     "pick": "Louisiana Ragin' Cajuns",
-     "event": "UL Monroe Warhawks @ Louisiana Ragin' Cajuns",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.21,
-     "prob": 0.82,
-     "start": "2026-12-17T01:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87708056_1",
-     "sid": [
-      null,
-      "0ML87708056_1",
-      "35204459"
-     ]
-    },
-    {
-     "pick": "Texas State Bobcats",
-     "event": "San Francisco Dons @ Texas State Bobcats",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.24,
-     "prob": 0.792,
-     "start": "2026-12-17T01:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87708053_1",
-     "sid": [
-      null,
-      "0ML87708053_1",
-      "35204454"
-     ]
-    },
-    {
-     "pick": "Fresno State Bulldogs",
-     "event": "Fresno State Bulldogs @ South Alabama Jaguars",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.62,
-     "prob": 0.609,
-     "start": "2026-12-17T00:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593725_3",
-     "sid": [
-      null,
-      "0ML87593725_3",
-      "35157453"
-     ]
-    },
-    {
-     "pick": "Philadelphia Flyers",
-     "event": "New York Rangers @ Philadelphia Flyers",
-     "sport": "NHL",
-     "odds": 1.65,
-     "prob": 0.593,
-     "start": "2026-12-17T00:40:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87704940_1",
-     "sid": [
-      null,
-      "0ML87704940_1",
-      "35203197"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87708056_1+0ML87708053_1+0ML87593725_3+0ML87704940_1",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 3.82,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ed42ad4-616a-4252-b432-f64350dc5052&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=230b1a7a-b3f8-4d4d-bfb0-b82f7cc12966&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=40e15700-235e-41ca-8d8e-807edc497b8b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=9bbcb112-315e-4f45-8c5a-f5abf806fa78&odds_numerator[3]=2&odds_denominator[3]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.99,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634282847&selectionId[0]=4322724&marketId[1]=42.634284244&selectionId[1]=732114&marketId[2]=42.632048783&selectionId[2]=621002&marketId[3]=42.634241944&selectionId[3]=25589"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.02,
-   "prob": 0.2316,
-   "ev": -0.0699,
+   "odds": 4.06,
+   "prob": 0.2345,
+   "ev": -0.0468,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.03,
+   "to_win": 6.13,
    "legs": [
     {
      "pick": "Vegas Golden Knights",
@@ -5796,17 +5569,17 @@
      ]
     },
     {
-     "pick": "Louisiana Tech Bulldogs",
-     "event": "Louisiana Tech Bulldogs @ Troy Trojans",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.65,
-     "prob": 0.586,
-     "start": "2026-12-17T01:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=648d6ca9-00bc-449f-b612-53ce8c8ac77c&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Philadelphia Flyers",
+     "event": "New York Rangers @ Philadelphia Flyers",
+     "sport": "NHL",
+     "odds": 1.67,
+     "prob": 0.593,
+     "start": "2026-12-17T00:40:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9bbcb112-315e-4f45-8c5a-f5abf806fa78&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "d31935bc-f2e2-4de0-a9bf-fc8798c82165",
-      "648d6ca9-00bc-449f-b612-53ce8c8ac77c",
-      "a95262d2-1fa1-4277-9db8-a42e5e695dbd"
+      "f7ade1db-170f-4904-8746-b50d30fceb7c",
+      "9bbcb112-315e-4f45-8c5a-f5abf806fa78",
+      "803e6ff8-9edc-4f24-8906-ede9afd70df5"
      ]
     },
     {
@@ -5824,17 +5597,84 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=66512e4a-d7da-4038-b2e1-0203dbbbacee&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=648d6ca9-00bc-449f-b612-53ce8c8ac77c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=e9b29c63-f6fb-4414-9bbf-f184b6092779&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=66512e4a-d7da-4038-b2e1-0203dbbbacee&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=9bbcb112-315e-4f45-8c5a-f5abf806fa78&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=e9b29c63-f6fb-4414-9bbf-f184b6092779&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
      "odds": 3.94,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87704944_1+0ML87708063_3+0ML87684884_1"
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87704944_1+0ML87704940_1+0ML87684884_1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.03,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634248222&selectionId[0]=13305501&marketId[1]=42.634285060&selectionId[1]=728329&marketId[2]=42.633872536&selectionId[2]=237478"
+     "odds": 3.96,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634248222&selectionId[0]=13305501&marketId[1]=42.634241944&selectionId[1]=25589&marketId[2]=42.633872536&selectionId[2]=237478"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "theScore Bet",
+   "odds": 4.02,
+   "prob": 0.2296,
+   "ev": -0.0772,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.04,
+   "legs": [
+    {
+     "pick": "Colorado Avalanche",
+     "event": "New York Islanders @ Colorado Avalanche",
+     "sport": "NHL",
+     "odds": 1.4,
+     "prob": 0.708,
+     "start": "2026-12-17T02:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bcdcf6e6-563e-4620-8977-d84c1bb8a738&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "1697d125-423f-4390-a976-e5bbd5fac978",
+      "bcdcf6e6-563e-4620-8977-d84c1bb8a738",
+      "edd79a97-1b53-4ef0-ab25-6d98361557a5"
+     ]
+    },
+    {
+     "pick": "Louisiana Tech Bulldogs",
+     "event": "Louisiana Tech Bulldogs @ Troy Trojans",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.65,
+     "prob": 0.586,
+     "start": "2026-12-17T01:30:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=648d6ca9-00bc-449f-b612-53ce8c8ac77c&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "d31935bc-f2e2-4de0-a9bf-fc8798c82165",
+      "648d6ca9-00bc-449f-b612-53ce8c8ac77c",
+      "a95262d2-1fa1-4277-9db8-a42e5e695dbd"
+     ]
+    },
+    {
+     "pick": "San Antonio Spurs",
+     "event": "San Antonio Spurs @ Toronto Raptors",
+     "sport": "NBA",
+     "odds": 1.74,
+     "prob": 0.553,
+     "start": "2026-12-17T00:40:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a0615c04-be04-4754-b5d3-ac3c0309ef97&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "4960b78d-53ac-4568-aeaf-f0a56c36728e",
+      "a0615c04-be04-4754-b5d3-ac3c0309ef97",
+      "b712e12e-23cc-4ee9-94f2-a63b97ab7097"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=bcdcf6e6-563e-4620-8977-d84c1bb8a738&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=648d6ca9-00bc-449f-b612-53ce8c8ac77c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=a0615c04-be04-4754-b5d3-ac3c0309ef97&odds_numerator[2]=2&odds_denominator[2]=1",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.8,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87704942_1+0ML87708063_3+0ML87684878_3"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 3.89,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634241974&selectionId[0]=25602&marketId[1]=42.634285060&selectionId[1]=728329&marketId[2]=42.633872551&selectionId[2]=237471"
     }
    ]
   }

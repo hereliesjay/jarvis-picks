@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-17T23:48:35+00:00",
+ "updated": "2026-12-17T23:51:02+00:00",
  "last_scan": "2026-12-17T23:48:35+00:00",
  "unit": 4.0,
  "bankroll": 206.75,
@@ -452,7 +452,7 @@
    "units": -1.12,
    "dollars": -4.48,
    "clv": -0.0169,
-   "clv_n": 102
+   "clv_n": 105
   },
   "parlay": {
    "won": 4,
@@ -3842,7 +3842,7 @@
    "edge": -0.0179,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": 0.0125,
    "start": "2026-12-18T00:00:00+00:00"
   },
   {
@@ -3856,7 +3856,7 @@
    "edge": -0.015,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": -0.0113,
    "start": "2026-12-18T00:10:00+00:00"
   },
   {
@@ -3870,7 +3870,7 @@
    "edge": -0.0233,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": -0.0493,
    "start": "2026-12-18T00:10:00+00:00"
   },
   {
@@ -4015,9 +4015,9 @@
     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87719698_3",
     "edge": -0.2416,
     "fair_odds": 6.03,
-    "pm_odds": 5.26,
-    "cash": 10041,
-    "n": 1,
+    "pm_odds": 4.49,
+    "cash": 10810,
+    "n": 2,
     "signal": "pricey",
     "whales": [
      {
@@ -4028,6 +4028,69 @@
       "month": 3413954,
       "cash": 10041,
       "ts": 1797546637
+     },
+     {
+      "trader": "RN1",
+      "rank": 2,
+      "pnl": 12810820,
+      "roi": 0.0087,
+      "month": 103699,
+      "cash": 769,
+      "ts": 1797550470
+     }
+    ]
+   },
+   {
+    "key": "e70266663a38061d0040939fdb73dfbf|Indiana Pacers",
+    "sport": "NBA",
+    "event": "Portland Trail Blazers @ Indiana Pacers",
+    "pick": "Indiana Pacers",
+    "start": "2026-12-18T00:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 2.12,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634125488&selectionId=237481",
+    "edge": -0.0271,
+    "fair_odds": 2.18,
+    "pm_odds": 2.17,
+    "cash": 105956,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10940321,
+      "roi": 0.0233,
+      "month": 0,
+      "cash": 105956,
+      "ts": 1797551289
+     }
+    ]
+   },
+   {
+    "key": "bbac99a30df5c40cf51a325fe9bc2847|Dallas Mavericks",
+    "sport": "NBA",
+    "event": "Dallas Mavericks @ Philadelphia 76ers",
+    "pick": "Dallas Mavericks",
+    "start": "2026-12-18T00:10:00+00:00",
+    "book": "theScore Bet",
+    "odds": 3.7,
+    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d93b9f80-7e92-4cf5-b244-d29c95a3569e&odds_numerator[0]=2&odds_denominator[0]=1",
+    "edge": -0.1147,
+    "fair_odds": 4.18,
+    "pm_odds": 3.7,
+    "cash": 4651,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10940321,
+      "roi": 0.0233,
+      "month": 0,
+      "cash": 4651,
+      "ts": 1797551305
      }
     ]
    }
@@ -4234,8 +4297,8 @@
     "month": 0
    }
   ],
-  "checked": 1797550119.778781,
-  "n_bets": 6
+  "checked": 1797551320.4170837,
+  "n_bets": 10
  },
  "games": [
   {

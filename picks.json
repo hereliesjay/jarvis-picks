@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-17T02:31:27+00:00",
+ "updated": "2026-12-17T02:40:32+00:00",
  "last_scan": "2026-12-16T23:48:54+00:00",
  "unit": 4.0,
  "bankroll": 211.59,
@@ -3902,35 +3902,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "16f867fb5d297f5c60361395cdce6950|Minnesota Timberwolves",
-    "sport": "NBA",
-    "event": "Los Angeles Lakers @ Minnesota Timberwolves",
-    "pick": "Minnesota Timberwolves",
-    "start": "2026-12-17T02:40:00+00:00",
-    "book": "FanDuel",
-    "odds": 1.69,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872536&selectionId=237478",
-    "edge": -0.0282,
-    "fair_odds": 1.74,
-    "pm_odds": 2.04,
-    "cash": 109694,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 14,
-      "pnl": 5366988,
-      "roi": 0.0039,
-      "month": 3101630,
-      "cash": 109694,
-      "ts": 1797472250
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4137,77 +4109,6 @@
   "n_bets": 13
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Los Angeles Lakers @ Minnesota Timberwolves",
-   "pick": "Minnesota Timberwolves",
-   "opp": "Los Angeles Lakers",
-   "start": "2026-12-17T02:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.69,
-   "prob": 0.575,
-   "edge": -0.0282,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.74,
-   "why": [
-    "Sharp books give Minnesota Timberwolves a 58% chance to win (Los Angeles Lakers 42%).",
-    "Minnesota Timberwolves: 20-7, 10-4 at home, 116.0 pts/game, top: Ayo Dosunmu 18.2 PPG.",
-    "Los Angeles Lakers: 19-6, 10-3 on the road, 117.2 pts/game, top: Luka Doncic 35.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Minnesota Timberwolves",
-     "list": [
-      "Bones Hyland (G, Out)",
-      "Terrence Shannon Jr. (G, Out)",
-      "Joan Beringer (F, Out)",
-      "Donte DiVincenzo (G, Out)"
-     ]
-    },
-    {
-     "team": "Los Angeles Lakers",
-     "list": [
-      "Cameron Carr (G, Out)",
-      "Bronny James (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872536&selectionId=237478",
-   "prices": {
-    "FanDuel": 1.69,
-    "DraftKings": 1.68,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872536&selectionId=237478",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87684884_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e9b29c63-f6fb-4414-9bbf-f184b6092779&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-16T18:59:45+00:00",
-    1.67,
-    0.5845
-   ],
-   "hist": [
-    [
-     "2026-12-16T18:59:45+00:00",
-     1.67,
-     0.5845
-    ],
-    [
-     "2026-12-16T23:48:54+00:00",
-     1.69,
-     0.575
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "San Jose Sharks @ Vegas Golden Knights",

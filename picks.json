@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-18T23:22:05+00:00",
+ "updated": "2026-12-18T23:30:10+00:00",
  "last_scan": "2026-12-18T22:40:36+00:00",
  "unit": 4.0,
  "bankroll": 206.56,
@@ -22,7 +22,7 @@
    "to_win": 0.68,
    "min_odds": 1.69,
    "start": "2026-12-18T23:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635016489&selectionId=707382",
@@ -4332,104 +4332,6 @@
   "n_bets": 5
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Binghamton Bearcats @ Niagara Purple Eagles",
-   "pick": "Niagara Purple Eagles",
-   "opp": "Binghamton Bearcats",
-   "start": "2026-12-18T23:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.68,
-   "prob": 0.5949,
-   "edge": -0.0006,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 1.36,
-   "tier": "card",
-   "fair_odds": 1.68,
-   "why": [
-    "Sharp books give Niagara Purple Eagles a 59% chance to win (Binghamton Bearcats 41%).",
-    "Niagara Purple Eagles: 5-6, 3-1 at home, 72.9 pts/game, top: Logan Woods 15.1 PPG.",
-    "Binghamton Bearcats: 7-5, 4-5 on the road, 69.0 pts/game, top: Jeremiah Quigley 15.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635016489&selectionId=707382",
-   "prices": {
-    "theScore Bet": 1.65,
-    "FanDuel": 1.68,
-    "DraftKings": 1.63
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5a424bd9-aa47-4bf7-9fdc-3db3015da8ca&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635016489&selectionId=707382",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729738_1"
-   },
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.68,
-    0.5949
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.68,
-     0.5949
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "New Haven Chargers @ Stony Brook Seawolves",
-   "pick": "Stony Brook Seawolves",
-   "opp": "New Haven Chargers",
-   "start": "2026-12-18T23:30:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.07,
-   "prob": 0.9341,
-   "edge": -0.0005,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.14,
-   "tier": null,
-   "fair_odds": 1.07,
-   "why": [
-    "Sharp books give Stony Brook Seawolves a 93% chance to win.",
-    "Stony Brook Seawolves: 9-3, 7-0 at home, 75.8 pts/game, top: Bryan Ndjonga 13.8 PPG.",
-    "New Haven Chargers: 6-6, 0-4 on the road, 66.7 pts/game, top: Teshaun Steele 12.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87729739_1",
-   "prices": {
-    "theScore Bet": 1.04,
-    "DraftKings": 1.07,
-    "FanDuel": 1.05
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fbcbe9e5-1385-49ac-ba4f-13fb79155f48&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729739_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635018886&selectionId=728491"
-   },
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.07,
-    0.9341
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.07,
-     0.9341
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Campbell Fighting Camels @ East Carolina Pirates",

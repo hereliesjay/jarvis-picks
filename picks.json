@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-18T04:34:48+00:00",
+ "updated": "2026-12-18T04:38:42+00:00",
  "last_scan": "2026-12-17T23:48:35+00:00",
  "unit": 4.0,
- "bankroll": 207.25,
+ "bankroll": 207.81,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -331,7 +331,7 @@
    "min_odds": 1.49,
    "start": "2026-12-18T02:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634652610&selectionId=5145586",
    "flag": null,
@@ -445,12 +445,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 66,
+   "won": 67,
    "lost": 48,
    "push": 0,
-   "open": 13,
-   "units": -1.02,
-   "dollars": -4.08,
+   "open": 12,
+   "units": -0.91,
+   "dollars": -3.63,
    "clv": -0.0173,
    "clv_n": 110
   },
@@ -466,6 +466,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "UC Davis Aggies",
+   "event": "Idaho State Bengals @ UC Davis Aggies",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.45,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-18T02:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "North Dakota Fighting Hawks",
@@ -705,16 +715,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-15T02:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Utah Tech Trailblazers",
-   "event": "Denver Pioneers @ Utah Tech Trailblazers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.76,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-15T02:00:00+00:00"
   }
  ],
  "rules": {
@@ -3924,8 +3924,8 @@
    "odds": 1.45,
    "units": 0.25,
    "edge": -0.0157,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.112,
    "clv": -0.023,
    "start": "2026-12-18T02:00:00+00:00"
   },

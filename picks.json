@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-18T00:18:36+00:00",
+ "updated": "2026-12-18T00:30:02+00:00",
  "last_scan": "2026-12-17T23:48:35+00:00",
  "unit": 4.0,
  "bankroll": 206.75,
@@ -176,7 +176,7 @@
    "to_win": 0.47,
    "min_odds": 1.5,
    "start": "2026-12-18T00:30:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634650948&selectionId=715471",
@@ -451,8 +451,8 @@
    "open": 19,
    "units": -1.12,
    "dollars": -4.48,
-   "clv": -0.017,
-   "clv_n": 106
+   "clv": -0.0172,
+   "clv_n": 107
   },
   "parlay": {
    "won": 4,
@@ -3898,7 +3898,7 @@
    "edge": -0.0262,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": -0.042,
    "start": "2026-12-18T00:40:00+00:00"
   },
   {
@@ -4243,59 +4243,10 @@
     "month": 0
    }
   ],
-  "checked": 1797552551.6717694,
-  "n_bets": 10
+  "checked": 1797553783.360298,
+  "n_bets": 7
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Middle Tennessee Blue Raiders @ UAB Blazers",
-   "pick": "UAB Blazers",
-   "opp": "Middle Tennessee Blue Raiders",
-   "start": "2026-12-18T00:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.47,
-   "prob": 0.6675,
-   "edge": -0.0187,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.47,
-   "tier": "card",
-   "fair_odds": 1.5,
-   "why": [
-    "Sharp books give UAB Blazers a 67% chance to win (Middle Tennessee Blue Raiders 33%).",
-    "UAB Blazers: 6-6, 4-2 at home, 78.8 pts/game, top: Justyn Fernandez 15.2 PPG.",
-    "Middle Tennessee Blue Raiders: 7-5, 1-2 on the road, 76.9 pts/game, top: Quintero Barnett 17.1 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634650948&selectionId=715471",
-   "prices": {
-    "FanDuel": 1.47,
-    "theScore Bet": 1.47,
-    "DraftKings": 1.45
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634650948&selectionId=715471",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1067583d-0095-48b8-8c24-59399db76080&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87719694_1"
-   },
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.47,
-    0.6675
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.47,
-     0.6675
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "Toronto Maple Leafs @ New Jersey Devils",

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-18T00:00:06+00:00",
+ "updated": "2026-12-18T00:09:29+00:00",
  "last_scan": "2026-12-17T23:48:35+00:00",
  "unit": 4.0,
  "bankroll": 206.75,
@@ -451,8 +451,8 @@
    "open": 19,
    "units": -1.12,
    "dollars": -4.48,
-   "clv": -0.0169,
-   "clv_n": 105
+   "clv": -0.017,
+   "clv_n": 106
   },
   "parlay": {
    "won": 4,
@@ -3884,7 +3884,7 @@
    "edge": -0.0187,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": -0.0248,
    "start": "2026-12-18T00:30:00+00:00"
   },
   {
@@ -4051,8 +4051,8 @@
     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634125488&selectionId=237481",
     "edge": -0.0271,
     "fair_odds": 2.18,
-    "pm_odds": 2.17,
-    "cash": 105956,
+    "pm_odds": 2.16,
+    "cash": 777972,
     "n": 1,
     "signal": "pricey",
     "whales": [
@@ -4062,8 +4062,35 @@
       "pnl": 10940321,
       "roi": 0.0233,
       "month": 0,
-      "cash": 105956,
-      "ts": 1797551289
+      "cash": 777972,
+      "ts": 1797551800
+     }
+    ]
+   },
+   {
+    "key": "e70266663a38061d0040939fdb73dfbf|Portland Trail Blazers",
+    "sport": "NBA",
+    "event": "Portland Trail Blazers @ Indiana Pacers",
+    "pick": "Portland Trail Blazers",
+    "start": "2026-12-18T00:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.78,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87699028_3",
+    "edge": -0.0369,
+    "fair_odds": 1.85,
+    "pm_odds": 1.89,
+    "cash": 89952,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 13,
+      "pnl": 5761513,
+      "roi": 0.0042,
+      "month": 3413954,
+      "cash": 89952,
+      "ts": 1797551421
      }
     ]
    },
@@ -4079,7 +4106,7 @@
     "edge": -0.1147,
     "fair_odds": 4.18,
     "pm_odds": 3.7,
-    "cash": 4651,
+    "cash": 5268,
     "n": 1,
     "signal": "pricey",
     "whales": [
@@ -4089,8 +4116,8 @@
       "pnl": 10940321,
       "roi": 0.0233,
       "month": 0,
-      "cash": 4651,
-      "ts": 1797551305
+      "cash": 5268,
+      "ts": 1797552456
      }
     ]
    }
@@ -4297,7 +4324,7 @@
     "month": 0
    }
   ],
-  "checked": 1797551320.4170837,
+  "checked": 1797552551.6717694,
   "n_bets": 10
  },
  "games": [

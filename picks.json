@@ -1,427 +1,12 @@
 {
  "version": 25,
- "updated": "2026-12-18T05:56:21+00:00",
- "last_scan": "2026-12-17T23:48:35+00:00",
+ "updated": "2026-12-18T06:00:27+00:00",
+ "last_scan": "2026-12-18T06:00:27+00:00",
  "unit": 4.0,
  "bankroll": 206.56,
  "bank_start": 250.0,
  "unit_pct": 0.02,
- "picks": [
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Calgary Flames @ Tampa Bay Lightning",
-   "pick": "Tampa Bay Lightning",
-   "book": "theScore Bet",
-   "odds": 1.44,
-   "now_odds": 1.42,
-   "prob": 0.682,
-   "edge": -0.0179,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.44,
-   "min_odds": 1.43,
-   "start": "2026-12-18T00:00:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=258a0c62-546e-4c0b-a740-4c813a88834a&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "FanDuel": 1.38,
-    "DraftKings": 1.4,
-    "theScore Bet": 1.42
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634615640&selectionId=25609",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717313_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=258a0c62-546e-4c0b-a740-4c813a88834a&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.43,
-   "now_edge": -0.0037,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.44,
-    0.682
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.44,
-     0.682
-    ],
-    [
-     "2026-12-17T23:48:35+00:00",
-     1.42,
-     0.7016
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Seattle Kraken @ Columbus Blue Jackets",
-   "pick": "Columbus Blue Jackets",
-   "book": "theScore Bet",
-   "odds": 1.54,
-   "now_odds": 1.54,
-   "prob": 0.6396,
-   "edge": -0.015,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.54,
-   "min_odds": 1.57,
-   "start": "2026-12-18T00:10:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=009cd689-84a3-4470-b3d9-4cf0b714e4a2&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "DraftKings": 1.52,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.54
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717317_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634605059&selectionId=25592",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=009cd689-84a3-4470-b3d9-4cf0b714e4a2&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.56,
-   "now_edge": -0.0155,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.54,
-    0.6396
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.54,
-     0.6396
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "St Louis Blues @ Boston Bruins",
-   "pick": "Boston Bruins",
-   "book": "theScore Bet",
-   "odds": 1.67,
-   "now_odds": 1.7,
-   "prob": 0.5848,
-   "edge": -0.0233,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.67,
-   "min_odds": 1.76,
-   "start": "2026-12-18T00:10:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d1a78616-a3d4-4cac-85db-392e74a5d9fe&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "DraftKings": 1.7,
-    "FanDuel": 1.68,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717312_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634604941&selectionId=25596",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=d1a78616-a3d4-4cac-85db-392e74a5d9fe&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.76,
-   "now_edge": -0.0337,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.67,
-    0.5848
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.67,
-     0.5848
-    ],
-    [
-     "2026-12-17T23:48:35+00:00",
-     1.7,
-     0.5684
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Middle Tennessee Blue Raiders @ UAB Blazers",
-   "pick": "UAB Blazers",
-   "book": "FanDuel",
-   "odds": 1.47,
-   "now_odds": 1.47,
-   "prob": 0.6675,
-   "edge": -0.0187,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.47,
-   "min_odds": 1.5,
-   "start": "2026-12-18T00:30:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634650948&selectionId=715471",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "FanDuel": 1.47,
-    "theScore Bet": 1.47,
-    "DraftKings": 1.45
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634650948&selectionId=715471",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1067583d-0095-48b8-8c24-59399db76080&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87719694_1"
-   },
-   "fair_odds": 1.5,
-   "now_edge": -0.0187,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.47,
-    0.6675
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.47,
-     0.6675
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Toronto Maple Leafs @ New Jersey Devils",
-   "pick": "New Jersey Devils",
-   "book": "theScore Bet",
-   "odds": 1.47,
-   "now_odds": 1.49,
-   "prob": 0.6624,
-   "edge": -0.0262,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.47,
-   "min_odds": 1.52,
-   "start": "2026-12-18T00:40:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2cd61d4d-97c6-4e1a-81a1-713f9b703d0c&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "DraftKings": 1.49,
-    "FanDuel": 1.48,
-    "theScore Bet": 1.48
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717325_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634604977&selectionId=25586",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2cd61d4d-97c6-4e1a-81a1-713f9b703d0c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.52,
-   "now_edge": -0.0172,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.47,
-    0.6624
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.47,
-     0.6624
-    ],
-    [
-     "2026-12-17T20:44:25+00:00",
-     1.49,
-     0.6599
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Green Bay Phoenix @ North Dakota Fighting Hawks",
-   "pick": "North Dakota Fighting Hawks",
-   "book": "theScore Bet",
-   "odds": 1.95,
-   "now_odds": 1.95,
-   "prob": 0.5136,
-   "edge": 0.0016,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.95,
-   "min_odds": 2.06,
-   "start": "2026-12-18T01:00:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 1,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=43e6995c-a57e-4f85-8d12-4059f20cfca1&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "FanDuel": 1.88,
-    "theScore Bet": 1.91,
-    "DraftKings": 1.95
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634642666&selectionId=5145590",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=43e6995c-a57e-4f85-8d12-4059f20cfca1&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87719696_1"
-   },
-   "fair_odds": 2.05,
-   "now_edge": -0.0491,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.95,
-    0.5136
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.95,
-     0.5136
-    ],
-    [
-     "2026-12-17T22:44:33+00:00",
-     1.95,
-     0.4876
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Idaho State Bengals @ UC Davis Aggies",
-   "pick": "UC Davis Aggies",
-   "book": "FanDuel",
-   "odds": 1.45,
-   "now_odds": 1.44,
-   "prob": 0.6788,
-   "edge": -0.0157,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.45,
-   "min_odds": 1.49,
-   "start": "2026-12-18T02:00:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634652610&selectionId=5145586",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "FanDuel": 1.44,
-    "theScore Bet": 1.44,
-    "DraftKings": 1.44
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634652610&selectionId=5145586",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=54b88e05-48ad-490d-8b9d-0a161365d20e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87719707_1"
-   },
-   "fair_odds": 1.48,
-   "now_edge": -0.0294,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.45,
-    0.6788
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.45,
-     0.6788
-    ],
-    [
-     "2026-12-17T22:44:33+00:00",
-     1.44,
-     0.674
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Carolina Hurricanes @ Utah Mammoth",
-   "pick": "Carolina Hurricanes",
-   "book": "theScore Bet",
-   "odds": 1.53,
-   "now_odds": 1.54,
-   "prob": 0.6435,
-   "edge": -0.0154,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.53,
-   "min_odds": 1.58,
-   "start": "2026-12-18T02:10:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2e51c809-18e6-48b7-9002-fece4d8a98a7&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-17T19:43:44+00:00",
-   "prices": {
-    "DraftKings": 1.52,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.54
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717339_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634605091&selectionId=25607",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2e51c809-18e6-48b7-9002-fece4d8a98a7&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.57,
-   "now_edge": -0.0218,
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.53,
-    0.6435
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.53,
-     0.6435
-    ],
-    [
-     "2026-12-17T21:45:22+00:00",
-     1.54,
-     0.6354
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  }
- ],
+ "picks": [],
  "parlays": [],
  "record": {
   "lean": {
@@ -749,7 +334,7 @@
    "on": true
   }
  },
- "watching": 37,
+ "watching": 4,
  "history": [
   {
    "type": "lean",
@@ -3949,8 +3534,8 @@
   "sports": [
    {
     "sport": "COLLEGE BASKETBALL",
-    "scans": 50,
-    "prices": 1582,
+    "scans": 51,
+    "prices": 1584,
     "edges": 6
    },
    {
@@ -3979,8 +3564,8 @@
    },
    {
     "sport": "COLLEGE FOOTBALL",
-    "scans": 9,
-    "prices": 115,
+    "scans": 10,
+    "prices": 117,
     "edges": 0
    },
    {
@@ -4209,6 +3794,105 @@
   "checked": 1797573362.5100868,
   "n_bets": 7
  },
- "games": [],
+ "games": [
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "UConn Huskies @ Florida Atlantic Owls",
+   "pick": "UConn Huskies",
+   "opp": "Florida Atlantic Owls",
+   "start": "2026-12-18T16:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.82,
+   "prob": 0.53,
+   "edge": -0.0354,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.89,
+   "why": [
+    "Sharp books give UConn Huskies a 53% chance to win (Florida Atlantic Owls 47%).",
+    "UConn Huskies: 7-5, 3-2 on the road.",
+    "Florida Atlantic Owls: 8-4, 6-0 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631816348&selectionId=943071",
+   "prices": {
+    "FanDuel": 1.82,
+    "theScore Bet": 1.8,
+    "DraftKings": 1.8
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631816348&selectionId=943071",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ad5d5b75-5fbf-4436-ba7f-672ef8361cd7&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87593732_3"
+   },
+   "open": [
+    "2026-12-18T06:00:27+00:00",
+    1.82,
+    0.53
+   ],
+   "hist": [
+    [
+     "2026-12-18T06:00:27+00:00",
+     1.82,
+     0.53
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Charlotte 49ers @ UIC Flames",
+   "pick": "UIC Flames",
+   "opp": "Charlotte 49ers",
+   "start": "2026-12-18T17:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.82,
+   "prob": 0.5352,
+   "edge": -0.0259,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.87,
+   "why": [
+    "Sharp books give UIC Flames a 54% chance to win (Charlotte 49ers 46%).",
+    "UIC Flames: 9-3, 8-0 at home, 79.3 pts/game, top: Benny Gealer 14.2 PPG.",
+    "Charlotte 49ers: 10-2, 2-0 on the road, 78.3 pts/game, top: Keyshuan Tillery 21.3 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635002052&selectionId=42324447",
+   "prices": {
+    "FanDuel": 1.82,
+    "theScore Bet": 1.8,
+    "DraftKings": 1.76
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635002052&selectionId=42324447",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5a364cad-ed89-4073-9288-674032eb16d0&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729732_1"
+   },
+   "open": [
+    "2026-12-18T06:00:27+00:00",
+    1.82,
+    0.5352
+   ],
+   "hist": [
+    [
+     "2026-12-18T06:00:27+00:00",
+     1.82,
+     0.5352
+    ]
+   ],
+   "lag": false
+  }
+ ],
  "big_parlays": []
 }

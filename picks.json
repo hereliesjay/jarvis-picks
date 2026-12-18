@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-18T22:20:43+00:00",
+ "updated": "2026-12-18T22:30:49+00:00",
  "last_scan": "2026-12-18T21:39:41+00:00",
  "unit": 4.0,
  "bankroll": 206.56,
@@ -4334,55 +4334,6 @@
  "games": [
   {
    "sport": "COLLEGE BASKETBALL",
-   "event": "Missouri Tigers @ Indiana Hoosiers",
-   "pick": "Indiana Hoosiers",
-   "opp": "Missouri Tigers",
-   "start": "2026-12-18T22:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.24,
-   "prob": 0.7919,
-   "edge": -0.0181,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.24,
-   "tier": null,
-   "fair_odds": 1.26,
-   "why": [
-    "Sharp books give Indiana Hoosiers a 79% chance to win (Missouri Tigers 19%).",
-    "Indiana Hoosiers: 12-0, 8-0 at home, 86.7 pts/game, top: Bryce Lindsay 13.4 PPG.",
-    "Missouri Tigers: 7-4, 0-0 on the road, 84.4 pts/game, top: Jason Crowe Jr. 19.7 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634978853&selectionId=13116",
-   "prices": {
-    "FanDuel": 1.24,
-    "theScore Bet": 1.22,
-    "DraftKings": 1.23
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634978853&selectionId=13116",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=755b0e7c-c0d8-4b76-9a6e-55f7ca38971d&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729736_1"
-   },
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.24,
-    0.7919
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.24,
-     0.7919
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
    "event": "Grand Canyon Antelopes @ Florida Gators",
    "pick": "Florida Gators",
    "opp": "Grand Canyon Antelopes",
@@ -6955,39 +6906,39 @@
   {
    "label": "Next safest 4x+",
    "book": "FanDuel",
-   "odds": 4.09,
-   "prob": 0.2283,
-   "ev": -0.0663,
+   "odds": 4.04,
+   "prob": 0.2278,
+   "ev": -0.0793,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.18,
+   "to_win": 6.08,
    "legs": [
     {
-     "pick": "Indiana Hoosiers",
-     "event": "Missouri Tigers @ Indiana Hoosiers",
+     "pick": "Southern Illinois Salukis",
+     "event": "Northern Iowa Panthers @ Southern Illinois Salukis",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.24,
-     "prob": 0.792,
-     "start": "2026-12-18T22:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634978853&selectionId=13116",
+     "odds": 1.29,
+     "prob": 0.76,
+     "start": "2026-12-19T01:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635029860&selectionId=725097",
      "sid": [
       null,
-      "13116",
-      "36448880"
+      "725097",
+      "36449306"
      ]
     },
     {
-     "pick": "Richmond Spiders",
-     "event": "William & Mary Tribe @ Richmond Spiders",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.4,
-     "prob": 0.707,
-     "start": "2026-12-19T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635028737&selectionId=697707",
+     "pick": "New Orleans Pelicans",
+     "event": "Sacramento Kings @ New Orleans Pelicans",
+     "sport": "NBA",
+     "odds": 1.33,
+     "prob": 0.735,
+     "start": "2026-12-19T01:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634465114&selectionId=7379341",
      "sid": [
       null,
-      "697707",
-      "36449297"
+      "7379341",
+      "36443916"
      ]
     },
     {
@@ -7019,17 +6970,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634978853&selectionId[0]=13116&marketId[1]=42.635028737&selectionId[1]=697707&marketId[2]=42.634953833&selectionId[2]=60106&marketId[3]=42.635032227&selectionId[3]=284243",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635029860&selectionId[0]=725097&marketId[1]=42.634465114&selectionId[1]=7379341&marketId[2]=42.634953833&selectionId[2]=60106&marketId[3]=42.635032227&selectionId[3]=284243",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.84,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87729736_1+0ML87729748_1+0ML87717335_1+0ML87729761_3"
+     "odds": 3.94,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87729754_1+0ML87712536_1+0ML87717335_1+0ML87729761_3"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.95,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=755b0e7c-c0d8-4b76-9a6e-55f7ca38971d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4ee29181-2996-496c-aabc-5896a836f80a&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ffc16b14-5138-41bd-87f6-c9ead3529a65&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=4c12750f-6905-49c9-a8c6-8eefd442c28c&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 3.96,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6c9d083e-9df6-4668-8e8e-dcc6093c5f13&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=09adae8f-21f6-4d81-ba88-74645bdc3ac8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ffc16b14-5138-41bd-87f6-c9ead3529a65&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=4c12750f-6905-49c9-a8c6-8eefd442c28c&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

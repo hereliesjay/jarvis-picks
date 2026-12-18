@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-18T02:33:14+00:00",
+ "updated": "2026-12-18T02:38:07+00:00",
  "last_scan": "2026-12-17T23:48:35+00:00",
  "unit": 4.0,
- "bankroll": 206.75,
+ "bankroll": 204.25,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -124,7 +124,7 @@
    "min_odds": 1.76,
    "start": "2026-12-18T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d1a78616-a3d4-4cac-85db-392e74a5d9fe&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -177,7 +177,7 @@
    "min_odds": 1.5,
    "start": "2026-12-18T00:30:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634650948&selectionId=715471",
    "flag": null,
@@ -446,11 +446,11 @@
   },
   "card": {
    "won": 62,
-   "lost": 46,
+   "lost": 48,
    "push": 0,
-   "open": 19,
-   "units": -1.12,
-   "dollars": -4.48,
+   "open": 17,
+   "units": -1.62,
+   "dollars": -6.48,
    "clv": -0.0173,
    "clv_n": 110
   },
@@ -466,6 +466,26 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "UAB Blazers",
+   "event": "Middle Tennessee Blue Raiders @ UAB Blazers",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.47,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-18T00:30:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Boston Bruins",
+   "event": "St Louis Blues @ Boston Bruins",
+   "sport": "NHL",
+   "odds": 1.67,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-18T00:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Anaheim Ducks",
@@ -695,26 +715,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-14T19:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Queens University Royals",
-   "event": "Queens University Royals @ Sacred Heart Pioneers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.44,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-14T16:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "McNeese Cowboys",
-   "event": "McNeese Cowboys @ Loyola Marymount Lions",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.56,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-14T00:00:06+00:00"
   }
  ],
  "rules": {
@@ -3868,8 +3868,8 @@
    "odds": 1.67,
    "units": 0.25,
    "edge": -0.0233,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0493,
    "start": "2026-12-18T00:10:00+00:00"
   },
@@ -3882,8 +3882,8 @@
    "odds": 1.47,
    "units": 0.25,
    "edge": -0.0187,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0248,
    "start": "2026-12-18T00:30:00+00:00"
   },

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-18T01:15:46+00:00",
+ "updated": "2026-12-18T01:31:11+00:00",
  "last_scan": "2026-12-17T23:48:35+00:00",
  "unit": 4.0,
  "bankroll": 206.75,
@@ -4003,7 +4003,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "1dd29cca19d34e7c3ce46c2f17be593f|Denver Nuggets",
+    "sport": "NBA",
+    "event": "Atlanta Hawks @ Denver Nuggets",
+    "pick": "Denver Nuggets",
+    "start": "2026-12-18T02:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.57,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634125491&selectionId=237492",
+    "edge": -0.0278,
+    "fair_odds": 1.61,
+    "pm_odds": 1.64,
+    "cash": 305000,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10940321,
+      "roi": 0.0233,
+      "month": 0,
+      "cash": 305000,
+      "ts": 1797557451
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4206,59 +4234,10 @@
     "month": 0
    }
   ],
-  "checked": 1797556225.9431489,
-  "n_bets": 7
+  "checked": 1797557452.8976388,
+  "n_bets": 9
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Nicholls St Colonels @ Houston Christian Huskies",
-   "pick": "Houston Christian Huskies",
-   "opp": "Nicholls St Colonels",
-   "start": "2026-12-18T01:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.24,
-   "prob": 0.8107,
-   "edge": 0.0053,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.48,
-   "tier": null,
-   "fair_odds": 1.23,
-   "why": [
-    "Sharp books give Houston Christian Huskies a 81% chance to win (Nicholls St Colonels 17%).",
-    "Houston Christian Huskies: 7-3, 3-1 at home, 83.7 pts/game, top: Max Alexander 18.7 PPG.",
-    "Nicholls St Colonels: 2-9, 0-5 on the road, 68.4 pts/game, top: AJ Dent 12.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651678&selectionId=50495120",
-   "prices": {
-    "theScore Bet": 1.22,
-    "DraftKings": 1.22,
-    "FanDuel": 1.24
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8a901ff-1cce-4eed-9f53-d44adecfe6f3&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87719698_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651678&selectionId=50495120"
-   },
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.24,
-    0.811
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.24,
-     0.811
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Idaho State Bengals @ UC Davis Aggies",
@@ -4491,87 +4470,5 @@
    "lag": false
   }
  ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.17,
-   "prob": 0.2149,
-   "ev": -0.1046,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.33,
-   "legs": [
-    {
-     "pick": "Houston Christian Huskies",
-     "event": "Nicholls St Colonels @ Houston Christian Huskies",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.22,
-     "prob": 0.811,
-     "start": "2026-12-18T01:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87719698_1",
-     "sid": [
-      null,
-      "0ML87719698_1",
-      "35209145"
-     ]
-    },
-    {
-     "pick": "UC Davis Aggies",
-     "event": "Idaho State Bengals @ UC Davis Aggies",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.44,
-     "prob": 0.674,
-     "start": "2026-12-18T02:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87719707_1",
-     "sid": [
-      null,
-      "0ML87719707_1",
-      "35209154"
-     ]
-    },
-    {
-     "pick": "Carolina Hurricanes",
-     "event": "Carolina Hurricanes @ Utah Mammoth",
-     "sport": "NHL",
-     "odds": 1.52,
-     "prob": 0.635,
-     "start": "2026-12-18T02:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87717339_3",
-     "sid": [
-      null,
-      "0ML87717339_3",
-      "35204754"
-     ]
-    },
-    {
-     "pick": "Denver Nuggets",
-     "event": "Atlanta Hawks @ Denver Nuggets",
-     "sport": "NBA",
-     "odds": 1.56,
-     "prob": 0.619,
-     "start": "2026-12-18T02:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87699031_1",
-     "sid": [
-      null,
-      "0ML87699031_1",
-      "35200573"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87719698_1+0ML87719707_1+0ML87717339_3+0ML87699031_1",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 4.25,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8a901ff-1cce-4eed-9f53-d44adecfe6f3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=54b88e05-48ad-490d-8b9d-0a161365d20e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2e51c809-18e6-48b7-9002-fece4d8a98a7&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=433f4c3a-d862-40d9-88ec-5b335ac7a951&odds_numerator[3]=2&odds_denominator[3]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.26,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634651678&selectionId[0]=50495120&marketId[1]=42.634652610&selectionId[1]=5145586&marketId[2]=42.634605091&selectionId[2]=25607&marketId[3]=42.634125491&selectionId[3]=237492"
-    }
-   ]
-  }
- ]
+ "big_parlays": []
 }

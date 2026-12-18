@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-18T01:10:43+00:00",
+ "updated": "2026-12-18T01:15:46+00:00",
  "last_scan": "2026-12-17T23:48:35+00:00",
  "unit": 4.0,
  "bankroll": 206.75,
@@ -4003,35 +4003,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "790af233087803c297861901ffa271d7|Los Angeles Chargers",
-    "sport": "NFL",
-    "event": "San Francisco 49ers @ Los Angeles Chargers",
-    "pick": "Los Angeles Chargers",
-    "start": "2026-12-18T01:15:00+00:00",
-    "book": "FanDuel",
-    "odds": 5.3,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208358&selectionId=12481798",
-    "edge": -0.1859,
-    "fair_odds": 6.51,
-    "pm_odds": 5.26,
-    "cash": 66833,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 13,
-      "pnl": 5761513,
-      "roi": 0.0042,
-      "month": 3413954,
-      "cash": 66833,
-      "ts": 1797555115
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4238,74 +4210,6 @@
   "n_bets": 7
  },
  "games": [
-  {
-   "sport": "NFL",
-   "event": "San Francisco 49ers @ Los Angeles Chargers",
-   "pick": "San Francisco 49ers",
-   "opp": "Los Angeles Chargers",
-   "start": "2026-12-18T01:15:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.18,
-   "prob": 0.8225,
-   "edge": -0.0295,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.22,
-   "why": [
-    "Sharp books give San Francisco 49ers a 82% chance to win (Los Angeles Chargers 15%).",
-    "San Francisco 49ers: 12-1, 4-1 on the road.",
-    "Los Angeles Chargers: 2-11, 0-6 at home."
-   ],
-   "injuries": [
-    {
-     "team": "San Francisco 49ers",
-     "list": [
-      "Jacob Cowing (WR, Out)",
-      "Brandin Cooks (WR, Out)",
-      "Kurtis Rourke (QB, Out)",
-      "Khalid Kareem (DE, Out)"
-     ]
-    },
-    {
-     "team": "Los Angeles Chargers",
-     "list": [
-      "Jake Browning (QB, Out)",
-      "Tre' Harris (WR, Out)",
-      "Kimani Vidal (RB, Out)",
-      "Isas Waxter (CB, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695677_3",
-   "prices": {
-    "DraftKings": 1.18,
-    "FanDuel": 1.17,
-    "theScore Bet": 1.17
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695677_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208358&selectionId=43010249",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=45c3d9dd-f1d6-483d-afa0-7dd23b8453cc&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-17T19:43:44+00:00",
-    1.18,
-    0.8225
-   ],
-   "hist": [
-    [
-     "2026-12-17T19:43:44+00:00",
-     1.18,
-     0.8225
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Nicholls St Colonels @ Houston Christian Huskies",
@@ -4591,25 +4495,25 @@
   {
    "label": "Safest 4x+",
    "book": "DraftKings",
-   "odds": 4.03,
-   "prob": 0.2181,
-   "ev": -0.1214,
+   "odds": 4.17,
+   "prob": 0.2149,
+   "ev": -0.1046,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.06,
+   "to_win": 6.33,
    "legs": [
     {
-     "pick": "San Francisco 49ers",
-     "event": "San Francisco 49ers @ Los Angeles Chargers",
-     "sport": "NFL",
-     "odds": 1.18,
-     "prob": 0.822,
-     "start": "2026-12-18T01:15:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695677_3",
+     "pick": "Houston Christian Huskies",
+     "event": "Nicholls St Colonels @ Houston Christian Huskies",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.22,
+     "prob": 0.811,
+     "start": "2026-12-18T01:30:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87719698_1",
      "sid": [
       null,
-      "0ML84695677_3",
-      "34118234"
+      "0ML87719698_1",
+      "35209145"
      ]
     },
     {
@@ -4655,17 +4559,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695677_3+0ML87719707_1+0ML87717339_3+0ML87699031_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87719698_1+0ML87719707_1+0ML87717339_3+0ML87699031_1",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.07,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=45c3d9dd-f1d6-483d-afa0-7dd23b8453cc&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=54b88e05-48ad-490d-8b9d-0a161365d20e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2e51c809-18e6-48b7-9002-fece4d8a98a7&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=433f4c3a-d862-40d9-88ec-5b335ac7a951&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 4.25,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8a901ff-1cce-4eed-9f53-d44adecfe6f3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=54b88e05-48ad-490d-8b9d-0a161365d20e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2e51c809-18e6-48b7-9002-fece4d8a98a7&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=433f4c3a-d862-40d9-88ec-5b335ac7a951&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.02,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632208358&selectionId[0]=43010249&marketId[1]=42.634652610&selectionId[1]=5145586&marketId[2]=42.634605091&selectionId[2]=25607&marketId[3]=42.634125491&selectionId[3]=237492"
+     "odds": 4.26,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634651678&selectionId[0]=50495120&marketId[1]=42.634652610&selectionId[1]=5145586&marketId[2]=42.634605091&selectionId[2]=25607&marketId[3]=42.634125491&selectionId[3]=237492"
     }
    ]
   }

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-18T23:43:20+00:00",
- "last_scan": "2026-12-18T22:40:36+00:00",
+ "updated": "2026-12-18T23:48:25+00:00",
+ "last_scan": "2026-12-18T23:48:25+00:00",
  "unit": 4.0,
  "bankroll": 206.56,
  "bank_start": 250.0,
@@ -14,7 +14,7 @@
    "pick": "Niagara Purple Eagles",
    "book": "FanDuel",
    "odds": 1.68,
-   "now_odds": 1.68,
+   "now_odds": null,
    "prob": 0.5949,
    "edge": -0.0006,
    "units": 0.25,
@@ -24,34 +24,16 @@
    "start": "2026-12-18T23:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635016489&selectionId=707382",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-18T21:39:41+00:00",
-   "prices": {
-    "theScore Bet": 1.65,
-    "FanDuel": 1.68,
-    "DraftKings": 1.63
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5a424bd9-aa47-4bf7-9fdc-3db3015da8ca&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635016489&selectionId=707382",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729738_1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.68,
-   "now_edge": -0.0006,
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.68,
-    0.5949
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.68,
-     0.5949
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -745,7 +727,7 @@
    "on": true
   }
  },
- "watching": 79,
+ "watching": 75,
  "history": [
   {
    "type": "lean",
@@ -4077,8 +4059,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 70,
-    "prices": 810,
+    "scans": 71,
+    "prices": 824,
     "edges": 0
    },
    {
@@ -4982,17 +4964,17 @@
    "start": "2026-12-19T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.67,
-   "prob": 0.5727,
-   "edge": -0.0436,
+   "prob": 0.5822,
+   "edge": -0.0277,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.75,
+   "fair_odds": 1.72,
    "why": [
-    "Sharp books give Philadelphia Flyers a 57% chance to win (Detroit Red Wings 43%).",
+    "Sharp books give Philadelphia Flyers a 58% chance to win (Detroit Red Wings 42%).",
     "Philadelphia Flyers: 13-17-6, 8-7-3 at home, top: Matvei Michkov 16 Goals.",
     "Detroit Red Wings: 12-17-5, 6-7-2 on the road, top: Lucas Raymond 13 Goals."
    ],
@@ -5017,7 +4999,7 @@
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=74af5653-28c8-45af-a78f-ee05b777facd&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.65,
-    "FanDuel": 1.66,
+    "FanDuel": 1.65,
     "theScore Bet": 1.67
    },
    "links": {
@@ -5035,6 +5017,11 @@
      "2026-12-18T21:39:41+00:00",
      1.67,
      0.5727
+    ],
+    [
+     "2026-12-18T23:48:25+00:00",
+     1.67,
+     0.5822
     ]
    ],
    "lag": false
@@ -5045,19 +5032,19 @@
    "pick": "Nashville Predators",
    "opp": "New York Rangers",
    "start": "2026-12-19T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.88,
-   "prob": 0.5143,
-   "edge": -0.0332,
+   "book": "DraftKings",
+   "odds": 1.77,
+   "prob": 0.5438,
+   "edge": -0.0374,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.94,
+   "fair_odds": 1.84,
    "why": [
-    "Sharp books give Nashville Predators a 51% chance to win (New York Rangers 49%).",
+    "Sharp books give Nashville Predators a 54% chance to win (New York Rangers 46%).",
     "Nashville Predators: 17-10-7, 9-4-4 on the road, top: Steven Stamkos 18 Goals.",
     "New York Rangers: 18-15-2, 12-5-1 at home, top: Alexis Lafreniere 14 Goals."
    ],
@@ -5073,11 +5060,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634953813&selectionId=25594",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87717327_3",
    "prices": {
-    "DraftKings": 1.85,
-    "FanDuel": 1.88,
-    "theScore Bet": 1.87
+    "DraftKings": 1.77,
+    "FanDuel": 1.76,
+    "theScore Bet": 1.77
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717327_3",
@@ -5094,6 +5081,11 @@
      "2026-12-18T21:39:41+00:00",
      1.88,
      0.5143
+    ],
+    [
+     "2026-12-18T23:48:25+00:00",
+     1.77,
+     0.5438
     ]
    ],
    "lag": false
@@ -5105,18 +5097,18 @@
    "opp": "Seattle Kraken",
    "start": "2026-12-19T00:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.53,
-   "prob": 0.6407,
-   "edge": -0.0197,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.53,
+   "odds": 1.59,
+   "prob": 0.6123,
+   "edge": -0.0265,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.56,
+   "fair_odds": 1.63,
    "why": [
-    "Sharp books give Pittsburgh Penguins a 64% chance to win (Seattle Kraken 36%).",
+    "Sharp books give Pittsburgh Penguins a 61% chance to win (Seattle Kraken 39%).",
     "Pittsburgh Penguins: 14-18-3, 8-8-2 at home, top: Tommy Novak 12 Goals.",
     "Seattle Kraken: 15-13-5, 6-6-3 on the road, top: Jordan Eberle 12 Goals."
    ],
@@ -5141,9 +5133,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ffc16b14-5138-41bd-87f6-c9ead3529a65&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.52,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.53
+    "DraftKings": 1.57,
+    "FanDuel": 1.58,
+    "theScore Bet": 1.59
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717335_1",
@@ -5160,6 +5152,11 @@
      "2026-12-18T21:39:41+00:00",
      1.53,
      0.6407
+    ],
+    [
+     "2026-12-18T23:48:25+00:00",
+     1.59,
+     0.6123
     ]
    ],
    "lag": false
@@ -5415,15 +5412,15 @@
    "start": "2026-12-19T00:40:00+00:00",
    "book": "DraftKings",
    "odds": 1.82,
-   "prob": 0.5277,
-   "edge": -0.0395,
+   "prob": 0.5327,
+   "edge": -0.0305,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.89,
+   "fair_odds": 1.88,
    "why": [
     "Sharp books give Montr\u00e9al Canadiens a 53% chance to win (Buffalo Sabres 47%).",
     "Montr\u00e9al Canadiens: 17-12-6, 10-4-2 on the road, top: Cole Caufield 13 Goals.",
@@ -5451,7 +5448,7 @@
    "prices": {
     "DraftKings": 1.82,
     "theScore Bet": 1.8,
-    "FanDuel": 1.82
+    "FanDuel": 1.79
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717333_3",
@@ -5468,6 +5465,11 @@
      "2026-12-18T21:39:41+00:00",
      1.82,
      0.5277
+    ],
+    [
+     "2026-12-18T23:48:25+00:00",
+     1.82,
+     0.5327
     ]
    ],
    "lag": false
@@ -6169,8 +6171,8 @@
    "start": "2026-12-19T01:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.54,
-   "prob": 0.6326,
-   "edge": -0.0258,
+   "prob": 0.6322,
+   "edge": -0.0265,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -6378,19 +6380,19 @@
    "pick": "Carolina Hurricanes",
    "opp": "Colorado Avalanche",
    "start": "2026-12-19T02:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.85,
-   "prob": 0.5232,
-   "edge": -0.032,
+   "book": "DraftKings",
+   "odds": 1.83,
+   "prob": 0.5258,
+   "edge": -0.0379,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.91,
+   "fair_odds": 1.9,
    "why": [
-    "Sharp books give Carolina Hurricanes a 52% chance to win (Colorado Avalanche 48%).",
+    "Sharp books give Carolina Hurricanes a 53% chance to win (Colorado Avalanche 47%).",
     "Carolina Hurricanes: 26-5-3, 13-3-1 on the road, top: Sebastian Aho 18 Goals.",
     "Colorado Avalanche: 21-9-4, 11-2-3 at home, top: Artturi Lehkonen 21 Goals."
    ],
@@ -6406,11 +6408,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634953994&selectionId=25607",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87717331_3",
    "prices": {
     "DraftKings": 1.83,
-    "FanDuel": 1.85,
-    "theScore Bet": 1.83
+    "FanDuel": 1.83,
+    "theScore Bet": 1.8
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717331_3",
@@ -6427,6 +6429,11 @@
      "2026-12-18T21:39:41+00:00",
      1.85,
      0.5232
+    ],
+    [
+     "2026-12-18T23:48:25+00:00",
+     1.83,
+     0.5258
     ]
    ],
    "lag": false
@@ -6585,8 +6592,8 @@
    "start": "2026-12-19T03:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.59,
-   "prob": 0.6091,
-   "edge": -0.0315,
+   "prob": 0.6106,
+   "edge": -0.0292,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -6777,8 +6784,8 @@
    "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.01,
-   "prob": 0.2295,
-   "ev": -0.0803,
+   "prob": 0.2293,
+   "ev": -0.0809,
    "units": 0.5,
    "stake": 2.0,
    "to_win": 6.02,
@@ -6816,7 +6823,7 @@
      "event": "Anaheim Ducks @ Minnesota Wild",
      "sport": "NHL",
      "odds": 1.54,
-     "prob": 0.633,
+     "prob": 0.632,
      "start": "2026-12-19T01:10:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7998475f-c235-48e3-9d44-d9f515ca9f24&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [

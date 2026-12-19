@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-19T22:21:35+00:00",
- "last_scan": "2026-12-19T21:00:53+00:00",
+ "updated": "2026-12-19T22:25:42+00:00",
+ "last_scan": "2026-12-19T22:25:42+00:00",
  "unit": 4.0,
  "bankroll": 206.83,
  "bank_start": 250.0,
@@ -104,7 +104,7 @@
    "pick": "UNC Asheville Bulldogs",
    "book": "theScore Bet",
    "odds": 1.42,
-   "now_odds": 1.42,
+   "now_odds": null,
    "prob": 0.707,
    "edge": 0.0039,
    "units": 0.25,
@@ -114,34 +114,16 @@
    "start": "2026-12-19T21:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=478ed8a5-dd7a-4da5-a878-c1583bdc2124&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-19T18:55:52+00:00",
-   "prices": {
-    "DraftKings": 1.4,
-    "theScore Bet": 1.42,
-    "FanDuel": 1.42
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743437_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=478ed8a5-dd7a-4da5-a878-c1583bdc2124&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361178&selectionId=6233933"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.41,
-   "now_edge": 0.0039,
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.42,
-    0.707
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.42,
-     0.707
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -152,7 +134,7 @@
    "pick": "Virginia Tech Hokies",
    "book": "FanDuel",
    "odds": 1.72,
-   "now_odds": 1.72,
+   "now_odds": null,
    "prob": 0.5822,
    "edge": 0.0013,
    "units": 0.25,
@@ -162,34 +144,16 @@
    "start": "2026-12-19T21:30:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635356115&selectionId=708786",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-19T18:55:52+00:00",
-   "prices": {
-    "FanDuel": 1.72,
-    "theScore Bet": 1.69,
-    "DraftKings": 1.67
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635356115&selectionId=708786",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=efd205de-6470-43e7-b605-daeba355d6e7&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743441_3"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.72,
-   "now_edge": 0.0013,
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.72,
-    0.5822
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.72,
-     0.5822
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -665,7 +629,7 @@
    "on": true
   }
  },
- "watching": 83,
+ "watching": 60,
  "history": [
   {
    "type": "lean",
@@ -4109,8 +4073,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 73,
-    "prices": 840,
+    "scans": 74,
+    "prices": 852,
     "edges": 0
    },
    {
@@ -4875,9 +4839,9 @@
    "opp": "Montr\u00e9al Canadiens",
    "start": "2026-12-20T00:00:00+00:00",
    "book": "FanDuel",
-   "odds": 1.6,
-   "prob": 0.5991,
-   "edge": -0.0414,
+   "odds": 1.61,
+   "prob": 0.5976,
+   "edge": -0.0379,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4909,9 +4873,9 @@
    "n_sharp": 4,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635299919&selectionId=25604",
    "prices": {
-    "FanDuel": 1.6,
+    "FanDuel": 1.61,
     "DraftKings": 1.6,
-    "theScore Bet": 1.59
+    "theScore Bet": 1.61
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635299919&selectionId=25604",
@@ -4928,6 +4892,11 @@
      "2026-12-19T18:55:51+00:00",
      1.6,
      0.5991
+    ],
+    [
+     "2026-12-19T22:25:42+00:00",
+     1.61,
+     0.5976
     ]
    ],
    "lag": false
@@ -5111,17 +5080,17 @@
    "start": "2026-12-20T00:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.89,
-   "prob": 0.5072,
-   "edge": -0.0413,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
+   "prob": 0.5199,
+   "edge": -0.0174,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.97,
+   "fair_odds": 1.92,
    "why": [
-    "Sharp books give Los Angeles Kings a 51% chance to win (Columbus Blue Jackets 49%).",
+    "Sharp books give Los Angeles Kings a 52% chance to win (Columbus Blue Jackets 48%).",
     "Los Angeles Kings: 14-16-2, 8-6-2 on the road, top: Artemi Panarin 13 Goals.",
     "Columbus Blue Jackets: 15-17-1, 8-9-1 at home, top: Kent Johnson 10 Goals."
    ],
@@ -5155,6 +5124,11 @@
      "2026-12-19T18:55:51+00:00",
      1.89,
      0.5072
+    ],
+    [
+     "2026-12-19T22:25:42+00:00",
+     1.89,
+     0.5199
     ]
    ],
    "lag": false
@@ -5167,15 +5141,15 @@
    "start": "2026-12-20T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.69,
-   "prob": 0.5842,
-   "edge": -0.0127,
+   "prob": 0.5776,
+   "edge": -0.0238,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.69,
    "tier": null,
-   "fair_odds": 1.71,
+   "fair_odds": 1.73,
    "why": [
     "Sharp books give Dallas Stars a 58% chance to win (Winnipeg Jets 42%).",
     "Dallas Stars: 20-11-2, 8-4-2 on the road, top: Jason Robertson 18 Goals.",
@@ -5201,8 +5175,8 @@
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1ab38d8d-ecfd-4dd8-b6a5-39f07f1d1336&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.65,
-    "FanDuel": 1.67,
+    "DraftKings": 1.68,
+    "FanDuel": 1.68,
     "theScore Bet": 1.69
    },
    "links": {
@@ -5220,6 +5194,11 @@
      "2026-12-19T18:55:51+00:00",
      1.69,
      0.5842
+    ],
+    [
+     "2026-12-19T22:25:42+00:00",
+     1.69,
+     0.5776
     ]
    ],
    "lag": false
@@ -5232,17 +5211,17 @@
    "start": "2026-12-20T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.57,
-   "prob": 0.627,
-   "edge": -0.0156,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.57,
+   "prob": 0.6199,
+   "edge": -0.0267,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.59,
+   "fair_odds": 1.61,
    "why": [
-    "Sharp books give Washington Capitals a 63% chance to win (St Louis Blues 37%).",
+    "Sharp books give Washington Capitals a 62% chance to win (St Louis Blues 38%).",
     "Washington Capitals: 18-14-0, 9-8-0 at home, top: Alex Tuch 16 Goals.",
     "St Louis Blues: 18-14-4, 6-8-2 on the road, top: Jimmy Snuggerud 20 Goals."
    ],
@@ -5267,7 +5246,7 @@
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=33a85f6f-a1e2-4294-9c89-e655db39310c&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.56,
-    "FanDuel": 1.55,
+    "FanDuel": 1.56,
     "theScore Bet": 1.57
    },
    "links": {
@@ -5285,6 +5264,11 @@
      "2026-12-19T18:55:51+00:00",
      1.57,
      0.627
+    ],
+    [
+     "2026-12-19T22:25:42+00:00",
+     1.57,
+     0.6199
     ]
    ],
    "lag": false
@@ -5295,17 +5279,17 @@
    "pick": "Tampa Bay Lightning",
    "opp": "Toronto Maple Leafs",
    "start": "2026-12-20T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.75,
-   "prob": 0.561,
-   "edge": -0.0183,
+   "book": "theScore Bet",
+   "odds": 1.77,
+   "prob": 0.5553,
+   "edge": -0.017,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
-   "to_win": 0.75,
+   "to_win": 0.77,
    "tier": null,
-   "fair_odds": 1.78,
+   "fair_odds": 1.8,
    "why": [
     "Sharp books give Tampa Bay Lightning a 56% chance to win (Toronto Maple Leafs 44%).",
     "Tampa Bay Lightning: 19-11-4, 8-6-2 on the road, top: Jake Guentzel 17 Goals.",
@@ -5332,11 +5316,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635273484&selectionId=25609",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e6f627f8-0b3e-450f-83ff-3d53122fe46e&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.74,
     "FanDuel": 1.75,
-    "theScore Bet": 1.74
+    "theScore Bet": 1.77
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87735979_3",
@@ -5353,6 +5337,11 @@
      "2026-12-19T18:55:51+00:00",
      1.75,
      0.561
+    ],
+    [
+     "2026-12-19T22:25:42+00:00",
+     1.77,
+     0.5553
     ]
    ],
    "lag": false
@@ -5995,8 +5984,8 @@
    "start": "2026-12-20T03:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.62,
-   "prob": 0.6059,
-   "edge": -0.0185,
+   "prob": 0.6074,
+   "edge": -0.016,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,

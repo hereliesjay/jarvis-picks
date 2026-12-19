@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-19T02:06:37+00:00",
+ "updated": "2026-12-19T02:10:40+00:00",
  "last_scan": "2026-12-18T23:48:25+00:00",
  "unit": 4.0,
  "bankroll": 205.31,
@@ -4107,35 +4107,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "2f982585216f41d72d1cdb65bc842f25|Carolina Hurricanes",
-    "sport": "NHL",
-    "event": "Carolina Hurricanes @ Colorado Avalanche",
-    "pick": "Carolina Hurricanes",
-    "start": "2026-12-19T02:10:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.83,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87717331_3",
-    "edge": -0.0379,
-    "fair_odds": 1.9,
-    "pm_odds": 1.92,
-    "cash": 530,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "RN1",
-      "rank": 2,
-      "pnl": 12842506,
-      "roi": 0.0087,
-      "month": 126405,
-      "cash": 530,
-      "ts": 1797645934
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4342,70 +4314,6 @@
   "n_bets": 15
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Carolina Hurricanes @ Colorado Avalanche",
-   "pick": "Carolina Hurricanes",
-   "opp": "Colorado Avalanche",
-   "start": "2026-12-19T02:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.83,
-   "prob": 0.5258,
-   "edge": -0.0379,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.9,
-   "why": [
-    "Sharp books give Carolina Hurricanes a 53% chance to win (Colorado Avalanche 47%).",
-    "Carolina Hurricanes: 26-5-3, 13-3-1 on the road, top: Sebastian Aho 18 Goals.",
-    "Colorado Avalanche: 21-9-4, 11-2-3 at home, top: Artturi Lehkonen 21 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Colorado Avalanche",
-     "list": [
-      "Mackenzie Blackwood (G, Out)",
-      "Trent Miner (G, Out)",
-      "Logan O'Connor (RW, Out)",
-      "Nathan MacKinnon (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87717331_3",
-   "prices": {
-    "DraftKings": 1.83,
-    "FanDuel": 1.83,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87717331_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634953994&selectionId=25607",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=06b8407c-97cb-4175-8910-0d8c0e9a4963&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.85,
-    0.5232
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.85,
-     0.5232
-    ],
-    [
-     "2026-12-18T23:48:25+00:00",
-     1.83,
-     0.5258
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Iona Gaels @ Saint Mary's Gaels",

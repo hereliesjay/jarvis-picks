@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-19T00:42:49+00:00",
+ "updated": "2026-12-19T00:45:31+00:00",
  "last_scan": "2026-12-18T23:48:25+00:00",
  "unit": 4.0,
  "bankroll": 206.56,
@@ -4107,7 +4107,152 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "289f751f39fdc169b7f561f73c13c116|Houston Rockets",
+    "sport": "NBA",
+    "event": "Houston Rockets @ Memphis Grizzlies",
+    "pick": "Houston Rockets",
+    "start": "2026-12-19T01:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.5,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634465136&selectionId=237488",
+    "edge": -0.0033,
+    "fair_odds": 1.5,
+    "pm_odds": 1.52,
+    "cash": 7764,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 13,
+      "pnl": 5741978,
+      "roi": 0.0042,
+      "month": 4094903,
+      "cash": 7764,
+      "ts": 1797640419
+     }
+    ]
+   },
+   {
+    "key": "23950bc108c9b904ab75e600724a82b9|Minnesota Timberwolves",
+    "sport": "NBA",
+    "event": "Los Angeles Lakers @ Minnesota Timberwolves",
+    "pick": "Minnesota Timberwolves",
+    "start": "2026-12-19T01:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.79,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634465120&selectionId=237478",
+    "edge": -0.0228,
+    "fair_odds": 1.83,
+    "pm_odds": 1.96,
+    "cash": 549585,
+    "n": 2,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10014718,
+      "roi": 0.0213,
+      "month": 0,
+      "cash": 511074,
+      "ts": 1797641014
+     },
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 13,
+      "pnl": 5741978,
+      "roi": 0.0042,
+      "month": 4094903,
+      "cash": 38511,
+      "ts": 1797640743
+     }
+    ]
+   },
+   {
+    "key": "337a082604acb078e9485c194fca3c0f|Miami Heat",
+    "sport": "NBA",
+    "event": "Los Angeles Clippers @ Miami Heat",
+    "pick": "Miami Heat",
+    "start": "2026-12-19T01:10:00+00:00",
+    "book": "theScore Bet",
+    "odds": 1.24,
+    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c56e917e-bb92-474f-a9bf-02da255002fc&odds_numerator[0]=2&odds_denominator[0]=1",
+    "edge": -0.0263,
+    "fair_odds": 1.27,
+    "pm_odds": 1.32,
+    "cash": 48000,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 13,
+      "pnl": 5741978,
+      "roi": 0.0042,
+      "month": 4094903,
+      "cash": 48000,
+      "ts": 1797640296
+     }
+    ]
+   },
+   {
+    "key": "29e4766ce10a58ce47c86c23243d6916|San Antonio Spurs",
+    "sport": "NBA",
+    "event": "Chicago Bulls @ San Antonio Spurs",
+    "pick": "San Antonio Spurs",
+    "start": "2026-12-19T01:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.17,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87712537_1",
+    "edge": -0.0232,
+    "fair_odds": 1.2,
+    "pm_odds": 1.22,
+    "cash": 2083,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 15,
+      "pnl": 4954035,
+      "roi": 0.0062,
+      "month": 2063936,
+      "cash": 2083,
+      "ts": 1797640777
+     }
+    ]
+   },
+   {
+    "key": "289f751f39fdc169b7f561f73c13c116|Memphis Grizzlies",
+    "sport": "NBA",
+    "event": "Houston Rockets @ Memphis Grizzlies",
+    "pick": "Memphis Grizzlies",
+    "start": "2026-12-19T01:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 2.77,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87712532_1",
+    "edge": -0.0869,
+    "fair_odds": 3.03,
+    "pm_odds": 2.94,
+    "cash": 1365,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10014718,
+      "roi": 0.0213,
+      "month": 0,
+      "cash": 1365,
+      "ts": 1797641022
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4310,8 +4455,8 @@
     "month": 0
    }
   ],
-  "checked": 1797639806.5166347,
-  "n_bets": 10
+  "checked": 1797641033.1214707,
+  "n_bets": 15
  },
  "games": [
   {

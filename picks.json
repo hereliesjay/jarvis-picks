@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-19T18:57:57+00:00",
+ "updated": "2026-12-19T19:00:00+00:00",
  "last_scan": "2026-12-19T18:55:51+00:00",
  "unit": 4.0,
  "bankroll": 206.28,
@@ -22,7 +22,7 @@
    "to_win": 0.44,
    "min_odds": 1.44,
    "start": "2026-12-19T19:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361684&selectionId=63420136",
@@ -4420,543 +4420,6 @@
  "games": [
   {
    "sport": "COLLEGE BASKETBALL",
-   "event": "Abilene Christian Wildcats @ Stetson Hatters",
-   "pick": "Abilene Christian Wildcats",
-   "opp": "Stetson Hatters",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.83,
-   "prob": 0.5451,
-   "edge": -0.0024,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 1.66,
-   "tier": null,
-   "fair_odds": 1.83,
-   "why": [
-    "Sharp books give Abilene Christian Wildcats a 55% chance to win (Stetson Hatters 45%).",
-    "Abilene Christian Wildcats: 7-5, 1-3 on the road, 82.0 pts/game, top: Tim\u00e9o Pons 12.8 PPG.",
-    "Stetson Hatters: 3-9, 3-0 at home, 72.7 pts/game, top: Collin Kuhl 18.3 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fc4edde9-e036-49c0-b61c-27c8e2a9f77d&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.78,
-    "theScore Bet": 1.83,
-    "FanDuel": 1.79
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743388_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fc4edde9-e036-49c0-b61c-27c8e2a9f77d&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635358294&selectionId=17630412"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.83,
-    0.5451
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.83,
-     0.5451
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Bowling Green Falcons @ Akron Zips",
-   "pick": "Akron Zips",
-   "opp": "Bowling Green Falcons",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.25,
-   "prob": 0.7919,
-   "edge": -0.0101,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.25,
-   "tier": null,
-   "fair_odds": 1.26,
-   "why": [
-    "Sharp books give Akron Zips a 79% chance to win (Bowling Green Falcons 19%).",
-    "Akron Zips: 8-3, 5-0 at home, 83.1 pts/game, top: Tahj Staveskie 17.3 PPG.",
-    "Bowling Green Falcons: 5-5, 1-3 on the road, 78.9 pts/game, top: Tristan Beckford 14.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c23cc6bc-621c-41b3-9e93-f21d92f1ad05&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.24,
-    "DraftKings": 1.24,
-    "theScore Bet": 1.25
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635355418&selectionId=711054",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743389_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c23cc6bc-621c-41b3-9e93-f21d92f1ad05&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.25,
-    0.7919
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.25,
-     0.7919
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Buffalo Bulls @ Ohio Bobcats",
-   "pick": "Ohio Bobcats",
-   "opp": "Buffalo Bulls",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.47,
-   "prob": 0.6733,
-   "edge": -0.0103,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.47,
-   "tier": null,
-   "fair_odds": 1.49,
-   "why": [
-    "Sharp books give Ohio Bobcats a 67% chance to win (Buffalo Bulls 32%).",
-    "Ohio Bobcats: 7-3, 3-1 at home, 83.1 pts/game, top: Javan Simmons 15.0 PPG.",
-    "Buffalo Bulls: 5-6, 0-4 on the road, 75.3 pts/game, top: Drew Steffe 15.3 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a7af7cc8-1bc9-45fa-a533-b63ead6df449&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.44,
-    "DraftKings": 1.43,
-    "theScore Bet": 1.47
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361018&selectionId=711052",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743390_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a7af7cc8-1bc9-45fa-a533-b63ead6df449&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.47,
-    0.6733
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.47,
-     0.6733
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Mercer Bears @ Chattanooga Mocs",
-   "pick": "Chattanooga Mocs",
-   "opp": "Mercer Bears",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.57,
-   "prob": 0.6314,
-   "edge": -0.0088,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.57,
-   "tier": null,
-   "fair_odds": 1.58,
-   "why": [
-    "Sharp books give Chattanooga Mocs a 63% chance to win (Mercer Bears 37%).",
-    "Chattanooga Mocs: 8-4, 6-2 at home, 83.8 pts/game, top: Kobe McDowell-White 14.6 PPG.",
-    "Mercer Bears: 6-7, 2-7 on the road, 78.8 pts/game, top: KJ Lamonte 15.4 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1ef89db9-47d5-427b-b4ec-dbf087188440&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.56,
-    "DraftKings": 1.53,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635362691&selectionId=1095877",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743394_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1ef89db9-47d5-427b-b4ec-dbf087188440&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.57,
-    0.6314
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.57,
-     0.6314
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Tarleton State Texans @ Florida Gulf Coast Eagles",
-   "pick": "Florida Gulf Coast Eagles",
-   "opp": "Tarleton State Texans",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.51,
-   "prob": 0.6547,
-   "edge": -0.0114,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.51,
-   "tier": null,
-   "fair_odds": 1.53,
-   "why": [
-    "Sharp books give Florida Gulf Coast Eagles a 65% chance to win (Tarleton State Texans 34%).",
-    "Florida Gulf Coast Eagles: 5-7, 3-1 at home, 80.3 pts/game, top: Chase Konieczny 17.6 PPG.",
-    "Tarleton State Texans: 8-4, 2-4 on the road, 76.0 pts/game, top: Franck Emmou 12.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=db330043-af05-4daf-9721-eb65ae57d3ab&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.49,
-    "theScore Bet": 1.51,
-    "FanDuel": 1.48
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743407_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=db330043-af05-4daf-9721-eb65ae57d3ab&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361977&selectionId=3490812"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.51,
-    0.6547
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.51,
-     0.6547
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Maryland-Eastern Shore Hawks @ Hampton Pirates",
-   "pick": "Hampton Pirates",
-   "opp": "Maryland-Eastern Shore Hawks",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.09,
-   "prob": 0.9093,
-   "edge": -0.0089,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.09,
-   "tier": null,
-   "fair_odds": 1.1,
-   "why": [
-    "Sharp books give Hampton Pirates a 91% chance to win.",
-    "Hampton Pirates: 3-9, 3-0 at home, 66.7 pts/game, top: Seth Hubbard 16.2 PPG.",
-    "Maryland-Eastern Shore Hawks: 2-13, 0-10 on the road, 55.7 pts/game, top: Bobby Gardner 14.4 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87743393_1",
-   "prices": {
-    "DraftKings": 1.09,
-    "theScore Bet": 1.06,
-    "FanDuel": 1.08
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743393_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=00b1bfbb-d99d-490f-b311-0a7e858a488b&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635359168&selectionId=5145592"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.09,
-    0.9093
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.09,
-     0.9093
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Kennesaw St Owls @ South Florida Bulls",
-   "pick": "South Florida Bulls",
-   "opp": "Kennesaw St Owls",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.23,
-   "prob": 0.8066,
-   "edge": -0.0078,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.23,
-   "tier": null,
-   "fair_odds": 1.24,
-   "why": [
-    "Sharp books give South Florida Bulls a 81% chance to win (Kennesaw St Owls 17%).",
-    "South Florida Bulls: 8-4, 6-1 at home, 85.8 pts/game, top: Chris Davis Jr. 16.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635357974&selectionId=702241",
-   "prices": {
-    "FanDuel": 1.23,
-    "DraftKings": 1.22,
-    "theScore Bet": 1.22
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635357974&selectionId=702241",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743392_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4a814e3d-25c9-40b6-a224-8d384f579302&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.23,
-    0.8066
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.23,
-     0.8066
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Presbyterian Blue Hose @ Navy Midshipmen",
-   "pick": "Presbyterian Blue Hose",
-   "opp": "Navy Midshipmen",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.53,
-   "prob": 0.6311,
-   "edge": -0.0344,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.58,
-   "why": [
-    "Sharp books give Presbyterian Blue Hose a 63% chance to win (Navy Midshipmen 37%).",
-    "Presbyterian Blue Hose: 5-7, 0-6 on the road, 80.1 pts/game, top: Carl Parrish 14.9 PPG.",
-    "Navy Midshipmen: 7-6, 5-0 at home, 67.6 pts/game, top: Jordan Pennick 13.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635358093&selectionId=3472602",
-   "prices": {
-    "DraftKings": 1.51,
-    "theScore Bet": 1.51,
-    "FanDuel": 1.53
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743405_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1ae8ba93-e67f-4126-8e3e-58139bba3e5c&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635358093&selectionId=3472602"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.53,
-    0.6311
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.53,
-     0.6311
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Radford Highlanders @ UNC Wilmington Seahawks",
-   "pick": "UNC Wilmington Seahawks",
-   "opp": "Radford Highlanders",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.16,
-   "prob": 0.8433,
-   "edge": -0.0218,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.16,
-   "tier": null,
-   "fair_odds": 1.19,
-   "why": [
-    "Sharp books give UNC Wilmington Seahawks a 84% chance to win.",
-    "UNC Wilmington Seahawks: 11-1, 7-0 at home, 88.4 pts/game, top: Patrick Wessler 20.6 PPG.",
-    "Radford Highlanders: 6-7, 1-6 on the road, 77.2 pts/game, top: Mathieu Grujicic 13.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87743406_1",
-   "prices": {
-    "DraftKings": 1.16,
-    "theScore Bet": 1.12,
-    "FanDuel": 1.14
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743406_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1fd742ac-90a9-4dad-ba61-b0e615f45794&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635360226&selectionId=9068255"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.16,
-    0.8433
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.16,
-     0.8433
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Wright St Raiders @ Temple Owls",
-   "pick": "Wright St Raiders",
-   "opp": "Temple Owls",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.88,
-   "prob": 0.5202,
-   "edge": -0.0221,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.92,
-   "why": [
-    "Sharp books give Wright St Raiders a 52% chance to win (Temple Owls 48%).",
-    "Temple Owls: 6-6, 3-2 at home, 81.8 pts/game, top: Cam Scott 15.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635359601&selectionId=705249",
-   "prices": {
-    "FanDuel": 1.88,
-    "theScore Bet": 1.83,
-    "DraftKings": 1.84
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635359601&selectionId=705249",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=7dc0d30b-5282-408b-85f5-1e1db40a553e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743409_3"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.88,
-    0.5202
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.88,
-     0.5202
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "West Florida Argonauts @ West Georgia Wolves",
-   "pick": "West Georgia Wolves",
-   "opp": "West Florida Argonauts",
-   "start": "2026-12-19T19:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.44,
-   "prob": 0.6991,
-   "edge": 0.0067,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.88,
-   "tier": "card",
-   "fair_odds": 1.43,
-   "why": [
-    "Sharp books give West Georgia Wolves a 70% chance to win (West Florida Argonauts 29%).",
-    "West Georgia Wolves: 4-8, 4-1 at home, 75.2 pts/game, top: Chas Lewless 13.7 PPG.",
-    "West Florida Argonauts: 4-9, 0-5 on the road, 80.2 pts/game, top: DJ Shine 16.4 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361684&selectionId=63420136",
-   "prices": {
-    "DraftKings": 1.39,
-    "theScore Bet": 1.42,
-    "FanDuel": 1.44
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743408_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=dac7c9b3-574d-4e27-9c6b-1946200fb891&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361684&selectionId=63420136"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.44,
-    0.6991
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.44,
-     0.6991
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
    "event": "Kentucky Wildcats @ North Carolina Tar Heels",
    "pick": "Kentucky Wildcats",
    "opp": "North Carolina Tar Heels",
@@ -8299,5 +7762,196 @@
    "lag": false
   }
  ],
- "big_parlays": []
+ "big_parlays": [
+  {
+   "label": "Safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.0,
+   "prob": 0.2501,
+   "ev": 0.0012,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.01,
+   "legs": [
+    {
+     "pick": "Drexel Dragons",
+     "event": "Albany Great Danes @ Drexel Dragons",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.28,
+     "prob": 0.789,
+     "start": "2026-12-19T21:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635362209&selectionId=754279",
+     "sid": [
+      null,
+      "754279",
+      "36452480"
+     ]
+    },
+    {
+     "pick": "Cincinnati Bearcats",
+     "event": "Cincinnati Bearcats @ Clemson Tigers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.3,
+     "prob": 0.765,
+     "start": "2026-12-20T02:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635350633&selectionId=332214",
+     "sid": [
+      null,
+      "332214",
+      "36452365"
+     ]
+    },
+    {
+     "pick": "Baylor Bears",
+     "event": "Baylor Bears @ Washington Huskies",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.32,
+     "prob": 0.76,
+     "start": "2026-12-20T03:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635347768&selectionId=705559",
+     "sid": [
+      null,
+      "705559",
+      "36452354"
+     ]
+    },
+    {
+     "pick": "Auburn Tigers",
+     "event": "Wisconsin Badgers @ Auburn Tigers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.36,
+     "prob": 0.739,
+     "start": "2026-12-19T21:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361984&selectionId=356182",
+     "sid": [
+      null,
+      "356182",
+      "36452479"
+     ]
+    },
+    {
+     "pick": "Loyola Marymount Lions",
+     "event": "CSU Bakersfield Roadrunners @ Loyola Marymount Lions",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.34,
+     "prob": 0.739,
+     "start": "2026-12-20T02:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635351093&selectionId=3558390",
+     "sid": [
+      null,
+      "3558390",
+      "36452370"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635362209&selectionId[0]=754279&marketId[1]=42.635350633&selectionId[1]=332214&marketId[2]=42.635347768&selectionId[2]=705559&marketId[3]=42.635361984&selectionId[3]=356182&marketId[4]=42.635351093&selectionId[4]=3558390",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.62,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87743426_1+0ML87743465_1+0ML87743467_3+0ML87743432_1+0ML87743464_1"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.7,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=e25420d2-660b-4e9d-af50-ea565522b1c2&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=f7fde9a1-6199-4304-a9c4-18b89dd65f56&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=8db1307a-ab9d-40d0-bcf3-d0d4322f84e3&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ba10decc-e535-42c0-a33b-d89da4fa94cc&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=4b931b24-280d-43c7-ba23-ba22c0431190&odds_numerator[4]=2&odds_denominator[4]=1"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.02,
+   "prob": 0.2453,
+   "ev": -0.0131,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.05,
+   "legs": [
+    {
+     "pick": "UT-Arlington Mavericks",
+     "event": "North Florida Ospreys @ UT-Arlington Mavericks",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.26,
+     "prob": 0.796,
+     "start": "2026-12-19T23:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635359328&selectionId=6840558",
+     "sid": [
+      null,
+      "6840558",
+      "36452448"
+     ]
+    },
+    {
+     "pick": "McNeese Cowboys",
+     "event": "McNeese Cowboys @ Northwestern St Demons",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.28,
+     "prob": 0.785,
+     "start": "2026-12-19T21:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635356919&selectionId=12091906",
+     "sid": [
+      null,
+      "12091906",
+      "36452411"
+     ]
+    },
+    {
+     "pick": "Butler Bulldogs",
+     "event": "Butler Bulldogs @ Georgia Tech Yellow Jackets",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.31,
+     "prob": 0.76,
+     "start": "2026-12-19T20:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635364052&selectionId=355909",
+     "sid": [
+      null,
+      "355909",
+      "36452513"
+     ]
+    },
+    {
+     "pick": "West Virginia Mountaineers",
+     "event": "West Virginia Mountaineers @ Wake Forest Demon Deacons",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.36,
+     "prob": 0.72,
+     "start": "2026-12-19T20:45:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635364450&selectionId=715470",
+     "sid": [
+      null,
+      "715470",
+      "36452519"
+     ]
+    },
+    {
+     "pick": "Purdue Boilermakers",
+     "event": "Colorado Buffaloes @ Purdue Boilermakers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.4,
+     "prob": 0.718,
+     "start": "2026-12-19T22:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635358033&selectionId=697628",
+     "sid": [
+      null,
+      "697628",
+      "36452427"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635359328&selectionId[0]=6840558&marketId[1]=42.635356919&selectionId[1]=12091906&marketId[2]=42.635364052&selectionId[2]=355909&marketId[3]=42.635364450&selectionId[3]=715470&marketId[4]=42.635358033&selectionId[4]=697628",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.68,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87743450_1+0ML87743436_3+0ML87743414_3+0ML87743425_3+0ML87743447_1"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.81,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=c43ae60d-af99-478c-90e5-edca23ab1e22&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5069e3ab-8012-4c88-88a0-a4e5d7c17ba0&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=d4683150-d3c1-4351-ac45-52084a32060f&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=5615a370-636f-4ddc-9b06-ad4f4f74fdef&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=fd9b462f-b674-43fb-b3b9-6b1ed6870821&odds_numerator[4]=2&odds_denominator[4]=1"
+    }
+   ]
+  }
+ ]
 }

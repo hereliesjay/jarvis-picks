@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-19T02:27:08+00:00",
+ "updated": "2026-12-19T02:35:01+00:00",
  "last_scan": "2026-12-18T23:48:25+00:00",
  "unit": 4.0,
- "bankroll": 205.31,
+ "bankroll": 201.56,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -53,7 +53,7 @@
    "min_odds": 1.49,
    "start": "2026-12-19T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c842da10-b87f-4fb9-92ce-75a3434db1de&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -101,7 +101,7 @@
    "min_odds": 1.42,
    "start": "2026-12-19T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635028737&selectionId=697707",
    "flag": null,
@@ -149,7 +149,7 @@
    "min_odds": 2.05,
    "start": "2026-12-19T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635026719&selectionId=4313984",
    "flag": null,
@@ -424,11 +424,11 @@
   },
   "card": {
    "won": 67,
-   "lost": 50,
+   "lost": 53,
    "push": 0,
-   "open": 18,
-   "units": -1.41,
-   "dollars": -5.63,
+   "open": 15,
+   "units": -2.16,
+   "dollars": -8.63,
    "clv": -0.0174,
    "clv_n": 116
   },
@@ -444,6 +444,36 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Saint Peter's Peacocks",
+   "event": "Le Moyne Dolphins @ Saint Peter's Peacocks",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.47,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-19T00:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Richmond Spiders",
+   "event": "William & Mary Tribe @ Richmond Spiders",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.4,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-19T00:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Loyola (MD) Greyhounds",
+   "event": "Fairleigh Dickinson Knights @ Loyola (MD) Greyhounds",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 2.02,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-19T00:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Niagara Purple Eagles",
@@ -663,36 +693,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-16T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Florida Panthers",
-   "event": "Florida Panthers @ Boston Bruins",
-   "sport": "NHL",
-   "odds": 1.87,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-16T00:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "New Jersey Devils",
-   "event": "New York Rangers @ New Jersey Devils",
-   "sport": "NHL",
-   "odds": 1.43,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-16T00:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Tulsa Golden Hurricane",
-   "event": "Kennesaw State Owls @ Tulsa Golden Hurricane",
-   "sport": "COLLEGE FOOTBALL",
-   "odds": 1.54,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-15T22:30:00+00:00"
   }
  ],
  "rules": {
@@ -703,9 +703,9 @@
    "on": true
   },
   "basketball": {
-   "n": 163,
-   "roi": -0.0767,
-   "clv": -0.0024,
+   "n": 165,
+   "roi": -0.0879,
+   "clv": -0.0025,
    "on": false
   },
   "tennis": {
@@ -3944,8 +3944,8 @@
    "odds": 1.47,
    "units": 0.25,
    "edge": -0.0086,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0095,
    "start": "2026-12-19T00:00:00+00:00"
   },
@@ -3958,8 +3958,8 @@
    "odds": 1.4,
    "units": 0.25,
    "edge": -0.0102,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0135,
    "start": "2026-12-19T00:00:00+00:00"
   },
@@ -3972,8 +3972,8 @@
    "odds": 2.02,
    "units": 0.25,
    "edge": -0.0124,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": null,
    "start": "2026-12-19T00:00:00+00:00"
   },

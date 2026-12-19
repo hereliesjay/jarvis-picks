@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-19T01:00:39+00:00",
+ "updated": "2026-12-19T01:05:03+00:00",
  "last_scan": "2026-12-18T23:48:25+00:00",
  "unit": 4.0,
  "bankroll": 206.56,
@@ -4147,8 +4147,8 @@
     "edge": -0.0228,
     "fair_odds": 1.83,
     "pm_odds": 1.96,
-    "cash": 549585,
-    "n": 2,
+    "cash": 676028,
+    "n": 3,
     "signal": "pricey",
     "whales": [
      {
@@ -4157,8 +4157,8 @@
       "pnl": 10014718,
       "roi": 0.0213,
       "month": 0,
-      "cash": 511074,
-      "ts": 1797641014
+      "cash": 637500,
+      "ts": 1797641841
      },
      {
       "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
@@ -4166,8 +4166,17 @@
       "pnl": 5741978,
       "roi": 0.0042,
       "month": 4094903,
-      "cash": 38511,
+      "cash": 37119,
       "ts": 1797640743
+     },
+     {
+      "trader": "Flaznorp",
+      "rank": 15,
+      "pnl": 4954035,
+      "roi": 0.0062,
+      "month": 2063936,
+      "cash": 1409,
+      "ts": 1797642229
      }
     ]
    },
@@ -4199,29 +4208,29 @@
     ]
    },
    {
-    "key": "29e4766ce10a58ce47c86c23243d6916|San Antonio Spurs",
+    "key": "337a082604acb078e9485c194fca3c0f|Los Angeles Clippers",
     "sport": "NBA",
-    "event": "Chicago Bulls @ San Antonio Spurs",
-    "pick": "San Antonio Spurs",
+    "event": "Los Angeles Clippers @ Miami Heat",
+    "pick": "Los Angeles Clippers",
     "start": "2026-12-19T01:10:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.17,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87712537_1",
-    "edge": -0.0232,
-    "fair_odds": 1.2,
-    "pm_odds": 1.22,
-    "cash": 2083,
+    "book": "FanDuel",
+    "odds": 4.4,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634465117&selectionId=6023845",
+    "edge": -0.1496,
+    "fair_odds": 5.17,
+    "pm_odds": 4.76,
+    "cash": 3350,
     "n": 1,
     "signal": "pricey",
     "whales": [
      {
-      "trader": "Flaznorp",
-      "rank": 15,
-      "pnl": 4954035,
-      "roi": 0.0062,
-      "month": 2063936,
-      "cash": 2083,
-      "ts": 1797640777
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10014718,
+      "roi": 0.0213,
+      "month": 0,
+      "cash": 3350,
+      "ts": 1797641973
      }
     ]
    },
@@ -4237,7 +4246,7 @@
     "edge": -0.0869,
     "fair_odds": 3.03,
     "pm_odds": 2.94,
-    "cash": 1365,
+    "cash": 1371,
     "n": 1,
     "signal": "pricey",
     "whales": [
@@ -4247,8 +4256,8 @@
       "pnl": 10014718,
       "roi": 0.0213,
       "month": 0,
-      "cash": 1365,
-      "ts": 1797641022
+      "cash": 1371,
+      "ts": 1797641115
      }
     ]
    }
@@ -4455,8 +4464,8 @@
     "month": 0
    }
   ],
-  "checked": 1797641033.1214707,
-  "n_bets": 15
+  "checked": 1797642283.2370229,
+  "n_bets": 13
  },
  "games": [
   {

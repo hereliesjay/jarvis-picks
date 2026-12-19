@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-19T19:30:01+00:00",
+ "updated": "2026-12-19T19:37:08+00:00",
  "last_scan": "2026-12-19T18:55:51+00:00",
  "unit": 4.0,
  "bankroll": 206.28,
@@ -14,7 +14,7 @@
    "pick": "West Georgia Wolves",
    "book": "FanDuel",
    "odds": 1.44,
-   "now_odds": 1.44,
+   "now_odds": null,
    "prob": 0.6991,
    "edge": 0.0067,
    "units": 0.25,
@@ -24,34 +24,16 @@
    "start": "2026-12-19T19:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361684&selectionId=63420136",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-19T18:55:52+00:00",
-   "prices": {
-    "DraftKings": 1.39,
-    "theScore Bet": 1.42,
-    "FanDuel": 1.44
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87743408_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=dac7c9b3-574d-4e27-9c6b-1946200fb891&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635361684&selectionId=63420136"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.43,
-   "now_edge": 0.0067,
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.44,
-    0.6991
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.44,
-     0.6991
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -719,7 +701,7 @@
    "on": true
   }
  },
- "watching": 143,
+ "watching": 120,
  "history": [
   {
    "type": "lean",
@@ -4199,7 +4181,7 @@
    },
    {
     "sport": "MMA",
-    "scans": 6,
+    "scans": 7,
     "prices": 41,
     "edges": 0
    }

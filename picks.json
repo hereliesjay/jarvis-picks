@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-19T20:30:57+00:00",
+ "updated": "2026-12-19T20:39:31+00:00",
  "last_scan": "2026-12-19T18:55:51+00:00",
  "unit": 4.0,
  "bankroll": 206.28,
@@ -4193,7 +4193,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "0610068b49061396b19528ef8d03a7f7|Edmonton Oilers",
+    "sport": "NHL",
+    "event": "Utah Mammoth @ Edmonton Oilers",
+    "pick": "Edmonton Oilers",
+    "start": "2026-12-19T20:40:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.85,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635157350&selectionId=25603",
+    "edge": -0.0339,
+    "fair_odds": 1.91,
+    "pm_odds": 1.89,
+    "cash": 2068,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 4930059,
+      "roi": 0.0036,
+      "month": 3613890,
+      "cash": 2068,
+      "ts": 1797711579
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4396,8 +4424,8 @@
     "month": 0
    }
   ],
-  "checked": 1797711493.891171,
-  "n_bets": 6
+  "checked": 1797712742.4965003,
+  "n_bets": 9
  },
  "games": [
   {

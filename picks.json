@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-19T02:49:46+00:00",
+ "updated": "2026-12-19T03:00:51+00:00",
  "last_scan": "2026-12-18T23:48:25+00:00",
  "unit": 4.0,
  "bankroll": 201.56,
@@ -340,7 +340,7 @@
    "to_win": 0.55,
    "min_odds": 1.58,
    "start": "2026-12-19T03:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635032227&selectionId=284243",
@@ -4314,152 +4314,6 @@
   "n_bets": 16
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Iona Gaels @ Saint Mary's Gaels",
-   "pick": "Saint Mary's Gaels",
-   "opp": "Iona Gaels",
-   "start": "2026-12-19T03:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.02,
-   "prob": 0.9855,
-   "edge": 0.0052,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.04,
-   "tier": null,
-   "fair_odds": 1.01,
-   "why": [
-    "Sharp books give Saint Mary's Gaels a 99% chance to win.",
-    "Saint Mary's Gaels: 9-4, 8-0 at home, 86.8 pts/game, top: Mantas Juzenas 18.5 PPG.",
-    "Iona Gaels: 6-7, 0-6 on the road, 65.7 pts/game, top: Kevon Vanderhorst 15.2 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 1,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635032461&selectionId=6109088",
-   "prices": {
-    "theScore Bet": 1.01,
-    "FanDuel": 1.02,
-    "DraftKings": 1.02
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=59dabd8d-2532-4f0b-acd2-331ab2b729ec&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635032461&selectionId=6109088",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729760_1"
-   },
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.02,
-    0.9855
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.02,
-     0.9855
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "New Mexico Lobos @ UC Irvine Anteaters",
-   "pick": "New Mexico Lobos",
-   "opp": "UC Irvine Anteaters",
-   "start": "2026-12-19T03:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.55,
-   "prob": 0.6365,
-   "edge": -0.0135,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.55,
-   "tier": "card",
-   "fair_odds": 1.57,
-   "why": [
-    "Sharp books give New Mexico Lobos a 64% chance to win (UC Irvine Anteaters 36%).",
-    "New Mexico Lobos: 8-2, 0-2 on the road, 86.6 pts/game, top: Jake Hall 26.8 PPG.",
-    "UC Irvine Anteaters: 7-3, 6-0 at home, 80.2 pts/game, top: Jovan Jester Jr. 12.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635032227&selectionId=284243",
-   "prices": {
-    "FanDuel": 1.55,
-    "theScore Bet": 1.51,
-    "DraftKings": 1.51
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635032227&selectionId=284243",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4c12750f-6905-49c9-a8c6-8eefd442c28c&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729761_3"
-   },
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.55,
-    0.6365
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.55,
-     0.6365
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "San Jos\u00e9 St Spartans @ Stanford Cardinal",
-   "pick": "Stanford Cardinal",
-   "opp": "San Jos\u00e9 St Spartans",
-   "start": "2026-12-19T03:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.14,
-   "prob": 0.8672,
-   "edge": -0.0114,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.14,
-   "tier": null,
-   "fair_odds": 1.15,
-   "why": [
-    "Sharp books give Stanford Cardinal a 87% chance to win.",
-    "Stanford Cardinal: 8-4, 8-0 at home, 74.4 pts/game, top: Julius Price 16.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635031914&selectionId=29831",
-   "prices": {
-    "FanDuel": 1.14,
-    "theScore Bet": 1.12,
-    "DraftKings": 1.14
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635031914&selectionId=29831",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=d711bf3e-2f6b-41dc-8c7c-49b48459c94e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87729762_1"
-   },
-   "open": [
-    "2026-12-18T21:39:41+00:00",
-    1.14,
-    0.8672
-   ],
-   "hist": [
-    [
-     "2026-12-18T21:39:41+00:00",
-     1.14,
-     0.8672
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "New York Islanders @ Vegas Golden Knights",

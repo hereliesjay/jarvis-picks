@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-19T03:28:46+00:00",
+ "updated": "2026-12-19T03:35:37+00:00",
  "last_scan": "2026-12-18T23:48:25+00:00",
  "unit": 4.0,
- "bankroll": 201.56,
+ "bankroll": 207.53,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -197,7 +197,7 @@
    "min_odds": 1.67,
    "start": "2026-12-19T00:40:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=97989743-fe54-4e57-bf7e-07068ad4e5af&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -245,7 +245,7 @@
    "min_odds": 1.77,
    "start": "2026-12-19T01:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635030282&selectionId=719467",
    "flag": null,
@@ -293,7 +293,7 @@
    "min_odds": 1.51,
    "start": "2026-12-19T01:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634465136&selectionId=237488",
    "flag": null,
@@ -423,27 +423,57 @@
    "clv_n": 1
   },
   "card": {
-   "won": 67,
+   "won": 70,
    "lost": 53,
    "push": 0,
-   "open": 15,
-   "units": -2.16,
-   "dollars": -8.63,
+   "open": 12,
+   "units": -1.68,
+   "dollars": -6.73,
    "clv": -0.0172,
    "clv_n": 117
   },
   "parlay": {
-   "won": 4,
+   "won": 5,
    "lost": 10,
    "push": 0,
-   "open": 1,
-   "units": -1.42,
-   "dollars": -5.66,
+   "open": 0,
+   "units": -0.7,
+   "dollars": -2.78,
    "clv": null,
    "clv_n": 0
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Houston Rockets",
+   "event": "Houston Rockets @ Memphis Grizzlies",
+   "sport": "NBA",
+   "odds": 1.5,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-19T01:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Belmont Bruins",
+   "event": "Belmont Bruins @ Bradley Braves",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.75,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-19T01:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Orlando Magic",
+   "event": "Orlando Magic @ Brooklyn Nets",
+   "sport": "NBA",
+   "odds": 1.65,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-19T00:40:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Saint Peter's Peacocks",
@@ -663,36 +693,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-16T01:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Arkansas-Little Rock Trojans",
-   "event": "Milwaukee Panthers @ Arkansas-Little Rock Trojans",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.5,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-16T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Drake Bulldogs",
-   "event": "Drake Bulldogs @ Evansville Purple Aces",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.59,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-16T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "St. Thomas (MN) Tommies",
-   "event": "UC San Diego Tritons @ St. Thomas (MN) Tommies",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.43,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-16T01:00:00+00:00"
   }
  ],
  "rules": {
@@ -703,8 +703,8 @@
    "on": true
   },
   "basketball": {
-   "n": 165,
-   "roi": -0.0879,
+   "n": 167,
+   "roi": -0.0898,
    "clv": -0.0025,
    "on": false
   },
@@ -3986,8 +3986,8 @@
    "odds": 1.65,
    "units": 0.25,
    "edge": -0.0128,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.162,
    "clv": -0.0576,
    "start": "2026-12-19T00:40:00+00:00"
   },
@@ -4000,8 +4000,8 @@
    "odds": 1.75,
    "units": 0.25,
    "edge": -0.0102,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.188,
    "clv": -0.0653,
    "start": "2026-12-19T01:00:00+00:00"
   },
@@ -4014,8 +4014,8 @@
    "odds": 1.5,
    "units": 0.25,
    "edge": -0.001,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.125,
    "clv": -0.0057,
    "start": "2026-12-19T01:10:00+00:00"
   },
@@ -4028,8 +4028,8 @@
    "odds": 2.442,
    "units": 0.5,
    "edge": 0,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.72,
    "clv": null,
    "start": "2026-12-19T01:10:00+00:00"
   },

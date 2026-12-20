@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-20T01:30:45+00:00",
+ "updated": "2026-12-20T01:47:30+00:00",
  "last_scan": "2026-12-19T23:48:45+00:00",
  "unit": 4.0,
  "bankroll": 207.62,
@@ -4103,7 +4103,44 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "8da3d43eeaf0f9bfd42607bad6dd5899|Denver Nuggets",
+    "sport": "NBA",
+    "event": "Los Angeles Lakers @ Denver Nuggets",
+    "pick": "Denver Nuggets",
+    "start": "2026-12-20T02:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.38,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634830628&selectionId=237492",
+    "edge": -0.0312,
+    "fair_odds": 1.42,
+    "pm_odds": 1.49,
+    "cash": 298416,
+    "n": 2,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 4978788,
+      "roi": 0.0036,
+      "month": 4088167,
+      "cash": 292874,
+      "ts": 1797731223
+     },
+     {
+      "trader": "Flaznorp",
+      "rank": 14,
+      "pnl": 5361950,
+      "roi": 0.0067,
+      "month": 1015970,
+      "cash": 5542,
+      "ts": 1797730992
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4306,8 +4343,8 @@
     "month": 0
    }
   ],
-  "checked": 1797729961.8068569,
-  "n_bets": 12
+  "checked": 1797731212.6049225,
+  "n_bets": 7
  },
  "games": [
   {

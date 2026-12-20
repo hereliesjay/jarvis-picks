@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-20T22:26:14+00:00",
+ "updated": "2026-12-20T22:32:18+00:00",
  "last_scan": "2026-12-20T22:25:13+00:00",
  "unit": 4.0,
  "bankroll": 207.39,
@@ -312,7 +312,7 @@
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
+   "flag": "New injury since posted: Carson Wentz (Out) \u2014 check the price moved before betting",
    "posted_at": "2026-12-20T19:59:43+00:00",
    "prices": {
     "DraftKings": 1.55,
@@ -4775,6 +4775,12 @@
    ],
    "injuries": [
     {
+     "team": "Miami Heat",
+     "list": [
+      "Andrew Wiggins (F, Out)"
+     ]
+    },
+    {
      "team": "Sacramento Kings",
      "list": [
       "Keegan Murray (F, Out)",
@@ -5004,7 +5010,6 @@
      "team": "New Jersey Devils",
      "list": [
       "Brett Pesce (D, Injured Reserve)",
-      "Cody Glass (C, Injured Reserve)",
       "Johnathan Kovacevic (D, Injured Reserve)"
      ]
     }
@@ -5528,10 +5533,10 @@
     {
      "team": "Minnesota Vikings",
      "list": [
+      "Carson Wentz (QB, Out)",
       "T.J. Hockenson (TE, Questionable)",
       "Gavin Bartholomew (TE, Injured Reserve)",
-      "Andrew Van Ginkel (LB, Injured Reserve)",
-      "Josh Oliver (TE, Injured Reserve)"
+      "Andrew Van Ginkel (LB, Injured Reserve)"
      ]
     },
     {

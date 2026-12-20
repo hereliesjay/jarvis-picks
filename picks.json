@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-20T21:02:54+00:00",
+ "updated": "2026-12-20T21:05:57+00:00",
  "last_scan": "2026-12-20T21:00:31+00:00",
  "unit": 4.0,
  "bankroll": 207.39,
@@ -4334,35 +4334,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "d8cd12e7684fa2aa39f5b188ef6e62e0|Arizona Cardinals",
-    "sport": "NFL",
-    "event": "New York Jets @ Arizona Cardinals",
-    "pick": "Arizona Cardinals",
-    "start": "2026-12-20T21:05:00+00:00",
-    "book": "FanDuel",
-    "odds": 2.88,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208472&selectionId=50188",
-    "edge": -0.0449,
-    "fair_odds": 3.02,
-    "pm_odds": 2.94,
-    "cash": 12677,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "BreakTheBank",
-      "rank": 4,
-      "pnl": 9286460,
-      "roi": 0.0197,
-      "month": 0,
-      "cash": 12677,
-      "ts": 1797800252
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4569,74 +4541,6 @@
   "n_bets": 18
  },
  "games": [
-  {
-   "sport": "NFL",
-   "event": "New York Jets @ Arizona Cardinals",
-   "pick": "New York Jets",
-   "opp": "Arizona Cardinals",
-   "start": "2026-12-20T21:05:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.48,
-   "prob": 0.6628,
-   "edge": -0.0191,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.48,
-   "tier": null,
-   "fair_odds": 1.51,
-   "why": [
-    "Sharp books give New York Jets a 66% chance to win (Arizona Cardinals 33%).",
-    "New York Jets: 4-9, 3-4 on the road.",
-    "Arizona Cardinals: 4-9, 1-5 at home."
-   ],
-   "injuries": [
-    {
-     "team": "New York Jets",
-     "list": [
-      "Tim Patrick (WR, Out)",
-      "Jelani Woods (TE, Out)",
-      "Trevin Wallace (LB, Out)",
-      "Jaden Keller (LB, Out)"
-     ]
-    },
-    {
-     "team": "Arizona Cardinals",
-     "list": [
-      "Wydett Williams Jr. (S, Out)",
-      "Teagan Quitoriano (TE, Out)",
-      "Josh Johnson (QB, Out)",
-      "Riley Wilson (LB, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ee0da4a2-f086-44ea-9b0f-4df8d5fe8843&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.45,
-    "FanDuel": 1.44,
-    "theScore Bet": 1.48
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695560_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208472&selectionId=50202",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ee0da4a2-f086-44ea-9b0f-4df8d5fe8843&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.48,
-    0.6628
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.48,
-     0.6628
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Phoenix Suns @ Memphis Grizzlies",

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-20T21:00:31+00:00",
+ "updated": "2026-12-20T21:02:54+00:00",
  "last_scan": "2026-12-20T21:00:31+00:00",
  "unit": 4.0,
  "bankroll": 207.39,
@@ -4334,7 +4334,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "d8cd12e7684fa2aa39f5b188ef6e62e0|Arizona Cardinals",
+    "sport": "NFL",
+    "event": "New York Jets @ Arizona Cardinals",
+    "pick": "Arizona Cardinals",
+    "start": "2026-12-20T21:05:00+00:00",
+    "book": "FanDuel",
+    "odds": 2.88,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208472&selectionId=50188",
+    "edge": -0.0449,
+    "fair_odds": 3.02,
+    "pm_odds": 2.94,
+    "cash": 12677,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 9286460,
+      "roi": 0.0197,
+      "month": 0,
+      "cash": 12677,
+      "ts": 1797800252
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4537,8 +4565,8 @@
     "month": 0
    }
   ],
-  "checked": 1797799228.988187,
-  "n_bets": 14
+  "checked": 1797800436.6101873,
+  "n_bets": 18
  },
  "games": [
   {

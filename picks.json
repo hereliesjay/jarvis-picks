@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-20T20:40:46+00:00",
- "last_scan": "2026-12-20T19:59:42+00:00",
+ "updated": "2026-12-20T21:00:31+00:00",
+ "last_scan": "2026-12-20T21:00:31+00:00",
  "unit": 4.0,
  "bankroll": 207.39,
  "bank_start": 250.0,
@@ -14,7 +14,7 @@
    "pick": "UConn Huskies",
    "book": "theScore Bet",
    "odds": 1.61,
-   "now_odds": 1.61,
+   "now_odds": null,
    "prob": 0.6146,
    "edge": -0.0104,
    "units": 0.25,
@@ -24,34 +24,16 @@
    "start": "2026-12-20T20:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 3,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c537bcd7-b433-484a-a64c-e6c5fde97205&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-20T19:59:43+00:00",
-   "prices": {
-    "DraftKings": 1.56,
-    "theScore Bet": 1.61,
-    "FanDuel": 1.6
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87762262_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c537bcd7-b433-484a-a64c-e6c5fde97205&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635698622&selectionId=332194"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.63,
-   "now_edge": -0.0104,
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.61,
-    0.6146
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.61,
-     0.6146
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -100,7 +82,36 @@
      0.6521
     ]
    ],
-   "injuries": [],
+   "injuries": [
+    {
+     "name": "Ty Simpson",
+     "status": "Out",
+     "at": "2026-12-20T21:00:31+00:00",
+     "edge_then": 0.0043,
+     "edge_now": 0.0043
+    },
+    {
+     "name": "Brennan Presley",
+     "status": "Out",
+     "at": "2026-12-20T21:00:31+00:00",
+     "edge_then": 0.0043,
+     "edge_now": 0.0043
+    },
+    {
+     "name": "Maximus Pulley",
+     "status": "Out",
+     "at": "2026-12-20T21:00:31+00:00",
+     "edge_then": 0.0043,
+     "edge_now": 0.0043
+    },
+    {
+     "name": "Larrell Murchison",
+     "status": "Out",
+     "at": "2026-12-20T21:00:31+00:00",
+     "edge_then": 0.0043,
+     "edge_now": 0.0043
+    }
+   ],
    "lag": false
   },
   {
@@ -279,7 +290,7 @@
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "fair_odds": 1.68,
-   "now_edge": -0.0058,
+   "now_edge": -0.0059,
    "open": [
     "2026-12-20T19:59:42+00:00",
     1.67,
@@ -719,7 +730,7 @@
    "on": true
   }
  },
- "watching": 64,
+ "watching": 54,
  "history": [
   {
    "type": "lean",
@@ -4287,8 +4298,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 68,
-    "prices": 830,
+    "scans": 69,
+    "prices": 845,
     "edges": 0
    },
    {
@@ -4531,104 +4542,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Bethune-Cookman Wildcats @ North Texas Mean Green",
-   "pick": "North Texas Mean Green",
-   "opp": "Bethune-Cookman Wildcats",
-   "start": "2026-12-20T21:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.2,
-   "prob": 0.8356,
-   "edge": 0.0027,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.4,
-   "tier": null,
-   "fair_odds": 1.2,
-   "why": [
-    "Sharp books give North Texas Mean Green a 84% chance to win (Bethune-Cookman Wildcats 14%).",
-    "North Texas Mean Green: 8-4, 6-1 at home, 75.8 pts/game, top: Je'Shawn Stevenson 18.3 PPG.",
-    "Bethune-Cookman Wildcats: 1-10, 0-9 on the road, 69.5 pts/game, top: Mari Jordan 11.7 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635737603&selectionId=731890",
-   "prices": {
-    "theScore Bet": 1.15,
-    "DraftKings": 1.18,
-    "FanDuel": 1.2
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=888247c7-b374-450f-904f-b2ee1c5d268c&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87762263_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635737603&selectionId=731890"
-   },
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.2,
-    0.8356
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.2,
-     0.8356
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Northern Kentucky Norse @ Harvard Crimson",
-   "pick": "Harvard Crimson",
-   "opp": "Northern Kentucky Norse",
-   "start": "2026-12-20T21:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.34,
-   "prob": 0.7419,
-   "edge": -0.0059,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.34,
-   "tier": null,
-   "fair_odds": 1.35,
-   "why": [
-    "Sharp books give Harvard Crimson a 74% chance to win (Northern Kentucky Norse 24%).",
-    "Harvard Crimson: 3-8, 1-3 at home, 63.5 pts/game, top: Robert Hinton 13.0 PPG.",
-    "Northern Kentucky Norse: 7-6, 3-3 on the road, 76.5 pts/game, top: Noah Pagotto 16.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635729602&selectionId=707380",
-   "prices": {
-    "FanDuel": 1.34,
-    "theScore Bet": 1.34,
-    "DraftKings": 1.33
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635729602&selectionId=707380",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4d9a2154-0bc1-4ac2-b6b4-156db0845ac2&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87762266_1"
-   },
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.34,
-    0.7419
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.34,
-     0.7419
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NFL",
    "event": "New York Jets @ Arizona Cardinals",
    "pick": "New York Jets",
@@ -4704,15 +4617,15 @@
    "start": "2026-12-20T21:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.53,
-   "prob": 0.6389,
-   "edge": -0.0224,
+   "prob": 0.6392,
+   "edge": -0.0221,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.53,
    "tier": null,
-   "fair_odds": 1.57,
+   "fair_odds": 1.56,
    "why": [
     "Sharp books give Memphis Grizzlies a 64% chance to win (Phoenix Suns 36%).",
     "Memphis Grizzlies: 19-10, 11-3 on the road, 115.8 pts/game, top: Cedric Coward 17.2 PPG.",
@@ -4722,10 +4635,10 @@
     {
      "team": "Memphis Grizzlies",
      "list": [
-      "Olivier-Maxence Prosper (F, day-to-day)",
       "Cameron Boozer (F, Out)",
       "Karim Lopez (F, Out)",
-      "Quinten Post (C, Out)"
+      "Quinten Post (C, Out)",
+      "Lawson Lovering (C, day-to-day)"
      ]
     },
     {
@@ -5296,10 +5209,10 @@
    "pick": "Cleveland Cavaliers",
    "opp": "Utah Jazz",
    "start": "2026-12-20T23:10:00+00:00",
-   "book": "FanDuel",
+   "book": "DraftKings",
    "odds": 1.34,
-   "prob": 0.7348,
-   "edge": -0.0154,
+   "prob": 0.7345,
+   "edge": -0.0158,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -5328,9 +5241,9 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161304&selectionId=60424",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87739804_1",
    "prices": {
-    "FanDuel": 1.34,
+    "FanDuel": 1.33,
     "DraftKings": 1.34,
     "theScore Bet": 1.34
    },
@@ -5361,17 +5274,17 @@
    "start": "2026-12-20T23:10:00+00:00",
    "book": "FanDuel",
    "odds": 1.14,
-   "prob": 0.8543,
-   "edge": -0.0261,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "prob": 0.8597,
+   "edge": -0.0199,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.14,
    "tier": null,
-   "fair_odds": 1.17,
+   "fair_odds": 1.16,
    "why": [
-    "Sharp books give Miami Heat a 85% chance to win.",
+    "Sharp books give Miami Heat a 86% chance to win.",
     "Miami Heat: 18-9, 11-3 at home, 118.4 pts/game, top: Giannis Antetokounmpo 27.3 PPG.",
     "Sacramento Kings: 4-22, 2-9 on the road, 106.8 pts/game, top: Darius Acuff Jr. 24.7 PPG."
    ],
@@ -5406,6 +5319,11 @@
      "2026-12-20T19:59:42+00:00",
      1.14,
      0.8543
+    ],
+    [
+     "2026-12-20T21:00:31+00:00",
+     1.14,
+     0.8597
     ]
    ],
    "lag": false
@@ -5708,8 +5626,8 @@
    "start": "2026-12-21T00:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.88,
-   "prob": 0.5131,
-   "edge": -0.0353,
+   "prob": 0.5123,
+   "edge": -0.0369,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -5914,7 +5832,7 @@
       "Mackenzie Blackwood (G, Out)",
       "Trent Miner (G, Out)",
       "Logan O'Connor (RW, Out)",
-      "Nathan MacKinnon (C, Injured Reserve)"
+      "Josh Manson (D, Injured Reserve)"
      ]
     },
     {
@@ -5957,10 +5875,10 @@
    "pick": "Boston Celtics",
    "opp": "Detroit Pistons",
    "start": "2026-12-21T01:10:00+00:00",
-   "book": "FanDuel",
+   "book": "DraftKings",
    "odds": 1.27,
-   "prob": 0.771,
-   "edge": -0.0208,
+   "prob": 0.7691,
+   "edge": -0.0232,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -5991,9 +5909,9 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161320&selectionId=60427",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87739815_1",
    "prices": {
-    "FanDuel": 1.27,
+    "FanDuel": 1.26,
     "DraftKings": 1.27,
     "theScore Bet": 1.26
    },
@@ -6025,7 +5943,7 @@
    "book": "theScore Bet",
    "odds": 1.67,
    "prob": 0.5953,
-   "edge": -0.0058,
+   "edge": -0.0059,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -6304,19 +6222,19 @@
    "pick": "Indiana Pacers",
    "opp": "Los Angeles Clippers",
    "start": "2026-12-21T03:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.51,
-   "prob": 0.6453,
-   "edge": -0.0256,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "book": "FanDuel",
+   "odds": 1.56,
+   "prob": 0.6288,
+   "edge": -0.0191,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.56,
    "tier": null,
-   "fair_odds": 1.55,
+   "fair_odds": 1.59,
    "why": [
-    "Sharp books give Indiana Pacers a 65% chance to win (Los Angeles Clippers 35%).",
+    "Sharp books give Indiana Pacers a 63% chance to win (Los Angeles Clippers 37%).",
     "Indiana Pacers: 11-16, 5-8 on the road, 113.4 pts/game, top: Pascal Siakam 21.9 PPG."
    ],
    "injuries": [
@@ -6331,11 +6249,11 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d1ea22d8-97d6-45b0-a25e-a9294aadff5f&odds_numerator[0]=2&odds_denominator[0]=1",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161301&selectionId=237481",
    "prices": {
-    "FanDuel": 1.5,
-    "DraftKings": 1.5,
-    "theScore Bet": 1.51
+    "FanDuel": 1.56,
+    "DraftKings": 1.54,
+    "theScore Bet": 1.53
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161301&selectionId=237481",
@@ -6352,6 +6270,11 @@
      "2026-12-20T19:59:42+00:00",
      1.51,
      0.6453
+    ],
+    [
+     "2026-12-20T21:00:31+00:00",
+     1.56,
+     0.6288
     ]
    ],
    "lag": false
@@ -6360,54 +6283,26 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.02,
-   "prob": 0.2383,
-   "ev": -0.0424,
+   "book": "theScore Bet",
+   "odds": 4.12,
+   "prob": 0.2391,
+   "ev": -0.0143,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.04,
+   "to_win": 6.25,
    "legs": [
-    {
-     "pick": "CSU Fullerton Titans",
-     "event": "Utah Tech Trailblazers @ CSU Fullerton Titans",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.21,
-     "prob": 0.799,
-     "start": "2026-12-20T22:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635729913&selectionId=2909534",
-     "sid": [
-      null,
-      "2909534",
-      "36456834"
-     ]
-    },
-    {
-     "pick": "Harvard Crimson",
-     "event": "Northern Kentucky Norse @ Harvard Crimson",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.34,
-     "prob": 0.742,
-     "start": "2026-12-20T21:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635729602&selectionId=707380",
-     "sid": [
-      null,
-      "707380",
-      "36456831"
-     ]
-    },
     {
      "pick": "Nevada Wolf Pack",
      "event": "Nevada Wolf Pack @ Loyola (Chi) Ramblers",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.36,
+     "odds": 1.33,
      "prob": 0.74,
      "start": "2026-12-21T01:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635718730&selectionId=711055",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3ff20a63-684b-49c3-8a62-1d45f4e0a75b&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "711055",
-      "36456753"
+      "29947757-cdd4-449f-84c4-b2cbd85677d5",
+      "3ff20a63-684b-49c3-8a62-1d45f4e0a75b",
+      "f1aa2003-9792-463b-9ac9-c2cf0cd9e06d"
      ]
     },
     {
@@ -6417,64 +6312,11 @@
      "odds": 1.36,
      "prob": 0.74,
      "start": "2026-12-21T02:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635738524&selectionId=715479",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d219b11b-5a8f-4f7e-9726-9acfe465900e&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "715479",
-      "36456961"
-     ]
-    },
-    {
-     "pick": "Cleveland Cavaliers",
-     "event": "Utah Jazz @ Cleveland Cavaliers",
-     "sport": "NBA",
-     "odds": 1.34,
-     "prob": 0.735,
-     "start": "2026-12-20T23:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161304&selectionId=60424",
-     "sid": [
-      null,
-      "60424",
-      "36450357"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635729913&selectionId[0]=2909534&marketId[1]=42.635729602&selectionId[1]=707380&marketId[2]=42.635718730&selectionId[2]=711055&marketId[3]=42.635738524&selectionId[3]=715479&marketId[4]=42.635161304&selectionId[4]=60424",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.85,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87762268_1+0ML87762266_1+0ML87762274_3+0ML87762275_1+0ML87739804_1"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.96,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b0865c2d-12af-4402-b62d-71c98b426afc&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4d9a2154-0bc1-4ac2-b6b4-156db0845ac2&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=3ff20a63-684b-49c3-8a62-1d45f4e0a75b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=d219b11b-5a8f-4f7e-9726-9acfe465900e&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=d5ea9e4e-ebb0-46e1-b4eb-b67ccf4dc6b2&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.02,
-   "prob": 0.2358,
-   "ev": -0.0513,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.05,
-   "legs": [
-    {
-     "pick": "Kent State Golden Flashes",
-     "event": "Kent State Golden Flashes @ Omaha Mavericks",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.17,
-     "prob": 0.832,
-     "start": "2026-12-21T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=59b365dc-9b12-488d-b6fb-9edda11fc329&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "d04cdf3d-468a-4196-a509-aff8b0646313",
-      "59b365dc-9b12-488d-b6fb-9edda11fc329",
-      "f7c474c9-555b-472b-a302-f4de3bb23c45"
+      "9a87dc49-1081-4ebb-b47d-2ffc32ce67af",
+      "d219b11b-5a8f-4f7e-9726-9acfe465900e",
+      "9a497fd4-eb9d-481e-bbb6-6296acc70a71"
      ]
     },
     {
@@ -6492,17 +6334,56 @@
      ]
     },
     {
-     "pick": "New York Jets",
-     "event": "New York Jets @ Arizona Cardinals",
+     "pick": "Los Angeles Rams",
+     "event": "Dallas Cowboys @ Los Angeles Rams",
      "sport": "NFL",
-     "odds": 1.48,
-     "prob": 0.663,
-     "start": "2026-12-20T21:05:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ee0da4a2-f086-44ea-9b0f-4df8d5fe8843&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.54,
+     "prob": 0.652,
+     "start": "2026-12-20T21:25:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ef5ecf23-1ab7-4e95-a15a-4caaa7b3b936&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "8a1a7397-6bba-491a-b395-55291ae61fbe",
-      "ee0da4a2-f086-44ea-9b0f-4df8d5fe8843",
-      "1f583c1d-51b3-4708-8488-ee134ff73848"
+      "41dfb1fa-3843-4b7a-89cc-c19106f57e60",
+      "ef5ecf23-1ab7-4e95-a15a-4caaa7b3b936",
+      "95cae195-c82c-45f5-b3fd-4a86ad02d94f"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3ff20a63-684b-49c3-8a62-1d45f4e0a75b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=d219b11b-5a8f-4f7e-9726-9acfe465900e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f6a5b672-cc6a-4f2b-8cc7-5be7b6f6296b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ef5ecf23-1ab7-4e95-a15a-4caaa7b3b936&odds_numerator[3]=2&odds_denominator[3]=1",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.72,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87762274_3+0ML87762275_1+0ML87762269_3+0ML84695518_1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.08,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635718730&selectionId[0]=711055&marketId[1]=42.635738524&selectionId[1]=715479&marketId[2]=42.635718081&selectionId[2]=702240&marketId[3]=42.632208482&selectionId[3]=10782388"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "theScore Bet",
+   "odds": 4.01,
+   "prob": 0.2429,
+   "ev": -0.0257,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.02,
+   "legs": [
+    {
+     "pick": "Memphis Grizzlies",
+     "event": "Phoenix Suns @ Memphis Grizzlies",
+     "sport": "NBA",
+     "odds": 1.53,
+     "prob": 0.639,
+     "start": "2026-12-20T21:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c811a7b-948c-47a3-8eba-791ca1000856&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "37e8ff01-273b-4667-bbdb-cdb6aab6a27c",
+      "5c811a7b-948c-47a3-8eba-791ca1000856",
+      "4baa1075-ed0d-4ffd-a6d7-ec8a3acb5e3a"
      ]
     },
     {
@@ -6518,19 +6399,33 @@
       "7ab767e8-b707-4e7d-ba91-e69ef4baf2b9",
       "c69bf6b6-e839-4977-81cd-6033ba8fa72e"
      ]
+    },
+    {
+     "pick": "Golden State Warriors",
+     "event": "Golden State Warriors @ Milwaukee Bucks",
+     "sport": "NBA",
+     "odds": 1.67,
+     "prob": 0.595,
+     "start": "2026-12-21T01:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "37e0a2ee-3317-4d6e-a3f8-349d3b806ae7",
+      "2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a",
+      "103134c8-6e29-4204-aca8-0358498f3c1c"
+     ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=59b365dc-9b12-488d-b6fb-9edda11fc329&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=f6a5b672-cc6a-4f2b-8cc7-5be7b6f6296b&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ee0da4a2-f086-44ea-9b0f-4df8d5fe8843&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c811a7b-948c-47a3-8eba-791ca1000856&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.85,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87762271_1+0ML87762269_3+0ML84695560_3+0ML84695579_1"
+     "odds": 3.82,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87739799_1+0ML84695579_1+0ML87739816_3"
     },
     {
      "book": "FanDuel",
-     "odds": 3.8,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635730298&selectionId[0]=671865&marketId[1]=42.635718081&selectionId[1]=702240&marketId[2]=42.632208472&selectionId[2]=50202&marketId[3]=42.632208502&selectionId[3]=50191"
+     "odds": 3.67,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635161311&selectionId[0]=237491&marketId[1]=42.632208502&selectionId[1]=50191&marketId[2]=42.635161329&selectionId[2]=237493"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-20T20:02:47+00:00",
+ "updated": "2026-12-20T20:10:51+00:00",
  "last_scan": "2026-12-20T19:59:42+00:00",
  "unit": 4.0,
  "bankroll": 207.39,
@@ -4323,35 +4323,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "fc1961ecd80ca6764043b43bd20d2888|Washington Wizards",
-    "sport": "NBA",
-    "event": "Washington Wizards @ Brooklyn Nets",
-    "pick": "Washington Wizards",
-    "start": "2026-12-20T20:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 2.0,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161308&selectionId=237485",
-    "edge": -0.0398,
-    "fair_odds": 2.08,
-    "pm_odds": 2.08,
-    "cash": 72000,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 4793557,
-      "roi": 0.0035,
-      "month": 3756144,
-      "cash": 72000,
-      "ts": 1797796442
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4558,71 +4530,6 @@
   "n_bets": 13
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Washington Wizards @ Brooklyn Nets",
-   "pick": "Brooklyn Nets",
-   "opp": "Washington Wizards",
-   "start": "2026-12-20T20:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.89,
-   "prob": 0.5199,
-   "edge": -0.0174,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.92,
-   "why": [
-    "Sharp books give Brooklyn Nets a 52% chance to win (Washington Wizards 48%).",
-    "Brooklyn Nets: 9-18, 2-10 at home, 110.7 pts/game, top: Julius Randle 22.9 PPG.",
-    "Washington Wizards: 10-18, 5-10 on the road, 109.0 pts/game, top: Anthony Davis 24.8 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Brooklyn Nets",
-     "list": [
-      "Nolan Traore (G, Out)"
-     ]
-    },
-    {
-     "team": "Washington Wizards",
-     "list": [
-      "Tre Johnson (G, Out)",
-      "Tristan Vukcevic (F, Out)",
-      "Justin Champagnie (F, Out)",
-      "Jamir Watkins (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87739790_1",
-   "prices": {
-    "FanDuel": 1.85,
-    "DraftKings": 1.89,
-    "theScore Bet": 1.87
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161308&selectionId=6500320",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87739790_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=799cd5e0-9a7f-48c3-9f90-7fe1921108ab&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.89,
-    0.5199
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.89,
-     0.5199
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Houston Rockets @ Toronto Raptors",

@@ -211,6 +211,8 @@ function norm(lab,feed){
     feed.history.forEach((h,i)=>{const st=Date.parse(h.start);if(!st)return;
       out.push({id:'h'+i,logged:st,start:st,sport:h.sport,book:h.book||'',tier:h.type,odds:h.odds,edge:h.edge||0,status:h.status,clv:h.clv,units:h.units,pick:h.pick,event:h.event||'',fair:null,pu:h.profit_u})});
   }
+  const cnt=new Map();out.forEach(o=>{o.sport=(o.sport||'').replace('AMERICANFOOTBALL_CFL','CFL')||'OTHER';cnt.set(o.sport,(cnt.get(o.sport)||0)+1)});
+  const minN=Math.max(12,out.length*0.01);out.forEach(o=>{if(o.sport!=='PARLAY'&&cnt.get(o.sport)<minN)o.sport='OTHER'});
   out.forEach(o=>{
     if(o.pu==null){const u=o.units>0?o.units:1;o.pu=o.status==='won'?u*(o.odds-1):o.status==='lost'?-u:0}
     o.flat=o.status==='won'?o.odds-1:o.status==='lost'?-1:0;

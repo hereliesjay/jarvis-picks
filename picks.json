@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-20T01:05:52+00:00",
+ "updated": "2026-12-20T01:10:56+00:00",
  "last_scan": "2026-12-19T23:48:45+00:00",
  "unit": 4.0,
  "bankroll": 207.62,
@@ -4311,83 +4311,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Chicago Bulls @ Dallas Mavericks",
-   "pick": "Dallas Mavericks",
-   "opp": "Chicago Bulls",
-   "start": "2026-12-20T01:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.5,
-   "prob": 0.6568,
-   "edge": -0.0148,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.5,
-   "tier": null,
-   "fair_odds": 1.52,
-   "why": [
-    "Sharp books give Dallas Mavericks a 66% chance to win (Chicago Bulls 34%).",
-    "Dallas Mavericks: 15-11, 9-5 at home, 113.2 pts/game, top: Cooper Flagg 25.8 PPG.",
-    "Chicago Bulls: 12-15, 6-6 on the road, 115.0 pts/game, top: Norman Powell 21.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Dallas Mavericks",
-     "list": [
-      "Sergio de Larrea (F, Out)",
-      "Tarik Biberovic (F, Out)",
-      "Jett Howard (G, Out)",
-      "Kyrie Irving (G, Out)"
-     ]
-    },
-    {
-     "team": "Chicago Bulls",
-     "list": [
-      "Noa Essengue (F, Out)",
-      "Jalen Smith (F, Out)",
-      "Caleb Wilson (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634830638&selectionId=237472",
-   "prices": {
-    "FanDuel": 1.5,
-    "DraftKings": 1.49,
-    "theScore Bet": 1.48
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634830638&selectionId=237472",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87739776_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=06ea334a-6900-47ba-b5c2-ca1ee54eed1b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-19T18:55:51+00:00",
-    1.44,
-    0.671
-   ],
-   "hist": [
-    [
-     "2026-12-19T18:55:51+00:00",
-     1.44,
-     0.671
-    ],
-    [
-     "2026-12-19T21:00:53+00:00",
-     1.43,
-     0.6823
-    ],
-    [
-     "2026-12-19T23:48:45+00:00",
-     1.5,
-     0.6568
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "DePaul Blue Demons @ St. John's Red Storm",
    "pick": "St. John's Red Storm",
@@ -4820,13 +4743,27 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.09,
-   "prob": 0.2319,
-   "ev": -0.0509,
+   "odds": 4.2,
+   "prob": 0.2253,
+   "ev": -0.0528,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.19,
+   "to_win": 6.41,
    "legs": [
+    {
+     "pick": "St. John's Red Storm",
+     "event": "DePaul Blue Demons @ St. John's Red Storm",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.15,
+     "prob": 0.864,
+     "start": "2026-12-20T01:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635354350&selectionId=4360199",
+     "sid": [
+      null,
+      "4360199",
+      "36452386"
+     ]
+    },
     {
      "pick": "Cincinnati Bearcats",
      "event": "Cincinnati Bearcats @ Clemson Tigers",
@@ -4856,17 +4793,17 @@
      ]
     },
     {
-     "pick": "Dallas Mavericks",
-     "event": "Chicago Bulls @ Dallas Mavericks",
-     "sport": "NBA",
-     "odds": 1.5,
-     "prob": 0.657,
-     "start": "2026-12-20T01:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634830638&selectionId=237472",
+     "pick": "Loyola Marymount Lions",
+     "event": "CSU Bakersfield Roadrunners @ Loyola Marymount Lions",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.34,
+     "prob": 0.739,
+     "start": "2026-12-20T02:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635351093&selectionId=3558390",
      "sid": [
       null,
-      "237472",
-      "36446938"
+      "3558390",
+      "36452370"
      ]
     },
     {
@@ -4884,17 +4821,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635350633&selectionId[0]=332214&marketId[1]=42.635347768&selectionId[1]=705559&marketId[2]=42.634830638&selectionId[2]=237472&marketId[3]=42.635273607&selectionId[3]=25615",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635354350&selectionId[0]=4360199&marketId[1]=42.635350633&selectionId[1]=332214&marketId[2]=42.635347768&selectionId[2]=705559&marketId[3]=42.635351093&selectionId[3]=3558390&marketId[4]=42.635273607&selectionId[4]=25615",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.99,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87743465_1+0ML87743467_3+0ML87739776_1+0ML87735975_3"
+     "odds": 4.03,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87743462_1+0ML87743465_1+0ML87743467_3+0ML87743464_1+0ML87735975_3"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.93,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=f7fde9a1-6199-4304-a9c4-18b89dd65f56&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=8db1307a-ab9d-40d0-bcf3-d0d4322f84e3&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=06ea334a-6900-47ba-b5c2-ca1ee54eed1b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=c3382284-a75f-4ecd-a239-135a4e384446&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 3.96,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=4aef3431-3de5-4550-bdd7-5a25dc358708&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=f7fde9a1-6199-4304-a9c4-18b89dd65f56&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=8db1307a-ab9d-40d0-bcf3-d0d4322f84e3&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=4b931b24-280d-43c7-ba23-ba22c0431190&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=c3382284-a75f-4ecd-a239-135a4e384446&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   }

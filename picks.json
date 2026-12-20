@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-20T21:09:01+00:00",
+ "updated": "2026-12-20T21:11:05+00:00",
  "last_scan": "2026-12-20T21:00:31+00:00",
  "unit": 4.0,
  "bankroll": 207.39,
@@ -4542,74 +4542,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Phoenix Suns @ Memphis Grizzlies",
-   "pick": "Memphis Grizzlies",
-   "opp": "Phoenix Suns",
-   "start": "2026-12-20T21:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.53,
-   "prob": 0.6392,
-   "edge": -0.0221,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.53,
-   "tier": null,
-   "fair_odds": 1.56,
-   "why": [
-    "Sharp books give Memphis Grizzlies a 64% chance to win (Phoenix Suns 36%).",
-    "Memphis Grizzlies: 19-10, 11-3 on the road, 115.8 pts/game, top: Cedric Coward 17.2 PPG.",
-    "Phoenix Suns: 13-14, 6-6 on the road, 113.1 pts/game, top: Devin Booker 25.7 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Memphis Grizzlies",
-     "list": [
-      "Cameron Boozer (F, Out)",
-      "Karim Lopez (F, Out)",
-      "Quinten Post (C, Out)",
-      "Lawson Lovering (C, day-to-day)"
-     ]
-    },
-    {
-     "team": "Phoenix Suns",
-     "list": [
-      "Dillon Brooks (F, Out)",
-      "Koa Peat (F, Out)",
-      "Collin Gillespie (G, Out)",
-      "Mark Williams (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c811a7b-948c-47a3-8eba-791ca1000856&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.51,
-    "DraftKings": 1.52,
-    "theScore Bet": 1.53
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161311&selectionId=237491",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87739799_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c811a7b-948c-47a3-8eba-791ca1000856&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.53,
-    0.6389
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.53,
-     0.6389
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NFL",
    "event": "Dallas Cowboys @ Los Angeles Rams",
    "pick": "Los Angeles Rams",
@@ -6216,25 +6148,25 @@
   {
    "label": "Safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.12,
-   "prob": 0.2391,
-   "ev": -0.0143,
+   "odds": 4.01,
+   "prob": 0.246,
+   "ev": -0.0131,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.25,
+   "to_win": 6.02,
    "legs": [
     {
-     "pick": "Nevada Wolf Pack",
-     "event": "Nevada Wolf Pack @ Loyola (Chi) Ramblers",
+     "pick": "CSU Fullerton Titans",
+     "event": "Utah Tech Trailblazers @ CSU Fullerton Titans",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.33,
-     "prob": 0.74,
-     "start": "2026-12-21T01:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3ff20a63-684b-49c3-8a62-1d45f4e0a75b&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.22,
+     "prob": 0.799,
+     "start": "2026-12-20T22:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b0865c2d-12af-4402-b62d-71c98b426afc&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "29947757-cdd4-449f-84c4-b2cbd85677d5",
-      "3ff20a63-684b-49c3-8a62-1d45f4e0a75b",
-      "f1aa2003-9792-463b-9ac9-c2cf0cd9e06d"
+      "22e08caa-5cee-45b2-ba0d-5c139e593eee",
+      "b0865c2d-12af-4402-b62d-71c98b426afc",
+      "8490a47c-687a-4e8a-bdf8-c8cf5a93015a"
      ]
     },
     {
@@ -6252,20 +6184,6 @@
      ]
     },
     {
-     "pick": "Colorado St Rams",
-     "event": "Florida Atlantic Owls @ Colorado St Rams",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.48,
-     "prob": 0.67,
-     "start": "2026-12-20T23:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f6a5b672-cc6a-4f2b-8cc7-5be7b6f6296b&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "2db54028-8fcc-485a-aa05-678b659a60be",
-      "f6a5b672-cc6a-4f2b-8cc7-5be7b6f6296b",
-      "2f29cb5f-ee3a-4d93-89e2-9fe2d1e98fba"
-     ]
-    },
-    {
      "pick": "Los Angeles Rams",
      "event": "Dallas Cowboys @ Los Angeles Rams",
      "sport": "NFL",
@@ -6277,45 +6195,6 @@
       "41dfb1fa-3843-4b7a-89cc-c19106f57e60",
       "ef5ecf23-1ab7-4e95-a15a-4caaa7b3b936",
       "95cae195-c82c-45f5-b3fd-4a86ad02d94f"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3ff20a63-684b-49c3-8a62-1d45f4e0a75b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=d219b11b-5a8f-4f7e-9726-9acfe465900e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=f6a5b672-cc6a-4f2b-8cc7-5be7b6f6296b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ef5ecf23-1ab7-4e95-a15a-4caaa7b3b936&odds_numerator[3]=2&odds_denominator[3]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.72,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87762274_3+0ML87762275_1+0ML87762269_3+0ML84695518_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.08,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635718730&selectionId[0]=711055&marketId[1]=42.635738524&selectionId[1]=715479&marketId[2]=42.635718081&selectionId[2]=702240&marketId[3]=42.632208482&selectionId[3]=10782388"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.01,
-   "prob": 0.2429,
-   "ev": -0.0257,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.02,
-   "legs": [
-    {
-     "pick": "Memphis Grizzlies",
-     "event": "Phoenix Suns @ Memphis Grizzlies",
-     "sport": "NBA",
-     "odds": 1.53,
-     "prob": 0.639,
-     "start": "2026-12-20T21:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c811a7b-948c-47a3-8eba-791ca1000856&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "37e8ff01-273b-4667-bbdb-cdb6aab6a27c",
-      "5c811a7b-948c-47a3-8eba-791ca1000856",
-      "4baa1075-ed0d-4ffd-a6d7-ec8a3acb5e3a"
      ]
     },
     {
@@ -6331,33 +6210,114 @@
       "7ab767e8-b707-4e7d-ba91-e69ef4baf2b9",
       "c69bf6b6-e839-4977-81cd-6033ba8fa72e"
      ]
-    },
-    {
-     "pick": "Golden State Warriors",
-     "event": "Golden State Warriors @ Milwaukee Bucks",
-     "sport": "NBA",
-     "odds": 1.67,
-     "prob": 0.595,
-     "start": "2026-12-21T01:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "37e0a2ee-3317-4d6e-a3f8-349d3b806ae7",
-      "2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a",
-      "103134c8-6e29-4204-aca8-0358498f3c1c"
-     ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c811a7b-948c-47a3-8eba-791ca1000856&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b0865c2d-12af-4402-b62d-71c98b426afc&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=d219b11b-5a8f-4f7e-9726-9acfe465900e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ef5ecf23-1ab7-4e95-a15a-4caaa7b3b936&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.82,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87739799_1+0ML84695579_1+0ML87739816_3"
+     "odds": 3.7,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87762268_1+0ML87762275_1+0ML84695518_1+0ML84695579_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.67,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635161311&selectionId[0]=237491&marketId[1]=42.632208502&selectionId[1]=50191&marketId[2]=42.635161329&selectionId[2]=237493"
+     "odds": 3.68,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635729913&selectionId[0]=2909534&marketId[1]=42.635738524&selectionId[1]=715479&marketId[2]=42.632208482&selectionId[2]=10782388&marketId[3]=42.632208502&selectionId[3]=50191"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.0,
+   "prob": 0.2356,
+   "ev": -0.0571,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.0,
+   "legs": [
+    {
+     "pick": "Montana St Bobcats",
+     "event": "North Dakota Fighting Hawks @ Montana St Bobcats",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.15,
+     "prob": 0.857,
+     "start": "2026-12-20T23:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635729975&selectionId=719431",
+     "sid": [
+      null,
+      "719431",
+      "36456836"
+     ]
+    },
+    {
+     "pick": "Colorado Avalanche",
+     "event": "Seattle Kraken @ Colorado Avalanche",
+     "sport": "NHL",
+     "odds": 1.3,
+     "prob": 0.755,
+     "start": "2026-12-21T01:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635363878&selectionId=25602",
+     "sid": [
+      null,
+      "25602",
+      "36452505"
+     ]
+    },
+    {
+     "pick": "Nevada Wolf Pack",
+     "event": "Nevada Wolf Pack @ Loyola (Chi) Ramblers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.36,
+     "prob": 0.74,
+     "start": "2026-12-21T01:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635718730&selectionId=711055",
+     "sid": [
+      null,
+      "711055",
+      "36456753"
+     ]
+    },
+    {
+     "pick": "Cleveland Cavaliers",
+     "event": "Utah Jazz @ Cleveland Cavaliers",
+     "sport": "NBA",
+     "odds": 1.33,
+     "prob": 0.735,
+     "start": "2026-12-20T23:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635161304&selectionId=60424",
+     "sid": [
+      null,
+      "60424",
+      "36450357"
+     ]
+    },
+    {
+     "pick": "Colorado St Rams",
+     "event": "Florida Atlantic Owls @ Colorado St Rams",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.48,
+     "prob": 0.67,
+     "start": "2026-12-20T23:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635718081&selectionId=702240",
+     "sid": [
+      null,
+      "702240",
+      "36456744"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635729975&selectionId[0]=719431&marketId[1]=42.635363878&selectionId[1]=25602&marketId[2]=42.635718730&selectionId[2]=711055&marketId[3]=42.635161304&selectionId[3]=60424&marketId[4]=42.635718081&selectionId[4]=702240",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.87,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87762270_1+0ML87735993_1+0ML87762274_3+0ML87739804_1+0ML87762269_3"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.84,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8c864c38-d885-4c39-ad4b-af2cdfa91c36&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=2bf0d457-3067-46b1-bef3-8c56e428413a&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=3ff20a63-684b-49c3-8a62-1d45f4e0a75b&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=d5ea9e4e-ebb0-46e1-b4eb-b67ccf4dc6b2&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=f6a5b672-cc6a-4f2b-8cc7-5be7b6f6296b&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   }

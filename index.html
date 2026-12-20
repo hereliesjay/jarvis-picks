@@ -610,7 +610,7 @@ async function load(auto){
   const fresh=f.updated&&(Date.now()-new Date(f.updated))<75*60000;
   $('status').firstChild.className='dot'+(fresh?'':' off');
   $('status').lastChild.textContent=(fresh?'Bot online':'Bot offline (PC off?)')+' · updated '+ago(f.updated)+' · last scan '+ago(f.last_scan)+' · watching '+f.watching+' prices';
-  FEED=f;$('unit').replaceChildren();$('unit').append((SET.bank?'Your bankroll ':'Bankroll ')+money(myBank())+', 1 unit = '+money(unitSize())+(SET.model==='kelly'?' (¼ Kelly on)':'')+'  ');{const sb=el('button','setbtn','Settings');sb.onclick=()=>{const s=$('settings');s.hidden=!s.hidden};$('unit').append(sb)}
+  FEED=f;$('unit').replaceChildren();$('unit').append((SET.bank?'Your bankroll ':'Bankroll ')+money(myBank())+', 1 unit = '+money(unitSize())+(SET.model==='kelly'?' (¼ Kelly on)':'')+'  ');{const sb=el('button','setbtn','Settings');sb.onclick=()=>{const s=$('settings');s.hidden=!s.hidden};$('unit').append(sb)}{const lb=el('a','setbtn','Open Lab');lb.href='lab.html';lb.style.marginLeft='.4rem';lb.style.textDecoration='none';$('unit').append(lb)}
   const rec=f.record||{};const T=$('tiles');T.replaceChildren();
   let u=0,w=0,l=0;['best','lean','parlay'].forEach(k=>{const r=rec[k];if(r){u+=r.units;w+=r.won;l+=r.lost}});
   {const hb=stats((f.history||[]).filter(r=>r.type==='best'));T.append(tile('Best bets profit',money(hb.units*f.unit),hb.w+'–'+hb.l+', '+sgn(hb.units)+'u (the real record)',hb.units>0?'pos':hb.units<0?'neg':''))}

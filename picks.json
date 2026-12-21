@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-21T23:30:37+00:00",
+ "updated": "2026-12-21T23:36:01+00:00",
  "last_scan": "2026-12-21T22:25:52+00:00",
  "unit": 4.0,
  "bankroll": 206.25,
@@ -4417,33 +4417,6 @@
  "whales": {
   "games": [
    {
-    "key": "f8ea204f50d5bb3fef7bea4eed6acd37|New York Knicks",
-    "sport": "NBA",
-    "event": "New York Knicks @ Cleveland Cavaliers",
-    "pick": "New York Knicks",
-    "start": "2026-12-22T00:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 2.08,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495039&selectionId=237482",
-    "edge": -0.0131,
-    "fair_odds": 2.11,
-    "pm_odds": 2.22,
-    "cash": 1271,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 14,
-      "pnl": 5640748,
-      "roi": 0.007,
-      "month": 0,
-      "cash": 1271,
-      "ts": 1797894327
-     }
-    ]
-   },
-   {
     "key": "f8ea204f50d5bb3fef7bea4eed6acd37|Cleveland Cavaliers",
     "sport": "NBA",
     "event": "New York Knicks @ Cleveland Cavaliers",
@@ -4455,7 +4428,7 @@
     "edge": -0.0382,
     "fair_odds": 1.9,
     "pm_odds": 1.89,
-    "cash": 120000,
+    "cash": 32000,
     "n": 1,
     "signal": "pricey",
     "whales": [
@@ -4465,7 +4438,7 @@
       "pnl": 5117407,
       "roi": 0.0037,
       "month": 2137235,
-      "cash": 120000,
+      "cash": 32000,
       "ts": 1797894245
      }
     ]
@@ -4673,8 +4646,8 @@
     "month": 291951
    }
   ],
-  "checked": 1797894915.0314033,
-  "n_bets": 8
+  "checked": 1797896143.2503881,
+  "n_bets": 7
  },
  "games": [
   {
@@ -5457,7 +5430,6 @@
      "list": [
       "Rayan Rupert (G, Out)",
       "Joel Embiid (C, Out)",
-      "Dominick Barlow (F, day-to-day)",
       "Ariel Hukporti (C, Out)"
      ]
     },
@@ -5520,7 +5492,7 @@
     {
      "team": "Cleveland Cavaliers",
      "list": [
-      "Peyton Watson (G, day-to-day)",
+      "Peyton Watson (G, Out)",
       "Nae'Qwan Tomlin (F, Out)"
      ]
     },
@@ -6318,9 +6290,9 @@
      "team": "Minnesota Timberwolves",
      "list": [
       "Bones Hyland (G, Out)",
-      "Terrence Shannon Jr. (G, Out)",
       "Anthony Edwards (G, Out)",
-      "Donte DiVincenzo (G, Out)"
+      "Donte DiVincenzo (G, Out)",
+      "Joan Beringer (F, Out)"
      ]
     },
     {

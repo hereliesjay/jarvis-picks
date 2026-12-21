@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-21T00:53:37+00:00",
+ "updated": "2026-12-21T01:09:04+00:00",
  "last_scan": "2026-12-20T23:48:07+00:00",
  "unit": 4.0,
  "bankroll": 206.81,
@@ -376,8 +376,8 @@
    "open": 10,
    "units": -2.98,
    "dollars": -11.9,
-   "clv": -0.0021,
-   "clv_n": 62
+   "clv": -0.0018,
+   "clv_n": 63
   },
   "best": {
    "won": 0,
@@ -4221,7 +4221,7 @@
    "edge": 0.0022,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": 0.0147,
    "start": "2026-12-21T01:20:00+00:00"
   },
   {
@@ -4298,7 +4298,44 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "e58faf763286daa4529f08c169a0f70a|Boston Celtics",
+    "sport": "NBA",
+    "event": "Detroit Pistons @ Boston Celtics",
+    "pick": "Boston Celtics",
+    "start": "2026-12-21T01:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.28,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87739815_1",
+    "edge": -0.027,
+    "fair_odds": 1.32,
+    "pm_odds": 1.39,
+    "cash": 28626,
+    "n": 2,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 4793557,
+      "roi": 0.0035,
+      "month": 3756144,
+      "cash": 26597,
+      "ts": 1797815045
+     },
+     {
+      "trader": "Flaznorp",
+      "rank": 14,
+      "pnl": 5482061,
+      "roi": 0.0068,
+      "month": 1277702,
+      "cash": 2029,
+      "ts": 1797815045
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4501,8 +4538,8 @@
     "month": 0
    }
   ],
-  "checked": 1797814091.710384,
-  "n_bets": 16
+  "checked": 1797815327.3295057,
+  "n_bets": 19
  },
  "games": [
   {

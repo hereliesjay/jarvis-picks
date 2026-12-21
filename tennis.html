@@ -74,7 +74,7 @@ h1 em{font-style:normal;color:var(--holo)}
     <div>
       <h1>Tennis <em>Desk</em></h1>
       <div class="status" id="status"><span><i></i>Connecting…</span></div>
-      <p class="lede">Every ATP and WTA match on Tailgate, with the <b>Tailgate price</b> next to the <b>sharp fair price</b> (Pinnacle with its cut removed). A positive edge means Tailgate is paying more than the player's real chance is worth.</p>
+      <p class="lede">Every tennis match on Tailgate (ATP, WTA, ITF and UTR) with the <b>Tailgate price</b> you'd pay. A <b>target</b> is a player Tailgate pays more for than their real chance is worth: measured against Pinnacle for ATP and WTA, and against Tailgate's own track record for ITF and UTR.</p>
     </div>
   </div>
 </header>
@@ -152,11 +152,63 @@ h2 svg{width:16px;height:16px;flex:none;animation:rot 3s linear infinite}
 @media(max-width:420px){.side,.colh{grid-template-columns:minmax(0,1fr) 44px 44px 56px 52px;gap:6px;font-size:14px}}
 .live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--neg);margin-right:5px;animation:blink 1s infinite}
 </style>
+<style>
+.movers{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
+.mv{padding:12px;display:grid;gap:4px}
+.mv .who{font-size:19px}
+.mv .jump{display:flex;align-items:baseline;gap:8px;font-family:Rajdhani,sans-serif;font-weight:700}
+.mv .jump b{font-size:26px;color:var(--hot);text-shadow:0 0 10px rgba(255,179,71,.5)}
+.mv svg.sp{width:100%;height:34px}
+.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.chip{background:transparent;border:1px solid var(--edge);color:var(--dim);border-radius:3px;padding:6px 10px;font:600 13px Rajdhani,sans-serif;letter-spacing:.08em;cursor:pointer;min-height:36px}
+.chip.on{color:var(--bg);background:var(--holo);border-color:var(--holo);box-shadow:0 0 10px rgba(95,227,255,.4)}
+.search{flex:1 1 160px;background:rgba(2,7,13,.7);border:1px solid var(--edge);border-radius:3px;padding:7px 10px;font-size:16px;min-height:36px}
+.count{color:var(--faint);font-size:12px;margin-left:auto}
+.mh{cursor:pointer}
+.mh .vol{color:var(--dim);margin-left:8px}
+.spark{width:72px;height:22px;vertical-align:middle;margin-left:8px}
+.drawer{grid-column:1/-1;border-top:1px solid var(--edge);margin-top:8px;padding-top:10px;display:grid;gap:8px}
+.drawer svg{width:100%;height:120px}
+.drawer .dk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;font-size:13px;color:var(--dim)}
+.drawer .dk b{display:block;color:var(--text);font:700 17px Rajdhani,sans-serif}
+</style>
+<section id="moverSec" hidden>
+  <div class="wrap">
+    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>MOVERS</h2>
+    <p class="note" style="margin:-6px 0 12px">Players whose Tailgate price jumped 5¢ or more in the last hour. Sudden moves often mean someone knows something (injury news, a sharp bettor). Check why before you tail.</p>
+    <div class="movers" id="movers"></div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>ALL MATCHES</h2>
+    <div class="filters" id="filters"></div>
     <div class="colh"><span>Player</span><span>Tailgate</span><span>Fair</span><span>Edge</span><span></span></div>
     <div class="list" id="all"></div>
+  </div>
+</section>
+
+<style>
+.cal{padding:14px}
+.calrow{display:grid;grid-template-columns:104px minmax(0,1fr) 84px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid rgba(95,227,255,.08);font-size:14px}
+.calrow:last-child{border-bottom:0}
+.calbars{position:relative;height:18px}
+.calbars i,.calbars b{position:absolute;left:0;height:6px;border-radius:3px}
+.calbars i{top:2px;background:rgba(216,246,255,.55)}
+.calbars b{top:10px;background:var(--holo);box-shadow:0 0 6px var(--holo)}
+.calbars b.neg{background:var(--neg);box-shadow:none}
+.calrow .r{text-align:right;font-family:Rajdhani,sans-serif;font-weight:700}
+.calrow .r span{display:block;font:400 11px "Chakra Petch",sans-serif;color:var(--dim)}
+.calkey{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--dim);font-size:12px;margin-bottom:6px}
+.calkey i{display:inline-block;width:14px;height:5px;border-radius:3px;margin-right:6px;vertical-align:2px}
+.livepick{color:var(--hot);font:600 11px Rajdhani,sans-serif;letter-spacing:.1em;margin-left:6px}
+</style>
+<section>
+  <div class="wrap">
+    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>TAILGATE ACCURACY</h2>
+    <div class="frame cal" id="cal"></div>
+    <p class="note">Every ITF and UTR match the desk sees is graded. For each price range: what Tailgate charged just before the match versus how often those players actually won. When a range wins clearly more often than its price (even allowing for luck, over 100+ players), its upcoming matches become targets automatically.</p>
   </div>
 </section>
 
@@ -183,7 +235,7 @@ footer .wrap{border-top:1px solid var(--edge);padding-top:14px}
     <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>MY TAILS</h2>
     <div class="stats" id="stats"></div>
     <div class="log" id="log"></div>
-    <p class="note">Tails are saved on this device. Results fill in by themselves once Polymarket settles the match, or mark them yourself. Profit assumes you paid the Tailgate price you logged.</p>
+    <p class="note">"Thin" means the match has no real market yet: nobody is selling, or buyers and sellers are more than 10¢ apart. Its price isn't reliable, so it can't be tailed here. Tails are saved on this device. Results fill in by themselves once Polymarket settles the match, or mark them yourself. Profit assumes you paid the Tailgate price you logged.</p>
   </div>
 </section>
 <footer><div class="wrap">Separate from Jarvis. Prices from Polymarket (what Tailgate charges) and Pinnacle via The Odds API. A positive edge is an expected value, not a sure thing.</div></footer>
@@ -198,7 +250,15 @@ const usd=x=>(x<0?'−$':'$')+Math.abs(x).toFixed(2);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const when=iso=>{if(!iso)return'';const d=new Date(iso),m=Math.round((d-Date.now())/6e4);if(m<0)return'Started';if(m<60)return'in '+m+' min';if(m<24*60)return'in '+Math.round(m/60)+'h · '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});return d.toLocaleDateString([],{weekday:'short'})+' '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})};
 const BOOK={pinnacle:'Pinnacle',fanduel:'FanDuel',draftkings:'DraftKings',betmgm:'BetMGM',williamhill_us:'Caesars',betonlineag:'BetOnline'};
-let D={rows:[],results:{},watched:{}},LOG=[],first=true;
+let D={rows:[],results:{},watched:{},hist:{},movers:[]},LOG=[],first=true,OPEN=new Set();
+let F={lg:'All',soon:false,thin:true,q:''};try{Object.assign(F,JSON.parse(localStorage.getItem('td_f')||'{}'))}catch(e){}
+const saveF=()=>{try{localStorage.setItem('td_f',JSON.stringify(F))}catch(e){}};
+const vfmt=v=>v>=1000?'$'+(v/1000).toFixed(v>=10000?0:1)+'k vol':v>0?'$'+Math.round(v)+' vol':'no volume';
+function spark(pts,i,w,h,col){if(!pts||pts.length<2)return '';const t0=pts[0][0],t1=pts[pts.length-1][0]||t0+1;const xs=t=>((t-t0)/Math.max(1,t1-t0))*w;
+  const js=i==null?[0,1]:[i];const vals=pts.flatMap(p=>js.map(j=>p[1+j])).filter(v=>v!=null);let lo=Math.min(...vals),hi=Math.max(...vals);const pad=Math.max(0.03,(hi-lo)*0.15);lo-=pad;hi+=pad;
+  const Y=v=>h-2-((v-lo)/(hi-lo))*(h-4);
+  const line=j=>pts.filter(p=>p[1+j]!=null).map((p,k)=>(k?'L':'M')+xs(p[0]).toFixed(1)+' '+Y(p[1+j]).toFixed(1)).join('');
+  return i==null?`<path d="${line(0)}" fill="none" stroke="#5fe3ff" stroke-width="1.6"/><path d="${line(1)}" fill="none" stroke="#ffb347" stroke-width="1.6" stroke-opacity=".8"/>`:`<path d="${line(i)}" fill="none" stroke="${col||'#ffb347'}" stroke-width="2" style="filter:drop-shadow(0 0 3px ${col||'#ffb347'})"/>`}
 try{LOG=JSON.parse(localStorage.getItem('td_log')||'[]')}catch(e){LOG=[]}
 const saveLog=()=>{try{localStorage.setItem('td_log',JSON.stringify(LOG))}catch(e){}};
 
@@ -214,7 +274,7 @@ function edgeCards(){
   const box=$('edges');const up=D.rows.filter(r=>!r.live&&r.edge!=null&&r.edge>=0.02);
   count($('coreN'),up.length,v=>Math.round(v));
   if(!up.length){const n=D.rows.filter(r=>!r.live).length/2;
-    box.innerHTML=`<div class="frame empty">${n?`<b>No targets right now.</b> ${n} upcoming match${n==1?'':'es'} scanned. Targets need a sharp fair price, which only pro tennis has; table tennis matches are listed below with their Tailgate prices.`:`<b>No matches open on Tailgate in the next 36 hours.</b> The ATP and WTA tours are between seasons and restart with the first January events. Scanning every 15 minutes.`}</div>`;return}
+    box.innerHTML=`<div class="frame empty">${n?`<b>No targets right now.</b> ${n} upcoming match${n==1?'':'es'} scanned. Targets need a fair price: Pinnacle for ATP and WTA, or the accuracy tracker for ITF and UTR once it has enough results. Every match is still listed below.`:`<b>No matches open on Tailgate in the next 36 hours.</b> The ATP and WTA tours are between seasons and restart with the first January events. Scanning every 15 minutes.`}</div>`;return}
   box.innerHTML=up.map((r,i)=>`<article class="frame card${r.edge>=0.05?' hot':''}" style="animation-delay:${i*90}ms"><div class="scan" style="animation-delay:${i*0.7}s"></div>
     <div class="ch"><span class="tag">${r.edge>=0.05?'TARGET LOCKED':'TARGET'}</span><span>${esc(when(r.start))}${r.tour?' · '+esc(r.tour.replace(/^tennis_/,'').replace(/_/g,' ')):''}</span></div>
     <div class="cb">${gauge(r)}<div><div class="who">${esc(r.player)}</div><div class="vs">vs ${esc(r.opp)}</div>
@@ -225,33 +285,65 @@ function edgeCards(){
   requestAnimationFrame(()=>requestAnimationFrame(()=>box.querySelectorAll('.arc').forEach(a=>{const L=a.getAttribute('stroke-dasharray').split(' ')[1];a.setAttribute('stroke-dasharray',a.dataset.to+' '+L)})));
   box.querySelectorAll('[data-edge]').forEach(el=>{const v=parseFloat(el.dataset.edge);count(el,v,sg)});
   box.querySelectorAll('form').forEach(f=>f.onsubmit=e=>{e.preventDefault();const r=D.rows.find(x=>x.key===f.dataset.k&&x.side==+f.dataset.s);const st=parseFloat(f.querySelector('input').value);if(!r||!(st>0))return;
-    LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,res:null});saveLog();f.querySelector('button').textContent='LOGGED';f.querySelector('input').value='';myTails()});
+    LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,tour:r.kind==='Table tennis'?'Table tennis':r.tour,res:null});saveLog();f.querySelector('button').textContent='LOGGED';f.querySelector('input').value='';myTails()});
 }
+function movers(){const m=D.movers||[];$('moverSec').hidden=!m.length;if(!m.length)return;
+  $('movers').innerHTML=m.map(x=>`<div class="frame mv"><span class="tag" style="color:var(--hot)">STEAM ▲ ${esc(x.tour||'')}</span><div class="who">${esc(x.player)}</div><div class="vs">vs ${esc(x.opp)} · ${esc(when(x.start))}</div>
+    <div class="jump"><span class="num" style="color:var(--dim)">${pct(x.from)}</span><span style="color:var(--faint)">→</span><b class="num">${pct(x.to)}</b><span style="color:var(--dim);font-size:13px">in ${x.mins} min</span></div>
+    <svg class="sp" viewBox="0 0 200 34" preserveAspectRatio="none">${spark((D.hist||{})[x.key],x.side,200,34)}</svg></div>`).join('')}
+function filters(){const lgs=['All',...new Set(D.rows.map(r=>r.kind==='Table tennis'?'Table tennis':(r.tour||'Tennis')))];
+  const box=$('filters');box.innerHTML=lgs.map(l=>`<button class="chip${F.lg===l?' on':''}" data-lg="${esc(l)}">${esc(l.toUpperCase())}</button>`).join('')+
+   `<button class="chip${F.soon?' on':''}" data-t="soon">STARTING ≤2H</button><button class="chip${F.thin?' on':''}" data-t="thin">HIDE THIN</button><input class="search" id="q" type="search" placeholder="Search player" aria-label="Search player" value="${esc(F.q)}"><span class="count" id="fcount"></span>`;
+  box.querySelectorAll('[data-lg]').forEach(b=>b.onclick=()=>{F.lg=b.dataset.lg;saveF();filters();allMatches()});
+  box.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{F[b.dataset.t]=!F[b.dataset.t];saveF();filters();allMatches()});
+  $('q').oninput=e=>{F.q=e.target.value;saveF();allMatches()}}
+function passF(rs){const a=rs[0];const lg=a.kind==='Table tennis'?'Table tennis':(a.tour||'Tennis');if(F.lg!=='All'&&lg!==F.lg)return false;
+  if(F.soon){const m=(new Date(a.start)-Date.now())/6e4;if(a.live||m>120)return false}
+  if(F.thin&&rs.every(r=>r.thin||r.tg==null))return false;
+  if(F.q){const q=F.q.toLowerCase();if(!rs.some(r=>r.player.toLowerCase().includes(q)))return false}return true}
+function drawer(rs){const a=rs[0],pts=(D.hist||{})[a.key];const rec=r=>r.rec?`${r.rec[0]}–${r.rec[1]}`:'new';
+  return `<div class="drawer"><svg viewBox="0 0 400 120" preserveAspectRatio="none"><line x1="0" x2="400" y1="60" y2="60" stroke="rgba(95,227,255,.15)" stroke-dasharray="4 4"/>${pts&&pts.length>1?spark(pts,null,400,120):'<text x="200" y="64" fill="#7fa9ba" font-size="12" text-anchor="middle">Price chart fills in as the desk keeps scanning (every 15 min)</text>'}</svg>
+   <div class="dk"><div><span style="color:#5fe3ff">━</span> ${esc(rs[0].player)}<b>${pct(rs[0].mid)} mid</b>Desk record ${rec(rs[0])}</div>${rs[1]?`<div><span style="color:#ffb347">━</span> ${esc(rs[1].player)}<b>${pct(rs[1].mid)} mid</b>Desk record ${rec(rs[1])}</div>`:''}<div>Volume<b>${vfmt(a.vol||0)}</b>${(a.vol||0)<1000?'Low volume: price is less reliable':'Enough trading to trust the price'}</div></div></div>`}
 function allMatches(){
   const by=new Map();D.rows.forEach(r=>{if(!by.has(r.key))by.set(r.key,[]);by.get(r.key).push(r)});
-  const box=$('all');if(!by.size){box.innerHTML='<div class="frame empty">Nothing open right now.</div>';return}
-  box.innerHTML=[...by.values()].map(rs=>{const a=rs[0];return `<div class="frame m"><div class="mh"><span><span class="kind">${esc((a.kind||'Tennis').toUpperCase())}</span>${a.live?'<span class="live">Live</span>':esc(when(a.start))}</span><span>${esc(a.src||(a.kind==='Table tennis'?'no sharp line for table tennis':'no sharp price yet'))}</span></div>
-    ${rs.map(r=>{const w=r.edge==null?0:Math.min(100,Math.abs(r.edge)*800);return `<div class="side"><span class="n">${esc(r.player)}</span><span class="num">${pct(r.tg)}</span><span class="num">${pct(r.fair)}</span><span class="num ${r.edge==null?'':r.edge>=0?'pos':'neg'}">${sg(r.edge)}</span><span>${r.live||r.tg==null?'':`<button class="btn tb" type="button" data-k="${esc(r.key)}" data-s="${r.side}">Tail</button>`}</span><div class="bar"><em class="${r.edge<0?'neg':''}" style="width:${w}%"></em></div></div>`}).join('')}</div>`}).join('');
+  const box=$('all');const list=[...by.values()].filter(passF);if($('fcount'))$('fcount').textContent=list.length+' of '+by.size+' matches';
+  if(!list.length){box.innerHTML='<div class="frame empty">'+(by.size?'No matches fit these filters.':'Nothing open right now.')+'</div>';return}
+  box.innerHTML=list.slice(0,120).map(rs=>{const a=rs[0];return `<div class="frame m" data-k="${esc(a.key)}"><div class="mh" role="button" tabindex="0" aria-expanded="${OPEN.has(a.key)}"><span><span class="kind">${esc((a.kind==='Table tennis'?'Table tennis':(a.tour||'Tennis')).toUpperCase())}</span>${a.live?'<span class="live">Live</span>':esc(when(a.start))}</span><span><span class="vol">${vfmt(a.vol||0)}</span><svg class="spark" viewBox="0 0 72 22" preserveAspectRatio="none">${spark((D.hist||{})[a.key],null,72,22)}</svg></span></div>
+    ${rs.map(r=>{const w=r.edge==null?0:Math.min(100,Math.abs(r.edge)*800);return `<div class="side"><span class="n">${esc(r.player)}</span><span class="num"${r.thin?' title="No real market yet: nobody selling, or a big gap between buyers and sellers"':''}>${r.thin?'<span style="color:var(--faint);font-size:12px">thin</span>':pct(r.tg)}</span><span class="num">${pct(r.fair)}</span><span class="num ${r.edge==null?'':r.edge>=0?'pos':'neg'}">${sg(r.edge)}</span><span>${r.live||r.tg==null?'':`<button class="btn tb" type="button" data-k="${esc(r.key)}" data-s="${r.side}">Tail</button>`}</span><div class="bar"><em class="${r.edge<0?'neg':''}" style="width:${w}%"></em></div></div>`}).join('')}${OPEN.has(a.key)?drawer(rs):''}</div>`}).join('');
+  box.querySelectorAll('.mh').forEach(h=>{const go=()=>{const k=h.closest('.m').dataset.k;OPEN.has(k)?OPEN.delete(k):OPEN.add(k);allMatches()};h.onclick=go;h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
   box.querySelectorAll('.tb').forEach(b=>b.onclick=()=>{const row=b.closest('.side');let f=row.querySelector('form');if(f){f.remove();return}
     f=document.createElement('form');f.innerHTML='<input type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="Stake $" aria-label="Stake in dollars" required><button class="btn tb" type="submit">Log tail</button>';row.append(f);f.querySelector('input').focus();
     f.onsubmit=e=>{e.preventDefault();const r=D.rows.find(x=>x.key===b.dataset.k&&x.side==+b.dataset.s);const st=parseFloat(f.querySelector('input').value);if(!r||!(st>0))return;
-      LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,res:null});saveLog();f.remove();b.textContent='Logged';myTails()}});
+      LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,tour:r.kind==='Table tennis'?'Table tennis':r.tour,res:null});saveLog();f.remove();b.textContent='Logged';myTails()}});
 }
 function result(t){const w=D.results[t.key];if(t.res)return t.res;if(!w)return null;if(w==='void')return'void';const ws=String(w).toLowerCase(),me=String(t.player).toLowerCase();return ws===me||ws.split(' ').pop()===me.split(' ').pop()?'won':'lost'}
 function profit(t,r){return r==='won'?t.stake/t.price-t.stake:r==='lost'?-t.stake:0}
 function myTails(){
   let w=0,l=0,p=0,risk=0,ed=0;LOG.forEach(t=>{const r=result(t);if(r==='won')w++;if(r==='lost')l++;if(r==='won'||r==='lost'){p+=profit(t,r);risk+=t.stake}ed+=t.edge||0});
   $('stats').innerHTML=[[w+'–'+l,'record'],[usd(p),'profit',p>=0?'pos':'neg'],[risk?sg(p/risk):'—','return on stakes'],[LOG.length?sg(ed/LOG.length):'—','avg edge when tailed']].map(([v,k,c])=>`<div class="frame stat"><b class="num ${c||''} glow">${v}</b><span>${k}</span></div>`).join('');
-  $('log').innerHTML=LOG.length?LOG.map(t=>{const r=result(t);return `<div class="frame row"><div><div class="p">${esc(t.player)} <span class="s">vs ${esc(t.opp)}</span></div><div class="s">${usd(t.stake)} at ${pct(t.price)} · edge ${sg(t.edge)}</div></div>
+  const done=LOG.filter(t=>{const r=result(t);return r==='won'||r==='lost'}).slice().reverse();
+  let cum=0;const curve=done.map(t=>cum+=profit(t,result(t)));
+  const lgs={};done.forEach(t=>{const k=t.tour||'Other';const x=lgs[k]||(lgs[k]={w:0,l:0,p:0});result(t)==='won'?x.w++:x.l++;x.p+=profit(t,result(t))});
+  const extra=done.length>1?(()=>{const mn=Math.min(0,...curve),mx=Math.max(0,...curve),H=90,W=400;const y=v=>H-6-(v-mn)/Math.max(0.01,mx-mn)*(H-12);
+    const d=curve.map((v,i)=>(i?'L':'M')+(i/(curve.length-1)*W).toFixed(1)+' '+y(v).toFixed(1)).join('');
+    return `<div class="frame" style="padding:12px;margin-bottom:10px"><div class="calkey"><span>Profit over your settled tails</span><span class="${cum>=0?'pos':'neg'}">${usd(cum)}</span></div><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:${H}px"><line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="rgba(95,227,255,.2)" stroke-dasharray="4 4"/><path d="${d}" fill="none" stroke="${cum>=0?'#5fe3ff':'#ff6b6b'}" stroke-width="2.2" style="filter:drop-shadow(0 0 4px ${cum>=0?'#5fe3ff':'#ff6b6b'})"/></svg>
+    <div class="calkey" style="margin-top:6px">${Object.entries(lgs).map(([k,x])=>`<span>${esc(k)}: ${x.w}–${x.l} <b class="${x.p>=0?'pos':'neg'}">${usd(x.p)}</b></span>`).join('')}</div></div>`})():'';
+  $('log').innerHTML=extra+(LOG.length?LOG.map(t=>{const r=result(t);return `<div class="frame row"><div><div class="p">${esc(t.player)} <span class="s">vs ${esc(t.opp)}</span></div><div class="s">${usd(t.stake)} at ${pct(t.price)} · edge ${sg(t.edge)}</div></div>
     <div class="r ${r||''}">${r==='won'?'WON '+usd(profit(t,r)):r==='lost'?'LOST '+usd(t.stake):r==='void'?'VOID':'PENDING'}</div>
-    ${r?'':`<div class="acts"><button class="btn" data-a="won" data-id="${t.id}">Mark won</button><button class="btn" data-a="lost" data-id="${t.id}">Mark lost</button><button class="btn" data-a="del" data-id="${t.id}">Remove</button></div>`}</div>`}).join(''):'<div class="frame empty">No tails logged yet. Tap "I tailed this" on a target after you place it on Tailgate.</div>';
+    ${r?'':`<div class="acts"><button class="btn" data-a="won" data-id="${t.id}">Mark won</button><button class="btn" data-a="lost" data-id="${t.id}">Mark lost</button><button class="btn" data-a="del" data-id="${t.id}">Remove</button></div>`}</div>`}).join(''):'<div class="frame empty">No tails logged yet. Tap "I tailed this" on a target after you place it on Tailgate.</div>');
   $('log').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=LOG.findIndex(t=>t.id==b.dataset.id);if(i<0)return;if(b.dataset.a==='del')LOG.splice(i,1);else LOG[i].res=b.dataset.a;saveLog();myTails()});
 }
 function status(){const u=D.updated?new Date(D.updated):null;const n=new Set(D.rows.map(r=>r.key)).size;const pr=new Set(D.rows.filter(r=>r.fair!=null).map(r=>r.key)).size;
   $('status').innerHTML=u?`<span><i></i>Online</span><span>${n} match${n==1?'':'es'} tracked</span><span>${pr} priced</span><span>Updated ${u.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}</span><span><a href="index.html">Jarvis</a></span>`:`<span><i style="background:var(--hot);box-shadow:0 0 8px var(--hot)"></i>Waiting for first scan</span><span><a href="index.html">Jarvis</a></span>`}
 function ticker(){const rs=D.rows.filter(r=>!r.live&&r.tg!=null);const items=rs.length?rs.map(r=>`<span><b>${esc(r.player.toUpperCase())}</b> ${pct(r.tg)} → FAIR ${pct(r.fair)} <span class="${r.edge>=0.05?'hotc':r.edge>=0?'up':''}">${sg(r.edge)}</span></span>`):['<span>SCANNING POLYMARKET TENNIS</span>','<span>PINNACLE FAIR PRICES ONLINE</span>','<span>NEXT SCAN IN 15 MIN</span>'];
   const h=items.join('');$('tick').innerHTML=h+h;$('tick').style.animationDuration=Math.max(20,items.length*6)+'s'}
-function render(){ticker();status();edgeCards();allMatches();myTails();first=false}
+function calib(){const c=D.calib||{buckets:[],matches:0};const box=$('cal');
+  if(!c.matches){box.innerHTML='<div class="empty" style="padding:4px 0"><b>Collecting results.</b> The desk records the last price before every match and grades it when it finishes. The first numbers show up after a few hours; it needs a few days of matches to say anything reliable.</div>';return}
+  box.innerHTML=`<div class="calkey"><span><i style="background:rgba(216,246,255,.55)"></i>Tailgate price</span><span><i style="background:var(--holo)"></i>How often they won</span><span>${c.matches} matches graded</span></div>`+
+  c.buckets.map(b=>{const e=b.win_rate/b.avg_price-1;return `<div class="calrow"><span class="num">${Math.round(b.lo*100)}–${Math.round(b.hi*100)}%${b.live?'<span class="livepick">LIVE</span>':''}</span>
+   <div class="calbars"><i style="width:${b.avg_price*100}%"></i><b class="${e<0?'neg':''}" style="width:${b.win_rate*100}%"></b></div>
+   <div class="r ${e>=0?'pos':'neg'}">${sg(e)}<span>${b.won}/${b.n} won</span></div></div>`}).join('')}
+function render(){ticker();status();calib();movers();if(first)filters();edgeCards();allMatches();myTails();first=false}
 async function load(){try{const r=await fetch('tennis.json?t='+Date.now(),{cache:'no-store'});if(r.ok)D=await r.json()}catch(e){}render()}
 addEventListener('claude:export',e=>e.detail.setRows('#log',LOG.map(t=>({Player:t.player,Opponent:t.opp,Stake:t.stake,Price:t.price,Edge:t.edge,Result:result(t)||'pending'}))));
 load();setInterval(()=>{if(!document.querySelector('.tail input:focus'))load()},120000);

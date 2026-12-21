@@ -4,349 +4,468 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tennis Desk</title>
-<meta name="theme-color" content="#02070d">
+<meta name="claude:search" content="A night-match tennis betting desk: a 3D floodlit blue hard court where every glowing ball is a real ITF or UTR match, placed by win chance, start time and money traded. Browse and filter matches, check whether a price is trustworthy, work out payouts, build combos, see how accurate the market has been, and log bets with an automatic record and luck meter.">
+<meta name="theme-color" content="#061634">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Chakra+Petch:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@50..125,300..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#02070d;--panel:rgba(8,30,44,.55);--edge:rgba(95,227,255,.28);--holo:#5fe3ff;--holo2:#2bb8e0;--hot:#ffb347;--neg:#ff6b6b;--text:#d8f6ff;--dim:#7fa9ba;--faint:#3e6a7c}
-*{box-sizing:border-box;min-width:0;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font:15px/1.5 "Chakra Petch",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
- radial-gradient(ellipse at 50% -10%,rgba(43,184,224,.22),transparent 60%),
- linear-gradient(rgba(95,227,255,.05) 1px,transparent 1px) 0 0/100% 34px,
- linear-gradient(90deg,rgba(95,227,255,.05) 1px,transparent 1px) 0 0/34px 100%}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;background:repeating-linear-gradient(rgba(0,0,0,.18) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
-button,input{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--holo);outline-offset:2px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
-.num{font-family:Rajdhani,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
-.glow{text-shadow:0 0 12px rgba(95,227,255,.55)}
+:root{color-scheme:dark;--ground:#061634;--panel:#0a2150;--raise:#113071;--rule:#23488f;--text:#eef4ff;--dim:#a5bbe4;--ball:#e2fb4a;--sky:#8fd0ff;--clay:#ff9069;--ink:#0b1a08}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ground);color:var(--text);font:400 16px/1.45 Saira,"Arial Narrow",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
+:focus-visible{outline:2px solid var(--ball);outline-offset:2px}
+.n{font-variant-numeric:tabular-nums;font-stretch:75%;font-weight:700}
+.dim{color:var(--dim)}.up{color:var(--ball)}.down{color:var(--clay)}
+[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-
-<div class="bgring" aria-hidden="true"><svg viewBox="0 0 800 800"><g class="bgs"><circle cx="400" cy="400" r="380" fill="none" stroke="#5fe3ff" stroke-opacity=".10" stroke-width="2" stroke-dasharray="2 10"/><circle cx="400" cy="400" r="340" fill="none" stroke="#5fe3ff" stroke-opacity=".07" stroke-width="18" stroke-dasharray="120 40 20 40"/></g><g class="bgs r"><circle cx="400" cy="400" r="290" fill="none" stroke="#5fe3ff" stroke-opacity=".09" stroke-width="1.5" stroke-dasharray="300 60 10 60"/><circle cx="400" cy="400" r="250" fill="none" stroke="#ffb347" stroke-opacity=".08" stroke-width="2" stroke-dasharray="40 500"/></g></svg></div>
 <style>
-.bgring{position:fixed;width:min(1100px,150vw);aspect-ratio:1;left:50%;top:-12%;transform:translateX(-30%);pointer-events:none;z-index:0}
-.bgring svg{width:100%;height:100%}
-.bgs{transform-origin:400px 400px;animation:rot 90s linear infinite}.bgs.r{animation-duration:60s;animation-direction:reverse}
-.ticker{position:relative;z-index:1;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);background:rgba(8,30,44,.5);overflow:hidden;height:30px;margin-bottom:6px}
-.ticker div{display:flex;gap:42px;white-space:nowrap;position:absolute;left:0;top:0;line-height:30px;font:600 14px Rajdhani,sans-serif;letter-spacing:.06em;color:var(--dim);animation:tick 40s linear infinite}
-.ticker b{color:var(--text);font-weight:600}.ticker .up{color:var(--holo)}.ticker .hotc{color:var(--hot)}
-@keyframes tick{to{transform:translateX(-50%)}}
-.hud{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;padding:26px 0 18px}
-.reactor{position:relative;width:170px;height:170px}
-.reactor svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.spin{transform-origin:85px 85px;animation:rot 24s linear infinite}
-.spin.r{animation-duration:14s;animation-direction:reverse}
-.spin.f{animation-duration:6s}
-@keyframes rot{to{transform:rotate(360deg)}}
-.sweep{transform-origin:85px 85px;animation:rot 4s linear infinite}
-.core{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
-.core b{display:block;font-size:46px;line-height:.9;color:var(--holo)}
-.core span{font-size:11px;color:var(--dim);letter-spacing:.14em}
-h1{font:700 clamp(36px,7vw,60px)/.95 Rajdhani,sans-serif;letter-spacing:.02em}
-h1 em{font-style:normal;color:var(--holo)}
-.status{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--dim);font-size:13px}
-.status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--holo);box-shadow:0 0 8px var(--holo);margin-right:6px;vertical-align:1px;animation:blink 1.6s ease-in-out infinite}
-@keyframes blink{50%{opacity:.25}}
-.status a{color:var(--text)}
-.lede{color:var(--dim);max-width:66ch;margin-top:10px;font-size:14px}
-.lede b{color:var(--text);font-weight:500}
-@media(max-width:620px){.hud{grid-template-columns:1fr;justify-items:center;text-align:center}.status{justify-content:center}.reactor{width:150px;height:150px}}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 468px;height:100vh;height:100dvh}
+.stage{position:relative;overflow:hidden;background:radial-gradient(ellipse 90% 60% at 50% 62%,#0d3a94,#061634 75%)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+.stage canvas:active{cursor:grabbing}
+.hud{position:absolute;pointer-events:none}
+.hud>*{pointer-events:auto}
+.brand{left:24px;top:20px;right:90px}
+h1{font-size:clamp(30px,4vw,46px);line-height:1;font-weight:800;font-stretch:112%;letter-spacing:-.02em;pointer-events:none}
+.fresh{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;color:var(--dim);pointer-events:none;text-shadow:0 1px 6px #061634}
+.fresh i{width:8px;height:8px;border-radius:50%;background:var(--ball);box-shadow:0 0 0 0 rgba(226,251,74,.6);animation:ping 2.4s infinite}
+.fresh.old i{background:var(--clay);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(226,251,74,0)}100%{box-shadow:0 0 0 0 rgba(226,251,74,0)}}
+.zoom{right:16px;top:18px;display:grid;gap:6px}
+.zoom button{width:44px;height:44px;border-radius:50%;background:rgba(10,33,80,.75);border:1px solid var(--rule);display:grid;place-items:center}
+.zoom button:hover{background:var(--raise)}
+.zoom svg{width:18px;height:18px;stroke:var(--text);fill:none;stroke-width:2;stroke-linecap:round}
+.next{left:24px;bottom:22px;display:flex;align-items:center;gap:16px;background:rgba(6,22,52,.72);border:1px solid var(--rule);border-radius:14px;padding:10px 16px 10px 12px;max-width:calc(100% - 48px)}
+.next:hover{border-color:var(--ball)}
+.next svg{width:52px;height:52px;flex:none}
+.next .arc{transition:stroke-dashoffset 1s linear}
+.next small{display:block;font-size:13px;color:var(--dim)}
+.next b{display:block;font-weight:600;line-height:1.2}
+.next .clock{font-size:26px;line-height:1;color:var(--ball)}
+.key{right:20px;bottom:22px;max-width:250px;font-size:13px;line-height:1.4;color:var(--dim);text-align:right;text-shadow:0 1px 6px #061634}
+.zoomed .key{display:none}
+.key b{color:var(--text);font-weight:600}
+.call{position:absolute;left:0;top:0;z-index:2;pointer-events:none;background:rgba(6,22,52,.9);border:1px solid var(--ball);border-radius:10px;padding:8px 12px;min-width:170px;max-width:240px;font-size:14px;line-height:1.3;will-change:transform}
+.call::before{content:"";position:absolute;left:18px;top:100%;height:26px;border-left:1px solid var(--ball)}
+.call div{display:flex;justify-content:space-between;gap:14px}
+.call span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nogl{position:absolute;inset:0;display:grid;place-items:center;padding:30px;text-align:center;color:var(--dim)}
+@media(max-width:999px){
+ .app{display:block;height:auto}
+ .stage{height:58vh;height:58svh;min-height:380px}
+ .brand{left:16px;top:14px}.next{left:12px;bottom:12px;max-width:calc(100% - 24px)}.key{display:none}.zoom{right:12px;top:12px}
+}
 </style>
-<header class="wrap">
-  <div class="hud">
-    <div class="reactor" aria-hidden="true">
-      <svg viewBox="0 0 170 170">
-        <defs><radialGradient id="rg"><stop offset="0" stop-color="#5fe3ff" stop-opacity=".35"/><stop offset="1" stop-color="#5fe3ff" stop-opacity="0"/></radialGradient>
-        <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#5fe3ff" stop-opacity="0"/><stop offset="1" stop-color="#5fe3ff" stop-opacity=".45"/></linearGradient></defs>
-        <circle cx="85" cy="85" r="60" fill="url(#rg)"/>
-        <g class="sweep"><path d="M85 85 L85 22 A63 63 0 0 1 139 53 Z" fill="url(#sw)"/></g>
-        <g class="spin"><circle cx="85" cy="85" r="80" fill="none" stroke="#5fe3ff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="90 24 8 24"/></g>
-        <g class="spin r"><circle cx="85" cy="85" r="70" fill="none" stroke="#5fe3ff" stroke-opacity=".8" stroke-width="3" stroke-dasharray="4 7"/></g>
-        <g class="spin f"><circle cx="85" cy="85" r="62" fill="none" stroke="#ffb347" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="30 360"/></g>
-        <circle cx="85" cy="85" r="50" fill="none" stroke="#5fe3ff" stroke-opacity=".25"/>
-      </svg>
-      <div class="core"><div><b class="num glow" id="coreN">0</b><span>EDGES</span></div></div>
-    </div>
-    <div>
-      <h1>Tennis <em>Desk</em></h1>
-      <div class="status" id="status"><span><i></i>Connecting…</span></div>
-      <p class="lede">Every tennis match on Tailgate (ATP, WTA, ITF and UTR) with the <b>Tailgate price</b> you'd pay. A <b>target</b> is a player Tailgate pays more for than their real chance is worth: measured against Pinnacle for ATP and WTA, and against Tailgate's own track record for ITF and UTR.</p>
-    </div>
+<div class="app">
+<main class="stage" id="stage">
+  <canvas id="gl" aria-label="3D tennis court. Each ball is a match: the net is a coin flip, deeper is a bigger favourite, nearer starts sooner, higher has more money on it."></canvas>
+  <div class="hud brand"><h1>Tennis Desk</h1><div class="fresh" id="fresh"><i></i><span>Loading prices</span></div></div>
+  <div class="hud zoom">
+    <button id="zin" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
+    <button id="zout" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+    <button id="zres" aria-label="Reset the view"><svg viewBox="0 0 20 20"><path d="M4 10a6 6 0 1 0 2-4.5M6 2v4h4"/></svg></button>
   </div>
-</header>
-<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+  <div class="call" id="call" hidden></div>
+  <button class="hud next" id="next" hidden></button>
+  <p class="hud key"><b>Every ball is a match.</b> At the net it's a coin flip; deeper means a bigger favourite. Closer to you starts sooner. Higher has more money on it.</p>
+</main>
 
 <style>
-section{padding:14px 0 22px}
-h2{display:flex;align-items:center;gap:10px;font:600 15px/1 Rajdhani,sans-serif;letter-spacing:.16em;color:var(--holo);margin-bottom:14px}
-h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--edge),transparent)}
-.frame{position:relative;background:var(--panel);border:1px solid var(--edge);border-radius:4px;backdrop-filter:blur(3px)}
-.frame::before,.frame::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--holo);pointer-events:none}
-.frame::before{top:-2px;left:-2px;border-right:0;border-bottom:0}
-.frame::after{bottom:-2px;right:-2px;border-left:0;border-top:0}
-.edges{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px}
-.card{padding:14px;overflow:hidden;opacity:0;transform:translateY(8px);animation:in .5s ease forwards}
-@keyframes in{to{opacity:1;transform:none}}
-.card.hot{border-color:rgba(255,179,71,.6);box-shadow:0 0 24px rgba(255,179,71,.12) inset;opacity:0;transform:translateY(8px)}
-.card.hot::before,.card.hot::after{border-color:var(--hot)}
-.card .scan{position:absolute;left:0;right:0;height:40px;top:-40px;background:linear-gradient(transparent,rgba(95,227,255,.10),transparent);animation:scan 5s linear infinite;pointer-events:none}
-@keyframes scan{to{top:110%}}
-.ch{display:flex;justify-content:space-between;gap:8px;color:var(--dim);font-size:12px}
-.tag{color:var(--holo);letter-spacing:.12em;font:600 12px Rajdhani,sans-serif}
-.hot .tag{color:var(--hot)}
-.cb{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;margin-top:8px}
-.gauge{width:96px;height:96px;position:relative}
-.gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
-.gauge .ring{position:absolute;inset:-7px;animation:rot 8s linear infinite}
-.gauge .ring.r{inset:-12px;animation:rot 13s linear infinite reverse}
-.gauge .arc{transition:stroke-dasharray 1.3s cubic-bezier(.2,.8,.2,1)}
-.card.hot{animation:in .5s ease forwards,pulse 2.4s ease-in-out .5s infinite}
-@keyframes pulse{50%{box-shadow:0 0 34px rgba(255,179,71,.28) inset,0 0 18px rgba(255,179,71,.18)}}
-h2 svg{width:16px;height:16px;flex:none;animation:rot 3s linear infinite}
-.gauge .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center;line-height:1}
-.gauge .c b{font-size:19px}
-.gauge .c span{font-size:10px;color:var(--dim);display:block;margin-top:3px}
-.who{font:700 23px/1.05 Rajdhani,sans-serif}
-.vs{color:var(--dim);font-size:13px}
-.leg{display:grid;gap:3px;margin-top:8px;font-size:13px}
-.leg div{display:flex;justify-content:space-between;gap:8px}
-.leg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:-1px}
-.alt{color:var(--faint);font-size:12px;margin-top:10px}
-.tail{display:flex;gap:6px;margin-top:10px}
-.tail input{width:104px;background:rgba(2,7,13,.7);border:1px solid var(--edge);border-radius:3px;padding:9px 10px;font-size:16px}
-.btn{background:transparent;color:var(--holo);border:1px solid var(--holo);border-radius:3px;padding:9px 14px;font:600 15px Rajdhani,sans-serif;letter-spacing:.08em;cursor:pointer;min-height:44px;box-shadow:0 0 12px rgba(95,227,255,.2) inset;transition:background .15s}
-.btn:hover{background:rgba(95,227,255,.12)}
-.hot .btn{color:var(--hot);border-color:var(--hot);box-shadow:0 0 12px rgba(255,179,71,.2) inset}
-.empty{padding:18px;color:var(--dim)}
-.empty b{color:var(--text);font-weight:500}
-.pos{color:var(--holo)}.neg{color:var(--neg)}.hotc{color:var(--hot)}
+.side{background:var(--panel);display:flex;flex-direction:column;height:100%;overflow:hidden;border-left:3px solid var(--text)}
+nav{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ground);flex:none}
+nav button{padding:14px 4px 12px;text-align:center;font-weight:600;font-size:15px;color:var(--dim);border-bottom:3px solid transparent;position:relative}
+nav button:hover{color:var(--text)}
+nav button[aria-selected=true]{color:var(--text);border-color:var(--ball)}
+nav em{font-style:normal;display:inline-block;min-width:18px;padding:0 5px;margin-left:5px;border-radius:9px;background:var(--ball);color:var(--ink);font-size:13px;line-height:18px}
+.view{flex:1;overflow-y:auto;padding:18px 20px 40px;scrollbar-color:var(--rule) transparent}
+h2{font-size:24px;line-height:1.12;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:16px;font-weight:700;margin:26px 0 10px}
+.lead{color:var(--dim);margin-top:6px;font-size:15px}
+.lead b{color:var(--text);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.chip{border:1px solid var(--rule);border-radius:22px;padding:0 14px;min-height:44px;font-size:15px;font-weight:500;color:var(--dim)}
+.chip:hover{color:var(--text)}
+.chip[aria-pressed=true]{background:var(--text);color:var(--ground);border-color:var(--text)}
+.field{background:var(--ground);border:1px solid var(--rule);border-radius:10px;min-height:44px;padding:0 12px;font-size:16px;width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:8px}
+.btn{background:var(--ball);color:var(--ink);font-weight:700;border-radius:10px;min-height:46px;padding:0 18px;text-align:center}
+.btn:hover{background:#f0ff7d}
+.btn.alt{background:var(--raise);color:var(--text)}.btn.alt:hover{background:#1a3f8d}
+.btn:disabled{opacity:.45;cursor:default}
+.rowm{display:grid;grid-template-columns:70px minmax(0,1fr) 44px;gap:12px;align-items:center;width:100%;border-top:1px solid var(--rule)}
+.rowm:hover{background:var(--raise);box-shadow:-20px 0 var(--raise),20px 0 var(--raise)}
+.rowm .go{grid-column:1/3;display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0}
+.rowm .t{font-size:13px;line-height:1.25;color:var(--dim)}
+.rowm .t b{display:block;color:var(--text);font-size:19px;line-height:1.1;white-space:nowrap}
+.pl{display:flex;justify-content:space-between;gap:10px;line-height:1.35}
+.pl span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl.fav span{font-weight:600}
+.pl:not(.fav){color:var(--dim)}
+.tug{display:flex;gap:3px;height:5px;margin:6px 0 5px}
+.tug i{background:var(--ball);border-radius:3px}.tug i+i{background:var(--sky);opacity:.55}
+.ev{font-size:13px;color:var(--dim)}
+.star{width:44px;height:44px;display:grid;place-items:center}
+.star svg{width:20px;height:20px;fill:none;stroke:var(--dim);stroke-width:1.6;stroke-linejoin:round}
+.star[aria-pressed=true] svg{fill:var(--ball);stroke:var(--ball)}
+.none{padding:22px 0;color:var(--dim);border-top:1px solid var(--rule)}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--dim);font-weight:500;margin:-8px 0 4px}
+.back:hover{color:var(--text)}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.duel button{background:var(--ground);border:2px solid var(--rule);border-radius:14px;padding:12px 14px}
+.duel button:hover{border-color:var(--dim)}
+.duel button[aria-pressed=true]{border-color:var(--ball);background:var(--raise)}
+.duel .nm{display:block;font-weight:600;line-height:1.2;min-height:2.4em}
+.duel .pc{display:block;font-size:46px;line-height:1.05;letter-spacing:-.02em}
+.duel small{color:var(--dim);font-size:13px;display:block}
+.check{display:grid;gap:9px}
+.check div{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:15px;line-height:1.35}
+.check svg{width:20px;height:20px;margin-top:1px}
+.calc{background:var(--ground);border-radius:14px;padding:14px 16px}
+.calc .big{font-size:38px;line-height:1.05}
+.calc label{display:block;font-size:14px;color:var(--dim);margin-top:12px}
+input[type=range]{width:100%;height:44px;accent-color:var(--ball);background:none;display:block}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.plot{position:relative;touch-action:pan-y}
+.plot svg{display:block;width:100%}
+.plot .read{font-size:14px;color:var(--dim);min-height:22px}
+.leg{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:10px;align-items:center;border-top:1px solid var(--rule);padding:8px 0}
+.x{width:44px;height:44px;display:grid;place-items:center;color:var(--dim);font-size:22px}
+.x:hover{color:var(--clay)}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tot b{display:block;font-size:32px;line-height:1.05}
+.tot span{font-size:13px;color:var(--dim)}
+.meter{height:14px;border-radius:7px;background:linear-gradient(90deg,#23488f,var(--ball));position:relative;margin:12px 0 8px}
+.meter i{position:absolute;top:-5px;width:4px;height:24px;border-radius:2px;background:#fff;transform:translateX(-2px)}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--dim)}
+.tl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;border-top:1px solid var(--rule);padding:11px 0}
+.tl .r{text-align:right}
+.tl .m{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.sm{min-height:44px;padding:0 14px;border-radius:9px;background:var(--raise);font-size:14px;font-weight:600}
+.sm:hover{background:#1a3f8d}
+form.add{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--ground);border-radius:14px;padding:14px;margin-top:12px}
+form.add label{font-size:13px;color:var(--dim)}form.add .w{grid-column:1/-1}
+details{margin-top:18px;border-top:1px solid var(--rule)}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ball);color:var(--ink);font-weight:700;border-radius:12px;padding:12px 18px;opacity:0;pointer-events:none;transition:.3s;z-index:20;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.fine{font-size:13px;color:var(--dim);margin-top:26px}
+.fine a,.lead a{color:var(--text)}
+.link{color:var(--text);text-decoration:underline;text-underline-offset:3px;font-weight:600;padding:10px 0;margin:-10px 0}
+@media(max-width:999px){
+ .side{height:auto;overflow:visible;border-left:0;border-top:3px solid var(--text);min-height:70vh}
+ .view{overflow:visible;padding:18px 16px 110px}
+ nav{position:fixed;left:0;right:0;bottom:0;z-index:10;border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}
+ nav button{border-bottom:0;border-top:3px solid transparent;font-size:14px;padding:12px 2px}
+ .rowm:hover{background:none;box-shadow:none}
+}
+@media(max-width:380px){nav em{display:none}}
 </style>
-<section>
-  <div class="wrap">
-    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>TARGETS</h2>
-    <div class="edges" id="edges"></div>
-  </div>
-</section>
-
-<style>
-.list{display:grid;gap:8px}
-.m{padding:10px 12px}
-.mh{display:flex;justify-content:space-between;gap:8px;color:var(--faint);font-size:12px;margin-bottom:4px}
-.side{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px 58px;gap:8px;align-items:center;font-size:15px;padding:2px 0}
-.side .n{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.side span:not(.n){text-align:right}
-.side .bar{grid-column:1/-1;height:2px;background:rgba(95,227,255,.08);position:relative}
-.side .bar em{position:absolute;left:0;top:0;bottom:0;background:var(--holo);box-shadow:0 0 6px var(--holo)}
-.side .bar em.neg{background:var(--neg);box-shadow:none;opacity:.6}
-.colh{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px 58px;gap:8px;color:var(--faint);font-size:10px;letter-spacing:.02em;padding:0 12px;margin-bottom:6px}
-.colh span:not(:first-child){text-align:right}
-.live{color:var(--neg);font-weight:600}
-.tb{min-height:34px;padding:4px 8px;font-size:13px}
-.side form{grid-column:1/-1;display:flex;gap:6px;margin:4px 0 6px}
-.side form input{width:104px;background:rgba(2,7,13,.7);border:1px solid var(--edge);border-radius:3px;padding:7px 9px;font-size:16px}
-.kind{color:var(--holo);letter-spacing:.08em;font:600 12px Rajdhani,sans-serif;margin-right:6px}
-@media(max-width:420px){.side,.colh{grid-template-columns:minmax(0,1fr) 44px 44px 56px 52px;gap:6px;font-size:14px}}
-.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--neg);margin-right:5px;animation:blink 1s infinite}
-</style>
-<style>
-.movers{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
-.mv{padding:12px;display:grid;gap:4px}
-.mv .who{font-size:19px}
-.mv .jump{display:flex;align-items:baseline;gap:8px;font-family:Rajdhani,sans-serif;font-weight:700}
-.mv .jump b{font-size:26px;color:var(--hot);text-shadow:0 0 10px rgba(255,179,71,.5)}
-.mv svg.sp{width:100%;height:34px}
-.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
-.chip{background:transparent;border:1px solid var(--edge);color:var(--dim);border-radius:3px;padding:6px 10px;font:600 13px Rajdhani,sans-serif;letter-spacing:.08em;cursor:pointer;min-height:36px}
-.chip.on{color:var(--bg);background:var(--holo);border-color:var(--holo);box-shadow:0 0 10px rgba(95,227,255,.4)}
-.search{flex:1 1 160px;background:rgba(2,7,13,.7);border:1px solid var(--edge);border-radius:3px;padding:7px 10px;font-size:16px;min-height:36px}
-.count{color:var(--faint);font-size:12px;margin-left:auto}
-.mh{cursor:pointer}
-.mh .vol{color:var(--dim);margin-left:8px}
-.spark{width:72px;height:22px;vertical-align:middle;margin-left:8px}
-.drawer{grid-column:1/-1;border-top:1px solid var(--edge);margin-top:8px;padding-top:10px;display:grid;gap:8px}
-.drawer svg{width:100%;height:120px}
-.drawer .dk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;font-size:13px;color:var(--dim)}
-.drawer .dk b{display:block;color:var(--text);font:700 17px Rajdhani,sans-serif}
-</style>
-<section id="moverSec" hidden>
-  <div class="wrap">
-    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>MOVERS</h2>
-    <p class="note" style="margin:-6px 0 12px">Players whose Tailgate price jumped 5¢ or more in the last hour. Sudden moves often mean someone knows something (injury news, a sharp bettor). Check why before you tail.</p>
-    <div class="movers" id="movers"></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>ALL MATCHES</h2>
-    <div class="filters" id="filters"></div>
-    <div class="colh"><span>Player</span><span>Tailgate</span><span>Fair</span><span>Edge</span><span></span></div>
-    <div class="list" id="all"></div>
-  </div>
-</section>
-
-<style>
-.cal{padding:14px}
-.calrow{display:grid;grid-template-columns:104px minmax(0,1fr) 84px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid rgba(95,227,255,.08);font-size:14px}
-.calrow:last-child{border-bottom:0}
-.calbars{position:relative;height:18px}
-.calbars i,.calbars b{position:absolute;left:0;height:6px;border-radius:3px}
-.calbars i{top:2px;background:rgba(216,246,255,.55)}
-.calbars b{top:10px;background:var(--holo);box-shadow:0 0 6px var(--holo)}
-.calbars b.neg{background:var(--neg);box-shadow:none}
-.calrow .r{text-align:right;font-family:Rajdhani,sans-serif;font-weight:700}
-.calrow .r span{display:block;font:400 11px "Chakra Petch",sans-serif;color:var(--dim)}
-.calkey{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--dim);font-size:12px;margin-bottom:6px}
-.calkey i{display:inline-block;width:14px;height:5px;border-radius:3px;margin-right:6px;vertical-align:2px}
-.livepick{color:var(--hot);font:600 11px Rajdhani,sans-serif;letter-spacing:.1em;margin-left:6px}
-</style>
-<section>
-  <div class="wrap">
-    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>TAILGATE ACCURACY</h2>
-    <div class="frame cal" id="cal"></div>
-    <p class="note">Every ITF and UTR match the desk sees is graded. For each price range: what Tailgate charged just before the match versus how often those players actually won. When a range wins clearly more often than its price (even allowing for luck, over 100+ players), its upcoming matches become targets automatically.</p>
-  </div>
-</section>
-
-<style>
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
-.stat{padding:12px 14px}
-.stat b{display:block;font-size:30px;line-height:1.05}
-.stat span{color:var(--dim);font-size:12px}
-@media(max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.log{display:grid;gap:8px}
-.row{padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center}
-.row .p{font-weight:500}
-.row .s{color:var(--dim);font-size:13px}
-.row .r{text-align:right;font-family:Rajdhani,sans-serif;font-weight:700;font-size:17px}
-.row .acts{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
-.row .acts .btn{min-height:36px;padding:5px 10px;font-size:14px}
-.won{color:var(--holo)}.lost{color:var(--neg)}
-.note{color:var(--faint);font-size:12px;margin-top:10px;max-width:72ch}
-footer{color:var(--faint);font-size:12px;padding:10px 0 40px}
-footer .wrap{border-top:1px solid var(--edge);padding-top:14px}
-</style>
-<section>
-  <div class="wrap">
-    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>MY TAILS</h2>
-    <div class="stats" id="stats"></div>
-    <div class="log" id="log"></div>
-    <p class="note">"Thin" means the match has no real market yet: nobody is selling, or buyers and sellers are more than 10¢ apart. Its price isn't reliable, so it can't be tailed here. Tails are saved on this device. Results fill in by themselves once Polymarket settles the match, or mark them yourself. Profit assumes you paid the Tailgate price you logged.</p>
-  </div>
-</section>
-<footer><div class="wrap">Separate from Jarvis. Prices from Polymarket (what Tailgate charges) and Pinnacle via The Odds API. A positive edge is an expected value, not a sure thing.</div></footer>
-
+<aside class="side">
+  <nav role="tablist" aria-label="Sections">
+    <button role="tab" data-tab="matches">Matches</button>
+    <button role="tab" data-tab="combo">Combo</button>
+    <button role="tab" data-tab="accuracy">Accuracy</button>
+    <button role="tab" data-tab="tails">My tails</button>
+  </nav>
+  <section class="view" id="view" role="tabpanel" aria-live="off"></section>
+</aside>
+</div>
+<div class="toast" id="toast" role="status"></div>
 <script>
 {
-const $=id=>document.getElementById(id);
+const $=i=>document.getElementById(i),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const pct=x=>x==null?'—':Math.round(x*100)+'%';
-const sg=x=>x==null?'—':(x>=0?'+':'−')+Math.abs(x*100).toFixed(1)+'%';
-const usd=x=>(x<0?'−$':'$')+Math.abs(x).toFixed(2);
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const when=iso=>{if(!iso)return'';const d=new Date(iso),m=Math.round((d-Date.now())/6e4);if(m<0)return'Started';if(m<60)return'in '+m+' min';if(m<24*60)return'in '+Math.round(m/60)+'h · '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});return d.toLocaleDateString([],{weekday:'short'})+' '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})};
-const BOOK={pinnacle:'Pinnacle',fanduel:'FanDuel',draftkings:'DraftKings',betmgm:'BetMGM',williamhill_us:'Caesars',betonlineag:'BetOnline'};
-let D={rows:[],results:{},watched:{},hist:{},movers:[]},LOG=[],first=true,OPEN=new Set();
-let F={lg:'All',soon:false,thin:true,q:''};try{Object.assign(F,JSON.parse(localStorage.getItem('td_f')||'{}'))}catch(e){}
-const saveF=()=>{try{localStorage.setItem('td_f',JSON.stringify(F))}catch(e){}};
-const vfmt=v=>v>=1000?'$'+(v/1000).toFixed(v>=10000?0:1)+'k vol':v>0?'$'+Math.round(v)+' vol':'no volume';
-function spark(pts,i,w,h,col){if(!pts||pts.length<2)return '';const t0=pts[0][0],t1=pts[pts.length-1][0]||t0+1;const xs=t=>((t-t0)/Math.max(1,t1-t0))*w;
-  const js=i==null?[0,1]:[i];const vals=pts.flatMap(p=>js.map(j=>p[1+j])).filter(v=>v!=null);let lo=Math.min(...vals),hi=Math.max(...vals);const pad=Math.max(0.03,(hi-lo)*0.15);lo-=pad;hi+=pad;
-  const Y=v=>h-2-((v-lo)/(hi-lo))*(h-4);
-  const line=j=>pts.filter(p=>p[1+j]!=null).map((p,k)=>(k?'L':'M')+xs(p[0]).toFixed(1)+' '+Y(p[1+j]).toFixed(1)).join('');
-  return i==null?`<path d="${line(0)}" fill="none" stroke="#5fe3ff" stroke-width="1.6"/><path d="${line(1)}" fill="none" stroke="#ffb347" stroke-width="1.6" stroke-opacity=".8"/>`:`<path d="${line(i)}" fill="none" stroke="${col||'#ffb347'}" stroke-width="2" style="filter:drop-shadow(0 0 3px ${col||'#ffb347'})"/>`}
-try{LOG=JSON.parse(localStorage.getItem('td_log')||'[]')}catch(e){LOG=[]}
-const saveLog=()=>{try{localStorage.setItem('td_log',JSON.stringify(LOG))}catch(e){}};
+const pct=x=>x==null?'–':Math.round(x*100)+'%',usd=x=>(x<0?'−$':'$')+Math.abs(x).toFixed(2),mult=x=>(x>=100?Math.round(x):x>=10?x.toFixed(1):x.toFixed(2))+'x';
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const last=n=>{const p=String(n).trim().split(/\s+/);return p[p.length-1]};
+const wide=()=>innerWidth>=1000;
+let D={rows:[],hist:{},results:{},recent:[],movers:[]},M=[],LOG=store('td_log')||[],STAR=new Set(store('td_star')||[]);
+let S=Object.assign({tab:'matches',sel:null,side:0,stake:2,read:null,combo:[],q:'',lg:'All',real:true,soon:false,star:false,sort:'time',target:4},store('td_ui')||{});
+S.sel=null;S.q='';S.read=null;
+const keep=()=>store('td_ui',{stake:S.stake,combo:S.combo,lg:S.lg,real:S.real,soon:S.soon,star:S.star,sort:S.sort,target:S.target});
+const now=()=>Date.now();
 
-function count(el,to,fmt,ms=900){if(RM||!first){el.textContent=fmt(to);return}const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/ms),e=1-Math.pow(1-k,3);el.textContent=fmt(to*e);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
-function gauge(r){const C=2*Math.PI*40,c2=2*Math.PI*32;const hot=r.edge>=0.05;
-  const hc=hot?'#ffb347':'#5fe3ff';
-  return `<div class="gauge"><svg class="ring" viewBox="0 0 110 110" style="transform:none"><circle cx="55" cy="55" r="52" fill="none" stroke="${hc}" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 6"/></svg><svg class="ring r" viewBox="0 0 120 120" style="transform:none"><circle cx="60" cy="60" r="58" fill="none" stroke="${hc}" stroke-opacity=".35" stroke-width="1" stroke-dasharray="40 20 4 20"/></svg><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="40" fill="none" stroke="rgba(95,227,255,.12)" stroke-width="6"/>
-  <circle cx="48" cy="48" r="40" fill="none" stroke="${hot?'#ffb347':'#5fe3ff'}" stroke-width="6" stroke-linecap="round" class="arc" data-to="${C*(r.fair||0)}" stroke-dasharray="0 ${C}" style="filter:drop-shadow(0 0 4px ${hot?'#ffb347':'#5fe3ff'})"/>
-  <circle cx="48" cy="48" r="32" fill="none" stroke="rgba(216,246,255,.10)" stroke-width="4"/>
-  <circle cx="48" cy="48" r="32" fill="none" stroke="#d8f6ff" stroke-opacity=".75" stroke-width="4" class="arc" data-to="${c2*(r.tg||0)}" stroke-dasharray="0 ${c2}"/></svg>
-  <div class="c"><div><b class="num ${hot?'hotc':'pos'} glow" data-edge="${r.edge}">${sg(r.edge)}</b><span>EDGE</span></div></div></div>`}
-function edgeCards(){
-  const box=$('edges');const up=D.rows.filter(r=>!r.live&&r.edge!=null&&r.edge>=0.02);
-  count($('coreN'),up.length,v=>Math.round(v));
-  if(!up.length){const n=D.rows.filter(r=>!r.live).length/2;
-    box.innerHTML=`<div class="frame empty">${n?`<b>No targets right now.</b> ${n} upcoming match${n==1?'':'es'} scanned. Targets need a fair price: Pinnacle for ATP and WTA, or the accuracy tracker for ITF and UTR once it has enough results. Every match is still listed below.`:`<b>No matches open on Tailgate in the next 36 hours.</b> The ATP and WTA tours are between seasons and restart with the first January events. Scanning every 15 minutes.`}</div>`;return}
-  box.innerHTML=up.map((r,i)=>`<article class="frame card${r.edge>=0.05?' hot':''}" style="animation-delay:${i*90}ms"><div class="scan" style="animation-delay:${i*0.7}s"></div>
-    <div class="ch"><span class="tag">${r.edge>=0.05?'TARGET LOCKED':'TARGET'}</span><span>${esc(when(r.start))}${r.tour?' · '+esc(r.tour.replace(/^tennis_/,'').replace(/_/g,' ')):''}</span></div>
-    <div class="cb">${gauge(r)}<div><div class="who">${esc(r.player)}</div><div class="vs">vs ${esc(r.opp)}</div>
-      <div class="leg"><div><span><i style="background:#d8f6ff"></i>Tailgate price</span><b class="num">${pct(r.tg)}</b></div><div><span><i style="background:${r.edge>=0.05?'#ffb347':'#5fe3ff'}"></i>Fair chance</span><b class="num">${pct(r.fair)}</b></div></div></div></div>
-    <div class="alt">Pays ${(1/r.tg).toFixed(2)}, worth ${(1/r.fair).toFixed(2)}${r.book?' · best sportsbook: '+esc(BOOK[r.book]||r.book)+' '+Number(r.book_odds).toFixed(2):''} · fair from ${esc(r.src)}</div>
-    <form class="tail" data-k="${esc(r.key)}" data-s="${r.side}"><input type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="Stake $" aria-label="Stake in dollars" required><button class="btn" type="submit">I TAILED THIS</button></form>
-  </article>`).join('');
-  requestAnimationFrame(()=>requestAnimationFrame(()=>box.querySelectorAll('.arc').forEach(a=>{const L=a.getAttribute('stroke-dasharray').split(' ')[1];a.setAttribute('stroke-dasharray',a.dataset.to+' '+L)})));
-  box.querySelectorAll('[data-edge]').forEach(el=>{const v=parseFloat(el.dataset.edge);count(el,v,sg)});
-  box.querySelectorAll('form').forEach(f=>f.onsubmit=e=>{e.preventDefault();const r=D.rows.find(x=>x.key===f.dataset.k&&x.side==+f.dataset.s);const st=parseFloat(f.querySelector('input').value);if(!r||!(st>0))return;
-    LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,tour:r.kind==='Table tennis'?'Table tennis':r.tour,res:null});saveLog();f.querySelector('button').textContent='LOGGED';f.querySelector('input').value='';myTails()});
+/* ---- data ---- */
+function shape(){
+  const by=new Map();for(const r of D.rows||[]){if(!by.has(r.key))by.set(r.key,[]);by.get(r.key)[r.side]=r}
+  M=[...by.values()].filter(v=>v[0]&&v[1]).map(v=>{const[a,b]=v,real=a.tg!=null&&b.tg!=null&&!a.thin&&!b.thin;let f=null;if(real){const s=(a.mid??a.tg)+(b.mid??b.tg);f=[(a.mid??a.tg)/s,(b.mid??b.tg)/s]}
+    const h=((D.hist||{})[a.key]||[]).filter(p=>p[1]!=null&&p[2]!=null).map(p=>({t:p[0]*6e4,p:p[1]/((p[1]+p[2])||1)}));
+    const hr=h.filter(p=>p.t>=(h.length?h[h.length-1].t:0)-75*6e4);
+    return{key:a.key,p:v,real,f,h,move:hr.length>1?hr[hr.length-1].p-hr[0].p:0,start:Date.parse(a.start),vol:a.vol||0,lg:a.kind==='Table tennis'?'Table tennis':(a.tour||'Tennis'),ev:/:/.test(a.title||'')&&!/^UTR:/.test(a.title)?a.title.split(':')[0]:(a.tour||'Tennis'),cut:real?a.tg+b.tg-1:null}})
 }
-function movers(){const m=D.movers||[];$('moverSec').hidden=!m.length;if(!m.length)return;
-  $('movers').innerHTML=m.map(x=>`<div class="frame mv"><span class="tag" style="color:var(--hot)">STEAM ▲ ${esc(x.tour||'')}</span><div class="who">${esc(x.player)}</div><div class="vs">vs ${esc(x.opp)} · ${esc(when(x.start))}</div>
-    <div class="jump"><span class="num" style="color:var(--dim)">${pct(x.from)}</span><span style="color:var(--faint)">→</span><b class="num">${pct(x.to)}</b><span style="color:var(--dim);font-size:13px">in ${x.mins} min</span></div>
-    <svg class="sp" viewBox="0 0 200 34" preserveAspectRatio="none">${spark((D.hist||{})[x.key],x.side,200,34)}</svg></div>`).join('')}
-function filters(){const lgs=['All',...new Set(D.rows.map(r=>r.kind==='Table tennis'?'Table tennis':(r.tour||'Tennis')))];
-  const box=$('filters');box.innerHTML=lgs.map(l=>`<button class="chip${F.lg===l?' on':''}" data-lg="${esc(l)}">${esc(l.toUpperCase())}</button>`).join('')+
-   `<button class="chip${F.soon?' on':''}" data-t="soon">STARTING ≤2H</button><button class="chip${F.thin?' on':''}" data-t="thin">HIDE THIN</button><input class="search" id="q" type="search" placeholder="Search player" aria-label="Search player" value="${esc(F.q)}"><span class="count" id="fcount"></span>`;
-  box.querySelectorAll('[data-lg]').forEach(b=>b.onclick=()=>{F.lg=b.dataset.lg;saveF();filters();allMatches()});
-  box.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{F[b.dataset.t]=!F[b.dataset.t];saveF();filters();allMatches()});
-  $('q').oninput=e=>{F.q=e.target.value;saveF();allMatches()}}
-function passF(rs){const a=rs[0];const lg=a.kind==='Table tennis'?'Table tennis':(a.tour||'Tennis');if(F.lg!=='All'&&lg!==F.lg)return false;
-  if(F.soon){const m=(new Date(a.start)-Date.now())/6e4;if(a.live||m>120)return false}
-  if(F.thin&&rs.every(r=>r.thin||r.tg==null))return false;
-  if(F.q){const q=F.q.toLowerCase();if(!rs.some(r=>r.player.toLowerCase().includes(q)))return false}return true}
-function drawer(rs){const a=rs[0],pts=(D.hist||{})[a.key];const rec=r=>r.rec?`${r.rec[0]}–${r.rec[1]}`:'new';
-  return `<div class="drawer"><svg viewBox="0 0 400 120" preserveAspectRatio="none"><line x1="0" x2="400" y1="60" y2="60" stroke="rgba(95,227,255,.15)" stroke-dasharray="4 4"/>${pts&&pts.length>1?spark(pts,null,400,120):'<text x="200" y="64" fill="#7fa9ba" font-size="12" text-anchor="middle">Price chart fills in as the desk keeps scanning (every 15 min)</text>'}</svg>
-   <div class="dk"><div><span style="color:#5fe3ff">━</span> ${esc(rs[0].player)}<b>${pct(rs[0].mid)} mid</b>Desk record ${rec(rs[0])}</div>${rs[1]?`<div><span style="color:#ffb347">━</span> ${esc(rs[1].player)}<b>${pct(rs[1].mid)} mid</b>Desk record ${rec(rs[1])}</div>`:''}<div>Volume<b>${vfmt(a.vol||0)}</b>${(a.vol||0)<1000?'Low volume: price is less reliable':'Enough trading to trust the price'}</div></div></div>`}
-function allMatches(){
-  const by=new Map();D.rows.forEach(r=>{if(!by.has(r.key))by.set(r.key,[]);by.get(r.key).push(r)});
-  const box=$('all');const list=[...by.values()].filter(passF);if($('fcount'))$('fcount').textContent=list.length+' of '+by.size+' matches';
-  if(!list.length){box.innerHTML='<div class="frame empty">'+(by.size?'No matches fit these filters.':'Nothing open right now.')+'</div>';return}
-  box.innerHTML=list.slice(0,120).map(rs=>{const a=rs[0];return `<div class="frame m" data-k="${esc(a.key)}"><div class="mh" role="button" tabindex="0" aria-expanded="${OPEN.has(a.key)}"><span><span class="kind">${esc((a.kind==='Table tennis'?'Table tennis':(a.tour||'Tennis')).toUpperCase())}</span>${a.live?'<span class="live">Live</span>':esc(when(a.start))}</span><span><span class="vol">${vfmt(a.vol||0)}</span><svg class="spark" viewBox="0 0 72 22" preserveAspectRatio="none">${spark((D.hist||{})[a.key],null,72,22)}</svg></span></div>
-    ${rs.map(r=>{const w=r.edge==null?0:Math.min(100,Math.abs(r.edge)*800);return `<div class="side"><span class="n">${esc(r.player)}</span><span class="num"${r.thin?' title="No real market yet: nobody selling, or a big gap between buyers and sellers"':''}>${r.thin?'<span style="color:var(--faint);font-size:12px">thin</span>':pct(r.tg)}</span><span class="num">${pct(r.fair)}</span><span class="num ${r.edge==null?'':r.edge>=0?'pos':'neg'}">${sg(r.edge)}</span><span>${r.live||r.tg==null?'':`<button class="btn tb" type="button" data-k="${esc(r.key)}" data-s="${r.side}">Tail</button>`}</span><div class="bar"><em class="${r.edge<0?'neg':''}" style="width:${w}%"></em></div></div>`}).join('')}${OPEN.has(a.key)?drawer(rs):''}</div>`}).join('');
-  box.querySelectorAll('.mh').forEach(h=>{const go=()=>{const k=h.closest('.m').dataset.k;OPEN.has(k)?OPEN.delete(k):OPEN.add(k);allMatches()};h.onclick=go;h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
-  box.querySelectorAll('.tb').forEach(b=>b.onclick=()=>{const row=b.closest('.side');let f=row.querySelector('form');if(f){f.remove();return}
-    f=document.createElement('form');f.innerHTML='<input type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="Stake $" aria-label="Stake in dollars" required><button class="btn tb" type="submit">Log tail</button>';row.append(f);f.querySelector('input').focus();
-    f.onsubmit=e=>{e.preventDefault();const r=D.rows.find(x=>x.key===b.dataset.k&&x.side==+b.dataset.s);const st=parseFloat(f.querySelector('input').value);if(!r||!(st>0))return;
-      LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,tour:r.kind==='Table tennis'?'Table tennis':r.tour,res:null});saveLog();f.remove();b.textContent='Logged';myTails()}});
+const byKey=k=>M.find(m=>m.key===k);
+const open_=m=>m.start>now();
+function clock(ms){const s=Math.max(0,Math.floor(ms/1e3)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return h>=24?Math.floor(h/24)+'d '+h%24+'h':h?h+'h '+String(m).padStart(2,'0')+'m':m+':'+String(s%60).padStart(2,'0')}
+const at=t=>new Date(t).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+function shown(){const q=S.q.toLowerCase();let a=M.filter(m=>(!S.real||m.real)&&(S.lg==='All'||m.lg===S.lg)&&(!S.soon||m.start-now()<72e5)&&(!S.star||STAR.has(m.key))&&(!q||m.p.some(r=>r.player.toLowerCase().includes(q))||m.ev.toLowerCase().includes(q))&&open_(m));
+  const cf=m=>m.real?Math.abs(m.f[0]-.5):9;
+  return a.sort({time:(x,y)=>x.start-y.start,money:(x,y)=>y.vol-x.vol,close:(x,y)=>cf(x)-cf(y),fav:(x,y)=>(y.real?cf(y):-1)-(x.real?cf(x):-1),move:(x,y)=>Math.abs(y.move)-Math.abs(x.move)}[S.sort])}
+
+/* ---- tails: same saved log as before ---- */
+function outcome(key,player,opp){const w=(D.results||{})[key];if(!w)return null;if(w==='void')return'void';const a=w.toLowerCase(),b=player.toLowerCase();if(a===b)return'won';if(opp&&a===opp.toLowerCase())return'lost';return last(a)===last(b)?'won':'lost'}
+function result(t){if(t.res)return t.res;if(t.legs){const r=t.legs.map(l=>l.res||(l.res=outcome(l.key,l.player,l.opp)));return r.includes('lost')?'lost':r.every(x=>x==='won')?'won':r.some(x=>!x)?null:'void'}return outcome(t.key,t.player,t.opp)}
+const gain=(t,r=result(t))=>r==='won'?t.stake/t.price-t.stake:r==='lost'?-t.stake:0;
+function settle(){let ch=false;for(const t of LOG){const r=result(t);if(r&&!t.res){t.res=r;t.auto=1;ch=true;toast(r==='won'?`${t.player} won: +${usd(gain(t))}`:r==='lost'?`${t.player} lost: ${usd(gain(t))}`:`${t.player}: match cancelled, stake back`)}}if(ch)store('td_log',LOG)}
+function luck(){const d=LOG.filter(t=>['won','lost'].includes(result(t))&&t.price>0&&t.price<1);if(d.length<5)return{n:d.length};
+  let dp=[1];for(const t of d){const q=dp.concat(0);for(let i=0;i<q.length;i++)q[i]=(dp[i]||0)*(1-t.price)+(i?dp[i-1]*t.price:0);dp=q}
+  const w=d.filter(t=>result(t)==='won').length;return{n:d.length,w,exp:d.reduce((a,t)=>a+t.price,0),p:dp.slice(w).reduce((a,b)=>a+b,0)}}
+let tT;function toast(s){const e=$('toast');e.textContent=s;e.classList.add('on');clearTimeout(tT);tT=setTimeout(()=>e.classList.remove('on'),3200)}
+function logTail(o){LOG.unshift({id:Date.now(),res:null,edge:null,fair:null,...o});store('td_log',LOG);nav()}
+
+/* ---- pieces ---- */
+const STARI='<svg viewBox="0 0 20 20"><path d="M10 2.2l2.4 5 5.4.7-4 3.8 1 5.4-4.8-2.6-4.8 2.6 1-5.4-4-3.8 5.4-.7z"/></svg>';
+const ICON={ok:'<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#e2fb4a"/><path d="M5.8 10.4l2.8 2.8 5.6-6" fill="none" stroke="#0b1a08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ mid:'<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="#8fd0ff" stroke-width="2"/><path d="M6 10h8" stroke="#8fd0ff" stroke-width="2.2" stroke-linecap="round"/></svg>',
+ bad:'<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#ff9069"/><path d="M10 5v6M10 14.4v.2" stroke="#2b0d02" stroke-width="2.4" stroke-linecap="round"/></svg>'};
+const money=v=>v>=1000?'$'+(v/1000).toFixed(v>=1e4?0:1)+'k traded':v>0?'$'+Math.round(v)+' traded':'nothing traded yet';
+function rowHtml(m){const[a,b]=m.p,fa=m.real&&m.f[0]>=.5,left=m.start-now();
+  return `<div class="rowm"><button class="go" data-open="${esc(m.key)}"><span class="t"><b class="n" data-cd="${m.start}">${clock(left)}</b>${at(m.start)}</span><span>
+   <span class="pl ${fa?'fav':''}"><span>${esc(a.player)}</span><b class="n">${pct(a.tg)}</b></span><span class="pl ${m.real&&!fa?'fav':''}"><span>${esc(b.player)}</span><b class="n">${pct(b.tg)}</b></span>
+   ${m.real?`<span class="tug"><i style="width:${m.f[0]*100}%"></i><i style="flex:1"></i></span>`:''}<span class="ev">${esc(m.ev)} · ${m.real?money(m.vol):'no real price yet'}${Math.abs(m.move)>=.03?` · <b class="up">${esc(last(m.p[m.move>0?0:1].player))} up ${Math.round(Math.abs(m.move)*100)} pts</b>`:''}</span></span></button>
+   <button class="star" data-star="${esc(m.key)}" aria-pressed="${STAR.has(m.key)}" aria-label="Star this match">${STARI}</button></div>`}
+
+function vMatches(){const m=S.sel&&byKey(S.sel);if(m)return vMatch(m);
+  const up=M.filter(open_),real=up.filter(x=>x.real),tg=(D.rows||[]).filter(r=>r.edge>=.02&&Date.parse(r.start)>now()&&!r.thin),list=shown(),lgs=['All',...new Set(up.map(x=>x.lg))];
+  return `<h2>${tg.length?`${tg.length} target${tg.length>1?'s':''} right now`:`${real.length} matches you can price right now`}</h2>
+  <p class="lead">${tg.length?'Tailgate is charging less than these players\' measured chance.':`Another ${up.length-real.length} are listed but have no real price yet. No proven edges so far: <button class="link" data-tab="accuracy">see why</button>`}</p>
+  ${tg.map(r=>`<button class="calc" style="width:100%;margin-top:10px;border:2px solid var(--ball)" data-open="${esc(r.key)}" data-side="${r.side}"><b class="n big up">+${(r.edge*100).toFixed(1)}%</b><br><b>${esc(r.player)}</b> at ${pct(r.tg)}, worth ${pct(r.fair)}<br><span class="ev">Based on ${esc(r.src)}</span></button>`).join('')}
+  <div class="two" style="margin-top:16px"><input class="field" id="q" type="search" placeholder="Player or tournament" aria-label="Search player or tournament" value="${esc(S.q)}">
+  <select class="field" id="sort" aria-label="Sort matches">${[['time','Starting soon'],['money','Most traded'],['close','Closest match'],['fav','Biggest favourite'],['move','Biggest move']].map(([v,t])=>`<option value="${v}"${S.sort===v?' selected':''}>${t}</option>`).join('')}</select></div>
+  <div class="bar">${lgs.length>2?lgs.map(l=>`<button class="chip" data-lg="${esc(l)}" aria-pressed="${S.lg===l}">${esc(l)}</button>`).join(''):''}<button class="chip" data-f="real" aria-pressed="${S.real}">Real prices only</button><button class="chip" data-f="soon" aria-pressed="${S.soon}">Next 2 hours</button><button class="chip" data-f="star" aria-pressed="${S.star}">Starred</button></div>
+  <div id="list">${listHtml(list)}</div>
+  <p class="fine">Prices are what you'd pay on Polymarket, which Tailgate uses. They refresh every 15 minutes while your PC is on. <a href="index.html">Jarvis picks</a> · <a href="lab.html">3D Lab</a></p>`}
+const listHtml=l=>l.length?l.map(rowHtml).join(''):`<p class="none">No matches fit. ${S.real?'Turn off "Real prices only" to see everything listed.':'Try clearing a filter.'}</p>`;
+
+function checks(m,i){const r=m.p[i],o=[];if(!m.real)return[['bad','<b>No real price yet.</b> Nobody is selling, or buyers and sellers are more than 10 points apart. Check back closer to the start.']];
+  const c=m.cut*100;o.push([c<=3.5?'ok':c<=6.5?'mid':'bad',`<b>${c<=3.5?'Fair price.':c<=6.5?'Normal cost.':'Expensive.'}</b> The two sides add up to ${(100+c).toFixed(0)}%, so about ${Math.max(0,c).toFixed(0)}% is lost to the gap between buyers and sellers.`]);
+  o.push([m.vol>=1000?'ok':m.vol>=100?'mid':'bad',`<b>${m.vol>=1000?'Plenty of money in it.':m.vol>=100?'Lightly traded.':'Barely traded.'}</b> ${m.vol>0?'$'+Math.round(m.vol).toLocaleString()+' so far.':'Nothing so far.'}${m.vol<1000?' A small bet can move this price.':''}`]);
+  if(r.tg<.2)o.push(['bad','<b>Long shot.</b> In most betting markets, cheap underdogs win even less often than their price says.']);
+  if(Math.abs(m.move)>=.05)o.push(['mid',`<b>The price just moved ${Math.round(Math.abs(m.move)*100)} points</b> toward ${esc(last(m.p[m.move>0?0:1].player))}. Look for a reason before you follow it.`]);return o}
+function vMatch(m){const i=S.side,r=m.p[i],q=S.read??Math.round((m.f?m.f[i]:.5)*100);
+  return `<button class="back" data-back>‹ All matches</button><h2>${esc(m.p[0].player)} v ${esc(m.p[1].player)}</h2><p class="lead">${esc(m.ev)} · ${open_(m)?`starts in <b class="n" data-cd="${m.start}">${clock(m.start-now())}</b>, ${at(m.start)}`:'already started'}</p>
+  <div class="duel">${m.p.map((x,j)=>`<button data-side="${j}" aria-pressed="${i===j}"><span class="nm">${esc(x.player)}</span><span class="pc n">${pct(x.tg)}</span><small>${x.tg?`$1 pays ${usd(1/x.tg)}`:'no price'}${x.rec?`<br>${x.rec[0]}–${x.rec[1]} on this desk`:''}</small></button>`).join('')}</div>
+  <h3>Is this price worth trusting?</h3><div class="check">${checks(m,i).map(([k,t])=>`<div>${ICON[k]}<span>${t}</span></div>`).join('')}</div>
+  ${m.h.length>1?`<h3>${esc(last(r.player))}'s price so far</h3>${Math.max(...m.h.map(p=>p.p))-Math.min(...m.h.map(p=>p.p))<.012?`<p class="lead" style="margin:0">Hasn't moved since ${at(m.h[0].t)}.</p>`:'<div class="plot" id="plot"></div>'}`:''}
+  ${r.tg?`<h3>What would I win?</h3><div class="calc"><div id="calc"></div>
+   <label for="stake">Your stake</label><div class="bar" style="margin:6px 0 0">${[1,2,5,10].map(v=>`<button class="chip" data-stake="${v}" aria-pressed="${S.stake===v}">$${v}</button>`).join('')}<input class="field" id="stake" type="number" inputmode="decimal" min="0.1" step="0.1" value="${S.stake}" style="width:96px"></div>
+   <label for="read">How often do <em>you</em> think ${esc(last(r.player))} wins? <b class="n" id="readv" style="color:var(--text)">${q}%</b></label><input id="read" type="range" min="1" max="99" value="${q}"></div>
+  <div class="acts"><button class="btn" data-log ${open_(m)?'':'disabled'}>I tailed this</button><button class="btn alt" data-combo>${S.combo.some(c=>c.key===m.key&&c.side===i)?'Remove from combo':'Add to combo'}</button></div>`:''}
+  <button class="btn alt" data-copy style="width:100%;margin-top:8px">Copy "${esc(r.player)}" to search on Tailgate</button>`}
+function calc(){const m=byKey(S.sel),e=$('calc');if(!m||!e)return;const p=m.p[S.side].tg,st=S.stake||0,win=st/p-st,q=(S.read??Math.round(m.f[S.side]*100))/100,ev=st*(q/p-1);
+  e.innerHTML=`<b class="n big up">+${usd(win)}</b> <span class="dim">if ${esc(last(m.p[S.side].player))} wins, ${usd(-st)} if not</span><p class="lead" style="margin-top:8px">${q>p+.005?`At ${pct(q)} this bet earns <b class="up">${usd(ev)} on average</b>, if your read is right.`:`You need ${esc(last(m.p[S.side].player))} to win more than <b>${(p*100).toFixed(0)}%</b> of the time. At ${pct(q)} it loses <b class="down">${usd(Math.abs(ev))} on average</b>.`}</p>`;
+  const v=$('readv');if(v)v.textContent=Math.round(q*100)+'%'}
+
+/* line chart with a readout under the pointer */
+function line(el,pts,{h=150,fmt,label,zero,col='#e2fb4a',lo,hi}){if(!el||pts.length<2)return;const W=el.clientWidth||400,L=40,R=10,T=10,B=22;let a=lo??Math.min(...pts.map(p=>p.y)),b=hi??Math.max(...pts.map(p=>p.y));if(zero){a=Math.min(a,0);b=Math.max(b,0)}const pd=Math.max((b-a)*.15,zero?.5:.02);a-=pd;b+=pd;
+  const x0=pts[0].x,x1=pts[pts.length-1].x,X=v=>L+(v-x0)/((x1-x0)||1)*(W-L-R),Y=v=>T+(b-v)/((b-a)||1)*(h-T-B),path=pts.map((p,i)=>(i?'L':'M')+X(p.x).toFixed(1)+' '+Y(p.y).toFixed(1)).join('');
+  el.innerHTML=`<svg height="${h}" viewBox="0 0 ${W} ${h}" role="img" aria-label="${esc(label)}">${[a+pd,(a+b)/2,b-pd].map(v=>`<path d="M${L} ${Y(v)}H${W-R}" stroke="#23488f"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="13" fill="#a5bbe4">${fmt(v)}</text>`).join('')}${zero?`<path d="M${L} ${Y(0)}H${W-R}" stroke="#a5bbe4" stroke-dasharray="3 4"/>`:''}
+   <path d="${path}L${X(x1)} ${h-B}L${L} ${h-B}Z" fill="${col}" opacity=".1"/><path d="${path}" fill="none" stroke="${col}" stroke-width="2.4" stroke-linejoin="round"/><circle cx="${X(x1)}" cy="${Y(pts[pts.length-1].y)}" r="4.5" fill="${col}"/><g class="cur" visibility="hidden"><path d="M0 ${T}V${h-B}" stroke="#eef4ff"/><circle r="5" fill="#fff"/></g></svg><div class="read"></div>`;
+  const rd=el.querySelector('.read'),cu=el.querySelector('.cur'),base=label;rd.textContent=base;
+  el.onpointermove=e=>{const r=el.getBoundingClientRect(),v=x0+(e.clientX-r.left-L)/(W-L-R)*(x1-x0),p=pts.reduce((q,c)=>Math.abs(c.x-v)<Math.abs(q.x-v)?c:q);cu.setAttribute('visibility','visible');cu.setAttribute('transform',`translate(${X(p.x)} 0)`);cu.querySelector('circle').setAttribute('cy',Y(p.y));rd.textContent=p.t};
+  el.onpointerleave=()=>{cu.setAttribute('visibility','hidden');rd.textContent=base}}
+
+/* ---- combo ---- */
+const legs=()=>S.combo.map(c=>{const m=byKey(c.key);return m&&m.real&&open_(m)?{m,side:c.side,r:m.p[c.side],f:m.f[c.side]}:null}).filter(Boolean);
+function build(target){const c=[];for(const m of M)if(m.real&&open_(m)&&m.cut<.09)for(const j of[0,1]){const p=m.p[j].tg;if(p>=.3&&p<=.92)c.push({key:m.key,side:j,p,f:m.f[j]})}
+  let beam=[{l:[],pay:1,f:1}],best=null;for(let d=0;d<6;d++){const nx=[];for(const b of beam)for(const x of c){if(b.l.some(y=>y.key>=x.key))continue;const n={l:[...b.l,x],pay:b.pay/x.p,f:b.f*x.f};if(n.pay>=target&&n.l.length>1){if(!best||n.f>best.f)best=n}else nx.push(n)}
+    nx.sort((x,y)=>(y.f*y.pay)-(x.f*x.pay));beam=nx.slice(0,260)}return best}
+function comboTot(l){const pay=l.reduce((a,x)=>a/x.r.tg,1),f=l.reduce((a,x)=>a*x.f,1),st=S.stake||0;return `<div class="tot"><div><b class="n up">${mult(pay)}</b><span>pays</span></div><div><b class="n">${f<.1?(f*100).toFixed(1):Math.round(f*100)}%</b><span>chance all win</span></div><div><b class="n">${usd(st*pay)}</b><span>back from ${usd(st)}</span></div></div>
+  <p class="lead">That's about <b>1 in ${Math.max(1,Math.round(1/f))}</b>. You pay the market's cut on every leg, so on average this combo returns <b class="down">${usd(st*pay*f)}</b> of your ${usd(st)}. Good for fun, not for profit.</p>`}
+function vCombo(){const l=legs();
+  return `<h2>${l.length?`${l.length}-leg combo`:'Build a combo'}</h2><p class="lead">Every leg has to win. Pick players from any match, or let the desk find the likeliest combo for the payout you want.</p>
+  <div class="bar">${[3,4,6,10].map(v=>`<button class="chip" data-build="${v}">Likeliest ${v}x</button>`).join('')}</div>
+  ${l.length?l.map(x=>`<div class="leg"><button data-open="${esc(x.m.key)}" data-side="${x.side}"><b>${esc(x.r.player)}</b><br><span class="ev">beats ${esc(x.m.p[1-x.side].player)} · ${at(x.m.start)}</span></button><b class="n" style="font-size:20px">${pct(x.r.tg)}</b><button class="x" data-drop="${esc(x.m.key)}" aria-label="Remove ${esc(x.r.player)}">×</button></div>`).join(''):'<p class="none">No legs yet. Tap a payout above, or open a match and choose "Add to combo".</p>'}
+  ${l.length>1?`<div id="ctot">${comboTot(l)}</div>
+  <div class="bar"><input class="field" id="stake" type="number" inputmode="decimal" min="0.1" step="0.1" value="${S.stake}" aria-label="Stake in dollars" style="width:110px"><button class="btn" data-logcombo style="flex:1">I placed this</button><button class="btn alt" data-clear>Clear</button></div>
+  <p class="fine">Tailgate or Polymarket may not offer every pair of matches as one combo, and the price it shows is the one that counts.</p>`:''}`}
+
+/* ---- accuracy ---- */
+function vAcc(){const c=D.calib||{matches:0,buckets:[]},b=c.buckets||[],fv=b.filter(x=>x.lo>=.5),n=fv.reduce((a,x)=>a+x.n,0),w=fv.reduce((a,x)=>a+x.won,0),ex=fv.reduce((a,x)=>a+x.avg_price*x.n,0),mx=Math.max(0,...b.map(x=>x.n)),liv=b.filter(x=>x.live),rec=D.recent||[];
+  return `<h2>${liv.length?`Tailgate is mispricing ${liv.length} price range${liv.length>1?'s':''}`:c.matches?`${c.matches} matches graded. Too early to call an edge.`:'No matches graded yet'}</h2>
+  <p class="lead">The desk saves each match's price before it starts, then checks who won. If players at 70% win far more than 70% of the time, that's an edge, and it shows up as a target by itself.</p>
+  ${c.matches?`<h3>Price against what really happened</h3><div class="plot" id="cal"></div><p class="lead">Dots on the dashed line mean the price was right. Above it, players won more than they were priced. The thin bars show how much luck could still be hiding, so short bars are what you're waiting for.</p>
+  <h3>Favourites so far</h3><p class="lead" style="margin:0"><b>${w} of ${n}</b> have won. Their prices expected about <b>${ex.toFixed(1)}</b>.</p>
+  <h3>How close are we?</h3><p class="lead" style="margin:0 0 8px">A price range needs 100 results before it can name picks. The fullest has <b>${mx}</b>.</p><div style="height:10px;border-radius:5px;background:var(--ground)"><div style="height:100%;width:${clamp(mx,1,100)}%;border-radius:5px;background:var(--ball)"></div></div>`:''}
+  ${rec.length?`<h3>Latest results</h3>${rec.slice(0,20).map(r=>{const i=r.names.findIndex(x=>x.toLowerCase()===String(r.win).toLowerCase());if(i<0)return'';const p=r.mid[i]/(r.mid[0]+r.mid[1]);return `<div class="tl"><b>${esc(r.names[i])}</b><b class="n r">${pct(p)}</b><span class="ev">beat ${esc(r.names[1-i])}</span><span class="ev r ${p<.4?'up':''}">${p<.4?'upset':'before the match'}</span></div>`}).join('')}`:''}`}
+function calPlot(){const el=$('cal');if(!el)return;const b=D.calib.buckets,W=el.clientWidth,H=Math.min(330,W*.8),L=42,R=22,T=10,B=38,X=v=>L+v*(W-L-R),Y=v=>T+(1-v)*(H-T-B);
+  el.innerHTML=`<svg height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Price paid against actual win rate, by price range">${[0,.25,.5,.75,1].map(v=>`<path d="M${L} ${Y(v)}H${W-R}" stroke="#23488f"/><text x="${L-7}" y="${Y(v)+4}" font-size="13" fill="#a5bbe4" text-anchor="end">${v*100}%</text><text x="${X(v)}" y="${H-20}" font-size="13" fill="#a5bbe4" text-anchor="middle">${v*100}%</text>`).join('')}<text x="${(L+W-R)/2}" y="${H-3}" font-size="13" fill="#a5bbe4" text-anchor="middle">price before the match</text><path d="M${X(0)} ${Y(0)}L${X(1)} ${Y(1)}" stroke="#eef4ff" stroke-dasharray="4 5"/>
+  ${b.map((x,i)=>{const p=x.win_rate,z=1.96,n=x.n,d=1+z*z/n,c=(p+z*z/2/n)/d,r=z*Math.sqrt(p*(1-p)/n+z*z/4/n/n)/d,q=x.avg_price;return `<g data-i="${i}"><path d="M${X(q)} ${Y(clamp(c-r,0,1))}V${Y(clamp(c+r,0,1))}" stroke="#8fd0ff" stroke-width="2" opacity=".6"/><circle cx="${X(q)}" cy="${Y(p)}" r="${4+Math.sqrt(n)*.8}" fill="#e2fb4a"/><rect x="${X(q)-14}" y="${T}" width="28" height="${H-T-B}" fill="transparent"/></g>`}).join('')}</svg><div class="read">Tap or hover a dot</div>`;
+  const rd=el.querySelector('.read');el.querySelectorAll('g').forEach(g=>g.onpointerenter=g.onclick=()=>{const x=b[g.dataset.i];rd.textContent=`Priced ${Math.round(x.lo*100)}–${Math.round(x.hi*100)}%: ${x.won} of ${x.n} won`})}
+
+/* ---- my tails ---- */
+function vTails(){const d=LOG.filter(t=>['won','lost'].includes(result(t))),w=d.filter(t=>result(t)==='won').length,p=d.reduce((a,t)=>a+gain(t),0),rk=d.reduce((a,t)=>a+t.stake,0),pend=LOG.filter(t=>!result(t)),k=luck();
+  return `<h2>${d.length?`${p>=0?'Up':'Down'} ${usd(Math.abs(p))} over ${d.length} settled tail${d.length>1?'s':''}`:'Find out if you\'re actually good'}</h2>
+  <p class="lead">${d.length?`${pend.length?`${pend.length} still waiting on a result. `:''}Results fill in by themselves when a match ends.`:'Log every tail, wins and losses. The desk grades them and tells you whether it\'s skill or a hot streak.'}</p>
+  ${d.length?`<div class="tot"><div><b class="n">${w}–${d.length-w}</b><span>record</span></div><div><b class="n ${p>=0?'up':'down'}">${p<0?'−':'+'}${Math.abs(p/rk*100).toFixed(0)}%</b><span>return on stakes</span></div><div><b class="n">${usd(rk)}</b><span>staked</span></div></div>`:''}
+  <h3>Skill or luck?</h3>${k.p==null?`<p class="lead" style="margin:0">Needs 5 settled tails. You have ${k.n}. Add your older bets below to get there faster.</p>`:`<p class="lead" style="margin:0">You won <b>${k.w}</b>. At the prices you paid, someone with no edge would win about <b>${k.exp.toFixed(1)}</b>. ${k.p<=.02?`They'd match you only about <b>1 time in ${Math.min(999,Math.round(1/k.p))}</b>. That's strong evidence of an edge.`:k.p<=.1?`They'd do this well about <b>1 time in ${Math.round(1/k.p)}</b>. Promising, but keep stakes small and keep logging.`:`They'd do at least this well <b>${Math.round(k.p*100)}%</b> of the time, so luck still explains it.`}</p><div class="meter"><i style="left:${clamp(-Math.log10(Math.max(k.p,.001))/3*100,1,99)}%"></i></div><div class="ends"><span>Could be luck</span><span>Looks like skill</span></div>`}
+  ${d.length>1?'<h3>Profit over time</h3><div class="plot" id="pl"></div>':''}
+  <h3>Every tail</h3>${LOG.length?LOG.map(t=>{const r=result(t),g=gain(t,r);return `<div class="tl"><b>${esc(t.player)}</b><b class="n r ${r==='won'?'up':r==='lost'?'down':''}">${r==='won'?'+'+usd(g):r==='lost'?usd(g):r==='void'?'Refunded':'Waiting'}</b><span class="ev">${usd(t.stake)} at ${pct(t.price)}${t.opp?' v '+esc(t.opp):''}</span><span></span><div class="m">${r?'':`<button class="sm" data-res="won" data-id="${t.id}">Won</button><button class="sm" data-res="lost" data-id="${t.id}">Lost</button>`}<button class="sm" data-res="del" data-id="${t.id}">Delete</button></div></div>`}).join(''):'<p class="none">Nothing logged yet. Open a match and tap "I tailed this".</p>'}
+  <details><summary>Add an older bet</summary><form class="add" id="add"><div class="w"><label for="ap">Player</label><input class="field" id="ap" required maxlength="60"></div><div><label for="apr">Price you paid (%)</label><input class="field" id="apr" type="number" inputmode="decimal" min="1" max="99" step="0.1" required></div><div><label for="ast">Stake ($)</label><input class="field" id="ast" type="number" inputmode="decimal" min="0.1" step="0.01" required></div><button class="btn" name="r" value="won">It won</button><button class="btn alt" name="r" value="lost">It lost</button></form></details>
+  <details><summary>Back up or move to another device</summary><p class="lead">Your tails are saved only in this browser. Copy them here, then paste them on your other device.</p><div class="bar"><button class="btn alt" data-exp>Copy my tails</button></div><form class="add" id="imp"><div class="w"><label for="ij">Paste a backup</label><input class="field" id="ij" autocomplete="off"></div><button class="btn alt w">Restore</button></form></details>`}
+
+/* ---- render + events ---- */
+const V={matches:vMatches,combo:vCombo,accuracy:vAcc,tails:vTails};
+function nav(){const cn=legs().length,pn=LOG.filter(t=>!result(t)).length;document.querySelectorAll('nav [data-tab]').forEach(b=>{const t=b.dataset.tab,c=t==='combo'?cn:t==='tails'?pn:0;b.setAttribute('aria-selected',S.tab===t);b.innerHTML={matches:'Matches',combo:'Combo',accuracy:'Accuracy',tails:'My tails'}[t]+(c?`<em class="n">${c}</em>`:'')})}
+function render(top){const v=$('view'),y=v.scrollTop;v.innerHTML=V[S.tab]();v.scrollTop=top?0:y;nav();calc();calPlot();
+  const m=S.sel&&byKey(S.sel);if(S.tab==='matches'&&m&&$('plot')){const i=S.side;line($('plot'),m.h.map(p=>({x:p.t,y:i?1-p.p:p.p,t:`${pct(i?1-p.p:p.p)} at ${at(p.t)}`})),{fmt:v=>Math.round(v*100)+'%',label:`Since ${at(m.h[0].t)}. Slide along the line to read it.`})}
+  if($('pl')){let c=0;const d=LOG.filter(t=>['won','lost'].includes(result(t))).reverse();line($('pl'),[{x:0,y:0,t:'Start'},...d.map((t,i)=>(c+=gain(t),{x:i+1,y:c,t:`After ${t.player}: ${usd(c)}`}))],{fmt:v=>(v<0?'−$':'$')+Math.abs(v).toFixed(0),zero:1,label:'Slide along the line to see each tail.',col:c<0?'#ff9069':'#e2fb4a'})}
+  document.body.classList.toggle('zoomed',!!S.sel);stage&&stage.sync()}
+function go(tab,push=true){S.tab=V[tab]?tab:'matches';if(tab!=='matches')S.sel=null;if(push)try{history.replaceState(null,'','#'+S.tab)}catch(e){}render(true);if(!wide()&&push)$('view').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
+function openM(k,side,fromStage){const m=byKey(k);if(!m)return;S.tab='matches';S.sel=k;S.side=side??(m.f&&m.f[1]>m.f[0]?1:0);S.read=null;render(true);if(!wide()&&!fromStage)$('view').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
+const relist=()=>{const l=$('list');if(l)l.innerHTML=listHtml(shown());stage&&stage.sync()};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.tab){S.sel=null;return go(d.tab)}
+  if(d.open)return openM(d.open,d.side!=null?+d.side:undefined);
+  if('back'in d){S.sel=null;return render(true)}
+  if(d.star){STAR.has(d.star)?STAR.delete(d.star):STAR.add(d.star);store('td_star',[...STAR]);b.setAttribute('aria-pressed',STAR.has(d.star));if(S.star)relist();return}
+  if(d.lg){S.lg=d.lg;keep();return render()}
+  if(d.f){S[d.f]=!S[d.f];keep();return render()}
+  if(d.side!=null){S.side=+d.side;S.read=null;return render()}
+  if(d.stake){S.stake=+d.stake;keep();return render()}
+  const m=S.sel&&byKey(S.sel);
+  if('log'in d&&m){const r=m.p[S.side];if(!(S.stake>0))return toast('Enter a stake first');logTail({key:m.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:S.stake,tour:m.lg});toast(`Logged: ${usd(S.stake)} on ${r.player}`);stage&&stage.pulse(m.key);return}
+  if('combo'in d&&m){const was=S.combo.some(c=>c.key===m.key&&c.side===S.side);S.combo=S.combo.filter(c=>c.key!==m.key);if(!was)S.combo.push({key:m.key,side:S.side});keep();toast(was?'Removed from combo':'Added to combo');return render()}
+  if('copy'in d&&m){navigator.clipboard?.writeText(m.p[S.side].player).then(()=>toast('Copied. Paste it into Tailgate search.'),()=>toast('Your browser blocked copying'));return}
+  if(d.build){const c=build(+d.build);if(!c)return toast(`Not enough real prices for a ${d.build}x combo right now`);S.combo=c.l.map(x=>({key:x.key,side:x.side}));keep();return render()}
+  if(d.drop){S.combo=S.combo.filter(c=>c.key!==d.drop);keep();return render()}
+  if('clear'in d){S.combo=[];keep();return render()}
+  if('logcombo'in d){const l=legs();if(!(S.stake>0))return toast('Enter a stake first');logTail({key:'combo'+Date.now(),player:l.map(x=>last(x.r.player)).join(' + '),opp:'',start:'',price:l.reduce((a,x)=>a*x.r.tg,1),stake:S.stake,tour:'Combo',legs:l.map(x=>({key:x.m.key,player:x.r.player,opp:x.r.opp}))});toast('Combo logged');S.combo=[];keep();return go('tails')}
+  if(d.res){const i=LOG.findIndex(t=>t.id==d.id);if(i<0)return;if(d.res==='del')LOG.splice(i,1);else LOG[i].res=d.res;store('td_log',LOG);return render()}
+  if('exp'in d){navigator.clipboard?.writeText(JSON.stringify(LOG)).then(()=>toast('Copied your tails'),()=>toast('Your browser blocked copying'))}
+});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='q'){S.q=t.value;relist()}else if(t.id==='sort'){S.sort=t.value;keep();relist()}else if(t.id==='stake'){S.stake=parseFloat(t.value)||0;keep();document.querySelectorAll('[data-stake]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.stake===S.stake));calc();if($('ctot'))$('ctot').innerHTML=comboTot(legs())}else if(t.id==='read'){S.read=+t.value;calc()}});
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='add'){const p=parseFloat($('apr').value)/100,st=parseFloat($('ast').value);if(!(p>0&&p<1&&st>0))return;logTail({key:'old'+Date.now(),player:$('ap').value.trim(),opp:'',start:'',price:p,stake:st,tour:'Added by hand',res:e.submitter?.value||'won'});toast('Added');render()}
+  if(e.target.id==='imp'){try{const a=JSON.parse($('ij').value);if(!Array.isArray(a)||a.some(t=>!t||typeof t.player!=='string'||!(+t.price>0&&+t.price<1)||!(+t.stake>0)))throw 0;const ids=new Set(LOG.map(t=>t.id));let n=0;for(const t of a)if(!ids.has(t.id)){LOG.push({...t,price:+t.price,stake:+t.stake});n++}LOG.sort((x,y)=>y.id-x.id);store('td_log',LOG);toast(`Restored ${n} tail${n===1?'':'s'}`);render()}catch(x){toast('That isn\'t a Tennis Desk backup')}}});
+$('next').onclick=()=>{const m=M.filter(x=>x.real&&open_(x)).sort((a,b)=>a.start-b.start)[0];if(m)openM(m.key)};
+
+/* every second: countdowns, freshness, next match */
+function tick(){document.querySelectorAll('[data-cd]').forEach(n=>n.textContent=clock(+n.dataset.cd-now()));
+  const f=$('fresh');if(D.updated){const a=Math.floor((now()-Date.parse(D.updated))/6e4),old=a>40;f.className='fresh'+(old?' old':'');f.lastElementChild.textContent=window.DESK_EMBED?`Preview, prices from ${new Date(D.updated).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}`:old?`Prices are ${a>120?Math.round(a/60)+' hours':a+' minutes'} old. Is your PC asleep?`:`Prices from ${a<1?'just now':a+' min ago'}`}
+  const m=M.filter(x=>x.real&&open_(x)).sort((a,b)=>a.start-b.start)[0],x=$('next');x.hidden=!m;if(m){const l=m.start-now(),k=clamp(l/216e5,0,1);if(x.dataset.k!==m.key){x.dataset.k=m.key;x.innerHTML=`<svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="#23488f" stroke-width="4"/><circle class="arc" cx="26" cy="26" r="22" fill="none" stroke="#e2fb4a" stroke-width="4" stroke-linecap="round" stroke-dasharray="138.2" transform="rotate(-90 26 26)"/><circle cx="26" cy="26" r="11" fill="#e2fb4a"/><path d="M18.5 18q6 8 0 16M33.500 18q-6 8 0 16" fill="none" stroke="#fff" stroke-width="1.800"/></svg><span><small>Next up</small><b>${esc(last(m.p[0].player))} v ${esc(last(m.p[1].player))}</b><span class="clock n"></span></span>`}
+    x.querySelector('.arc').style.strokeDashoffset=138.2*(1-k);x.querySelector('.clock').textContent=clock(l)}}
+async function load(first){if(window.DESK_EMBED)D=window.DESK_EMBED;else try{const r=await fetch('tennis.json?t='+Date.now(),{cache:'no-store'});if(r.ok)D=await r.json();else if(first)toast('Could not load prices')}catch(e){if(first)toast('Could not load prices')}
+  shape();settle();const a=document.activeElement;if(first||!(a&&$('view').contains(a)&&/INPUT|SELECT/.test(a.tagName)))render(first);tick()}
+let stage=null;
+addEventListener('hashchange',()=>go(location.hash.slice(1),false));
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(!/INPUT|SELECT/.test(document.activeElement?.tagName||''))render()},200)});
+if(V[location.hash.slice(1)])S.tab=location.hash.slice(1);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({tab:S.tab,sel:S.sel,side:S.side,read:S.read,q:S.q}));if(hot?.ready)hot.ready(d=>{if(d&&d.tab)Object.assign(S,d);load(true)});else load(true);
+setInterval(tick,1000);setInterval(()=>{if(!document.hidden)load()},120000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+addEventListener('claude:export',e=>e.detail.setRows('#list',shown().map(m=>({Match:`${m.p[0].player} v ${m.p[1].player}`,Starts:new Date(m.start).toLocaleString(),First:pct(m.p[0].tg),Second:pct(m.p[1].tg),Traded:m.vol}))));
+const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';sc.onload=()=>{try{stage=makeStage();stage.sync(true)}catch(e){console.error(e);noGL()}};sc.onerror=noGL;document.head.append(sc);
+function noGL(){$('gl').hidden=true;$('stage').insertAdjacentHTML('beforeend','<p class="nogl">The 3D court needs WebGL, which this browser has turned off. Everything else still works.</p>')}
+/* ---- the court: every ball is a match ---- */
+function makeStage(){
+  const T=THREE,cv=$('gl'),el=$('stage'),ren=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:false,powerPreference:'high-performance'});ren.setClearColor(0x061634,1);
+  const sc=new T.Scene();sc.fog=new T.FogExp2(0x061634,.011);const cam=new T.PerspectiveCamera(42,1,.1,300);
+  const add=T.AdditiveBlending,L=11.885,Wd=5.485;let W=1,H=1;
+  const tex=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.anisotropy=8;return t};
+  const soft=tex(64,64,(g,w)=>{const r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.35,'rgba(255,255,255,.35)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,w,w)});
+  sc.background=tex(16,512,(g,w,h)=>{const r=g.createLinearGradient(0,0,0,h);r.addColorStop(0,'#030a1c');r.addColorStop(.3,'#0a2560');r.addColorStop(.5,'#123c94');r.addColorStop(1,'#061634');g.fillStyle=r;g.fillRect(0,0,w,h)});
+  /* painted court */
+  const CW=46,CH=26,drawCourt=(g,w,h)=>{const s=w/CW,X=x=>(x+CW/2)*s,Z=z=>(z+CH/2)*s;g.fillStyle='#0a2a6c';g.fillRect(0,0,w,h);let r=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w*.5);r.addColorStop(0,'rgba(40,110,255,.55)');r.addColorStop(1,'rgba(4,14,40,.95)');g.fillStyle=r;g.fillRect(0,0,w,h);
+    g.fillStyle='#1458d6';g.fillRect(X(-L),Z(-Wd),2*L*s,2*Wd*s);r=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w*.32);r.addColorStop(0,'rgba(120,180,255,.42)');r.addColorStop(1,'rgba(6,24,90,.25)');g.fillStyle=r;g.fillRect(X(-L),Z(-Wd),2*L*s,2*Wd*s);
+    g.strokeStyle='#fff';g.lineWidth=.1*s;const ln=(a,b,c,d)=>{g.beginPath();g.moveTo(X(a),Z(b));g.lineTo(X(c),Z(d));g.stroke()};g.strokeRect(X(-L),Z(-Wd),2*L*s,2*Wd*s);ln(-L,-4.115,L,-4.115);ln(-L,4.115,L,4.115);ln(-6.4,-4.115,-6.4,4.115);ln(6.4,-4.115,6.4,4.115);ln(-6.4,0,6.4,0);
+    g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';const F=(z,wt,st)=>{g.font=`${wt} ${z*s}px Saira,"Arial Narrow",sans-serif`;try{g.fontStretch=st||'normal'}catch(e){}};
+    F(2.7,800,'expanded');g.globalAlpha=.95;g.fillText('TENNIS DESK',X(0),Z(-9.2));F(.95,700);g.globalAlpha=.9;[[0,'COIN FLIP'],[-5.25,'75%'],[5.25,'75%'],[-10.4,'95%'],[10.4,'95%']].forEach(([x,t])=>g.fillText(t,X(x),Z(6.75)));
+    F(.62,500);g.globalAlpha=.7;g.fillText('first player favoured',X(-7.8),Z(8));g.fillText('second player favoured',X(7.8),Z(8));g.textAlign='right';F(.7,600);g.globalAlpha=.85;[[.25,'soon'],[3,'3h'],[8,'8h'],[18,'18h'],[34,'next day']].forEach(([h,t])=>g.fillText(t,X(-L-.7),Z(zOf(h))));g.globalAlpha=1};
+  const zOf=h=>4.9-Math.sqrt(clamp(h,0,36)/36)*9.8;
+  const ct=tex(2048,Math.round(2048*CH/CW),drawCourt),court=new T.Mesh(new T.PlaneGeometry(CW,CH),new T.ShaderMaterial({transparent:true,uniforms:{m:{value:ct}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform sampler2D m;varying vec2 u;void main(){vec2 e=smoothstep(vec2(0.),vec2(.06,.09),min(u,1.-u));gl_FragColor=vec4(texture2D(m,u).rgb,e.x*e.y);}'}));court.renderOrder=-2;
+  const gr=new T.Mesh(new T.CircleGeometry(60,64),new T.MeshBasicMaterial({map:tex(256,256,(g,w)=>{const r=g.createRadialGradient(128,128,20,128,128,128);r.addColorStop(0,'#0d3a94');r.addColorStop(.45,'#081f52');r.addColorStop(1,'#061634');g.fillStyle=r;g.fillRect(0,0,w,w)}),fog:false}));gr.rotation.x=-Math.PI/2;gr.position.y=-.03;gr.renderOrder=-3;sc.add(gr);court.rotation.x=-Math.PI/2;sc.add(court);
+  if(document.fonts)Promise.all([document.fonts.load('800 40px Saira'),document.fonts.load('600 40px Saira')]).then(()=>{const c=ct.image;drawCourt(c.getContext('2d'),c.width,c.height);ct.needsUpdate=true}).catch(()=>{});
+  /* pulse that sweeps the court */
+  const pul=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:add,uniforms:{t:{value:0},c:{value:new T.Vector2()},hit:{value:9}},vertexShader:'varying vec2 p;void main(){vec4 w=modelMatrix*vec4(position,1.);p=w.xz;gl_Position=projectionMatrix*viewMatrix*w;}',
+   fragmentShader:`uniform float t,hit;uniform vec2 c;varying vec2 p;float ring(float d,float r,float w){return smoothstep(w,0.,abs(d-r));}
+   void main(){float d=length(p),r=mod(t*3.4,30.);vec2 g=abs(fract(p)-.5);float grid=smoothstep(.47,.5,max(g.x,g.y));float a=ring(d,r,1.8)*(.1+grid*.55)*(1.-r/30.);float q=length(p-c);a+=ring(q,hit*7.,.5)*max(0.,1.-hit)*1.3;gl_FragColor=vec4(vec3(.56,.82,1.)*a,1.);}`});
+  const pl=new T.Mesh(new T.PlaneGeometry(CW,CH),pul);pl.rotation.x=-Math.PI/2;pl.position.y=.02;sc.add(pl);
+  /* net */
+  const nt=tex(1024,96,(g,w,h)=>{g.strokeStyle='rgba(225,238,255,.5)';g.lineWidth=1.4;for(let x=0;x<=w;x+=9){g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.stroke()}for(let y=0;y<=h;y+=9){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke()}g.fillStyle='#fff';g.fillRect(0,0,w,9)});
+  const net=new T.Mesh(new T.PlaneGeometry(12.8,1),new T.MeshBasicMaterial({map:nt,transparent:true,side:T.DoubleSide,depthWrite:false}));net.rotation.y=Math.PI/2;net.position.y=.5;sc.add(net);
+  for(const z of[-6.4,6.4]){const p=new T.Mesh(new T.CylinderGeometry(.06,.06,1.1,10),new T.MeshBasicMaterial({color:0xdfeaff}));p.position.set(0,.55,z);sc.add(p)}
+  /* points: crowd, dust and glows share one shader */
+  const ptm=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:add,uniforms:{t:{value:0},px:{value:1},m:{value:soft}},vertexShader:'attribute vec3 col;attribute float sz,sd;uniform float t,px;varying vec3 c;void main(){vec4 v=modelViewMatrix*vec4(position,1.);float k=sd<0.?1.:.55+.45*sin(t*(.6+sd*2.)+sd*60.);if(sd>.985)k+=pow(max(0.,sin(t*1.7+sd*900.)),40.)*5.;c=col*k;gl_PointSize=clamp(sz*px*300./-v.z,0.,160.);gl_Position=projectionMatrix*v;}',fragmentShader:'uniform sampler2D m;varying vec3 c;void main(){gl_FragColor=vec4(c*texture2D(m,gl_PointCoord).r,1.);}'});
+  const pts=(n,f)=>{const g=new T.BufferGeometry(),p=new Float32Array(n*3),c=new Float32Array(n*3),z=new Float32Array(n),s=new Float32Array(n);for(let i=0;i<n;i++){const o=f(i);p.set(o[0],i*3);c.set(o[1],i*3);z[i]=o[2];s[i]=o[3]}g.setAttribute('position',new T.BufferAttribute(p,3));g.setAttribute('col',new T.BufferAttribute(c,3));g.setAttribute('sz',new T.BufferAttribute(z,1));g.setAttribute('sd',new T.BufferAttribute(s,1));const o=new T.Points(g,ptm);o.frustumCulled=false;sc.add(o);return o};
+  const R=Math.random,CC=[[.35,.55,1],[.75,.85,1],[1,.95,.8],[.88,.98,.3],[1,.56,.41]];
+  pts(6500,()=>{const a=R()*Math.PI*2,t=Math.floor(R()*22),k=1+t*.05+(t>10?.12:0),e=Math.pow(Math.abs(Math.cos(a)),.5)*Math.sign(Math.cos(a)),f=Math.pow(Math.abs(Math.sin(a)),.5)*Math.sign(Math.sin(a)),c=CC[R()<.55?0:R()<.7?1:R()<.7?2:R()<.6?3:4],b=.3+Math.pow(R(),2)*.9;return[[e*27*k,1.6+t*.78+(t>10?1.8:0),f*18*k],c.map(x=>x*b),.34+R()*.34,R()]});
+  pts(220,()=>[[(R()-.5)*40,R()*14,(R()-.5)*26],[.3,.42,.6],.05+R()*.05,R()*.9]);
+  /* floodlights */
+  const beam=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:add,side:T.DoubleSide,vertexShader:'varying vec2 u;varying float f;void main(){u=uv;vec4 w=modelMatrix*vec4(position,1.);vec3 ax=normalize(mat3(modelMatrix)*vec3(0.,1.,0.)),nn=normalize(mat3(modelMatrix)*vec3(normal.x,0.,normal.z)),vv=normalize(cameraPosition-w.xyz);vv=normalize(vv-ax*dot(vv,ax));f=abs(dot(nn,vv));gl_Position=projectionMatrix*viewMatrix*w;}',fragmentShader:'varying vec2 u;varying float f;void main(){float a=pow(u.y,1.7)*.16*pow(f,2.4);gl_FragColor=vec4(vec3(.62,.8,1.)*a,1.);}'}),lamps=[];
+  for(const[x,z]of[[-25,-19],[25,-19],[-25,19],[25,19]]){const top=new T.Vector3(x,25,z);for(let i=0;i<6;i++)lamps.push([[x+(i%3-1)*1.3,25+(i>2?1.1:0),z],[.9,.96,1],2,-1]);const g=new T.CylinderGeometry(.6,7,1,36,1,true);const m=new T.Mesh(g,beam),to=new T.Vector3(x*.18,0,z*.15),d=top.clone().sub(to);m.scale.y=d.length();m.position.copy(top).add(to).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());sc.add(m)}
+  pts(lamps.length,i=>lamps[i]);
+  /* instrument rings around the court */
+  const seg=(pairs,color,op)=>{const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pairs,3));const l=new T.LineSegments(g,new T.LineBasicMaterial({color,transparent:true,opacity:op,blending:add,depthWrite:false}));return l};
+  const ticks=(r,n,len,skip)=>{const a=[];for(let i=0;i<n;i++){if(skip&&i%skip<skip*.3)continue;const t=i/n*Math.PI*2,q=i%10?len:len*2.2;a.push(Math.cos(t)*r,0,Math.sin(t)*r,Math.cos(t)*(r+q),0,Math.sin(t)*(r+q))}return a},arc=(r,n,on)=>{const a=[];for(let i=0;i<n;i++)if(on(i/n)){const t=i/n*Math.PI*2,u=(i+1)/n*Math.PI*2;a.push(Math.cos(t)*r,0,Math.sin(t)*r,Math.cos(u)*r,0,Math.sin(u)*r)}return a};
+  const r1=seg(ticks(15.2,240,.3),0x8fd0ff,.5),r2=seg(arc(16.4,260,t=>(t*5)%1<.72),0x8fd0ff,.55),r3=seg(arc(14.6,260,t=>(t*3)%1<.16),0xe2fb4a,.9);[r1,r2,r3].forEach((r,i)=>{r.position.y=.05+i*.02;sc.add(r)});
+  /* balls */
+  const MAX=200,ball=new T.InstancedMesh(new T.SphereGeometry(1,28,20),new T.ShaderMaterial({vertexShader:'attribute vec3 tint;varying vec3 o,n,v,c;void main(){o=normalize(position);mat4 m=modelMatrix*instanceMatrix;n=normalize(mat3(m)*normal);vec4 w=m*vec4(position,1.);v=normalize(cameraPosition-w.xyz);c=tint;gl_Position=projectionMatrix*viewMatrix*w;}',
+   fragmentShader:'varying vec3 o,n,v,c;float h(vec3 p){return fract(sin(dot(floor(p*46.),vec3(12.9,78.2,37.7)))*43758.5);}void main(){float s=o.z-1.12*(o.x*o.x-o.y*o.y);float seam=1.-smoothstep(.05,.1,abs(s));float l=.34+.66*max(0.,dot(n,normalize(vec3(.25,1.,.35))));float rim=pow(1.-max(0.,dot(n,v)),2.6);vec3 k=c*(l+.07*(h(o)-.5));k=mix(k,vec3(1.)*(.55+.45*l),seam*.92);gl_FragColor=vec4(k+c*rim*.75,1.);}'}),MAX);
+  ball.frustumCulled=false;const tint=new T.InstancedBufferAttribute(new Float32Array(MAX*3),3);ball.geometry.setAttribute('tint',tint);sc.add(ball);
+  const sh=new T.InstancedMesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:tex(64,64,(g)=>{const r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(2,8,30,.75)');r.addColorStop(1,'rgba(2,8,30,0)');g.fillStyle=r;g.fillRect(0,0,64,64)}),transparent:true,depthWrite:false}),MAX);sh.frustumCulled=false;sc.add(sh);
+  const gl=pts(MAX,()=>[[0,-9,0],[0,0,0],0,-1]),stem=seg(new Array(MAX*6).fill(0),0xe2fb4a,.42);stem.frustumCulled=false;sc.add(stem);
+  const TR=14,trail=new T.LineSegments(new T.BufferGeometry(),new T.LineBasicMaterial({vertexColors:true,transparent:true,blending:add,depthWrite:false}));trail.geometry.setAttribute('position',new T.BufferAttribute(new Float32Array(MAX*TR*6),3));trail.geometry.setAttribute('color',new T.BufferAttribute(new Float32Array(MAX*TR*6),3));trail.frustumCulled=false;sc.add(trail);
+  /* lock-on rings */
+  const lock=new T.Group(),lk=[seg(arc(.95,90,t=>(t*4)%1<.7),0xe2fb4a,1),seg(ticks(1.16,60,.09),0x8fd0ff,.9),seg(arc(1.42,90,t=>(t*2)%1<.32),0xffffff,.95)];lk.forEach(l=>lock.add(l));lock.visible=false;sc.add(lock);
+  const pil=new T.Mesh(new T.CylinderGeometry(.34,.34,1,24,1,true),new T.ShaderMaterial({transparent:true,depthWrite:false,blending:add,side:T.DoubleSide,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 u;void main(){gl_FragColor=vec4(vec3(.88,.98,.3)*pow(1.-u.y,1.6)*.4,1.);}'}));pil.visible=false;sc.add(pil);
+
+  const B=new Map(),col={real:[.89,.985,.27],thin:[.3,.45,.8],star:[1,1,1],tgt:[1,.56,.41]};let order=[],hov=null,intro=true;
+  function sync(first){const vis=new Set((S.tab==='combo'?legs().map(l=>l.m):S.tab==='matches'&&!S.sel?shown():M.filter(open_)).map(m=>m.key));if(S.tab==='combo'&&!vis.size)M.filter(m=>m.real&&open_(m)).forEach(m=>vis.add(m.key));if(S.sel)vis.add(S.sel);
+    const thin=M.filter(m=>!m.real).sort((a,b)=>a.start-b.start),ti=new Map(thin.map((m,i)=>[m.key,i])),t=performance.now();let k=0;
+    for(const m of M.slice(0,MAX)){let b=B.get(m.key);const h=(m.start-now())/36e5,i=ti.get(m.key),rn=(parseInt(m.key.slice(2,8),16)||0)/16777215;let g,s;
+      if(m.real){g=[(.5-m.f[0])*2*11.3,1+Math.log10(1+m.vol)*1.05,zOf(h)];s=.3+Math.min(.16,Math.log10(1+m.vol)*.035)}else{g=[-11.4+(i%38)*.616,.17,-6.5-Math.floor(i/38)*.55];s=.15}
+      const on=vis.has(m.key)?1:0;if(!b){b={p:[rn<.5?-20:20,1.2,(rn-.5)*8],s:0,rn,a:[0,1,0],born:t};B.set(m.key,b);b.fly=[b.p.slice(),t+(intro?250+(m.real?rn*1500:900+rn*900):rn*300),intro?1150:700,m.real?4.5:2.6]}
+      else if(Math.hypot(b.g[0]-g[0],b.g[1]-g[1],b.g[2]-g[2])>.12)b.fly=[b.p.slice(),t,650,1];
+      b.g=g;b.ts=s*(on?1:0);b.m=m;const w=(D.rows||[]).some(r=>r.key===m.key&&r.edge>=.02&&!r.thin);b.c=w?col.tgt:STAR.has(m.key)?col.star:m.real?col.real:col.thin;k++}
+    for(const key of B.keys())if(!M.some(m=>m.key===key))B.delete(key);order=[...B.values()].slice(0,MAX);if(RM)order.forEach(b=>{b.fly=null;b.p=b.g.slice();b.s=b.ts});
+    /* trails show where the price came from */
+    const P=trail.geometry.attributes.position.array,C=trail.geometry.attributes.color.array;P.fill(0);C.fill(0);order.forEach((b,n)=>{const h=b.m.h;if(!b.m.real||!b.ts||h.length<2||Math.abs(h[h.length-1].p-h[0].p)<.015)return;for(let j=0;j<TR;j++)for(let e=0;e<2;e++){const f=(j+e)/TR,x=(h.length-1)*f,q=Math.floor(x),v=h[q].p+(h[Math.min(h.length-1,q+1)].p-h[q].p)*(x-q),o=(n*TR*2+j*2+e)*3;P[o]=(.5-v)*22.6;P[o+1]=b.g[1]-(1-f)*.7;P[o+2]=b.g[2];C[o]=.55*f;C[o+1]=.8*f;C[o+2]=1*f}});trail.geometry.attributes.position.needsUpdate=trail.geometry.attributes.color.needsUpdate=true;
+    if(first)intro=false;view();if(RM)frame(performance.now())}
+  /* camera */
+  const C={th:0,ph:1.0,r:30,t:[0,1,0]},G={th:0,ph:1.0,r:30,t:[0,1,0]};let selWas=null,touched=0;
+  function home(){const a=W/H;G.th=a<1?.5:.2;G.ph=a<1?.86:1.02;G.r=clamp(40/Math.min(a,1.6),26,47);G.t=[0,a<1?.4:1.2,a<1?0:-.6]}
+  function view(){if(S.sel===selWas)return;selWas=S.sel;const b=S.sel&&B.get(S.sel);if(b){G.t=[b.g[0],b.g[1]+.2,b.g[2]];G.r=W/H<1?11:9.5;G.ph=1.2;G.th=-b.g[0]*.045;hit(b)}else home()}
+  function hit(b){pul.uniforms.c.value.set(b.g[0],b.g[2]);pul.uniforms.hit.value=0}
+  const M4=new T.Matrix4(),Q=new T.Quaternion(),E=new T.Euler(),v3=new T.Vector3(),s3=new T.Vector3(),flat=new T.Quaternion().setFromEuler(new T.Euler(-Math.PI/2,0,0));
+  let lastT=0,raf=0,seen=true;
+  function frame(t){raf=0;const dt=Math.min(.05,(t-lastT)/1e3||.016);lastT=t;const ts=t/1e3,k=RM?1:1-Math.pow(.012,dt);
+    const drift=!RM&&t-touched>3500?Math.sin(ts*.16)*(S.sel?.35:.13):0;for(const q of['th','ph','r'])C[q]+=((q==='th'?G.th+drift:G[q])-C[q])*k;for(let i=0;i<3;i++)C.t[i]+=(G.t[i]-C.t[i])*k;
+    cam.position.set(C.t[0]+C.r*Math.sin(C.ph)*Math.sin(C.th),Math.max(.5,C.t[1]+C.r*Math.cos(C.ph)),C.t[2]+C.r*Math.sin(C.ph)*Math.cos(C.th));cam.lookAt(...C.t);
+    const gp=gl.geometry.attributes,sp=stem.geometry.attributes.position.array;
+    for(let i=0;i<MAX;i++){const b=order[i];if(!b){M4.makeScale(0,0,0);ball.setMatrixAt(i,M4);sh.setMatrixAt(i,M4);gp.sz.array[i]=0;sp.fill(0,i*6,i*6+6);continue}
+      const f=b.fly;let vis=1;if(f){const u=(t-f[1])/f[2];if(u<0){vis=0;b.p=f[0].slice()}else if(u>=1){b.fly=null;b.p=b.g.slice()}else{const e=1-Math.pow(1-u,2);for(let j=0;j<3;j++)b.p[j]=f[0][j]+(b.g[j]-f[0][j])*e;b.p[1]+=Math.abs(Math.sin(Math.PI*Math.min(1,u*1.55)))*f[3]*(1-u*.75)}}
+      const act=b.m.key===S.sel||b.m.key===hov;b.s+=(b.ts*(act?1.35:1)-b.s)*(RM?1:.14);const s=b.s*vis,y=b.p[1]+(b.m.real&&!f&&!RM?Math.sin(ts*1.3+b.rn*30)*.09:0);
+      E.set(ts*(f?9:.5)+b.rn*9,ts*(f?5:.35)+b.rn*20,b.rn*6);Q.setFromEuler(RM?E.set(b.rn*9,b.rn*20,0):E);M4.compose(v3.set(b.p[0],y,b.p[2]),Q,s3.set(s,s,s));ball.setMatrixAt(i,M4);
+      const z=s*(3.2-Math.min(1.2,y*.2));M4.compose(v3.set(b.p[0],.035,b.p[2]),flat,s3.set(z,z,z));sh.setMatrixAt(i,M4);tint.setXYZ(i,...b.c);
+      gp.position.setXYZ(i,b.p[0],y,b.p[2]);const lv=b.m.real?(act?.6:.3):.05;gp.col.setXYZ(i,b.c[0]*lv,b.c[1]*lv,b.c[2]*lv);gp.sz.array[i]=s*4.6;
+      const st=b.m.real&&s>.05&&!f;sp.set(st?[b.p[0],.04,b.p[2],b.p[0],y-s,b.p[2]]:[0,0,0,0,0,0],i*6)}
+    ball.instanceMatrix.needsUpdate=sh.instanceMatrix.needsUpdate=tint.needsUpdate=gp.position.needsUpdate=gp.col.needsUpdate=gp.sz.needsUpdate=stem.geometry.attributes.position.needsUpdate=true;
+    if(!RM){ptm.uniforms.t.value=ts;pul.uniforms.t.value=ts;r1.rotation.y=ts*.03;r2.rotation.y=-ts*.05;r3.rotation.y=ts*.16}pul.uniforms.hit.value=Math.min(9,pul.uniforms.hit.value+dt*.75);
+    const b=S.sel&&B.get(S.sel);lock.visible=pil.visible=!!b;if(b){lock.position.set(b.p[0],b.p[1],b.p[2]);lk[0].rotation.set(Math.PI/2+Math.sin(ts*.7)*.5,ts*.9,0);lk[1].rotation.set(.35,ts*.5,.2);lk[2].rotation.set(1.1,0,ts*1.3);pil.scale.y=b.p[1];pil.position.set(b.p[0],b.p[1]/2,b.p[2])}
+    ren.render(sc,cam);
+    const c=$('call'),h=(hov&&B.get(hov))||b;if(h&&!h.fly){const m=h.m,id=m.key+m.p[0].tg;if(c.dataset.k!==id){c.dataset.k=id;c.innerHTML=m.p.map(r=>`<div><span>${esc(r.player)}</span><b class="n">${pct(r.tg)}</b></div>`).join('')+(m.real?'':'<span class="ev">no real price yet</span>')}
+      c.hidden=false;v3.set(h.p[0],h.p[1]+h.s,h.p[2]).project(cam);const x=(v3.x+1)/2*W,y=(1-v3.y)/2*H;c.style.transform=`translate(${clamp(x-19,8,Math.max(8,W-c.offsetWidth-8))}px,${clamp(y-c.offsetHeight-30,8,H-60)}px)`}else c.hidden=true;
+    if(!RM&&seen&&!document.hidden)raf=requestAnimationFrame(frame)}
+  const wake=()=>{if(!raf&&(RM||seen))raf=requestAnimationFrame(frame)};
+  function size(){const r=el.getBoundingClientRect();W=r.width;H=r.height;const d=Math.min(2,devicePixelRatio||1);ren.setPixelRatio(d);ren.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();ptm.uniforms.px.value=d*H/700;if(!S.sel)home();else{selWas=null;view()}wake()}
+  new ResizeObserver(size).observe(el);new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)wake()}).observe(el);document.addEventListener('visibilitychange',wake);
+  /* pointer */
+  const pick=(x,y,rad)=>{let o=null,bd=rad*rad;for(const b of order){if(b.s<.05)continue;v3.set(...b.p).project(cam);if(v3.z>1)continue;const d=((v3.x+1)/2*W-x)**2+((1-v3.y)/2*H-y)**2,e=b.m.real?d:d*2;if(e<bd){bd=e;o=b}}return o};
+  const pp=new Map();let mv=0,pd=0;const loc=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+  cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pp.set(e.pointerId,[e.clientX,e.clientY]);mv=0;pd=0};
+  cv.onpointermove=e=>{const p=pp.get(e.pointerId);if(!p){if(e.pointerType==='mouse'){const o=pick(...loc(e),24);hov=o&&o.m.key;cv.style.cursor=o?'pointer':'';if(RM)wake()}return}const dx=e.clientX-p[0],dy=e.clientY-p[1];pp.set(e.pointerId,[e.clientX,e.clientY]);mv+=Math.abs(dx)+Math.abs(dy);touched=performance.now();
+    if(pp.size===2){const[a,b]=[...pp.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pd)G.r=clamp(G.r*pd/d,5,52);pd=d}else{G.th-=dx*.006;G.ph=clamp(G.ph-dy*.005,.18,1.5)}wake()};
+  cv.onpointerup=e=>{const tap=pp.has(e.pointerId)&&mv<7&&pp.size===1;pp.delete(e.pointerId);if(!tap)return;const o=pick(...loc(e),e.pointerType==='mouse'?26:34);if(o){hov=null;openM(o.m.key,undefined,!wide());if(!wide())toast('Details are just below')}else if(S.sel){S.sel=null;render(true)}};
+  cv.onpointercancel=e=>pp.delete(e.pointerId);cv.onpointerleave=()=>{hov=null};
+  cv.addEventListener('wheel',e=>{if(!wide()&&!e.ctrlKey)return;e.preventDefault();G.r=clamp(G.r*Math.exp(e.deltaY*.0011),5,52);touched=performance.now();wake()},{passive:false});
+  const zm=f=>{G.r=clamp(G.r*f,5,52);wake()};$('zin').onclick=()=>zm(.75);$('zout').onclick=()=>zm(1.33);$('zres').onclick=()=>{if(S.sel){S.sel=null;render(true)}home();wake()};
+  size();C.r=62;C.ph=.55;C.th=-.9;if(RM)Object.assign(C,{...G,t:G.t.slice()});
+  return{sync,pulse:k=>{const b=B.get(k);if(b){hit(b);b.fly=[b.p.slice(),performance.now(),900,3]}},dbg:{B,cam}};
 }
-function result(t){const w=D.results[t.key];if(t.res)return t.res;if(!w)return null;if(w==='void')return'void';const ws=String(w).toLowerCase(),me=String(t.player).toLowerCase();return ws===me||ws.split(' ').pop()===me.split(' ').pop()?'won':'lost'}
-function profit(t,r){return r==='won'?t.stake/t.price-t.stake:r==='lost'?-t.stake:0}
-function myTails(){
-  let w=0,l=0,p=0,risk=0,ed=0;LOG.forEach(t=>{const r=result(t);if(r==='won')w++;if(r==='lost')l++;if(r==='won'||r==='lost'){p+=profit(t,r);risk+=t.stake}ed+=t.edge||0});
-  $('stats').innerHTML=[[w+'–'+l,'record'],[usd(p),'profit',p>=0?'pos':'neg'],[risk?sg(p/risk):'—','return on stakes'],[LOG.length?sg(ed/LOG.length):'—','avg edge when tailed']].map(([v,k,c])=>`<div class="frame stat"><b class="num ${c||''} glow">${v}</b><span>${k}</span></div>`).join('');
-  const done=LOG.filter(t=>{const r=result(t);return r==='won'||r==='lost'}).slice().reverse();
-  let cum=0;const curve=done.map(t=>cum+=profit(t,result(t)));
-  const lgs={};done.forEach(t=>{const k=t.tour||'Other';const x=lgs[k]||(lgs[k]={w:0,l:0,p:0});result(t)==='won'?x.w++:x.l++;x.p+=profit(t,result(t))});
-  const extra=done.length>1?(()=>{const mn=Math.min(0,...curve),mx=Math.max(0,...curve),H=90,W=400;const y=v=>H-6-(v-mn)/Math.max(0.01,mx-mn)*(H-12);
-    const d=curve.map((v,i)=>(i?'L':'M')+(i/(curve.length-1)*W).toFixed(1)+' '+y(v).toFixed(1)).join('');
-    return `<div class="frame" style="padding:12px;margin-bottom:10px"><div class="calkey"><span>Profit over your settled tails</span><span class="${cum>=0?'pos':'neg'}">${usd(cum)}</span></div><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:${H}px"><line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="rgba(95,227,255,.2)" stroke-dasharray="4 4"/><path d="${d}" fill="none" stroke="${cum>=0?'#5fe3ff':'#ff6b6b'}" stroke-width="2.2" style="filter:drop-shadow(0 0 4px ${cum>=0?'#5fe3ff':'#ff6b6b'})"/></svg>
-    <div class="calkey" style="margin-top:6px">${Object.entries(lgs).map(([k,x])=>`<span>${esc(k)}: ${x.w}–${x.l} <b class="${x.p>=0?'pos':'neg'}">${usd(x.p)}</b></span>`).join('')}</div></div>`})():'';
-  $('log').innerHTML=extra+(LOG.length?LOG.map(t=>{const r=result(t);return `<div class="frame row"><div><div class="p">${esc(t.player)} <span class="s">vs ${esc(t.opp)}</span></div><div class="s">${usd(t.stake)} at ${pct(t.price)} · edge ${sg(t.edge)}</div></div>
-    <div class="r ${r||''}">${r==='won'?'WON '+usd(profit(t,r)):r==='lost'?'LOST '+usd(t.stake):r==='void'?'VOID':'PENDING'}</div>
-    ${r?'':`<div class="acts"><button class="btn" data-a="won" data-id="${t.id}">Mark won</button><button class="btn" data-a="lost" data-id="${t.id}">Mark lost</button><button class="btn" data-a="del" data-id="${t.id}">Remove</button></div>`}</div>`}).join(''):'<div class="frame empty">No tails logged yet. Tap "I tailed this" on a target after you place it on Tailgate.</div>');
-  $('log').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=LOG.findIndex(t=>t.id==b.dataset.id);if(i<0)return;if(b.dataset.a==='del')LOG.splice(i,1);else LOG[i].res=b.dataset.a;saveLog();myTails()});
-}
-function status(){const u=D.updated?new Date(D.updated):null;const n=new Set(D.rows.map(r=>r.key)).size;const pr=new Set(D.rows.filter(r=>r.fair!=null).map(r=>r.key)).size;
-  $('status').innerHTML=u?`<span><i></i>Online</span><span>${n} match${n==1?'':'es'} tracked</span><span>${pr} priced</span><span>Updated ${u.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}</span><span><a href="index.html">Jarvis</a></span>`:`<span><i style="background:var(--hot);box-shadow:0 0 8px var(--hot)"></i>Waiting for first scan</span><span><a href="index.html">Jarvis</a></span>`}
-function ticker(){const rs=D.rows.filter(r=>!r.live&&r.tg!=null);const items=rs.length?rs.map(r=>`<span><b>${esc(r.player.toUpperCase())}</b> ${pct(r.tg)} → FAIR ${pct(r.fair)} <span class="${r.edge>=0.05?'hotc':r.edge>=0?'up':''}">${sg(r.edge)}</span></span>`):['<span>SCANNING POLYMARKET TENNIS</span>','<span>PINNACLE FAIR PRICES ONLINE</span>','<span>NEXT SCAN IN 15 MIN</span>'];
-  const h=items.join('');$('tick').innerHTML=h+h;$('tick').style.animationDuration=Math.max(20,items.length*6)+'s'}
-function calib(){const c=D.calib||{buckets:[],matches:0};const box=$('cal');
-  if(!c.matches){box.innerHTML='<div class="empty" style="padding:4px 0"><b>Collecting results.</b> The desk records the last price before every match and grades it when it finishes. The first numbers show up after a few hours; it needs a few days of matches to say anything reliable.</div>';return}
-  box.innerHTML=`<div class="calkey"><span><i style="background:rgba(216,246,255,.55)"></i>Tailgate price</span><span><i style="background:var(--holo)"></i>How often they won</span><span>${c.matches} matches graded</span></div>`+
-  c.buckets.map(b=>{const e=b.win_rate/b.avg_price-1;return `<div class="calrow"><span class="num">${Math.round(b.lo*100)}–${Math.round(b.hi*100)}%${b.live?'<span class="livepick">LIVE</span>':''}</span>
-   <div class="calbars"><i style="width:${b.avg_price*100}%"></i><b class="${e<0?'neg':''}" style="width:${b.win_rate*100}%"></b></div>
-   <div class="r ${e>=0?'pos':'neg'}">${sg(e)}<span>${b.won}/${b.n} won</span></div></div>`}).join('')}
-function render(){ticker();status();calib();movers();if(first)filters();edgeCards();allMatches();myTails();first=false}
-async function load(){try{const r=await fetch('tennis.json?t='+Date.now(),{cache:'no-store'});if(r.ok)D=await r.json()}catch(e){}render()}
-addEventListener('claude:export',e=>e.detail.setRows('#log',LOG.map(t=>({Player:t.player,Opponent:t.opp,Stake:t.stake,Price:t.price,Edge:t.edge,Result:result(t)||'pending'}))));
-load();setInterval(()=>{if(!document.querySelector('.tail input:focus'))load()},120000);
+
 }
 </script>
 </body>

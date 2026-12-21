@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-21T03:53:46+00:00",
+ "updated": "2026-12-21T04:04:29+00:00",
  "last_scan": "2026-12-20T23:48:07+00:00",
  "unit": 4.0,
- "bankroll": 207.91,
+ "bankroll": 208.75,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -225,7 +225,7 @@
    "min_odds": 1.44,
    "start": "2026-12-21T01:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2cf41dbd-6bf9-46e3-8bd2-cb492cd7007a&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -390,12 +390,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 78,
+   "won": 79,
    "lost": 58,
    "push": 0,
-   "open": 13,
-   "units": -1.74,
-   "dollars": -6.96,
+   "open": 12,
+   "units": -1.57,
+   "dollars": -6.29,
    "clv": -0.0138,
    "clv_n": 128
   },
@@ -411,6 +411,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Golden State Warriors",
+   "event": "Golden State Warriors @ Milwaukee Bucks",
+   "sport": "NBA",
+   "odds": 1.67,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-21T01:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Nashville Predators",
@@ -650,16 +660,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-18T01:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "New Jersey Devils",
-   "event": "Toronto Maple Leafs @ New Jersey Devils",
-   "sport": "NHL",
-   "odds": 1.47,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-18T00:40:00+00:00"
   }
  ],
  "rules": {
@@ -670,9 +670,9 @@
    "on": true
   },
   "basketball": {
-   "n": 179,
-   "roi": -0.076,
-   "clv": -0.0022,
+   "n": 180,
+   "roi": -0.0718,
+   "clv": -0.0005,
    "on": false
   },
   "tennis": {
@@ -4205,8 +4205,8 @@
    "odds": 1.67,
    "units": 0.25,
    "edge": -0.0058,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.167,
    "clv": 0.2328,
    "start": "2026-12-21T01:10:00+00:00"
   },

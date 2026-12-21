@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-21T02:52:27+00:00",
+ "updated": "2026-12-21T03:00:33+00:00",
  "last_scan": "2026-12-20T23:48:07+00:00",
  "unit": 4.0,
  "bankroll": 206.17,
@@ -333,7 +333,7 @@
    "to_win": 0.88,
    "min_odds": 1.89,
    "start": "2026-12-21T03:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717508&selectionId=42154131",
@@ -4505,55 +4505,6 @@
   "n_bets": 22
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UC Irvine Anteaters @ Hawai'i Rainbow Warriors",
-   "pick": "Hawai'i Rainbow Warriors",
-   "opp": "UC Irvine Anteaters",
-   "start": "2026-12-21T03:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.88,
-   "prob": 0.5301,
-   "edge": -0.0033,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 1.76,
-   "tier": "card",
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give Hawai'i Rainbow Warriors a 53% chance to win (UC Irvine Anteaters 47%).",
-    "Hawai'i Rainbow Warriors: 7-3, 6-1 at home, 77.5 pts/game, top: Zack Davidson 14.6 PPG.",
-    "UC Irvine Anteaters: 8-3, 1-1 on the road, 80.9 pts/game, top: Jovan Jester Jr. 12.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717508&selectionId=42154131",
-   "prices": {
-    "FanDuel": 1.88,
-    "DraftKings": 1.83,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717508&selectionId=42154131",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87762276_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8dc3ab51-6261-4b8b-ad75-9ee70398aee4&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.88,
-    0.5301
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.88,
-     0.5301
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Indiana Pacers @ Los Angeles Clippers",

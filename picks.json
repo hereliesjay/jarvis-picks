@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-21T20:11:05+00:00",
+ "updated": "2026-12-21T20:31:14+00:00",
  "last_scan": "2026-12-21T19:37:01+00:00",
  "unit": 4.0,
  "bankroll": 206.25,
@@ -4433,7 +4433,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "9536629c7d2edf902f2dd7eac0729c35|Los Angeles Clippers",
+    "sport": "NBA",
+    "event": "Denver Nuggets @ Los Angeles Clippers",
+    "pick": "Los Angeles Clippers",
+    "start": "2026-12-22T03:40:00+00:00",
+    "book": "DraftKings",
+    "odds": 4.2,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754841_1",
+    "edge": -0.1802,
+    "fair_odds": 5.12,
+    "pm_odds": 5.0,
+    "cash": 524,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 14,
+      "pnl": 5640748,
+      "roi": 0.007,
+      "month": 0,
+      "cash": 524,
+      "ts": 1797885005
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4636,8 +4664,8 @@
     "month": 291951
    }
   ],
-  "checked": 1797883844.4602265,
-  "n_bets": 11
+  "checked": 1797885055.330834,
+  "n_bets": 10
  },
  "games": [
   {

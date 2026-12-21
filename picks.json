@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-21T00:03:52+00:00",
+ "updated": "2026-12-21T00:07:31+00:00",
  "last_scan": "2026-12-20T23:48:07+00:00",
  "unit": 4.0,
  "bankroll": 206.14,
@@ -4298,35 +4298,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "b1721a91fff98ad0e9ea93c9efdff72e|Milwaukee Bucks",
-    "sport": "NBA",
-    "event": "Golden State Warriors @ Milwaukee Bucks",
-    "pick": "Milwaukee Bucks",
-    "start": "2026-12-21T01:10:00+00:00",
-    "book": "theScore Bet",
-    "odds": 3.15,
-    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3888e320-af65-40b2-ad58-9880b64411cd&odds_numerator[0]=2&odds_denominator[0]=1",
-    "edge": -0.0837,
-    "fair_odds": 3.44,
-    "pm_odds": 3.09,
-    "cash": 898,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 14,
-      "pnl": 5482061,
-      "roi": 0.0068,
-      "month": 1277702,
-      "cash": 898,
-      "ts": 1797809819
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4529,8 +4501,8 @@
     "month": 0
    }
   ],
-  "checked": 1797810396.7333028,
-  "n_bets": 28
+  "checked": 1797811618.662415,
+  "n_bets": 23
  },
  "games": [
   {

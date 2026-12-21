@@ -246,7 +246,7 @@ function vMatches(){const m=S.sel&&byKey(S.sel);if(m)return vMatch(m);
   return `<h2>${tg.length?`${tg.length} target${tg.length>1?'s':''} right now`:`${real.length} matches you can price right now`}</h2>
   <p class="lead">${tg.length?'Tailgate is charging less than these players\' measured chance.':`Another ${up.length-real.length} are listed but have no real price yet. No proven edges so far: <button class="link" data-tab="accuracy">see why</button>`}</p>
   ${tg.map(r=>`<button class="calc" style="width:100%;margin-top:10px;border:2px solid var(--ball)" data-open="${esc(r.key)}" data-side="${r.side}"><b class="n big up">+${(r.edge*100).toFixed(1)}%</b><br><b>${esc(r.player)}</b> at ${pct(r.tg)}, worth ${pct(r.fair)}<br><span class="ev">Based on ${esc(r.src)}</span></button>`).join('')}
-  <div class="two" style="margin-top:16px"><input class="field" id="q" type="search" placeholder="Player or tournament" aria-label="Search player or tournament" value="${esc(S.q)}">
+  <div class="two" style="margin-top:16px"><input class="field" id="q" type="search" placeholder="Search" aria-label="Search player or tournament" value="${esc(S.q)}">
   <select class="field" id="sort" aria-label="Sort matches">${[['time','Starting soon'],['money','Most traded'],['close','Closest match'],['fav','Biggest favourite'],['move','Biggest move']].map(([v,t])=>`<option value="${v}"${S.sort===v?' selected':''}>${t}</option>`).join('')}</select></div>
   <div class="bar one">${lgs.length>2?lgs.map(l=>`<button class="chip" data-lg="${esc(l)}" aria-pressed="${S.lg===l}">${esc(l)}</button>`).join(''):''}<button class="chip" data-f="real" aria-pressed="${S.real}">Real prices</button><button class="chip" data-f="soon" aria-pressed="${S.soon}">Next 2h</button><button class="chip" data-f="star" aria-pressed="${S.star}">Starred</button></div>
   <div id="list">${listHtml(list)}</div>
@@ -268,7 +268,7 @@ function vMatch(m){const i=S.side,r=m.p[i],q=S.read??Math.round((m.f?m.f[i]:.5)*
   ${m.h.length>1?`<h3>${esc(last(r.player))}'s price so far</h3>${Math.max(...m.h.map(p=>p.p))-Math.min(...m.h.map(p=>p.p))<.012?`<p class="lead" style="margin:0">Hasn't moved since ${at(m.h[0].t)}.</p>`:'<div class="plot" id="plot"></div>'}`:''}
   <div class="dock">${r.tg?`<button class="btn" data-log ${open_(m)?'':'disabled'}>I tailed ${esc(last(r.player))}</button><button class="btn alt" data-combo>${inC?'In combo ✓':'+ Combo'}</button>`:''}<button class="btn alt" data-copy aria-label="Copy the player name to search on Tailgate">Copy name</button></div>`}
 function calc(){const m=byKey(S.sel),e=$('calc');if(!m||!e)return;const p=m.p[S.side].tg,st=S.stake||0,win=st/p-st,q=(S.read??Math.round(m.f[S.side]*100))/100,ev=st*(q/p-1);
-  e.innerHTML=`<b class="n big up">+${usd(win)}</b> <span class="dim">if ${esc(last(m.p[S.side].player))} wins, ${usd(-st)} if not</span><p class="lead" style="margin-top:8px">${q>p+.005?`At ${pct(q)} this bet earns <b class="up">${usd(ev)} on average</b>, if your read is right.`:`You need ${esc(last(m.p[S.side].player))} to win more than <b>${(p*100).toFixed(0)}%</b> of the time. At ${pct(q)} it loses <b class="down">${usd(Math.abs(ev))} on average</b>.`}</p>`;
+  e.innerHTML=`<b class="n big up">+${usd(win)}</b> <span class="dim">if ${esc(last(m.p[S.side].player))} wins, ${usd(-st)} if not</span><p class="lead" style="margin-top:8px">${q>p+.005?`At ${pct(q)} this bet earns <b class="up">${usd(ev)} on average</b>, if your read is right.`:Math.abs(ev)<.005?`At ${pct(q)} this bet breaks even. It only makes money if ${esc(last(m.p[S.side].player))} wins more often than that.`:`You need ${esc(last(m.p[S.side].player))} to win more than <b>${(p*100).toFixed(0)}%</b> of the time. At ${pct(q)} it loses <b class="down">${usd(Math.abs(ev))} on average</b>.`}</p>`;
   const v=$('readv');if(v)v.textContent=Math.round(q*100)+'%'}
 
 /* line chart with a readout under the pointer */
@@ -448,7 +448,7 @@ function makeStage(){
   /* camera */
   const pp=new Map();
   const C={th:0,ph:1.0,r:30,t:[0,1,0]},G={th:0,ph:1.0,r:30,t:[0,1,0]};let selWas=null,touched=0;
-  function home(){const a=W/H;G.th=a<1?.5:.2;G.ph=a<1?.86:1.02;G.r=clamp(40/Math.min(a,1.6),26,47);G.t=[0,a<1?.4:1.2,a<1?0:-.6]}
+  function home(){const a=W/H;G.th=a<1?.16:.2;G.ph=a<1?.86:1.02;G.r=clamp(40/Math.min(a,1.6),26,50);G.t=[0,a<1?.4:1.2,a<1?0:-.6]}
   function view(){if(S.sel===selWas)return;selWas=S.sel;const b=S.sel&&B.get(S.sel);if(b){G.t=[b.g[0],b.g[1]+.2,b.g[2]];G.r=W/H<1?15:13.5;G.ph=1.12;G.th=-b.g[0]*.03;hit(b)}else home()}
   function hit(b){pul.uniforms.c.value.set(b.g[0],b.g[2]);pul.uniforms.hit.value=0}
   const M4=new T.Matrix4(),Q=new T.Quaternion(),E=new T.Euler(),v3=new T.Vector3(),s3=new T.Vector3(),flat=new T.Quaternion().setFromEuler(new T.Euler(-Math.PI/2,0,0));

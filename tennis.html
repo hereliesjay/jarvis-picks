@@ -78,7 +78,7 @@ h1{font-size:clamp(30px,4vw,46px);line-height:1;font-weight:800;font-stretch:112
 
 <style>
 .side{background:var(--panel);display:flex;flex-direction:column;height:100%;overflow:hidden;border-left:3px solid var(--text)}
-nav{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ground);flex:none}
+nav{display:grid;grid-template-columns:repeat(5,1fr);background:var(--ground);flex:none}
 nav button{padding:14px 4px 12px;text-align:center;font-weight:600;font-size:15px;color:var(--dim);border-bottom:3px solid transparent;position:relative}
 nav button:hover{color:var(--text)}
 nav button[aria-selected=true]{color:var(--text);border-color:var(--ball)}
@@ -165,6 +165,10 @@ details{margin-top:18px;border-top:1px solid var(--rule)}summary{cursor:pointer;
 }
 @media(max-width:380px){nav em{display:none}}
 
+.shp{display:block;margin-top:5px;color:var(--ball);font-size:14px;font-weight:600}
+.sb{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;text-align:left;padding:13px 0;border-bottom:1px solid var(--rule);align-items:center}.sb .ev,.sb b{display:block}.sb>span:first-child b{font-size:17px}.sb .px{text-align:right}.sb .px .n{font-size:20px;font-weight:700}.sb .px i{font-style:normal;color:var(--dim);font-weight:400}.sb .px b{font-size:14px}.sb:hover>span:first-child b{color:var(--ball)}
+.ht{width:100%;border-collapse:collapse}.ht th,.ht td{padding:9px 4px;text-align:right;border-bottom:1px solid var(--rule);font-weight:500}.ht th{color:var(--dim);font-size:14px}.ht th:first-child{text-align:left}.ht td{font-size:17px}
+.ac{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--rule)}.ac>b{font-size:17px;overflow-wrap:anywhere}.ac .r{text-align:right}
 .view.in{animation:in .22s cubic-bezier(.2,.7,.3,1)}@keyframes in{from{opacity:0;transform:translateY(8px)}}
 .chip,.btn,.sm,.duel button,.rowm,nav button,.x{transition:background-color .15s,border-color .15s,color .15s,transform .12s}
 .btn:active,.chip:active,.sm:active,.duel button:active{transform:scale(.97)}
@@ -180,7 +184,8 @@ button,input,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent
 <aside class="side">
   <nav role="tablist" aria-label="Sections">
     <button role="tab" data-tab="matches">Matches</button>
-    <button role="tab" data-tab="combo">Combo</button>
+    <button role="tab" data-tab="sharps">Sharps</button>
+   <button role="tab" data-tab="combo">Combo</button>
     <button role="tab" data-tab="accuracy">Accuracy</button>
     <button role="tab" data-tab="tails">My tails</button>
   </nav>
@@ -210,6 +215,12 @@ function shape(){
     const hr=h.filter(p=>p.t>=(h.length?h[h.length-1].t:0)-75*6e4);
     return{key:a.key,p:v,real,f,h,move:hr.length>1?hr[hr.length-1].p-hr[0].p:0,start:Date.parse(a.start),vol:a.vol||0,lg:a.kind==='Table tennis'?'Table tennis':(a.tour||'Tennis'),ev:/:/.test(a.title||'')&&!/^UTR:/.test(a.title)?a.title.split(':')[0]:(a.tour||'Tennis'),cut:real?a.tg+b.tg-1:null}})
 }
+const SH=()=>D.sharps||null,acc=w=>(SH()?.accs||[]).find(a=>a.w===w);
+const sharpOn=k=>(SH()?.bets||[]).filter(b=>b.key===k&&acc(b.w));
+/* is their price still there? their long-run edge says how much room you have */
+function late(b){const m=byKey(b.key),r=m&&m.p[b.side],a=acc(b.w);if(!r||!r.tg||r.thin)return['mid','No real price now'];const g=r.tg-b.price,e=a.edge;return g<=Math.max(.005,e*.5)?['ok','Still their price']:g<=e?['mid','Close call']:['bad','Too late']}
+const shortN=n=>{n=String(n);return n.length>18?n.slice(0,16)+'…':n};
+const ago=t=>{const m=Math.max(0,Math.round((now()/1e3-t)/60));return m<60?m+' min ago':m<2880?Math.round(m/60)+'h ago':Math.round(m/1440)+' days ago'};
 const byKey=k=>M.find(m=>m.key===k);
 const open_=m=>m.start>now();
 function clock(ms){const s=Math.max(0,Math.floor(ms/1e3)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return h>=24?Math.floor(h/24)+'d '+h%24+'h':h?h+'h '+String(m).padStart(2,'0')+'m':m+':'+String(s%60).padStart(2,'0')}
@@ -226,6 +237,8 @@ function settle(){let ch=false;for(const t of LOG){const r=result(t);if(r&&!t.re
 function luck(){const d=LOG.filter(t=>['won','lost'].includes(result(t))&&t.price>0&&t.price<1);if(d.length<5)return{n:d.length};
   let dp=[1];for(const t of d){const q=dp.concat(0);for(let i=0;i<q.length;i++)q[i]=(dp[i]||0)*(1-t.price)+(i?dp[i-1]*t.price:0);dp=q}
   const w=d.filter(t=>result(t)==='won').length;return{n:d.length,w,exp:d.reduce((a,t)=>a+t.price,0),p:dp.slice(w).reduce((a,b)=>a+b,0)}}
+function people(){const g={};for(const t of LOG){if(!t.who)continue;const k=t.who.trim().toLowerCase();if(!k)continue;const p=g[k]||(g[k]={who:t.who.trim(),n:0,w:0,exp:0,u:0,pend:0}),r=result(t);if(r==='won'||r==='lost'){p.n++;p.w+=r==='won';p.exp+=t.price;p.u+=gain(t,r)}else if(!r)p.pend++}
+  return Object.values(g).sort((a,b)=>(b.w-b.exp)-(a.w-a.exp)||b.n-a.n)}
 let tT;function toast(s){const e=$('toast');e.textContent=s;e.classList.add('on');clearTimeout(tT);tT=setTimeout(()=>e.classList.remove('on'),3200)}
 function logTail(o){LOG.unshift({id:Date.now(),res:null,edge:null,fair:null,...o});store('td_log',LOG);nav()}
 
@@ -238,7 +251,7 @@ const money=v=>v>=1000?'$'+(v/1000).toFixed(v>=1e4?0:1)+'k traded':v>0?'$'+Math.
 function rowHtml(m){const[a,b]=m.p,fa=m.real&&m.f[0]>=.5,left=m.start-now();
   return `<div class="rowm"><button class="go" data-open="${esc(m.key)}"><span class="t"><b class="n" data-cd="${m.start}">${clock(left)}</b>${at(m.start)}</span><span>
    <span class="pl ${fa?'fav':''}"><span>${esc(a.player)}</span><b class="n">${pct(a.tg)}</b></span><span class="pl ${m.real&&!fa?'fav':''}"><span>${esc(b.player)}</span><b class="n">${pct(b.tg)}</b></span>
-   ${m.real?`<span class="tug"><i style="width:${m.f[0]*100}%"></i><i style="flex:1"></i></span>`:''}<span class="ev">${esc(m.ev)} · ${m.real?money(m.vol):'no real price yet'}${Math.abs(m.move)>=.03?` · <b class="up">${esc(last(m.p[m.move>0?0:1].player))} up ${Math.round(Math.abs(m.move)*100)} pts</b>`:''}</span></span></button>
+   ${m.real?`<span class="tug"><i style="width:${m.f[0]*100}%"></i><i style="flex:1"></i></span>`:''}<span class="ev">${esc(m.ev)} · ${m.real?money(m.vol):'no real price yet'}${Math.abs(m.move)>=.03?` · <b class="up">${esc(last(m.p[m.move>0?0:1].player))} up ${Math.round(Math.abs(m.move)*100)} pts</b>`:''}</span>${sharpOn(m.key).slice(0,1).map(b=>`<span class="shp">${esc(shortN(b.name))} is on ${esc(last(m.p[b.side].player))}</span>`).join('')}</span></button>
    <button class="star" data-star="${esc(m.key)}" aria-pressed="${STAR.has(m.key)}" aria-label="Star this match">${STARI}</button></div>`}
 
 function vMatches(){const m=S.sel&&byKey(S.sel);if(m)return vMatch(m);
@@ -264,12 +277,26 @@ function vMatch(m){const i=S.side,r=m.p[i],q=S.read??Math.round((m.f?m.f[i]:.5)*
   <div class="duel">${m.p.map((x,j)=>`<button data-side="${j}" aria-pressed="${i===j}"><span class="nm">${esc(x.player)}</span><span class="pc n">${pct(x.tg)}</span><small>${x.tg?`$1 pays ${usd(1/x.tg)}`:'no price'}${x.rec?`, ${x.rec[0]}–${x.rec[1]} here`:''}</small></button>`).join('')}</div>
   ${r.tg?`<div class="calc" style="margin-top:12px"><div id="calc"></div><div class="stk"><span class="dim">Stake</span>${[1,2,5,10].map(v=>`<button class="chip" data-stake="${v}" aria-pressed="${S.stake===v}">$${v}</button>`).join('')}<input class="field" id="stake" type="number" inputmode="decimal" min="0.1" step="0.1" value="${S.stake}" aria-label="Stake in dollars"></div>
    <label for="read">How often do you think ${esc(last(r.player))} wins? <b class="n" id="readv" style="color:var(--text)">${q}%</b></label><input id="read" type="range" min="1" max="99" value="${q}"></div>`:''}
+  ${sharpOn(m.key).length?`<h3>Sharps on this match</h3>${sharpOn(m.key).map(betHtml).join('')}`:''}
+  ${r.tg&&open_(m)?`<h3><label for="who">Whose pick is it?</label></h3><input class="field" id="who" list="whos" maxlength="40" autocomplete="off" placeholder="Name on Tailgate" value="${esc(S.who||'')}"><datalist id="whos">${people().map(p=>`<option value="${esc(p.who)}">`).join('')}</datalist><p class="fine" style="margin-top:6px">Leave it empty if it was your own idea. My tails keeps a record for each person.</p>`:''}
   <h3>Is this price worth trusting?</h3><div class="check">${checks(m,i).map(([k,t])=>`<div>${ICON[k]}<span>${t}</span></div>`).join('')}</div>
   ${m.h.length>1?`<h3>${esc(last(r.player))}'s price so far</h3>${Math.max(...m.h.map(p=>p.p))-Math.min(...m.h.map(p=>p.p))<.012?`<p class="lead" style="margin:0">Hasn't moved since ${at(m.h[0].t)}.</p>`:'<div class="plot" id="plot"></div>'}`:''}
   <div class="dock">${r.tg?`<button class="btn" data-log ${open_(m)?'':'disabled'}>I tailed ${esc(last(r.player))}</button><button class="btn alt" data-combo>${inC?'In combo ✓':'+ Combo'}</button>`:''}<button class="btn alt" data-copy aria-label="Copy the player name to search on Tailgate">Copy name</button></div>`}
 function calc(){const m=byKey(S.sel),e=$('calc');if(!m||!e)return;const p=m.p[S.side].tg,st=S.stake||0,win=st/p-st,q=(S.read??Math.round(m.f[S.side]*100))/100,ev=st*(q/p-1);
   e.innerHTML=`<b class="n big up">+${usd(win)}</b> <span class="dim">if ${esc(last(m.p[S.side].player))} wins, ${usd(-st)} if not</span><p class="lead" style="margin-top:8px">${q>p+.005?`At ${pct(q)} this bet earns <b class="up">${usd(ev)} on average</b>, if your read is right.`:Math.abs(ev)<.005?`At ${pct(q)} this bet breaks even. It only makes money if ${esc(last(m.p[S.side].player))} wins more often than that.`:`You need ${esc(last(m.p[S.side].player))} to win more than <b>${(p*100).toFixed(0)}%</b> of the time. At ${pct(q)} it loses <b class="down">${usd(Math.abs(ev))} on average</b>.`}</p>`;
   const v=$('readv');if(v)v.textContent=Math.round(q*100)+'%'}
+
+const VI={ok:'up',mid:'',bad:'down'};
+function betHtml(b){const m=byKey(b.key),a=acc(b.w),[k,t]=late(b),r=m&&m.p[b.side];if(!m)return'';return `<button class="sb" data-open="${esc(b.key)}" data-side="${b.side}"><span><b>${esc(r.player)}</b><span class="ev">${esc(shortN(b.name))} put $${b.cash.toLocaleString()} on, ${ago(b.ts)}</span></span><span class="px"><span class="n">${pct(b.price)} <i>›</i> ${pct(r.tg)}</span><b class="${VI[k]}">${t}</b></span></button>`}
+function vSharps(){const s=SH();if(!s)return`<h2>Sharps are loading</h2><p class="lead">Your PC checks Polymarket accounts every 15 minutes. They'll show up after its next run.</p>`;
+  const bs=s.bets.filter(b=>{const m=byKey(b.key);return m&&open_(m)&&acc(b.w)}),ok=bs.filter(b=>late(b)[0]==='ok').length,L=s.all||{n:0};
+  return `<h2>${s.accs.length?`${s.accs.length} account${s.accs.length>1?'s':''} on trial`:'No account stands out yet'}</h2>
+  <p class="lead">I scored ${(s.checked||0).toLocaleString()} regular tennis bettors on Polymarket over ${(s.matches||0).toLocaleString()} matches. ${s.scan.stood_out||0} stood out, and about ${s.scan.by_luck||0} would by luck alone. So some of these are good and some are just lucky.</p>
+  <h3>${bs.length?`On right now${ok?`, ${ok} still at their price`:''}`:'On right now'}</h3>${bs.length?'':'<p class="lead" style="margin:0">None of them has a bet on an upcoming match. This refreshes every 15 minutes.</p>'}
+  ${bs.length?`<div class="sbs">${bs.map(betHtml).join('')}</div><p class="fine">First number is what they paid, second is what you'd pay now. "Too late" means the price has used up their usual advantage.</p>`:''}
+  ${s.accs.length?`<h3>Does copying them work?</h3><p class="lead" style="margin:0">${L.n?`Since this desk started following them live: <b>${L.won} of ${L.n}</b> won, against <b>${L.exp.toFixed(1)}</b> expected at the prices you'd have got. A flat $1 on each is <b class="${L.units<0?'down':'up'}">${L.units<0?'down':'up'} ${usd(Math.abs(L.units))}</b>.${L.n<100?` Wait for about 100 before trusting it.`:''}`:'Not proven. When I tested this on past matches, copying the standout accounts afterwards only about broke even. The live test started today, using the prices you\'d really have got. Watch it before you put money behind them.'}</p>
+  <h3>The accounts</h3>${s.accs.map(a=>`<div class="ac"><b>${esc(a.name)}</b><b class="n r up">+${(a.roi*100).toFixed(1)}%</b><span class="ev">Won ${a.won} of ${a.n}, prices expected ${Math.round(a.exp)}</span><span class="ev r">if you'd copied</span>${a.live.n?`<span class="ev" style="grid-column:1/-1">Live so far: ${a.live.won} of ${a.live.n}, ${a.live.units<0?'down':'up'} ${usd(Math.abs(a.live.units))} on $1 bets</span>`:''}</div>`).join('')}`:''}
+  <h3>How they're picked</h3><p class="lead" style="margin:0">Every account is scored on its bets before the match starts, at the price you'd have paid copying it 20 minutes later. It needs 50 or more matches and a result well past luck. Accounts that only bet minutes before the start are left out, because you couldn't copy them. Bet size and total winnings count for nothing.</p>`}
 
 /* line chart with a readout under the pointer */
 function line(el,pts,{h=150,fmt,label,zero,col='#e2fb4a',lo,hi}){if(!el||pts.length<2)return;const W=el.clientWidth||400,L=40,R=10,T=10,B=22;let a=lo??Math.min(...pts.map(p=>p.y)),b=hi??Math.max(...pts.map(p=>p.y));if(zero){a=Math.min(a,0);b=Math.max(b,0)}const pd=Math.max((b-a)*.15,zero?.5:.02);a-=pd;b+=pd;
@@ -302,7 +329,10 @@ function vAcc(){const c=D.calib||{matches:0,buckets:[]},b=c.buckets||[],fv=b.fil
   ${c.matches?`<h3>Price against what really happened</h3><div class="plot" id="cal"></div><p class="lead">Dots on the dashed line mean the price was right. Above it, players won more than they were priced. The thin bars show how much luck could still be hiding, so short bars are what you're waiting for.</p>
   <h3>Favourites so far</h3><p class="lead" style="margin:0"><b>${w} of ${n}</b> have won. Their prices expected about <b>${ex.toFixed(1)}</b>.</p>
   <h3>How close are we?</h3><p class="lead" style="margin:0 0 8px">A price range needs 100 results before it can name picks. The fullest has <b>${mx}</b>.</p><div style="height:10px;border-radius:5px;background:var(--ground)"><div style="height:100%;width:${clamp(mx,1,100)}%;border-radius:5px;background:var(--ball)"></div></div>`:''}
+  ${histHtml()}
   ${rec.length?`<h3>Latest results</h3>${rec.slice(0,20).map(r=>{const i=r.names.findIndex(x=>x.toLowerCase()===String(r.win).toLowerCase());if(i<0)return'';const p=r.mid[i]/(r.mid[0]+r.mid[1]);return `<div class="tl"><b>${esc(r.names[i])}</b><b class="n r">${pct(p)}</b><span class="ev">beat ${esc(r.names[1-i])}</span><span class="ev r ${p<.4?'up':''}">${p<.4?'upset':'before the match'}</span></div>`}).join('')}`:''}`}
+function histHtml(){const h=SH()?.scan?.hist;if(!h)return'';const c=(p,w)=>`<td class="n">${(p*100).toFixed(0)}%</td><td class="n ${w-p>.02?'up':p-w>.02?'down':''}">${(w*100).toFixed(0)}%</td>`;
+  return `<h3>The bigger picture: ${h.n.toLocaleString()} past matches</h3><p class="lead" style="margin:0 0 8px">Favourites from August to December. Polymarket's last price before the match was close to right almost everywhere. ITF favourites at 80–89% won a little less than they cost, so be careful tailing those.</p><table class="ht"><tr><th></th><th colspan="2">ITF</th><th colspan="2">ATP and WTA</th></tr><tr><th>Favourite at</th><th>Price</th><th>Won</th><th>Price</th><th>Won</th></tr>${h.rows.map(r=>`<tr><th>${r[0]}</th>${c(r[1],r[2])}${c(r[4],r[5])}</tr>`).join('')}</table>`}
 function calPlot(){const el=$('cal');if(!el)return;const b=D.calib.buckets,W=el.clientWidth,H=Math.min(330,W*.8),L=42,R=22,T=10,B=38,X=v=>L+v*(W-L-R),Y=v=>T+(1-v)*(H-T-B);
   el.innerHTML=`<svg height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Price paid against actual win rate, by price range">${[0,.25,.5,.75,1].map(v=>`<path d="M${L} ${Y(v)}H${W-R}" stroke="#23488f"/><text x="${L-7}" y="${Y(v)+4}" font-size="13" fill="#a5bbe4" text-anchor="end">${v*100}%</text><text x="${X(v)}" y="${H-20}" font-size="13" fill="#a5bbe4" text-anchor="middle">${v*100}%</text>`).join('')}<text x="${(L+W-R)/2}" y="${H-3}" font-size="13" fill="#a5bbe4" text-anchor="middle">price before the match</text><path d="M${X(0)} ${Y(0)}L${X(1)} ${Y(1)}" stroke="#eef4ff" stroke-dasharray="4 5"/>
   ${b.map((x,i)=>{const p=x.win_rate,z=1.96,n=x.n,d=1+z*z/n,c=(p+z*z/2/n)/d,r=z*Math.sqrt(p*(1-p)/n+z*z/4/n/n)/d,q=x.avg_price;return `<g data-i="${i}"><path d="M${X(q)} ${Y(clamp(c-r,0,1))}V${Y(clamp(c+r,0,1))}" stroke="#8fd0ff" stroke-width="2" opacity=".6"/><circle cx="${X(q)}" cy="${Y(p)}" r="${4+Math.sqrt(n)*.8}" fill="#e2fb4a"/><rect x="${X(q)-14}" y="${T}" width="28" height="${H-T-B}" fill="transparent"/></g>`}).join('')}</svg><div class="read">Tap or hover a dot</div>`;
@@ -315,13 +345,14 @@ function vTails(){const d=LOG.filter(t=>['won','lost'].includes(result(t))),w=d.
   ${d.length?`<div class="tot"><div><b class="n">${w}–${d.length-w}</b><span>record</span></div><div><b class="n ${p>=0?'up':'down'}">${p<0?'−':'+'}${Math.abs(p/rk*100).toFixed(0)}%</b><span>return on stakes</span></div><div><b class="n">${usd(rk)}</b><span>staked</span></div></div>`:''}
   <h3>Skill or luck?</h3>${k.p==null?`<p class="lead" style="margin:0">Needs 5 settled tails. You have ${k.n}. Add your older bets below to get there faster.</p>`:`<p class="lead" style="margin:0">You won <b>${k.w}</b>. At the prices you paid, someone with no edge would win about <b>${k.exp.toFixed(1)}</b>. ${k.p<=.02?`They'd match you only about <b>1 time in ${Math.min(999,Math.round(1/k.p))}</b>. That's strong evidence of an edge.`:k.p<=.1?`They'd do this well about <b>1 time in ${Math.round(1/k.p)}</b>. Promising, but keep stakes small and keep logging.`:`They'd do at least this well <b>${Math.round(k.p*100)}%</b> of the time, so luck still explains it.`}</p><div class="meter"><i style="left:${clamp(-Math.log10(Math.max(k.p,.001))/3*100,1,99)}%"></i></div><div class="ends"><span>Could be luck</span><span>Looks like skill</span></div>`}
   ${d.length>1?'<h3>Profit over time</h3><div class="plot" id="pl"></div>':''}
-  <h3>Every tail</h3>${LOG.length?LOG.map(t=>{const r=result(t),g=gain(t,r);return `<div class="tl"><b>${esc(t.player)}</b><b class="n r ${r==='won'?'up':r==='lost'?'down':''}">${r==='won'?'+'+usd(g):r==='lost'?usd(g):r==='void'?'Refunded':'Waiting'}</b><span class="ev">${usd(t.stake)} at ${pct(t.price)}${t.opp?' v '+esc(t.opp):''}</span><span></span><div class="m">${r?'':`<button class="sm" data-res="won" data-id="${t.id}">Won</button><button class="sm" data-res="lost" data-id="${t.id}">Lost</button>`}<button class="sm" data-res="del" data-id="${t.id}">Delete</button></div></div>`}).join(''):'<p class="none">Nothing logged yet. Open a match and tap "I tailed this".</p>'}
-  <details><summary>Add an older bet</summary><form class="add" id="add"><div class="w"><label for="ap">Player</label><input class="field" id="ap" required maxlength="60"></div><div><label for="apr">Price you paid (%)</label><input class="field" id="apr" type="number" inputmode="decimal" min="1" max="99" step="0.1" required></div><div><label for="ast">Stake ($)</label><input class="field" id="ast" type="number" inputmode="decimal" min="0.1" step="0.01" required></div><button class="btn" name="r" value="won">It won</button><button class="btn alt" name="r" value="lost">It lost</button></form></details>
+  <h3>People you tail</h3>${people().length?people().map(p=>`<div class="ac"><b>${esc(p.who)}</b><b class="n r ${p.u>0?'up':p.u<0?'down':''}">${p.n?(p.u<0?'−':'+')+usd(Math.abs(p.u)):'Waiting'}</b><span class="ev">${p.n?`Won ${p.w} of ${p.n}, prices expected ${p.exp.toFixed(1)}`:`${p.pend} pick${p.pend>1?'s':''} waiting on a result`}</span><span class="ev r">${p.n&&p.n<30?'too early to judge':''}</span></div>`).join(''):`<p class="lead" style="margin:0">Add a name when you log a tail and you'll see who's worth following.</p>`}
+  <h3>Every tail</h3>${LOG.length?LOG.map(t=>{const r=result(t),g=gain(t,r);return `<div class="tl"><b>${esc(t.player)}</b><b class="n r ${r==='won'?'up':r==='lost'?'down':''}">${r==='won'?'+'+usd(g):r==='lost'?usd(g):r==='void'?'Refunded':'Waiting'}</b><span class="ev">${usd(t.stake)} at ${pct(t.price)}${t.opp?' v '+esc(t.opp):''}${t.who?' · from '+esc(t.who):''}</span><span></span><div class="m">${r?'':`<button class="sm" data-res="won" data-id="${t.id}">Won</button><button class="sm" data-res="lost" data-id="${t.id}">Lost</button>`}<button class="sm" data-res="who" data-id="${t.id}">${t.who?'Change name':'Add name'}</button><button class="sm" data-res="del" data-id="${t.id}">Delete</button></div></div>`}).join(''):'<p class="none">Nothing logged yet. Open a match and tap "I tailed this".</p>'}
+  <details><summary>Add an older bet</summary><form class="add" id="add"><div class="w"><label for="ap">Player</label><input class="field" id="ap" required maxlength="60"></div><div><label for="apr">Price you paid (%)</label><input class="field" id="apr" type="number" inputmode="decimal" min="1" max="99" step="0.1" required></div><div><label for="ast">Stake ($)</label><input class="field" id="ast" type="number" inputmode="decimal" min="0.1" step="0.01" required></div><div class="w"><label for="awh">Whose pick? (optional)</label><input class="field" id="awh" maxlength="40"></div><button class="btn" name="r" value="won">It won</button><button class="btn alt" name="r" value="lost">It lost</button></form></details>
   <details><summary>Back up or move to another device</summary><p class="lead">Your tails are saved only in this browser. Copy them here, then paste them on your other device.</p><div class="bar"><button class="btn alt" data-exp>Copy my tails</button></div><form class="add" id="imp"><div class="w"><label for="ij">Paste a backup</label><input class="field" id="ij" autocomplete="off"></div><button class="btn alt w">Restore</button></form></details>`}
 
 /* ---- render + events ---- */
-const V={matches:vMatches,combo:vCombo,accuracy:vAcc,tails:vTails};
-function nav(){const cn=legs().length,pn=LOG.filter(t=>!result(t)).length;document.querySelectorAll('nav [data-tab]').forEach(b=>{const t=b.dataset.tab,c=t==='combo'?cn:t==='tails'?pn:0;b.setAttribute('aria-selected',S.tab===t);b.innerHTML={matches:'Matches',combo:'Combo',accuracy:'Accuracy',tails:'My tails'}[t]+(c?`<em class="n">${c}</em>`:'')})}
+const V={matches:vMatches,sharps:vSharps,combo:vCombo,accuracy:vAcc,tails:vTails};
+function nav(){const cn=legs().length,pn=LOG.filter(t=>!result(t)).length;document.querySelectorAll('nav [data-tab]').forEach(b=>{const t=b.dataset.tab,c=t==='sharps'?(SH()?.bets||[]).filter(b=>{const m=byKey(b.key);return m&&open_(m)&&late(b)[0]==='ok'}).length:t==='combo'?cn:t==='tails'?pn:0;b.setAttribute('aria-selected',S.tab===t);b.innerHTML={matches:'Matches',sharps:'Sharps',combo:'Combo',accuracy:'Accuracy',tails:'My tails'}[t]+(c?`<em class="n">${c}</em>`:'')})}
 const POS={},vid=()=>S.tab+(S.sel?':m':'');let cur='';
 const scr=()=>wide()?$('view'):document.scrollingElement;
 function render(){const v=$('view'),id=vid(),ch=id!==cur,a=document.activeElement;if(ch&&cur)POS[cur]=scr().scrollTop;
@@ -332,8 +363,8 @@ function render(){const v=$('view'),id=vid(),ch=id!==cur,a=document.activeElemen
   if($('pl')){let c=0;const d=LOG.filter(t=>['won','lost'].includes(result(t))).reverse();line($('pl'),[{x:0,y:0,t:'Start'},...d.map((t,i)=>(c+=gain(t),{x:i+1,y:c,t:`After ${t.player}: ${usd(c)}`}))],{fmt:v=>(v<0?'−$':'$')+Math.abs(v).toFixed(0),zero:1,label:'Slide along the line to see each tail.',col:c<0?'#ff9069':'#e2fb4a'})}
   document.body.classList.toggle('zoomed',!!S.sel);stage&&stage.sync()}
 let first1=true;
-function go(tab,push=true){S.tab=V[tab]?tab:'matches';if(tab!=='matches')S.sel=null;if(push)try{history.replaceState(null,'','#'+S.tab)}catch(e){}if(tab==='tails'||tab==='accuracy'||tab==='combo')delete POS[tab];render()}
-function openM(k,side,fromStage){const m=byKey(k);if(!m)return;S.tab='matches';S.sel=k;S.side=side??(m.f&&m.f[1]>m.f[0]?1:0);S.read=null;if(fromStage)first1=true;render();const v=$('view');if(wide())v.scrollTop=0}
+function go(tab,push=true){S.tab=V[tab]?tab:'matches';if(tab!=='matches')S.sel=null;if(push)try{history.replaceState(null,'','#'+S.tab)}catch(e){}if(tab==='tails'||tab==='accuracy'||tab==='combo'||tab==='sharps')delete POS[tab];render()}
+function openM(k,side,fromStage){const m=byKey(k);if(!m)return;S.tab='matches';S.sel=k;S.side=side??(m.f&&m.f[1]>m.f[0]?1:0);S.read=null;S.who='';if(fromStage)first1=true;render();const v=$('view');if(wide())v.scrollTop=0}
 let ry;const relist=()=>{const l=$('list');if(l)l.innerHTML=listHtml(shown());clearTimeout(ry);ry=setTimeout(()=>stage&&stage.sync(),180)};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.tab){S.sel=null;return go(d.tab)}
@@ -346,18 +377,18 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(d.side!=null){S.side=+d.side;S.read=null;return render()}
   if(d.stake){S.stake=+d.stake;keep();$('stake').value=S.stake;document.querySelectorAll('[data-stake]').forEach(x=>x.setAttribute('aria-pressed',x===b));return calc()}
   const m=S.sel&&byKey(S.sel);
-  if('log'in d&&m){const r=m.p[S.side];if(!(S.stake>0))return toast('Enter a stake first');logTail({key:m.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:S.stake,tour:m.lg});toast(`Logged: ${usd(S.stake)} on ${r.player}`);stage&&stage.pulse(m.key);return}
+  if('log'in d&&m){const r=m.p[S.side];if(!(S.stake>0))return toast('Enter a stake first');logTail({key:m.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:S.stake,tour:m.lg,who:(S.who||'').trim()});toast(`Logged: ${usd(S.stake)} on ${r.player}${S.who?' from '+S.who.trim():''}`);stage&&stage.pulse(m.key);return}
   if('combo'in d&&m){const was=S.combo.some(c=>c.key===m.key&&c.side===S.side);S.combo=S.combo.filter(c=>c.key!==m.key);if(!was)S.combo.push({key:m.key,side:S.side});keep();toast(was?'Removed from combo':'Added to combo');return render()}
   if('copy'in d&&m){navigator.clipboard?.writeText(m.p[S.side].player).then(()=>toast('Copied. Paste it into Tailgate search.'),()=>toast('Your browser blocked copying'));return}
   if(d.build){const c=build(+d.build);if(!c)return toast(`Not enough real prices for a ${d.build}x combo right now`);S.combo=c.l.map(x=>({key:x.key,side:x.side}));keep();return render()}
   if(d.drop){S.combo=S.combo.filter(c=>c.key!==d.drop);keep();return render()}
   if('clear'in d){S.combo=[];keep();return render()}
   if('logcombo'in d){const l=legs();if(!(S.stake>0))return toast('Enter a stake first');logTail({key:'combo'+Date.now(),player:l.map(x=>last(x.r.player)).join(' + '),opp:'',start:'',price:l.reduce((a,x)=>a*x.r.tg,1),stake:S.stake,tour:'Combo',legs:l.map(x=>({key:x.m.key,player:x.r.player,opp:x.r.opp}))});toast('Combo logged');S.combo=[];keep();return go('tails')}
-  if(d.res){const i=LOG.findIndex(t=>t.id==d.id);if(i<0)return;if(d.res==='del')LOG.splice(i,1);else LOG[i].res=d.res;store('td_log',LOG);return render()}
+  if(d.res){const i=LOG.findIndex(t=>t.id==d.id);if(i<0)return;if(d.res==='who'){const w=b.closest('.tl').querySelector('.m');w.innerHTML=`<input class="field" maxlength="40" value="${esc(LOG[i].who||'')}" aria-label="Whose pick was it?" placeholder="Whose pick?" style="flex:1;min-width:0"><button class="sm" data-res="savewho" data-id="${LOG[i].id}">Save</button>`;w.firstChild.focus();return}if(d.res==='savewho')LOG[i].who=b.previousElementSibling.value.trim();else if(d.res==='del')LOG.splice(i,1);else LOG[i].res=d.res;store('td_log',LOG);return render()}
   if('exp'in d){navigator.clipboard?.writeText(JSON.stringify(LOG)).then(()=>toast('Copied your tails'),()=>toast('Your browser blocked copying'))}
 });
-document.addEventListener('input',e=>{const t=e.target;if(t.id==='q'){S.q=t.value;relist()}else if(t.id==='sort'){S.sort=t.value;keep();relist()}else if(t.id==='stake'){S.stake=parseFloat(t.value)||0;keep();document.querySelectorAll('[data-stake]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.stake===S.stake));calc();if($('ctot'))$('ctot').innerHTML=comboTot(legs())}else if(t.id==='read'){S.read=+t.value;calc()}});
-document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='add'){const p=parseFloat($('apr').value)/100,st=parseFloat($('ast').value);if(!(p>0&&p<1&&st>0))return;logTail({key:'old'+Date.now(),player:$('ap').value.trim(),opp:'',start:'',price:p,stake:st,tour:'Added by hand',res:e.submitter?.value||'won'});toast('Added');render()}
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='q'){S.q=t.value;relist()}else if(t.id==='sort'){S.sort=t.value;keep();relist()}else if(t.id==='stake'){S.stake=parseFloat(t.value)||0;keep();document.querySelectorAll('[data-stake]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.stake===S.stake));calc();if($('ctot'))$('ctot').innerHTML=comboTot(legs())}else if(t.id==='who'){S.who=t.value}else if(t.id==='read'){S.read=+t.value;calc()}});
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='add'){const p=parseFloat($('apr').value)/100,st=parseFloat($('ast').value);if(!(p>0&&p<1&&st>0))return;logTail({key:'old'+Date.now(),player:$('ap').value.trim(),opp:'',start:'',price:p,stake:st,tour:'Added by hand',who:$('awh').value.trim(),res:e.submitter?.value||'won'});toast('Added');render()}
   if(e.target.id==='imp'){try{const a=JSON.parse($('ij').value);if(!Array.isArray(a)||a.some(t=>!t||typeof t.player!=='string'||!(+t.price>0&&+t.price<1)||!(+t.stake>0)))throw 0;const ids=new Set(LOG.map(t=>t.id));let n=0;for(const t of a)if(!ids.has(t.id)){LOG.push({...t,price:+t.price,stake:+t.stake});n++}LOG.sort((x,y)=>y.id-x.id);store('td_log',LOG);toast(`Restored ${n} tail${n===1?'':'s'}`);render()}catch(x){toast('That isn\'t a Tennis Desk backup')}}});
 $('view').addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&stage)stage.hover(e.target.closest('[data-open]')?.dataset.open||null)});$('view').addEventListener('pointerleave',()=>stage&&stage.hover(null));
 document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||!S.sel)return;if(e.key==='Escape'){S.sel=null;render()}if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();document.querySelector(`[data-step="${e.key==='ArrowLeft'?-1:1}"]`)?.click()}});

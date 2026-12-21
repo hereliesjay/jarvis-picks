@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-21T04:54:58+00:00",
+ "updated": "2026-12-21T05:02:50+00:00",
  "last_scan": "2026-12-20T23:48:07+00:00",
  "unit": 4.0,
- "bankroll": 208.75,
+ "bankroll": 207.5,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -278,7 +278,7 @@
    "min_odds": 1.57,
    "start": "2026-12-21T01:20:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": "New injury since posted: Max Brosmer (Out), Josh Ross (Out), Jakobe Thomas (Out), Jeshaun Jones (Out), Keshawn Banks (Out), Carson Wentz (Out) \u2014 check the price moved before betting",
@@ -371,11 +371,11 @@
  "record": {
   "lean": {
    "won": 42,
-   "lost": 34,
+   "lost": 35,
    "push": 0,
-   "open": 10,
-   "units": -2.98,
-   "dollars": -11.9,
+   "open": 9,
+   "units": -3.23,
+   "dollars": -12.9,
    "clv": -0.0018,
    "clv_n": 63
   },
@@ -411,6 +411,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "lean",
+   "pick": "Minnesota Vikings",
+   "event": "Detroit Lions @ Minnesota Vikings",
+   "sport": "NFL",
+   "odds": 1.57,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-21T01:20:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Golden State Warriors",
@@ -650,22 +660,12 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-18T02:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "North Dakota Fighting Hawks",
-   "event": "Green Bay Phoenix @ North Dakota Fighting Hawks",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.95,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-18T01:00:00+00:00"
   }
  ],
  "rules": {
   "americanfootball": {
-   "n": 42,
-   "roi": -0.0262,
+   "n": 43,
+   "roi": -0.0488,
    "clv": null,
    "on": true
   },
@@ -4219,8 +4219,8 @@
    "odds": 1.57,
    "units": 0.25,
    "edge": 0.0022,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0147,
    "start": "2026-12-21T01:20:00+00:00"
   },

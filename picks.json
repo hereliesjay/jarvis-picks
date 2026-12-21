@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-21T01:11:07+00:00",
+ "updated": "2026-12-21T01:20:11+00:00",
  "last_scan": "2026-12-20T23:48:07+00:00",
  "unit": 4.0,
  "bankroll": 206.81,
@@ -277,7 +277,7 @@
    "to_win": 0.57,
    "min_odds": 1.57,
    "start": "2026-12-21T01:20:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -4506,74 +4506,6 @@
  },
  "games": [
   {
-   "sport": "NFL",
-   "event": "Detroit Lions @ Minnesota Vikings",
-   "pick": "Minnesota Vikings",
-   "opp": "Detroit Lions",
-   "start": "2026-12-21T01:20:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.57,
-   "prob": 0.6383,
-   "edge": 0.0022,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 1.14,
-   "tier": "lean",
-   "fair_odds": 1.57,
-   "why": [
-    "Sharp books give Minnesota Vikings a 64% chance to win (Detroit Lions 36%).",
-    "Minnesota Vikings: 10-3, 5-1 at home.",
-    "Detroit Lions: 10-3, 3-2 on the road."
-   ],
-   "injuries": [
-    {
-     "team": "Minnesota Vikings",
-     "list": [
-      "Max Brosmer (QB, Out)",
-      "Josh Ross (LB, Out)",
-      "Jakobe Thomas (S, Out)",
-      "Jeshaun Jones (WR, Out)"
-     ]
-    },
-    {
-     "team": "Detroit Lions",
-     "list": [
-      "Ennis Rakestraw Jr. (CB, Out)",
-      "Sione Vaki (RB, Out)",
-      "Isiah Pacheco (RB, Out)",
-      "Tyler Lacy (DT, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.55,
-    "FanDuel": 1.5,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695579_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208502&selectionId=50191",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-20T19:59:42+00:00",
-    1.57,
-    0.6383
-   ],
-   "hist": [
-    [
-     "2026-12-20T19:59:42+00:00",
-     1.57,
-     0.6383
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE BASKETBALL",
    "event": "Nevada Wolf Pack @ Loyola (Chi) Ramblers",
    "pick": "Nevada Wolf Pack",
@@ -4783,87 +4715,5 @@
    "lag": false
   }
  ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.22,
-   "prob": 0.2209,
-   "ev": -0.0672,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.44,
-   "legs": [
-    {
-     "pick": "Nevada Wolf Pack",
-     "event": "Nevada Wolf Pack @ Loyola (Chi) Ramblers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.32,
-     "prob": 0.74,
-     "start": "2026-12-21T01:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87762274_3",
-     "sid": [
-      null,
-      "0ML87762274_3",
-      "35226764"
-     ]
-    },
-    {
-     "pick": "UTEP Miners",
-     "event": "Howard Bison @ UTEP Miners",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.34,
-     "prob": 0.74,
-     "start": "2026-12-21T02:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87762275_1",
-     "sid": [
-      null,
-      "0ML87762275_1",
-      "35226765"
-     ]
-    },
-    {
-     "pick": "Minnesota Vikings",
-     "event": "Detroit Lions @ Minnesota Vikings",
-     "sport": "NFL",
-     "odds": 1.55,
-     "prob": 0.638,
-     "start": "2026-12-21T01:20:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695579_1",
-     "sid": [
-      null,
-      "0ML84695579_1",
-      "34118146"
-     ]
-    },
-    {
-     "pick": "Indiana Pacers",
-     "event": "Indiana Pacers @ Los Angeles Clippers",
-     "sport": "NBA",
-     "odds": 1.54,
-     "prob": 0.633,
-     "start": "2026-12-21T03:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87739821_3",
-     "sid": [
-      null,
-      "0ML87739821_3",
-      "35217290"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87762274_3+0ML87762275_1+0ML84695579_1+0ML87739821_3",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 4.34,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3ff20a63-684b-49c3-8a62-1d45f4e0a75b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=d219b11b-5a8f-4f7e-9726-9acfe465900e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=7ab767e8-b707-4e7d-ba91-e69ef4baf2b9&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=d1ea22d8-97d6-45b0-a25e-a9294aadff5f&odds_numerator[3]=2&odds_denominator[3]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.33,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635718730&selectionId[0]=711055&marketId[1]=42.635738524&selectionId[1]=715479&marketId[2]=42.632208502&selectionId[2]=50191&marketId[3]=42.635161301&selectionId[3]=237481"
-    }
-   ]
-  }
- ]
+ "big_parlays": []
 }

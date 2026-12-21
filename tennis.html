@@ -136,21 +136,26 @@ h2 svg{width:16px;height:16px;flex:none;animation:rot 3s linear infinite}
 .list{display:grid;gap:8px}
 .m{padding:10px 12px}
 .mh{display:flex;justify-content:space-between;gap:8px;color:var(--faint);font-size:12px;margin-bottom:4px}
-.side{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px;gap:8px;align-items:center;font-size:15px;padding:2px 0}
+.side{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px 58px;gap:8px;align-items:center;font-size:15px;padding:2px 0}
 .side .n{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .side span:not(.n){text-align:right}
 .side .bar{grid-column:1/-1;height:2px;background:rgba(95,227,255,.08);position:relative}
 .side .bar em{position:absolute;left:0;top:0;bottom:0;background:var(--holo);box-shadow:0 0 6px var(--holo)}
 .side .bar em.neg{background:var(--neg);box-shadow:none;opacity:.6}
-.colh{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px;gap:8px;color:var(--faint);font-size:11px;letter-spacing:.1em;padding:0 12px;margin-bottom:6px}
+.colh{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px 58px;gap:8px;color:var(--faint);font-size:10px;letter-spacing:.02em;padding:0 12px;margin-bottom:6px}
 .colh span:not(:first-child){text-align:right}
 .live{color:var(--neg);font-weight:600}
+.tb{min-height:34px;padding:4px 8px;font-size:13px}
+.side form{grid-column:1/-1;display:flex;gap:6px;margin:4px 0 6px}
+.side form input{width:104px;background:rgba(2,7,13,.7);border:1px solid var(--edge);border-radius:3px;padding:7px 9px;font-size:16px}
+.kind{color:var(--holo);letter-spacing:.08em;font:600 12px Rajdhani,sans-serif;margin-right:6px}
+@media(max-width:420px){.side,.colh{grid-template-columns:minmax(0,1fr) 44px 44px 56px 52px;gap:6px;font-size:14px}}
 .live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--neg);margin-right:5px;animation:blink 1s infinite}
 </style>
 <section>
   <div class="wrap">
     <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>ALL MATCHES</h2>
-    <div class="colh"><span>Player</span><span>Tailgate</span><span>Fair</span><span>Edge</span></div>
+    <div class="colh"><span>Player</span><span>Tailgate</span><span>Fair</span><span>Edge</span><span></span></div>
     <div class="list" id="all"></div>
   </div>
 </section>
@@ -209,7 +214,7 @@ function edgeCards(){
   const box=$('edges');const up=D.rows.filter(r=>!r.live&&r.edge!=null&&r.edge>=0.02);
   count($('coreN'),up.length,v=>Math.round(v));
   if(!up.length){const n=D.rows.filter(r=>!r.live).length/2;
-    box.innerHTML=`<div class="frame empty">${n?`<b>No targets right now.</b> ${n} upcoming match${n==1?'':'es'} scanned; Tailgate is priced at or above fair on all of them.`:`<b>No ATP or WTA matches open on Tailgate in the next 36 hours.</b> The tour is between seasons and restarts with the first January events. Scanning every 15 minutes.`}</div>`;return}
+    box.innerHTML=`<div class="frame empty">${n?`<b>No targets right now.</b> ${n} upcoming match${n==1?'':'es'} scanned. Targets need a sharp fair price, which only pro tennis has; table tennis matches are listed below with their Tailgate prices.`:`<b>No matches open on Tailgate in the next 36 hours.</b> The ATP and WTA tours are between seasons and restart with the first January events. Scanning every 15 minutes.`}</div>`;return}
   box.innerHTML=up.map((r,i)=>`<article class="frame card${r.edge>=0.05?' hot':''}" style="animation-delay:${i*90}ms"><div class="scan" style="animation-delay:${i*0.7}s"></div>
     <div class="ch"><span class="tag">${r.edge>=0.05?'TARGET LOCKED':'TARGET'}</span><span>${esc(when(r.start))}${r.tour?' · '+esc(r.tour.replace(/^tennis_/,'').replace(/_/g,' ')):''}</span></div>
     <div class="cb">${gauge(r)}<div><div class="who">${esc(r.player)}</div><div class="vs">vs ${esc(r.opp)}</div>
@@ -225,8 +230,12 @@ function edgeCards(){
 function allMatches(){
   const by=new Map();D.rows.forEach(r=>{if(!by.has(r.key))by.set(r.key,[]);by.get(r.key).push(r)});
   const box=$('all');if(!by.size){box.innerHTML='<div class="frame empty">Nothing open right now.</div>';return}
-  box.innerHTML=[...by.values()].map(rs=>{const a=rs[0];return `<div class="frame m"><div class="mh"><span>${a.live?'<span class="live">Live</span>':esc(when(a.start))}</span><span>${esc(a.src||'no sharp price yet')}</span></div>
-    ${rs.map(r=>{const w=r.edge==null?0:Math.min(100,Math.abs(r.edge)*800);return `<div class="side"><span class="n">${esc(r.player)}</span><span class="num">${pct(r.tg)}</span><span class="num">${pct(r.fair)}</span><span class="num ${r.edge==null?'':r.edge>=0?'pos':'neg'}">${sg(r.edge)}</span><div class="bar"><em class="${r.edge<0?'neg':''}" style="width:${w}%"></em></div></div>`}).join('')}</div>`}).join('');
+  box.innerHTML=[...by.values()].map(rs=>{const a=rs[0];return `<div class="frame m"><div class="mh"><span><span class="kind">${esc((a.kind||'Tennis').toUpperCase())}</span>${a.live?'<span class="live">Live</span>':esc(when(a.start))}</span><span>${esc(a.src||(a.kind==='Table tennis'?'no sharp line for table tennis':'no sharp price yet'))}</span></div>
+    ${rs.map(r=>{const w=r.edge==null?0:Math.min(100,Math.abs(r.edge)*800);return `<div class="side"><span class="n">${esc(r.player)}</span><span class="num">${pct(r.tg)}</span><span class="num">${pct(r.fair)}</span><span class="num ${r.edge==null?'':r.edge>=0?'pos':'neg'}">${sg(r.edge)}</span><span>${r.live||r.tg==null?'':`<button class="btn tb" type="button" data-k="${esc(r.key)}" data-s="${r.side}">Tail</button>`}</span><div class="bar"><em class="${r.edge<0?'neg':''}" style="width:${w}%"></em></div></div>`}).join('')}</div>`}).join('');
+  box.querySelectorAll('.tb').forEach(b=>b.onclick=()=>{const row=b.closest('.side');let f=row.querySelector('form');if(f){f.remove();return}
+    f=document.createElement('form');f.innerHTML='<input type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="Stake $" aria-label="Stake in dollars" required><button class="btn tb" type="submit">Log tail</button>';row.append(f);f.querySelector('input').focus();
+    f.onsubmit=e=>{e.preventDefault();const r=D.rows.find(x=>x.key===b.dataset.k&&x.side==+b.dataset.s);const st=parseFloat(f.querySelector('input').value);if(!r||!(st>0))return;
+      LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,res:null});saveLog();f.remove();b.textContent='Logged';myTails()}});
 }
 function result(t){const w=D.results[t.key];if(t.res)return t.res;if(!w)return null;if(w==='void')return'void';const ws=String(w).toLowerCase(),me=String(t.player).toLowerCase();return ws===me||ws.split(' ').pop()===me.split(' ').pop()?'won':'lost'}
 function profit(t,r){return r==='won'?t.stake/t.price-t.stake:r==='lost'?-t.stake:0}

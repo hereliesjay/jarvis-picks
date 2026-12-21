@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tennis Desk</title>
+<meta name="theme-color" content="#02070d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Chakra+Petch:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#02070d;--panel:rgba(8,30,44,.55);--edge:rgba(95,227,255,.28);--holo:#5fe3ff;--holo2:#2bb8e0;--hot:#ffb347;--neg:#ff6b6b;--text:#d8f6ff;--dim:#7fa9ba;--faint:#3e6a7c}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:15px/1.5 "Chakra Petch",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+ radial-gradient(ellipse at 50% -10%,rgba(43,184,224,.22),transparent 60%),
+ linear-gradient(rgba(95,227,255,.05) 1px,transparent 1px) 0 0/100% 34px,
+ linear-gradient(90deg,rgba(95,227,255,.05) 1px,transparent 1px) 0 0/34px 100%}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;background:repeating-linear-gradient(rgba(0,0,0,.18) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--holo);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
+.num{font-family:Rajdhani,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
+.glow{text-shadow:0 0 12px rgba(95,227,255,.55)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="bgring" aria-hidden="true"><svg viewBox="0 0 800 800"><g class="bgs"><circle cx="400" cy="400" r="380" fill="none" stroke="#5fe3ff" stroke-opacity=".10" stroke-width="2" stroke-dasharray="2 10"/><circle cx="400" cy="400" r="340" fill="none" stroke="#5fe3ff" stroke-opacity=".07" stroke-width="18" stroke-dasharray="120 40 20 40"/></g><g class="bgs r"><circle cx="400" cy="400" r="290" fill="none" stroke="#5fe3ff" stroke-opacity=".09" stroke-width="1.5" stroke-dasharray="300 60 10 60"/><circle cx="400" cy="400" r="250" fill="none" stroke="#ffb347" stroke-opacity=".08" stroke-width="2" stroke-dasharray="40 500"/></g></svg></div>
+<style>
+.bgring{position:fixed;width:min(1100px,150vw);aspect-ratio:1;left:50%;top:-12%;transform:translateX(-30%);pointer-events:none;z-index:0}
+.bgring svg{width:100%;height:100%}
+.bgs{transform-origin:400px 400px;animation:rot 90s linear infinite}.bgs.r{animation-duration:60s;animation-direction:reverse}
+.ticker{position:relative;z-index:1;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);background:rgba(8,30,44,.5);overflow:hidden;height:30px;margin-bottom:6px}
+.ticker div{display:flex;gap:42px;white-space:nowrap;position:absolute;left:0;top:0;line-height:30px;font:600 14px Rajdhani,sans-serif;letter-spacing:.06em;color:var(--dim);animation:tick 40s linear infinite}
+.ticker b{color:var(--text);font-weight:600}.ticker .up{color:var(--holo)}.ticker .hotc{color:var(--hot)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.hud{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;padding:26px 0 18px}
+.reactor{position:relative;width:170px;height:170px}
+.reactor svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.spin{transform-origin:85px 85px;animation:rot 24s linear infinite}
+.spin.r{animation-duration:14s;animation-direction:reverse}
+.spin.f{animation-duration:6s}
+@keyframes rot{to{transform:rotate(360deg)}}
+.sweep{transform-origin:85px 85px;animation:rot 4s linear infinite}
+.core{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.core b{display:block;font-size:46px;line-height:.9;color:var(--holo)}
+.core span{font-size:11px;color:var(--dim);letter-spacing:.14em}
+h1{font:700 clamp(36px,7vw,60px)/.95 Rajdhani,sans-serif;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--holo)}
+.status{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--dim);font-size:13px}
+.status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--holo);box-shadow:0 0 8px var(--holo);margin-right:6px;vertical-align:1px;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.status a{color:var(--text)}
+.lede{color:var(--dim);max-width:66ch;margin-top:10px;font-size:14px}
+.lede b{color:var(--text);font-weight:500}
+@media(max-width:620px){.hud{grid-template-columns:1fr;justify-items:center;text-align:center}.status{justify-content:center}.reactor{width:150px;height:150px}}
+</style>
+<header class="wrap">
+  <div class="hud">
+    <div class="reactor" aria-hidden="true">
+      <svg viewBox="0 0 170 170">
+        <defs><radialGradient id="rg"><stop offset="0" stop-color="#5fe3ff" stop-opacity=".35"/><stop offset="1" stop-color="#5fe3ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#5fe3ff" stop-opacity="0"/><stop offset="1" stop-color="#5fe3ff" stop-opacity=".45"/></linearGradient></defs>
+        <circle cx="85" cy="85" r="60" fill="url(#rg)"/>
+        <g class="sweep"><path d="M85 85 L85 22 A63 63 0 0 1 139 53 Z" fill="url(#sw)"/></g>
+        <g class="spin"><circle cx="85" cy="85" r="80" fill="none" stroke="#5fe3ff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="90 24 8 24"/></g>
+        <g class="spin r"><circle cx="85" cy="85" r="70" fill="none" stroke="#5fe3ff" stroke-opacity=".8" stroke-width="3" stroke-dasharray="4 7"/></g>
+        <g class="spin f"><circle cx="85" cy="85" r="62" fill="none" stroke="#ffb347" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="30 360"/></g>
+        <circle cx="85" cy="85" r="50" fill="none" stroke="#5fe3ff" stroke-opacity=".25"/>
+      </svg>
+      <div class="core"><div><b class="num glow" id="coreN">0</b><span>EDGES</span></div></div>
+    </div>
+    <div>
+      <h1>Tennis <em>Desk</em></h1>
+      <div class="status" id="status"><span><i></i>Connecting…</span></div>
+      <p class="lede">Every ATP and WTA match on Tailgate, with the <b>Tailgate price</b> next to the <b>sharp fair price</b> (Pinnacle with its cut removed). A positive edge means Tailgate is paying more than the player's real chance is worth.</p>
+    </div>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<style>
+section{padding:14px 0 22px}
+h2{display:flex;align-items:center;gap:10px;font:600 15px/1 Rajdhani,sans-serif;letter-spacing:.16em;color:var(--holo);margin-bottom:14px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--edge),transparent)}
+.frame{position:relative;background:var(--panel);border:1px solid var(--edge);border-radius:4px;backdrop-filter:blur(3px)}
+.frame::before,.frame::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--holo);pointer-events:none}
+.frame::before{top:-2px;left:-2px;border-right:0;border-bottom:0}
+.frame::after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+.edges{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px}
+.card{padding:14px;overflow:hidden;opacity:0;transform:translateY(8px);animation:in .5s ease forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.card.hot{border-color:rgba(255,179,71,.6);box-shadow:0 0 24px rgba(255,179,71,.12) inset;opacity:0;transform:translateY(8px)}
+.card.hot::before,.card.hot::after{border-color:var(--hot)}
+.card .scan{position:absolute;left:0;right:0;height:40px;top:-40px;background:linear-gradient(transparent,rgba(95,227,255,.10),transparent);animation:scan 5s linear infinite;pointer-events:none}
+@keyframes scan{to{top:110%}}
+.ch{display:flex;justify-content:space-between;gap:8px;color:var(--dim);font-size:12px}
+.tag{color:var(--holo);letter-spacing:.12em;font:600 12px Rajdhani,sans-serif}
+.hot .tag{color:var(--hot)}
+.cb{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;margin-top:8px}
+.gauge{width:96px;height:96px;position:relative}
+.gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gauge .ring{position:absolute;inset:-7px;animation:rot 8s linear infinite}
+.gauge .ring.r{inset:-12px;animation:rot 13s linear infinite reverse}
+.gauge .arc{transition:stroke-dasharray 1.3s cubic-bezier(.2,.8,.2,1)}
+.card.hot{animation:in .5s ease forwards,pulse 2.4s ease-in-out .5s infinite}
+@keyframes pulse{50%{box-shadow:0 0 34px rgba(255,179,71,.28) inset,0 0 18px rgba(255,179,71,.18)}}
+h2 svg{width:16px;height:16px;flex:none;animation:rot 3s linear infinite}
+.gauge .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center;line-height:1}
+.gauge .c b{font-size:19px}
+.gauge .c span{font-size:10px;color:var(--dim);display:block;margin-top:3px}
+.who{font:700 23px/1.05 Rajdhani,sans-serif}
+.vs{color:var(--dim);font-size:13px}
+.leg{display:grid;gap:3px;margin-top:8px;font-size:13px}
+.leg div{display:flex;justify-content:space-between;gap:8px}
+.leg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.alt{color:var(--faint);font-size:12px;margin-top:10px}
+.tail{display:flex;gap:6px;margin-top:10px}
+.tail input{width:104px;background:rgba(2,7,13,.7);border:1px solid var(--edge);border-radius:3px;padding:9px 10px;font-size:16px}
+.btn{background:transparent;color:var(--holo);border:1px solid var(--holo);border-radius:3px;padding:9px 14px;font:600 15px Rajdhani,sans-serif;letter-spacing:.08em;cursor:pointer;min-height:44px;box-shadow:0 0 12px rgba(95,227,255,.2) inset;transition:background .15s}
+.btn:hover{background:rgba(95,227,255,.12)}
+.hot .btn{color:var(--hot);border-color:var(--hot);box-shadow:0 0 12px rgba(255,179,71,.2) inset}
+.empty{padding:18px;color:var(--dim)}
+.empty b{color:var(--text);font-weight:500}
+.pos{color:var(--holo)}.neg{color:var(--neg)}.hotc{color:var(--hot)}
+</style>
+<section>
+  <div class="wrap">
+    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>TARGETS</h2>
+    <div class="edges" id="edges"></div>
+  </div>
+</section>
+
+<style>
+.list{display:grid;gap:8px}
+.m{padding:10px 12px}
+.mh{display:flex;justify-content:space-between;gap:8px;color:var(--faint);font-size:12px;margin-bottom:4px}
+.side{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px;gap:8px;align-items:center;font-size:15px;padding:2px 0}
+.side .n{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.side span:not(.n){text-align:right}
+.side .bar{grid-column:1/-1;height:2px;background:rgba(95,227,255,.08);position:relative}
+.side .bar em{position:absolute;left:0;top:0;bottom:0;background:var(--holo);box-shadow:0 0 6px var(--holo)}
+.side .bar em.neg{background:var(--neg);box-shadow:none;opacity:.6}
+.colh{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px 66px;gap:8px;color:var(--faint);font-size:11px;letter-spacing:.1em;padding:0 12px;margin-bottom:6px}
+.colh span:not(:first-child){text-align:right}
+.live{color:var(--neg);font-weight:600}
+.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--neg);margin-right:5px;animation:blink 1s infinite}
+</style>
+<section>
+  <div class="wrap">
+    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>ALL MATCHES</h2>
+    <div class="colh"><span>Player</span><span>Tailgate</span><span>Fair</span><span>Edge</span></div>
+    <div class="list" id="all"></div>
+  </div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.stat{padding:12px 14px}
+.stat b{display:block;font-size:30px;line-height:1.05}
+.stat span{color:var(--dim);font-size:12px}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.log{display:grid;gap:8px}
+.row{padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center}
+.row .p{font-weight:500}
+.row .s{color:var(--dim);font-size:13px}
+.row .r{text-align:right;font-family:Rajdhani,sans-serif;font-weight:700;font-size:17px}
+.row .acts{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.row .acts .btn{min-height:36px;padding:5px 10px;font-size:14px}
+.won{color:var(--holo)}.lost{color:var(--neg)}
+.note{color:var(--faint);font-size:12px;margin-top:10px;max-width:72ch}
+footer{color:var(--faint);font-size:12px;padding:10px 0 40px}
+footer .wrap{border-top:1px solid var(--edge);padding-top:14px}
+</style>
+<section>
+  <div class="wrap">
+    <h2><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#5fe3ff" stroke-width="2" stroke-dasharray="9 4"/></svg>MY TAILS</h2>
+    <div class="stats" id="stats"></div>
+    <div class="log" id="log"></div>
+    <p class="note">Tails are saved on this device. Results fill in by themselves once Polymarket settles the match, or mark them yourself. Profit assumes you paid the Tailgate price you logged.</p>
+  </div>
+</section>
+<footer><div class="wrap">Separate from Jarvis. Prices from Polymarket (what Tailgate charges) and Pinnacle via The Odds API. A positive edge is an expected value, not a sure thing.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>x==null?'—':Math.round(x*100)+'%';
+const sg=x=>x==null?'—':(x>=0?'+':'−')+Math.abs(x*100).toFixed(1)+'%';
+const usd=x=>(x<0?'−$':'$')+Math.abs(x).toFixed(2);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const when=iso=>{if(!iso)return'';const d=new Date(iso),m=Math.round((d-Date.now())/6e4);if(m<0)return'Started';if(m<60)return'in '+m+' min';if(m<24*60)return'in '+Math.round(m/60)+'h · '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});return d.toLocaleDateString([],{weekday:'short'})+' '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})};
+const BOOK={pinnacle:'Pinnacle',fanduel:'FanDuel',draftkings:'DraftKings',betmgm:'BetMGM',williamhill_us:'Caesars',betonlineag:'BetOnline'};
+let D={rows:[],results:{},watched:{}},LOG=[],first=true;
+try{LOG=JSON.parse(localStorage.getItem('td_log')||'[]')}catch(e){LOG=[]}
+const saveLog=()=>{try{localStorage.setItem('td_log',JSON.stringify(LOG))}catch(e){}};
+
+function count(el,to,fmt,ms=900){if(RM||!first){el.textContent=fmt(to);return}const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/ms),e=1-Math.pow(1-k,3);el.textContent=fmt(to*e);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+function gauge(r){const C=2*Math.PI*40,c2=2*Math.PI*32;const hot=r.edge>=0.05;
+  const hc=hot?'#ffb347':'#5fe3ff';
+  return `<div class="gauge"><svg class="ring" viewBox="0 0 110 110" style="transform:none"><circle cx="55" cy="55" r="52" fill="none" stroke="${hc}" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 6"/></svg><svg class="ring r" viewBox="0 0 120 120" style="transform:none"><circle cx="60" cy="60" r="58" fill="none" stroke="${hc}" stroke-opacity=".35" stroke-width="1" stroke-dasharray="40 20 4 20"/></svg><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="40" fill="none" stroke="rgba(95,227,255,.12)" stroke-width="6"/>
+  <circle cx="48" cy="48" r="40" fill="none" stroke="${hot?'#ffb347':'#5fe3ff'}" stroke-width="6" stroke-linecap="round" class="arc" data-to="${C*(r.fair||0)}" stroke-dasharray="0 ${C}" style="filter:drop-shadow(0 0 4px ${hot?'#ffb347':'#5fe3ff'})"/>
+  <circle cx="48" cy="48" r="32" fill="none" stroke="rgba(216,246,255,.10)" stroke-width="4"/>
+  <circle cx="48" cy="48" r="32" fill="none" stroke="#d8f6ff" stroke-opacity=".75" stroke-width="4" class="arc" data-to="${c2*(r.tg||0)}" stroke-dasharray="0 ${c2}"/></svg>
+  <div class="c"><div><b class="num ${hot?'hotc':'pos'} glow" data-edge="${r.edge}">${sg(r.edge)}</b><span>EDGE</span></div></div></div>`}
+function edgeCards(){
+  const box=$('edges');const up=D.rows.filter(r=>!r.live&&r.edge!=null&&r.edge>=0.02);
+  count($('coreN'),up.length,v=>Math.round(v));
+  if(!up.length){const n=D.rows.filter(r=>!r.live).length/2;
+    box.innerHTML=`<div class="frame empty">${n?`<b>No targets right now.</b> ${n} upcoming match${n==1?'':'es'} scanned; Tailgate is priced at or above fair on all of them.`:`<b>No ATP or WTA matches open on Tailgate in the next 36 hours.</b> The tour is between seasons and restarts with the first January events. Scanning every 15 minutes.`}</div>`;return}
+  box.innerHTML=up.map((r,i)=>`<article class="frame card${r.edge>=0.05?' hot':''}" style="animation-delay:${i*90}ms"><div class="scan" style="animation-delay:${i*0.7}s"></div>
+    <div class="ch"><span class="tag">${r.edge>=0.05?'TARGET LOCKED':'TARGET'}</span><span>${esc(when(r.start))}${r.tour?' · '+esc(r.tour.replace(/^tennis_/,'').replace(/_/g,' ')):''}</span></div>
+    <div class="cb">${gauge(r)}<div><div class="who">${esc(r.player)}</div><div class="vs">vs ${esc(r.opp)}</div>
+      <div class="leg"><div><span><i style="background:#d8f6ff"></i>Tailgate price</span><b class="num">${pct(r.tg)}</b></div><div><span><i style="background:${r.edge>=0.05?'#ffb347':'#5fe3ff'}"></i>Fair chance</span><b class="num">${pct(r.fair)}</b></div></div></div></div>
+    <div class="alt">Pays ${(1/r.tg).toFixed(2)}, worth ${(1/r.fair).toFixed(2)}${r.book?' · best sportsbook: '+esc(BOOK[r.book]||r.book)+' '+Number(r.book_odds).toFixed(2):''} · fair from ${esc(r.src)}</div>
+    <form class="tail" data-k="${esc(r.key)}" data-s="${r.side}"><input type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="Stake $" aria-label="Stake in dollars" required><button class="btn" type="submit">I TAILED THIS</button></form>
+  </article>`).join('');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>box.querySelectorAll('.arc').forEach(a=>{const L=a.getAttribute('stroke-dasharray').split(' ')[1];a.setAttribute('stroke-dasharray',a.dataset.to+' '+L)})));
+  box.querySelectorAll('[data-edge]').forEach(el=>{const v=parseFloat(el.dataset.edge);count(el,v,sg)});
+  box.querySelectorAll('form').forEach(f=>f.onsubmit=e=>{e.preventDefault();const r=D.rows.find(x=>x.key===f.dataset.k&&x.side==+f.dataset.s);const st=parseFloat(f.querySelector('input').value);if(!r||!(st>0))return;
+    LOG.unshift({id:Date.now(),key:r.key,player:r.player,opp:r.opp,start:r.start,price:r.tg,fair:r.fair,edge:r.edge,stake:st,res:null});saveLog();f.querySelector('button').textContent='LOGGED';f.querySelector('input').value='';myTails()});
+}
+function allMatches(){
+  const by=new Map();D.rows.forEach(r=>{if(!by.has(r.key))by.set(r.key,[]);by.get(r.key).push(r)});
+  const box=$('all');if(!by.size){box.innerHTML='<div class="frame empty">Nothing open right now.</div>';return}
+  box.innerHTML=[...by.values()].map(rs=>{const a=rs[0];return `<div class="frame m"><div class="mh"><span>${a.live?'<span class="live">Live</span>':esc(when(a.start))}</span><span>${esc(a.src||'no sharp price yet')}</span></div>
+    ${rs.map(r=>{const w=r.edge==null?0:Math.min(100,Math.abs(r.edge)*800);return `<div class="side"><span class="n">${esc(r.player)}</span><span class="num">${pct(r.tg)}</span><span class="num">${pct(r.fair)}</span><span class="num ${r.edge==null?'':r.edge>=0?'pos':'neg'}">${sg(r.edge)}</span><div class="bar"><em class="${r.edge<0?'neg':''}" style="width:${w}%"></em></div></div>`}).join('')}</div>`}).join('');
+}
+function result(t){const w=D.results[t.key];if(t.res)return t.res;if(!w)return null;if(w==='void')return'void';const ws=String(w).toLowerCase(),me=String(t.player).toLowerCase();return ws===me||ws.split(' ').pop()===me.split(' ').pop()?'won':'lost'}
+function profit(t,r){return r==='won'?t.stake/t.price-t.stake:r==='lost'?-t.stake:0}
+function myTails(){
+  let w=0,l=0,p=0,risk=0,ed=0;LOG.forEach(t=>{const r=result(t);if(r==='won')w++;if(r==='lost')l++;if(r==='won'||r==='lost'){p+=profit(t,r);risk+=t.stake}ed+=t.edge||0});
+  $('stats').innerHTML=[[w+'–'+l,'record'],[usd(p),'profit',p>=0?'pos':'neg'],[risk?sg(p/risk):'—','return on stakes'],[LOG.length?sg(ed/LOG.length):'—','avg edge when tailed']].map(([v,k,c])=>`<div class="frame stat"><b class="num ${c||''} glow">${v}</b><span>${k}</span></div>`).join('');
+  $('log').innerHTML=LOG.length?LOG.map(t=>{const r=result(t);return `<div class="frame row"><div><div class="p">${esc(t.player)} <span class="s">vs ${esc(t.opp)}</span></div><div class="s">${usd(t.stake)} at ${pct(t.price)} · edge ${sg(t.edge)}</div></div>
+    <div class="r ${r||''}">${r==='won'?'WON '+usd(profit(t,r)):r==='lost'?'LOST '+usd(t.stake):r==='void'?'VOID':'PENDING'}</div>
+    ${r?'':`<div class="acts"><button class="btn" data-a="won" data-id="${t.id}">Mark won</button><button class="btn" data-a="lost" data-id="${t.id}">Mark lost</button><button class="btn" data-a="del" data-id="${t.id}">Remove</button></div>`}</div>`}).join(''):'<div class="frame empty">No tails logged yet. Tap "I tailed this" on a target after you place it on Tailgate.</div>';
+  $('log').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=LOG.findIndex(t=>t.id==b.dataset.id);if(i<0)return;if(b.dataset.a==='del')LOG.splice(i,1);else LOG[i].res=b.dataset.a;saveLog();myTails()});
+}
+function status(){const u=D.updated?new Date(D.updated):null;const n=new Set(D.rows.map(r=>r.key)).size;const pr=new Set(D.rows.filter(r=>r.fair!=null).map(r=>r.key)).size;
+  $('status').innerHTML=u?`<span><i></i>Online</span><span>${n} match${n==1?'':'es'} tracked</span><span>${pr} priced</span><span>Updated ${u.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}</span><span><a href="index.html">Jarvis</a></span>`:`<span><i style="background:var(--hot);box-shadow:0 0 8px var(--hot)"></i>Waiting for first scan</span><span><a href="index.html">Jarvis</a></span>`}
+function ticker(){const rs=D.rows.filter(r=>!r.live&&r.tg!=null);const items=rs.length?rs.map(r=>`<span><b>${esc(r.player.toUpperCase())}</b> ${pct(r.tg)} → FAIR ${pct(r.fair)} <span class="${r.edge>=0.05?'hotc':r.edge>=0?'up':''}">${sg(r.edge)}</span></span>`):['<span>SCANNING POLYMARKET TENNIS</span>','<span>PINNACLE FAIR PRICES ONLINE</span>','<span>NEXT SCAN IN 15 MIN</span>'];
+  const h=items.join('');$('tick').innerHTML=h+h;$('tick').style.animationDuration=Math.max(20,items.length*6)+'s'}
+function render(){ticker();status();edgeCards();allMatches();myTails();first=false}
+async function load(){try{const r=await fetch('tennis.json?t='+Date.now(),{cache:'no-store'});if(r.ok)D=await r.json()}catch(e){}render()}
+addEventListener('claude:export',e=>e.detail.setRows('#log',LOG.map(t=>({Player:t.player,Opponent:t.opp,Stake:t.stake,Price:t.price,Edge:t.edge,Result:result(t)||'pending'}))));
+load();setInterval(()=>{if(!document.querySelector('.tail input:focus'))load()},120000);
+}
+</script>
+</body>
+</html>

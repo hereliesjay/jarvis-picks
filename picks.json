@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-21T10:01:33+00:00",
+ "updated": "2026-12-21T19:27:29+00:00",
  "last_scan": "2026-12-21T07:19:25+00:00",
  "unit": 4.0,
  "bankroll": 206.25,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 4,
+ "watching": 0,
  "history": [
   {
    "type": "lean",
@@ -4144,121 +4144,6 @@
   "checked": 1797847275.3649514,
   "n_bets": 17
  },
- "games": [
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
-   "pick": "Appalachian State Mountaineers",
-   "opp": "Middle Tennessee Blue Raiders",
-   "start": "2026-12-21T16:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.38,
-   "prob": 0.7128,
-   "edge": -0.0163,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.38,
-   "tier": null,
-   "fair_odds": 1.4,
-   "why": [
-    "Sharp books give Appalachian State Mountaineers a 71% chance to win (Middle Tennessee Blue Raiders 27%).",
-    "Middle Tennessee Blue Raiders: 7-5, 5-1 at home."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631807121&selectionId=5105926",
-   "prices": {
-    "FanDuel": 1.38,
-    "theScore Bet": 1.37,
-    "DraftKings": 1.37
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631807121&selectionId=5105926",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bccca79f-8119-4a40-a07f-51bcd4e3a3c1&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87593731_3"
-   },
-   "open": [
-    "2026-12-21T06:00:30+00:00",
-    1.38,
-    0.7128
-   ],
-   "hist": [
-    [
-     "2026-12-21T06:00:30+00:00",
-     1.38,
-     0.7128
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Washington Capitals @ Toronto Maple Leafs",
-   "pick": "Washington Capitals",
-   "opp": "Toronto Maple Leafs",
-   "start": "2026-12-21T19:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.71,
-   "prob": 0.58,
-   "edge": -0.0081,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.71,
-   "tier": null,
-   "fair_odds": 1.72,
-   "why": [
-    "Sharp books give Washington Capitals a 58% chance to win (Toronto Maple Leafs 42%).",
-    "Washington Capitals: 18-15-0, 9-6-0 on the road, top: Alex Tuch 16 Goals.",
-    "Toronto Maple Leafs: 12-19-6, 6-6-4 on the road, top: Auston Matthews 16 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Washington Capitals",
-     "list": [
-      "Boone Jenner (C, Injured Reserve)",
-      "Jakob Chychrun (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Toronto Maple Leafs",
-     "list": [
-      "Chris Tanev (D, Injured Reserve)",
-      "Marshall Rifai (D, Injured Reserve)",
-      "Cade Webber (D, Injured Reserve)",
-      "Elvis Merzlikins (G, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=50bc7b19-1a79-4462-ab51-1000893eac2b&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.68,
-    "FanDuel": 1.68,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87772273_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635363889&selectionId=25610",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=50bc7b19-1a79-4462-ab51-1000893eac2b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-21T07:19:25+00:00",
-    1.71,
-    0.58
-   ],
-   "hist": [
-    [
-     "2026-12-21T07:19:25+00:00",
-     1.71,
-     0.58
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

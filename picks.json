@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-22T01:01:02+00:00",
+ "updated": "2026-12-22T01:10:08+00:00",
  "last_scan": "2026-12-21T23:48:16+00:00",
  "unit": 4.0,
  "bankroll": 206.25,
@@ -4415,35 +4415,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "ed4c5282f50add2243a234ceedcd6f90|San Antonio Spurs",
-    "sport": "NBA",
-    "event": "Milwaukee Bucks @ San Antonio Spurs",
-    "pick": "San Antonio Spurs",
-    "start": "2026-12-22T01:10:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.2,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754839_1",
-    "edge": -0.0118,
-    "fair_odds": 1.21,
-    "pm_odds": 1.22,
-    "cash": 11838,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5117407,
-      "roi": 0.0037,
-      "month": 2137235,
-      "cash": 11838,
-      "ts": 1797900728
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4650,218 +4622,6 @@
   "n_bets": 15
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Memphis Grizzlies @ New Orleans Pelicans",
-   "pick": "Memphis Grizzlies",
-   "opp": "New Orleans Pelicans",
-   "start": "2026-12-22T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.54,
-   "prob": 0.6235,
-   "edge": -0.0398,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.6,
-   "why": [
-    "Sharp books give Memphis Grizzlies a 62% chance to win (New Orleans Pelicans 38%).",
-    "Memphis Grizzlies: 19-11, 11-3 on the road, 115.1 pts/game, top: Cedric Coward 17.7 PPG.",
-    "New Orleans Pelicans: 8-22, 4-13 at home, 113.6 pts/game, top: Zion Williamson 23.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Memphis Grizzlies",
-     "list": [
-      "Karim Lopez (F, Out)",
-      "Quinten Post (C, Out)",
-      "Lawson Lovering (C, day-to-day)",
-      "Ty Jerome (G, Out)"
-     ]
-    },
-    {
-     "team": "New Orleans Pelicans",
-     "list": [
-      "Bennedict Mathurin (G, Out)",
-      "Karlo Matkovic (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754838_3",
-   "prices": {
-    "FanDuel": 1.53,
-    "DraftKings": 1.54,
-    "theScore Bet": 1.53
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495042&selectionId=237491",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87754838_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=d611f419-cf85-4176-9fce-dfdf00afa733&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-21T19:29:50+00:00",
-    1.52,
-    0.6272
-   ],
-   "hist": [
-    [
-     "2026-12-21T19:29:50+00:00",
-     1.52,
-     0.6272
-    ],
-    [
-     "2026-12-21T21:00:02+00:00",
-     1.54,
-     0.6235
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Milwaukee Bucks @ San Antonio Spurs",
-   "pick": "San Antonio Spurs",
-   "opp": "Milwaukee Bucks",
-   "start": "2026-12-22T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.2,
-   "prob": 0.8235,
-   "edge": -0.0118,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.2,
-   "tier": null,
-   "fair_odds": 1.21,
-   "why": [
-    "Sharp books give San Antonio Spurs a 82% chance to win (Milwaukee Bucks 15%).",
-    "San Antonio Spurs: 24-6, 11-4 at home, 116.2 pts/game, top: Dylan Harper 18.8 PPG.",
-    "Milwaukee Bucks: 5-25, 1-13 on the road, 109.8 pts/game, top: Ryan Rollins 12.4 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Devin Vassell (G, Out)",
-      "Victor Wembanyama (F, Out)",
-      "Jayden Quaintance (F, Out)",
-      "De'Aaron Fox (G, Out)"
-     ]
-    },
-    {
-     "team": "Milwaukee Bucks",
-     "list": [
-      "Caris LeVert (G, Out)",
-      "Kyle Kuzma (F, Out)",
-      "Jaime Jaquez Jr. (F, Out)",
-      "Tyler Herro (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754839_1",
-   "prices": {
-    "FanDuel": 1.18,
-    "DraftKings": 1.2,
-    "theScore Bet": 1.18
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495048&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87754839_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=59e32723-3fc4-477c-af31-380a3539a74a&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-21T19:29:50+00:00",
-    1.21,
-    0.8038
-   ],
-   "hist": [
-    [
-     "2026-12-21T19:29:50+00:00",
-     1.21,
-     0.8038
-    ],
-    [
-     "2026-12-21T21:00:02+00:00",
-     1.2,
-     0.8235
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Phoenix Suns @ Minnesota Timberwolves",
-   "pick": "Minnesota Timberwolves",
-   "opp": "Phoenix Suns",
-   "start": "2026-12-22T01:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.3,
-   "prob": 0.751,
-   "edge": -0.0237,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.3,
-   "tier": null,
-   "fair_odds": 1.33,
-   "why": [
-    "Sharp books give Minnesota Timberwolves a 75% chance to win (Phoenix Suns 23%).",
-    "Minnesota Timberwolves: 20-9, 10-6 at home, 116.0 pts/game, top: LaMelo Ball 18.5 PPG.",
-    "Phoenix Suns: 14-14, 7-6 on the road, 112.9 pts/game, top: Devin Booker 26.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Minnesota Timberwolves",
-     "list": [
-      "Bones Hyland (G, Out)",
-      "Anthony Edwards (G, Out)",
-      "Donte DiVincenzo (G, Out)",
-      "Joan Beringer (F, Out)"
-     ]
-    },
-    {
-     "team": "Phoenix Suns",
-     "list": [
-      "Collin Gillespie (G, Out)",
-      "Koa Peat (F, Out)",
-      "Dillon Brooks (F, Out)",
-      "Mark Williams (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495045&selectionId=237478",
-   "prices": {
-    "FanDuel": 1.3,
-    "DraftKings": 1.3,
-    "theScore Bet": 1.29
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495045&selectionId=237478",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87754801_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=af531a38-860a-40a0-bbf5-91fdf6aced40&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-21T19:29:50+00:00",
-    1.3,
-    0.7471
-   ],
-   "hist": [
-    [
-     "2026-12-21T19:29:50+00:00",
-     1.3,
-     0.7471
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Belmont Bruins @ Illinois St Redbirds",
@@ -5227,38 +4987,24 @@
    "label": "Safest 4x+",
    "book": "FanDuel",
    "odds": 4.01,
-   "prob": 0.2247,
-   "ev": -0.0994,
+   "prob": 0.2232,
+   "ev": -0.1046,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.01,
+   "to_win": 6.02,
    "legs": [
     {
-     "pick": "San Antonio Spurs",
-     "event": "Milwaukee Bucks @ San Antonio Spurs",
+     "pick": "Denver Nuggets",
+     "event": "Denver Nuggets @ Los Angeles Clippers",
      "sport": "NBA",
-     "odds": 1.18,
-     "prob": 0.824,
-     "start": "2026-12-22T01:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495048&selectionId=237471",
+     "odds": 1.2,
+     "prob": 0.807,
+     "start": "2026-12-22T03:40:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495036&selectionId=237492",
      "sid": [
       null,
-      "237471",
-      "36453790"
-     ]
-    },
-    {
-     "pick": "Los Angeles Lakers",
-     "event": "Indiana Pacers @ Los Angeles Lakers",
-     "sport": "NBA",
-     "odds": 1.25,
-     "prob": 0.789,
-     "start": "2026-12-22T03:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495051&selectionId=5368712",
-     "sid": [
-      null,
-      "5368712",
-      "36453793"
+      "237492",
+      "36453795"
      ]
     },
     {
@@ -5276,20 +5022,6 @@
      ]
     },
     {
-     "pick": "Minnesota Timberwolves",
-     "event": "Phoenix Suns @ Minnesota Timberwolves",
-     "sport": "NBA",
-     "odds": 1.3,
-     "prob": 0.751,
-     "start": "2026-12-22T01:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495045&selectionId=237478",
-     "sid": [
-      null,
-      "237478",
-      "36453796"
-     ]
-    },
-    {
      "pick": "UTEP Miners",
      "event": "Kent State Golden Flashes @ UTEP Miners",
      "sport": "COLLEGE BASKETBALL",
@@ -5302,95 +5034,28 @@
       "715479",
       "36460950"
      ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635495048&selectionId[0]=237471&marketId[1]=42.635495051&selectionId[1]=5368712&marketId[2]=42.635934282&selectionId[2]=284250&marketId[3]=42.635495045&selectionId[3]=237478&marketId[4]=42.636079413&selectionId[4]=715479",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 3.89,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=59e32723-3fc4-477c-af31-380a3539a74a&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=40f36059-6f64-45a6-b7fd-5b296b64c281&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=90b4de57-daf0-4673-841a-0a35aab63329&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=af531a38-860a-40a0-bbf5-91fdf6aced40&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=b4cc90b4-e5f8-4943-8636-3a16baf9ac6f&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.05,
-   "prob": 0.2183,
-   "ev": -0.1171,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.09,
-   "legs": [
-    {
-     "pick": "Denver Nuggets",
-     "event": "Denver Nuggets @ Los Angeles Clippers",
-     "sport": "NBA",
-     "odds": 1.21,
-     "prob": 0.807,
-     "start": "2026-12-22T03:40:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754841_3",
-     "sid": [
-      null,
-      "0ML87754841_3",
-      "35223368"
-     ]
-    },
-    {
-     "pick": "Utah Mammoth",
-     "event": "Utah Mammoth @ Vancouver Canucks",
-     "sport": "NHL",
-     "odds": 1.34,
-     "prob": 0.723,
-     "start": "2026-12-22T02:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87772279_3",
-     "sid": [
-      null,
-      "0ML87772279_3",
-      "35231323"
-     ]
-    },
-    {
-     "pick": "Memphis Grizzlies",
-     "event": "Memphis Grizzlies @ New Orleans Pelicans",
-     "sport": "NBA",
-     "odds": 1.54,
-     "prob": 0.624,
-     "start": "2026-12-22T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754838_3",
-     "sid": [
-      null,
-      "0ML87754838_3",
-      "35223365"
-     ]
     },
     {
      "pick": "Carolina Hurricanes",
      "event": "Carolina Hurricanes @ Vegas Golden Knights",
      "sport": "NHL",
-     "odds": 1.62,
+     "odds": 1.6,
      "prob": 0.6,
      "start": "2026-12-22T03:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87772281_3",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635363956&selectionId=25607",
      "sid": [
       null,
-      "0ML87772281_3",
-      "35231324"
+      "25607",
+      "36452511"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87754841_3+0ML87772279_3+0ML87754838_3+0ML87772281_3",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635495036&selectionId[0]=237492&marketId[1]=42.635934282&selectionId[1]=284250&marketId[2]=42.636079413&selectionId[2]=715479&marketId[3]=42.635363956&selectionId[3]=25607",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 3.87,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=d5e4dc1a-d109-4e06-a7cf-562cec804b98&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=82a6751c-ac6d-44ec-b1c9-fd2cb787b743&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=d611f419-cf85-4176-9fce-dfdf00afa733&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=404591f1-3a95-4949-b114-734c52a84854&odds_numerator[3]=2&odds_denominator[3]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.97,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635495036&selectionId[0]=237492&marketId[1]=42.635363915&selectionId[1]=83920082&marketId[2]=42.635495042&selectionId[2]=237491&marketId[3]=42.635363956&selectionId[3]=25607"
+     "odds": 3.92,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=d5e4dc1a-d109-4e06-a7cf-562cec804b98&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=90b4de57-daf0-4673-841a-0a35aab63329&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b4cc90b4-e5f8-4943-8636-3a16baf9ac6f&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=404591f1-3a95-4949-b114-734c52a84854&odds_numerator[3]=2&odds_denominator[3]=1"
     }
    ]
   }

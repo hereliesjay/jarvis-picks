@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-22T08:51:07+00:00",
- "last_scan": "2026-12-22T06:31:37+00:00",
+ "updated": "2026-12-22T09:01:17+00:00",
+ "last_scan": "2026-12-22T09:01:17+00:00",
  "unit": 4.0,
  "bankroll": 208.95,
  "bank_start": 250.0,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 8,
+ "watching": 16,
  "history": [
   {
    "type": "lean",
@@ -3996,8 +3996,8 @@
   "sports": [
    {
     "sport": "COLLEGE BASKETBALL",
-    "scans": 59,
-    "prices": 1849,
+    "scans": 60,
+    "prices": 1863,
     "edges": 8
    },
    {
@@ -4050,7 +4050,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "5ecc19f68f8a4c792b1c7f18d5228aaa|Colorado Buffaloes",
+    "sport": "COLLEGE BASKETBALL",
+    "event": "North Dakota Fighting Hawks @ Colorado Buffaloes",
+    "pick": "Colorado Buffaloes",
+    "start": "2026-12-22T20:00:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.03,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87784652_1",
+    "edge": 0.0032,
+    "fair_odds": 1.03,
+    "pm_odds": 1.06,
+    "cash": 544,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 14,
+      "pnl": 5663508,
+      "roi": 0.007,
+      "month": 0,
+      "cash": 544,
+      "ts": 1797929310
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4450,7 +4478,321 @@
     ]
    ],
    "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Tenn-Martin Skyhawks @ Davidson Wildcats",
+   "pick": "Davidson Wildcats",
+   "opp": "Tenn-Martin Skyhawks",
+   "start": "2026-12-22T19:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.22,
+   "prob": 0.8132,
+   "edge": -0.008,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.22,
+   "tier": null,
+   "fair_odds": 1.23,
+   "why": [
+    "Sharp books give Davidson Wildcats a 81% chance to win (Tenn-Martin Skyhawks 16%).",
+    "Davidson Wildcats: 11-2, 5-2 at home, 73.7 pts/game, top: Nick Janowski 16.5 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636156879&selectionId=705251",
+   "prices": {
+    "theScore Bet": 1.2,
+    "FanDuel": 1.22,
+    "DraftKings": 1.21
+   },
+   "links": {
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=7ae9cd28-a850-4929-9e55-edafc9a406f6&odds_numerator[0]=2&odds_denominator[0]=1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636156879&selectionId=705251",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784649_1"
+   },
+   "open": [
+    "2026-12-22T09:01:17+00:00",
+    1.22,
+    0.8132
+   ],
+   "hist": [
+    [
+     "2026-12-22T09:01:17+00:00",
+     1.22,
+     0.8132
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "North Dakota Fighting Hawks @ Colorado Buffaloes",
+   "pick": "Colorado Buffaloes",
+   "opp": "North Dakota Fighting Hawks",
+   "start": "2026-12-22T20:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.03,
+   "prob": 0.974,
+   "edge": 0.0032,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 0.06,
+   "tier": null,
+   "fair_odds": 1.03,
+   "why": [
+    "Sharp books give Colorado Buffaloes a 97% chance to win.",
+    "Colorado Buffaloes: 6-6, 5-2 at home, 76.3 pts/game, top: Barrington Hargress 16.9 PPG.",
+    "North Dakota Fighting Hawks: 8-7, 3-5 on the road, 76.7 pts/game, top: Samuel Hincapie 12.7 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87784652_1",
+   "prices": {
+    "theScore Bet": 1.01,
+    "FanDuel": 1.02,
+    "DraftKings": 1.03
+   },
+   "links": {
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e1ad0385-1b76-44b5-8518-b3fee7fa9b84&odds_numerator[0]=2&odds_denominator[0]=1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636157943&selectionId=697643",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784652_1"
+   },
+   "open": [
+    "2026-12-22T09:01:17+00:00",
+    1.03,
+    0.974
+   ],
+   "hist": [
+    [
+     "2026-12-22T09:01:17+00:00",
+     1.03,
+     0.974
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Stony Brook Seawolves @ Brown Bears",
+   "pick": "Stony Brook Seawolves",
+   "opp": "Brown Bears",
+   "start": "2026-12-22T21:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.45,
+   "prob": 0.6714,
+   "edge": -0.0264,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.49,
+   "why": [
+    "Sharp books give Stony Brook Seawolves a 67% chance to win (Brown Bears 32%).",
+    "Stony Brook Seawolves: 10-3, 2-3 on the road, 76.6 pts/game, top: Jaden Daughtry 14.0 PPG.",
+    "Brown Bears: 5-8, 2-3 at home, 72.5 pts/game, top: Jeremiah Jenkins 12.3 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636159975&selectionId=728491",
+   "prices": {
+    "FanDuel": 1.45,
+    "DraftKings": 1.43
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636159975&selectionId=728491",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784660_3"
+   },
+   "open": [
+    "2026-12-22T09:01:17+00:00",
+    1.45,
+    0.6714
+   ],
+   "hist": [
+    [
+     "2026-12-22T09:01:17+00:00",
+     1.45,
+     0.6714
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "CSU Bakersfield Roadrunners @ San Diego Toreros",
+   "pick": "San Diego Toreros",
+   "opp": "CSU Bakersfield Roadrunners",
+   "start": "2026-12-22T21:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.23,
+   "prob": 0.7944,
+   "edge": -0.0229,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.23,
+   "tier": null,
+   "fair_odds": 1.26,
+   "why": [
+    "Sharp books give San Diego Toreros a 79% chance to win (CSU Bakersfield Roadrunners 18%).",
+    "San Diego Toreros: 9-4, 7-1 at home, 74.5 pts/game, top: Davion Hill 12.4 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636159555&selectionId=706459",
+   "prices": {
+    "theScore Bet": 1.22,
+    "FanDuel": 1.23,
+    "DraftKings": 1.23
+   },
+   "links": {
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b6d42326-b6ab-4381-9656-17d7330347bf&odds_numerator[0]=2&odds_denominator[0]=1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636159555&selectionId=706459",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784654_1"
+   },
+   "open": [
+    "2026-12-22T09:01:17+00:00",
+    1.23,
+    0.7944
+   ],
+   "hist": [
+    [
+     "2026-12-22T09:01:17+00:00",
+     1.23,
+     0.7944
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Southern Miss Golden Eagles @ Ole Miss Rebels",
+   "pick": "Ole Miss Rebels",
+   "opp": "Southern Miss Golden Eagles",
+   "start": "2026-12-22T21:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.0,
+   "prob": 0.5968,
+   "edge": -0.4032,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.68,
+   "why": [
+    "Sharp books give Ole Miss Rebels a 60% chance to win.",
+    "Ole Miss Rebels: 11-1, 6-0 at home, 84.5 pts/game, top: Adam Clark 14.8 PPG.",
+    "Southern Miss Golden Eagles: 6-8, 1-4 on the road, 75.9 pts/game, top: Jalyke Gaines-Wyatt 15.7 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636160152&selectionId=5991319",
+   "prices": {
+    "FanDuel": 1.0
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636160152&selectionId=5991319"
+   },
+   "open": [
+    "2026-12-22T09:01:17+00:00",
+    1.0,
+    0.5968
+   ],
+   "hist": [
+    [
+     "2026-12-22T09:01:17+00:00",
+     1.0,
+     0.5968
+    ]
+   ],
+   "lag": false
   }
  ],
- "big_parlays": []
+ "big_parlays": [
+  {
+   "label": "Safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.02,
+   "prob": 0.2302,
+   "ev": -0.0755,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.03,
+   "legs": [
+    {
+     "pick": "UCF Knights",
+     "event": "Towson Tigers @ UCF Knights",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.19,
+     "prob": 0.835,
+     "start": "2026-12-22T18:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636156003&selectionId=4399083",
+     "sid": [
+      null,
+      "4399083",
+      "36462625"
+     ]
+    },
+    {
+     "pick": "William & Mary Tribe",
+     "event": "Coastal Carolina Chanticleers @ William & Mary Tribe",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.33,
+     "prob": 0.744,
+     "start": "2026-12-22T17:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636153774&selectionId=4532870",
+     "sid": [
+      null,
+      "4532870",
+      "36462594"
+     ]
+    },
+    {
+     "pick": "Stony Brook Seawolves",
+     "event": "Stony Brook Seawolves @ Brown Bears",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.45,
+     "prob": 0.671,
+     "start": "2026-12-22T21:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636159975&selectionId=728491",
+     "sid": [
+      null,
+      "728491",
+      "36462688"
+     ]
+    },
+    {
+     "pick": "Delaware Blue Hens",
+     "event": "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.75,
+     "prob": 0.552,
+     "start": "2026-12-22T18:30:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630677081&selectionId=661910",
+     "sid": [
+      null,
+      "661910",
+      "36393130"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636156003&selectionId[0]=4399083&marketId[1]=42.636153774&selectionId[1]=4532870&marketId[2]=42.636159975&selectionId[2]=728491&marketId[3]=42.630677081&selectionId[3]=661910",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.94,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87784646_1+0ML87784641_1+0ML87784660_3+0ML87597358_3"
+    }
+   ]
+  }
+ ]
 }

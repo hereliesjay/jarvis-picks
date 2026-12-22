@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-22T00:38:22+00:00",
+ "updated": "2026-12-22T00:40:30+00:00",
  "last_scan": "2026-12-21T23:48:16+00:00",
  "unit": 4.0,
  "bankroll": 206.25,
@@ -4451,33 +4451,6 @@
       "ts": 1797899517
      }
     ]
-   },
-   {
-    "key": "1e66036661055475504803371bc82ec3|Chicago Bulls",
-    "sport": "NBA",
-    "event": "Chicago Bulls @ Miami Heat",
-    "pick": "Chicago Bulls",
-    "start": "2026-12-22T00:40:00+00:00",
-    "book": "DraftKings",
-    "odds": 3.29,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754800_3",
-    "edge": -0.0938,
-    "fair_odds": 3.63,
-    "pm_odds": 3.7,
-    "cash": 3632,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5117407,
-      "roi": 0.0037,
-      "month": 2137235,
-      "cash": 3632,
-      "ts": 1797899588
-     }
-    ]
    }
   ],
   "traders": [
@@ -4686,135 +4659,6 @@
   "n_bets": 14
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Portland Trail Blazers @ Brooklyn Nets",
-   "pick": "Portland Trail Blazers",
-   "opp": "Brooklyn Nets",
-   "start": "2026-12-22T00:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.29,
-   "prob": 0.7557,
-   "edge": -0.0252,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.32,
-   "why": [
-    "Sharp books give Portland Trail Blazers a 76% chance to win (Brooklyn Nets 23%).",
-    "Portland Trail Blazers: 17-11, 10-5 on the road, 113.8 pts/game, top: Deni Avdija 23.7 PPG.",
-    "Brooklyn Nets: 10-18, 3-10 at home, 110.5 pts/game, top: Julius Randle 22.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Portland Trail Blazers",
-     "list": [
-      "Damian Lillard (G, Out)",
-      "Vit Krejci (G, Out)",
-      "Shaedon Sharpe (G, Out)"
-     ]
-    },
-    {
-     "team": "Brooklyn Nets",
-     "list": [
-      "Day'Ron Sharpe (C, Out)",
-      "Mikel Brown Jr. (G, Out)",
-      "Trey Murphy III (F, Out)",
-      "Nolan Traore (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495030&selectionId=237480",
-   "prices": {
-    "FanDuel": 1.29,
-    "DraftKings": 1.29,
-    "theScore Bet": 1.28
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495030&selectionId=237480",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87754797_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0a280e9e-5985-483c-9b1e-067dfb55de88&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-21T19:29:50+00:00",
-    1.29,
-    0.7535
-   ],
-   "hist": [
-    [
-     "2026-12-21T19:29:50+00:00",
-     1.29,
-     0.7535
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Chicago Bulls @ Miami Heat",
-   "pick": "Miami Heat",
-   "opp": "Chicago Bulls",
-   "start": "2026-12-22T00:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.37,
-   "prob": 0.7115,
-   "edge": -0.0252,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.41,
-   "why": [
-    "Sharp books give Miami Heat a 71% chance to win (Chicago Bulls 28%).",
-    "Miami Heat: 19-9, 12-3 at home, 118.5 pts/game, top: Giannis Antetokounmpo 27.5 PPG.",
-    "Chicago Bulls: 12-16, 6-7 on the road, 114.7 pts/game, top: Norman Powell 20.7 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Chicago Bulls",
-     "list": [
-      "Jalen Smith (F, Out)",
-      "Caleb Wilson (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495033&selectionId=237486",
-   "prices": {
-    "FanDuel": 1.37,
-    "DraftKings": 1.36,
-    "theScore Bet": 1.36
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635495033&selectionId=237486",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87754800_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=12eab6ab-04ab-4e34-bbed-828c38ecc8e0&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-21T19:29:50+00:00",
-    1.37,
-    0.7189
-   ],
-   "hist": [
-    [
-     "2026-12-21T19:29:50+00:00",
-     1.37,
-     0.7189
-    ],
-    [
-     "2026-12-21T21:00:02+00:00",
-     1.37,
-     0.7115
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Lipscomb Bisons @ Austin Peay Governors",
@@ -5706,13 +5550,41 @@
   {
    "label": "Next safest 4x+",
    "book": "DraftKings",
-   "odds": 4.03,
-   "prob": 0.2233,
-   "ev": -0.0995,
+   "odds": 4.09,
+   "prob": 0.2167,
+   "ev": -0.113,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.07,
+   "to_win": 6.19,
    "legs": [
+    {
+     "pick": "San Antonio Spurs",
+     "event": "Milwaukee Bucks @ San Antonio Spurs",
+     "sport": "NBA",
+     "odds": 1.2,
+     "prob": 0.824,
+     "start": "2026-12-22T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754839_1",
+     "sid": [
+      null,
+      "0ML87754839_1",
+      "35223366"
+     ]
+    },
+    {
+     "pick": "Denver Nuggets",
+     "event": "Denver Nuggets @ Los Angeles Clippers",
+     "sport": "NBA",
+     "odds": 1.21,
+     "prob": 0.807,
+     "start": "2026-12-22T03:40:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754841_3",
+     "sid": [
+      null,
+      "0ML87754841_3",
+      "35223368"
+     ]
+    },
     {
      "pick": "Illinois St Redbirds",
      "event": "Belmont Bruins @ Illinois St Redbirds",
@@ -5725,20 +5597,6 @@
       null,
       "0ML87772471_1",
       "35231422"
-     ]
-    },
-    {
-     "pick": "Miami Heat",
-     "event": "Chicago Bulls @ Miami Heat",
-     "sport": "NBA",
-     "odds": 1.36,
-     "prob": 0.712,
-     "start": "2026-12-22T00:40:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754800_1",
-     "sid": [
-      null,
-      "0ML87754800_1",
-      "35223359"
      ]
     },
     {
@@ -5756,31 +5614,31 @@
      ]
     },
     {
-     "pick": "Carolina Hurricanes",
-     "event": "Carolina Hurricanes @ Vegas Golden Knights",
-     "sport": "NHL",
-     "odds": 1.62,
-     "prob": 0.6,
-     "start": "2026-12-22T03:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87772281_3",
+     "pick": "Memphis Grizzlies",
+     "event": "Memphis Grizzlies @ New Orleans Pelicans",
+     "sport": "NBA",
+     "odds": 1.54,
+     "prob": 0.624,
+     "start": "2026-12-22T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754838_3",
      "sid": [
       null,
-      "0ML87772281_3",
-      "35231324"
+      "0ML87754838_3",
+      "35223365"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87772471_1+0ML87754800_1+0ML87772467_1+0ML87772281_3",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87754839_1+0ML87754841_3+0ML87772471_1+0ML87772467_1+0ML87754838_3",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.12,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=90b4de57-daf0-4673-841a-0a35aab63329&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=12eab6ab-04ab-4e34-bbed-828c38ecc8e0&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ac859aa9-f723-4582-9542-b5167d60a9df&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=404591f1-3a95-4949-b114-734c52a84854&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 4.01,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=59e32723-3fc4-477c-af31-380a3539a74a&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=d5e4dc1a-d109-4e06-a7cf-562cec804b98&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=90b4de57-daf0-4673-841a-0a35aab63329&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ac859aa9-f723-4582-9542-b5167d60a9df&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=d611f419-cf85-4176-9fce-dfdf00afa733&odds_numerator[4]=2&odds_denominator[4]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.1,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635934282&selectionId[0]=284250&marketId[1]=42.635495033&selectionId[1]=237486&marketId[2]=42.635933872&selectionId[2]=673359&marketId[3]=42.635363956&selectionId[3]=25607"
+     "odds": 4.05,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.635495048&selectionId[0]=237471&marketId[1]=42.635495036&selectionId[1]=237492&marketId[2]=42.635934282&selectionId[2]=284250&marketId[3]=42.635933872&selectionId[3]=673359&marketId[4]=42.635495042&selectionId[4]=237491"
     }
    ]
   }

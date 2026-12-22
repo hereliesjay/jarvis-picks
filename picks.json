@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-22T00:30:49+00:00",
+ "updated": "2026-12-22T00:38:22+00:00",
  "last_scan": "2026-12-21T23:48:16+00:00",
  "unit": 4.0,
  "bankroll": 206.25,
@@ -4415,7 +4415,71 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "ed4c5282f50add2243a234ceedcd6f90|San Antonio Spurs",
+    "sport": "NBA",
+    "event": "Milwaukee Bucks @ San Antonio Spurs",
+    "pick": "San Antonio Spurs",
+    "start": "2026-12-22T01:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.2,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754839_1",
+    "edge": -0.0118,
+    "fair_odds": 1.21,
+    "pm_odds": 1.22,
+    "cash": 9759,
+    "n": 2,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 5117407,
+      "roi": 0.0037,
+      "month": 2137235,
+      "cash": 8290,
+      "ts": 1797899727
+     },
+     {
+      "trader": "Flaznorp",
+      "rank": 14,
+      "pnl": 5640748,
+      "roi": 0.007,
+      "month": 0,
+      "cash": 1469,
+      "ts": 1797899517
+     }
+    ]
+   },
+   {
+    "key": "1e66036661055475504803371bc82ec3|Chicago Bulls",
+    "sport": "NBA",
+    "event": "Chicago Bulls @ Miami Heat",
+    "pick": "Chicago Bulls",
+    "start": "2026-12-22T00:40:00+00:00",
+    "book": "DraftKings",
+    "odds": 3.29,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87754800_3",
+    "edge": -0.0938,
+    "fair_odds": 3.63,
+    "pm_odds": 3.7,
+    "cash": 3632,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 5117407,
+      "roi": 0.0037,
+      "month": 2137235,
+      "cash": 3632,
+      "ts": 1797899588
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4618,8 +4682,8 @@
     "month": 291951
    }
   ],
-  "checked": 1797898635.951171,
-  "n_bets": 10
+  "checked": 1797899875.4952855,
+  "n_bets": 14
  },
  "games": [
   {
@@ -5016,17 +5080,15 @@
     {
      "team": "Memphis Grizzlies",
      "list": [
-      "Cameron Boozer (F, Out)",
       "Karim Lopez (F, Out)",
       "Quinten Post (C, Out)",
-      "Isaiah Stewart (C, day-to-day)"
+      "Lawson Lovering (C, day-to-day)",
+      "Ty Jerome (G, Out)"
      ]
     },
     {
      "team": "New Orleans Pelicans",
      "list": [
-      "Trendon Watford (F, day-to-day)",
-      "Michael Porter Jr. (F, day-to-day)",
       "Bennedict Mathurin (G, Out)",
       "Karlo Matkovic (F, Out)"
      ]

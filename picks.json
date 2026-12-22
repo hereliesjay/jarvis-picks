@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-22T20:20:50+00:00",
+ "updated": "2026-12-22T20:41:21+00:00",
  "last_scan": "2026-12-22T19:37:48+00:00",
  "unit": 4.0,
  "bankroll": 208.95,
@@ -4552,35 +4552,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "579feb8412bfc62b1689f8f81b86796d|Dallas Mavericks",
-    "sport": "NBA",
-    "event": "Dallas Mavericks @ Golden State Warriors",
-    "pick": "Dallas Mavericks",
-    "start": "2026-12-23T03:40:00+00:00",
-    "book": "FanDuel",
-    "odds": 2.28,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804366&selectionId=237472",
-    "edge": -0.0296,
-    "fair_odds": 2.35,
-    "pm_odds": 2.04,
-    "cash": 848,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 14,
-      "pnl": 5682826,
-      "roi": 0.0071,
-      "month": 0,
-      "cash": 848,
-      "ts": 1797970567
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4783,7 +4755,7 @@
     "month": 287771
    }
   ],
-  "checked": 1797970833.4044511,
+  "checked": 1797972063.3792694,
   "n_bets": 6
  },
  "games": [

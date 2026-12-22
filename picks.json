@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-22T02:21:29+00:00",
+ "updated": "2026-12-22T02:26:25+00:00",
  "last_scan": "2026-12-21T23:48:16+00:00",
  "unit": 4.0,
- "bankroll": 206.25,
+ "bankroll": 206.97,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -53,7 +53,7 @@
    "min_odds": 1.64,
    "start": "2026-12-22T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=63c91550-f82b-47ed-ae98-43fae402b499&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -99,7 +99,7 @@
    "min_odds": 1.9,
    "start": "2026-12-22T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 1,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635930139&selectionId=37225957",
    "flag": null,
@@ -147,7 +147,7 @@
    "min_odds": 1.83,
    "start": "2026-12-22T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635927860&selectionId=332212",
    "flag": null,
@@ -395,12 +395,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 79,
-   "lost": 59,
+   "won": 81,
+   "lost": 60,
    "push": 0,
-   "open": 19,
-   "units": -1.82,
-   "dollars": -7.29,
+   "open": 16,
+   "units": -1.68,
+   "dollars": -6.71,
    "clv": -0.0135,
    "clv_n": 136
   },
@@ -416,6 +416,36 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Howard Bison",
+   "event": "Omaha Mavericks @ Howard Bison",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.67,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Tarleton State Texans",
+   "event": "Tarleton State Texans @ Stetson Hatters",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.91,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Alabama Crimson Tide",
+   "event": "Alabama Crimson Tide @ Iowa Hawkeyes",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.82,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-22T00:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Hawai'i Rainbow Warriors",
@@ -635,36 +665,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-19T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Loyola (MD) Greyhounds",
-   "event": "Fairleigh Dickinson Knights @ Loyola (MD) Greyhounds",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 2.02,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-19T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Niagara Purple Eagles",
-   "event": "Binghamton Bearcats @ Niagara Purple Eagles",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.68,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-18T23:30:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Carolina Hurricanes",
-   "event": "Carolina Hurricanes @ Utah Mammoth",
-   "sport": "NHL",
-   "odds": 1.53,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-18T02:10:00+00:00"
   }
  ],
  "rules": {
@@ -675,9 +675,9 @@
    "on": true
   },
   "basketball": {
-   "n": 181,
-   "roi": -0.077,
-   "clv": -0.0003,
+   "n": 184,
+   "roi": -0.0726,
+   "clv": -0.0004,
    "on": false
   },
   "tennis": {
@@ -4266,8 +4266,8 @@
    "odds": 1.67,
    "units": 0.25,
    "edge": 0.0199,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.167,
    "clv": 0.0264,
    "start": "2026-12-22T00:00:00+00:00"
   },
@@ -4280,8 +4280,8 @@
    "odds": 1.91,
    "units": 0.25,
    "edge": 0.0074,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.227,
    "clv": -0.0711,
    "start": "2026-12-22T00:00:00+00:00"
   },
@@ -4294,8 +4294,8 @@
    "odds": 1.82,
    "units": 0.25,
    "edge": -0.0051,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.036,
    "start": "2026-12-22T00:00:00+00:00"
   },

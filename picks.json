@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-22T06:27:39+00:00",
- "last_scan": "2026-12-22T06:00:37+00:00",
+ "updated": "2026-12-22T06:31:37+00:00",
+ "last_scan": "2026-12-22T06:31:37+00:00",
  "unit": 4.0,
  "bankroll": 208.95,
  "bank_start": 250.0,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 6,
+ "watching": 8,
  "history": [
   {
    "type": "lean",
@@ -4026,8 +4026,8 @@
    },
    {
     "sport": "COLLEGE FOOTBALL",
-    "scans": 12,
-    "prices": 121,
+    "scans": 13,
+    "prices": 123,
     "edges": 0
    },
    {
@@ -4400,6 +4400,53 @@
      "2026-12-22T06:00:37+00:00",
      1.19,
      0.835
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "pick": "Delaware Blue Hens",
+   "opp": "Miami (OH) RedHawks",
+   "start": "2026-12-22T18:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.75,
+   "prob": 0.5522,
+   "edge": -0.0336,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.81,
+   "why": [
+    "Sharp books give Delaware Blue Hens a 55% chance to win (Miami (OH) RedHawks 45%).",
+    "Delaware Blue Hens: 6-6, 2-4 on the road.",
+    "Miami (OH) RedHawks: 8-4, 4-2 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630677081&selectionId=661910",
+   "prices": {
+    "FanDuel": 1.75,
+    "DraftKings": 1.74
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630677081&selectionId=661910",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597358_3"
+   },
+   "open": [
+    "2026-12-22T06:31:37+00:00",
+    1.75,
+    0.5522
+   ],
+   "hist": [
+    [
+     "2026-12-22T06:31:37+00:00",
+     1.75,
+     0.5522
     ]
    ],
    "lag": false

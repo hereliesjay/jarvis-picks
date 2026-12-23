@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-23T23:48:17+00:00",
+ "updated": "2026-12-23T23:56:41+00:00",
  "last_scan": "2026-12-23T23:48:17+00:00",
  "unit": 4.0,
  "bankroll": 208.83,
@@ -4673,35 +4673,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "eb98535bebbe883e46240dc1f45a5edb|Cleveland Cavaliers",
-    "sport": "NBA",
-    "event": "Cleveland Cavaliers @ Washington Wizards",
-    "pick": "Cleveland Cavaliers",
-    "start": "2026-12-24T00:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 1.25,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636036506&selectionId=60424",
-    "edge": -0.0231,
-    "fair_odds": 1.28,
-    "pm_odds": 1.28,
-    "cash": 3247,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 13,
-      "pnl": 5722215,
-      "roi": 0.0071,
-      "month": 330021,
-      "cash": 3247,
-      "ts": 1798066855
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4904,8 +4876,8 @@
     "month": 223545
    }
   ],
-  "checked": 1798068946.7006774,
-  "n_bets": 12
+  "checked": 1798070182.1684916,
+  "n_bets": 11
  },
  "games": [
   {

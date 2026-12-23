@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-23T00:09:25+00:00",
+ "updated": "2026-12-23T00:11:28+00:00",
  "last_scan": "2026-12-22T23:48:04+00:00",
  "unit": 4.0,
  "bankroll": 208.95,
@@ -4511,35 +4511,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "d21907eacb8c50d2d52ce084bc76c9e6|Toronto Raptors",
-    "sport": "NBA",
-    "event": "Toronto Raptors @ Washington Wizards",
-    "pick": "Toronto Raptors",
-    "start": "2026-12-23T00:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 1.85,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804360&selectionId=237476",
-    "edge": -0.024,
-    "fair_odds": 1.9,
-    "pm_odds": 1.92,
-    "cash": 75635,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5334242,
-      "roi": 0.0039,
-      "month": 2259262,
-      "cash": 75635,
-      "ts": 1797984308
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4746,208 +4718,6 @@
   "n_bets": 8
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Toronto Raptors @ Washington Wizards",
-   "pick": "Toronto Raptors",
-   "opp": "Washington Wizards",
-   "start": "2026-12-23T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.85,
-   "prob": 0.5276,
-   "edge": -0.024,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.9,
-   "why": [
-    "Sharp books give Toronto Raptors a 53% chance to win (Washington Wizards 47%).",
-    "Toronto Raptors: 12-16, 5-8 on the road, 111.9 pts/game, top: RJ Barrett 19.8 PPG.",
-    "Washington Wizards: 10-19, 5-8 at home, 108.8 pts/game, top: Anthony Davis 24.7 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Toronto Raptors",
-     "list": [
-      "Jakob Poeltl (C, Out)",
-      "Trayce Jackson-Davis (F, Out)",
-      "Scottie Barnes (F, Out)",
-      "Kawhi Leonard (F, Out)"
-     ]
-    },
-    {
-     "team": "Washington Wizards",
-     "list": [
-      "Tristan Vukcevic (F, Out)",
-      "Justin Champagnie (F, Out)",
-      "Jamir Watkins (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804360&selectionId=237476",
-   "prices": {
-    "DraftKings": 1.83,
-    "FanDuel": 1.85,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87754842_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804360&selectionId=237476",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2cad2cdc-c103-4ccf-b8a2-14f1d0d34367&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    2.0,
-    0.4922
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     2.0,
-     0.4922
-    ],
-    [
-     "2026-12-22T23:48:04+00:00",
-     1.85,
-     0.5276
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Buffalo Sabres @ Pittsburgh Penguins",
-   "pick": "Buffalo Sabres",
-   "opp": "Pittsburgh Penguins",
-   "start": "2026-12-23T00:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.85,
-   "prob": 0.5231,
-   "edge": -0.0323,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.91,
-   "why": [
-    "Sharp books give Buffalo Sabres a 52% chance to win (Pittsburgh Penguins 48%).",
-    "Buffalo Sabres: 18-13-5, 9-5-5 on the road, top: Tage Thompson 21 Goals.",
-    "Pittsburgh Penguins: 15-18-3, 9-8-2 at home, top: Tommy Novak 13 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Buffalo Sabres",
-     "list": [
-      "Jiri Kulich (C, Out)",
-      "Ukko-Pekka Luukkonen (G, Out)",
-      "Jason Zucker (LW, Injured Reserve)",
-      "Mattias Samuelsson (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Pittsburgh Penguins",
-     "list": [
-      "Samuel Girard (D, Out)",
-      "Evgeni Malkin (C, Out)",
-      "Rickard Rakell (RW, Injured Reserve)",
-      "Blake Lizotte (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125649&selectionId=25597",
-   "prices": {
-    "FanDuel": 1.85,
-    "DraftKings": 1.85,
-    "theScore Bet": 1.83
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125649&selectionId=25597",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784505_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8d12c367-1259-4b1d-ba20-219bdfb91570&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    1.85,
-    0.5225
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     1.85,
-     0.5225
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Montr\u00e9al Canadiens @ Columbus Blue Jackets",
-   "pick": "Montr\u00e9al Canadiens",
-   "opp": "Columbus Blue Jackets",
-   "start": "2026-12-23T00:11:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.62,
-   "prob": 0.5977,
-   "edge": -0.0317,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.67,
-   "why": [
-    "Sharp books give Montr\u00e9al Canadiens a 60% chance to win (Columbus Blue Jackets 40%).",
-    "Montr\u00e9al Canadiens: 18-12-7, 11-4-3 on the road, top: Cole Caufield 15 Goals.",
-    "Columbus Blue Jackets: 17-17-1, 9-9-1 at home, top: Kent Johnson 11 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Montr\u00e9al Canadiens",
-     "list": [
-      "Ivan Demidov (RW, Out)",
-      "Kaiden Guhle (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87784504_3",
-   "prices": {
-    "FanDuel": 1.58,
-    "DraftKings": 1.62,
-    "theScore Bet": 1.61
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125666&selectionId=25598",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784504_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e5fa1879-b8f0-4ce6-8968-e85475adffbc&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    1.62,
-    0.6035
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     1.62,
-     0.6035
-    ],
-    [
-     "2026-12-22T22:25:38+00:00",
-     1.62,
-     0.5977
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "St Louis Blues @ Tampa Bay Lightning",
@@ -6363,12 +6133,12 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.01,
-   "prob": 0.2377,
-   "ev": -0.0464,
+   "odds": 4.11,
+   "prob": 0.2361,
+   "ev": -0.0294,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.02,
+   "to_win": 6.22,
    "legs": [
     {
      "pick": "Minnesota Wild",
@@ -6399,31 +6169,31 @@
      ]
     },
     {
-     "pick": "Montr\u00e9al Canadiens",
-     "event": "Montr\u00e9al Canadiens @ Columbus Blue Jackets",
+     "pick": "Nashville Predators",
+     "event": "Winnipeg Jets @ Nashville Predators",
      "sport": "NHL",
-     "odds": 1.61,
-     "prob": 0.598,
-     "start": "2026-12-23T00:11:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e5fa1879-b8f0-4ce6-8968-e85475adffbc&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.65,
+     "prob": 0.594,
+     "start": "2026-12-23T01:09:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1fcc4be8-268a-4a9a-8071-4137b31f538f&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "41acfc31-4485-4598-ac63-d74ebf0205ba",
-      "e5fa1879-b8f0-4ce6-8968-e85475adffbc",
-      "73afe6f4-995a-4698-99a0-a4140979557f"
+      "9e1752ba-7b5e-4f4f-9fc3-19f110b54da1",
+      "1fcc4be8-268a-4a9a-8071-4137b31f538f",
+      "b1133f39-72fb-449d-b856-b91e5066df83"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0f866fe7-93dd-466a-bdec-3560e913db6d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=539aa2c1-34ea-40a6-b00a-f81464b20531&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=e5fa1879-b8f0-4ce6-8968-e85475adffbc&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0f866fe7-93dd-466a-bdec-3560e913db6d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=539aa2c1-34ea-40a6-b00a-f81464b20531&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=1fcc4be8-268a-4a9a-8071-4137b31f538f&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.86,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87784499_1+0ML87784703_1+0ML87784504_3"
+     "odds": 3.81,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87784499_1+0ML87784703_1+0ML87784503_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.76,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636125740&selectionId[0]=25604&marketId[1]=42.636156520&selectionId[1]=723285&marketId[2]=42.636125666&selectionId[2]=25598"
+     "odds": 3.81,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636125740&selectionId[0]=25604&marketId[1]=42.636156520&selectionId[1]=723285&marketId[2]=42.636125737&selectionId[2]=25594"
     }
    ]
   }

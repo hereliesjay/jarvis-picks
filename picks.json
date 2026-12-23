@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-23T00:07:00+00:00",
+ "updated": "2026-12-23T00:09:25+00:00",
  "last_scan": "2026-12-22T23:48:04+00:00",
  "unit": 4.0,
  "bankroll": 208.95,
@@ -4523,8 +4523,8 @@
     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804360&selectionId=237476",
     "edge": -0.024,
     "fair_odds": 1.9,
-    "pm_odds": 2.04,
-    "cash": 873,
+    "pm_odds": 1.92,
+    "cash": 75635,
     "n": 1,
     "signal": "pricey",
     "whales": [
@@ -4534,8 +4534,8 @@
       "pnl": 5334242,
       "roi": 0.0039,
       "month": 2259262,
-      "cash": 873,
-      "ts": 1797979832
+      "cash": 75635,
+      "ts": 1797984308
      }
     ]
    }
@@ -4742,145 +4742,10 @@
     "month": 287771
    }
   ],
-  "checked": 1797983288.515826,
-  "n_bets": 6
+  "checked": 1797984543.833764,
+  "n_bets": 8
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Boston Bruins @ New York Islanders",
-   "pick": "Boston Bruins",
-   "opp": "New York Islanders",
-   "start": "2026-12-23T00:08:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.88,
-   "prob": 0.5132,
-   "edge": -0.0352,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.95,
-   "why": [
-    "Sharp books give Boston Bruins a 51% chance to win (New York Islanders 49%).",
-    "Boston Bruins: 19-16-1, 7-6-1 on the road, top: Morgan Geekie 12 Goals.",
-    "New York Islanders: 17-12-7, 7-8-3 at home, top: Matthew Schaefer 11 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Boston Bruins",
-     "list": [
-      "Will Borgen (D, Out)",
-      "Hampus Lindholm (D, Injured Reserve)",
-      "Nikita Zadorov (D, Injured Reserve)",
-      "Elias Lindholm (C, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "New York Islanders",
-     "list": [
-      "Ilya Sorokin (G, Out)",
-      "Bo Horvat (C, Injured Reserve)",
-      "Mitchell Chaffee (RW, Out)",
-      "Ryan Pulock (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125698&selectionId=25596",
-   "prices": {
-    "FanDuel": 1.88,
-    "DraftKings": 1.87,
-    "theScore Bet": 1.83
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125698&selectionId=25596",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784507_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9efde4ad-7ee6-4d11-a4fe-7e8fed41533c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    1.88,
-    0.5103
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     1.88,
-     0.5103
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Toronto Maple Leafs @ Detroit Red Wings",
-   "pick": "Detroit Red Wings",
-   "opp": "Toronto Maple Leafs",
-   "start": "2026-12-23T00:09:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.67,
-   "prob": 0.5857,
-   "edge": -0.0219,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.67,
-   "tier": null,
-   "fair_odds": 1.71,
-   "why": [
-    "Sharp books give Detroit Red Wings a 59% chance to win (Toronto Maple Leafs 41%).",
-    "Detroit Red Wings: 13-18-5, 7-10-3 at home, top: Lucas Raymond 13 Goals.",
-    "Toronto Maple Leafs: 12-20-6, 6-6-4 on the road, top: Auston Matthews 16 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Detroit Red Wings",
-     "list": [
-      "Ben Chiarot (D, Out)",
-      "Sam Montembeault (G, Injured Reserve)",
-      "Mason Appleton (C, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Toronto Maple Leafs",
-     "list": [
-      "Chris Tanev (D, Injured Reserve)",
-      "Marshall Rifai (D, Injured Reserve)",
-      "Cade Webber (D, Injured Reserve)",
-      "Elvis Merzlikins (G, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125707&selectionId=25593",
-   "prices": {
-    "FanDuel": 1.67,
-    "DraftKings": 1.65,
-    "theScore Bet": 1.67
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125707&selectionId=25593",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784502_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b136336b-7c29-4abd-99d2-976307e5ae1e&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    1.67,
-    0.5877
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     1.67,
-     0.5877
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Toronto Raptors @ Washington Wizards",
@@ -6497,68 +6362,68 @@
   },
   {
    "label": "Next safest 4x+",
-   "book": "FanDuel",
+   "book": "theScore Bet",
    "odds": 4.01,
-   "prob": 0.2401,
-   "ev": -0.0368,
+   "prob": 0.2377,
+   "ev": -0.0464,
    "units": 0.5,
    "stake": 2.0,
    "to_win": 6.02,
    "legs": [
     {
-     "pick": "CSU Northridge Matadors",
-     "event": "North Dakota St Bison @ CSU Northridge Matadors",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.43,
-     "prob": 0.699,
-     "start": "2026-12-23T03:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636194088&selectionId=3530469",
-     "sid": [
-      null,
-      "3530469",
-      "36462971"
-     ]
-    },
-    {
-     "pick": "Dallas Mavericks",
-     "event": "Dallas Mavericks @ Golden State Warriors",
-     "sport": "NBA",
-     "odds": 1.68,
-     "prob": 0.586,
-     "start": "2026-12-23T03:40:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804366&selectionId=237472",
-     "sid": [
-      null,
-      "237472",
-      "36457685"
-     ]
-    },
-    {
-     "pick": "Detroit Red Wings",
-     "event": "Toronto Maple Leafs @ Detroit Red Wings",
+     "pick": "Minnesota Wild",
+     "event": "Los Angeles Kings @ Minnesota Wild",
      "sport": "NHL",
-     "odds": 1.67,
-     "prob": 0.586,
-     "start": "2026-12-23T00:09:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636125707&selectionId=25593",
+     "odds": 1.51,
+     "prob": 0.653,
+     "start": "2026-12-23T01:08:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0f866fe7-93dd-466a-bdec-3560e913db6d&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "25593",
-      "36462280"
+      "0344f924-de71-4f75-b5a6-e3170ba7b807",
+      "0f866fe7-93dd-466a-bdec-3560e913db6d",
+      "7473b37f-d485-4649-b520-4d59a51734cf"
+     ]
+    },
+    {
+     "pick": "SMU Mustangs",
+     "event": "Oklahoma Sooners @ SMU Mustangs",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.65,
+     "prob": 0.609,
+     "start": "2026-12-23T01:30:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=539aa2c1-34ea-40a6-b00a-f81464b20531&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "21815790-9745-43ad-bba1-7b01a377357e",
+      "539aa2c1-34ea-40a6-b00a-f81464b20531",
+      "965220b2-e9a9-439f-9e5d-dccce97ba001"
+     ]
+    },
+    {
+     "pick": "Montr\u00e9al Canadiens",
+     "event": "Montr\u00e9al Canadiens @ Columbus Blue Jackets",
+     "sport": "NHL",
+     "odds": 1.61,
+     "prob": 0.598,
+     "start": "2026-12-23T00:11:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e5fa1879-b8f0-4ce6-8968-e85475adffbc&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "41acfc31-4485-4598-ac63-d74ebf0205ba",
+      "e5fa1879-b8f0-4ce6-8968-e85475adffbc",
+      "73afe6f4-995a-4698-99a0-a4140979557f"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636194088&selectionId[0]=3530469&marketId[1]=42.635804366&selectionId[1]=237472&marketId[2]=42.636125707&selectionId[2]=25593",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0f866fe7-93dd-466a-bdec-3560e913db6d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=539aa2c1-34ea-40a6-b00a-f81464b20531&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=e5fa1879-b8f0-4ce6-8968-e85475adffbc&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.78,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87784709_1+0ML87754844_3+0ML87784502_1"
+     "odds": 3.86,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87784499_1+0ML87784703_1+0ML87784504_3"
     },
     {
-     "book": "theScore Bet",
-     "odds": 3.96,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=a3df345a-0af1-4414-b5fd-ab66921294fb&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=fcb84fc7-762b-49b4-a2f2-61db0d417337&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b136336b-7c29-4abd-99d2-976307e5ae1e&odds_numerator[2]=2&odds_denominator[2]=1"
+     "book": "FanDuel",
+     "odds": 3.76,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636125740&selectionId[0]=25604&marketId[1]=42.636156520&selectionId[1]=723285&marketId[2]=42.636125666&selectionId[2]=25598"
     }
    ]
   }

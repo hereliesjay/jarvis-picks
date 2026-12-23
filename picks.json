@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-23T00:58:20+00:00",
+ "updated": "2026-12-23T01:00:25+00:00",
  "last_scan": "2026-12-22T23:48:04+00:00",
  "unit": 4.0,
  "bankroll": 207.7,
@@ -4719,104 +4719,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Arkansas-Little Rock Trojans @ Memphis Tigers",
-   "pick": "Memphis Tigers",
-   "opp": "Arkansas-Little Rock Trojans",
-   "start": "2026-12-23T01:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.05,
-   "prob": 0.9533,
-   "edge": 0.001,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.1,
-   "tier": null,
-   "fair_odds": 1.05,
-   "why": [
-    "Sharp books give Memphis Tigers a 95% chance to win.",
-    "Memphis Tigers: 7-5, 4-1 at home, 82.0 pts/game, top: Jayden Reid 20.7 PPG.",
-    "Arkansas-Little Rock Trojans: 5-8, 1-6 on the road, 79.1 pts/game, top: Jah'Likai King 14.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 1,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87784697_1",
-   "prices": {
-    "theScore Bet": 1.02,
-    "DraftKings": 1.05,
-    "FanDuel": 1.04
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fd538abf-33a2-433c-963d-b952b47494aa&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784697_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636186158&selectionId=119812"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    1.05,
-    0.9533
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     1.05,
-     0.9533
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "St. Thomas (MN) Tommies @ Stanford Cardinal",
-   "pick": "Stanford Cardinal",
-   "opp": "St. Thomas (MN) Tommies",
-   "start": "2026-12-23T01:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.2,
-   "prob": 0.8257,
-   "edge": -0.0092,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.2,
-   "tier": null,
-   "fair_odds": 1.21,
-   "why": [
-    "Sharp books give Stanford Cardinal a 83% chance to win (St. Thomas (MN) Tommies 15%).",
-    "Stanford Cardinal: 9-4, 9-0 at home, 73.4 pts/game, top: Julius Price 16.3 PPG.",
-    "St. Thomas (MN) Tommies: 9-7, 3-4 on the road, 83.5 pts/game, top: Hayden Tibbits 14.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87784699_1",
-   "prices": {
-    "theScore Bet": 1.18,
-    "DraftKings": 1.2,
-    "FanDuel": 1.19
-   },
-   "links": {
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=34fdb1f4-d67e-4f6b-800c-b67a1764e7c2&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87784699_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636186282&selectionId=29831"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    1.2,
-    0.8257
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     1.2,
-     0.8257
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Los Angeles Kings @ Minnesota Wild",
    "pick": "Minnesota Wild",
@@ -5951,25 +5853,39 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.0,
-   "prob": 0.2349,
-   "ev": -0.0603,
+   "odds": 4.08,
+   "prob": 0.2334,
+   "ev": -0.0478,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.0,
+   "to_win": 6.16,
    "legs": [
     {
-     "pick": "Stanford Cardinal",
-     "event": "St. Thomas (MN) Tommies @ Stanford Cardinal",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.18,
-     "prob": 0.826,
-     "start": "2026-12-23T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=34fdb1f4-d67e-4f6b-800c-b67a1764e7c2&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Washington Huskies",
+     "event": "Arizona State Sun Devils @ Washington Huskies",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.28,
+     "prob": 0.766,
+     "start": "2026-12-23T01:30:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a93a5075-9198-422e-9b3a-186eb3203b67&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "673cb735-ce02-4ce3-aa63-c898addac971",
-      "34fdb1f4-d67e-4f6b-800c-b67a1764e7c2",
-      "4f667808-cb84-4f4c-9e2a-f080048cc515"
+      "4406b579-b543-4646-93c6-fea11ed5f4d2",
+      "a93a5075-9198-422e-9b3a-186eb3203b67",
+      "dbf40150-0145-4c31-8645-b166e2740972"
+     ]
+    },
+    {
+     "pick": "CSU Northridge Matadors",
+     "event": "North Dakota St Bison @ CSU Northridge Matadors",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.42,
+     "prob": 0.699,
+     "start": "2026-12-23T03:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a3df345a-0af1-4414-b5fd-ab66921294fb&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "4a0ee805-6ae4-4e68-a164-fa6f54ab6df3",
+      "a3df345a-0af1-4414-b5fd-ab66921294fb",
+      "5ea7180b-ed30-4dbc-80fb-68e26627da75"
      ]
     },
     {
@@ -5987,20 +5903,6 @@
      ]
     },
     {
-     "pick": "Minnesota Wild",
-     "event": "Los Angeles Kings @ Minnesota Wild",
-     "sport": "NHL",
-     "odds": 1.51,
-     "prob": 0.653,
-     "start": "2026-12-23T01:08:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0f866fe7-93dd-466a-bdec-3560e913db6d&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "0344f924-de71-4f75-b5a6-e3170ba7b807",
-      "0f866fe7-93dd-466a-bdec-3560e913db6d",
-      "7473b37f-d485-4649-b520-4d59a51734cf"
-     ]
-    },
-    {
      "pick": "Xavier Musketeers",
      "event": "Creighton Bluejays @ Xavier Musketeers",
      "sport": "COLLEGE BASKETBALL",
@@ -6015,17 +5917,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=34fdb1f4-d67e-4f6b-800c-b67a1764e7c2&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5a8b48d3-41cc-465a-92a3-63ae15365bd2&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=0f866fe7-93dd-466a-bdec-3560e913db6d&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=8fcf550f-e886-42b1-8ba9-b361c011b9da&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=a93a5075-9198-422e-9b3a-186eb3203b67&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=a3df345a-0af1-4414-b5fd-ab66921294fb&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=5a8b48d3-41cc-465a-92a3-63ae15365bd2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=8fcf550f-e886-42b1-8ba9-b361c011b9da&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.96,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87784699_1+0ML87784500_1+0ML87784499_1+0ML87784701_1"
+     "odds": 3.94,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87593729_1+0ML87784709_1+0ML87784500_1+0ML87784701_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.83,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636186282&selectionId[0]=29831&marketId[1]=42.636125727&selectionId[1]=25612&marketId[2]=42.636125740&selectionId[2]=25604&marketId[3]=42.636157180&selectionId[3]=351829"
+     "odds": 3.97,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631808098&selectionId[0]=36229138&marketId[1]=42.636194088&selectionId[1]=3530469&marketId[2]=42.636125727&selectionId[2]=25612&marketId[3]=42.636157180&selectionId[3]=351829"
     }
    ]
   }

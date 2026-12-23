@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-23T03:34:32+00:00",
+ "updated": "2026-12-23T03:40:39+00:00",
  "last_scan": "2026-12-22T23:48:04+00:00",
  "unit": 4.0,
  "bankroll": 207.69,
@@ -4717,85 +4717,6 @@
   "checked": 1797996840.3677566,
   "n_bets": 7
  },
- "games": [
-  {
-   "sport": "NBA",
-   "event": "Dallas Mavericks @ Golden State Warriors",
-   "pick": "Dallas Mavericks",
-   "opp": "Golden State Warriors",
-   "start": "2026-12-23T03:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.68,
-   "prob": 0.5861,
-   "edge": -0.0154,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.68,
-   "tier": null,
-   "fair_odds": 1.71,
-   "why": [
-    "Sharp books give Dallas Mavericks a 59% chance to win (Golden State Warriors 41%).",
-    "Dallas Mavericks: 16-11, 6-6 on the road, 113.7 pts/game, top: Cooper Flagg 26.6 PPG.",
-    "Golden State Warriors: 15-13, 5-11 on the road, 113.2 pts/game, top: Yaxel Lendeborg 18.8 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Dallas Mavericks",
-     "list": [
-      "Tarik Biberovic (F, Out)",
-      "Jett Howard (G, Out)",
-      "Kyrie Irving (G, Out)",
-      "Dereck Lively II (C, Out)"
-     ]
-    },
-    {
-     "team": "Golden State Warriors",
-     "list": [
-      "De'Anthony Melton (G, Out)",
-      "Al Horford (C, Out)",
-      "Draymond Green (F, Out)",
-      "Stephen Curry (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804366&selectionId=237472",
-   "prices": {
-    "FanDuel": 1.68,
-    "theScore Bet": 1.67,
-    "DraftKings": 1.65
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635804366&selectionId=237472",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fcb84fc7-762b-49b4-a2f2-61db0d417337&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87754844_3"
-   },
-   "open": [
-    "2026-12-22T19:19:50+00:00",
-    2.28,
-    0.4256
-   ],
-   "hist": [
-    [
-     "2026-12-22T19:19:50+00:00",
-     2.28,
-     0.4256
-    ],
-    [
-     "2026-12-22T21:00:39+00:00",
-     1.77,
-     0.5604
-    ],
-    [
-     "2026-12-22T23:48:04+00:00",
-     1.68,
-     0.5861
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

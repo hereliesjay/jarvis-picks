@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-23T04:15:32+00:00",
+ "updated": "2026-12-23T04:18:22+00:00",
  "last_scan": "2026-12-22T23:48:04+00:00",
  "unit": 4.0,
- "bankroll": 207.69,
+ "bankroll": 209.22,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -179,7 +179,7 @@
    "min_odds": 1.57,
    "start": "2026-12-23T01:30:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8fcf550f-e886-42b1-8ba9-b361c011b9da&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -227,7 +227,7 @@
    "min_odds": 1.65,
    "start": "2026-12-23T01:30:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=539aa2c1-34ea-40a6-b00a-f81464b20531&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -379,12 +379,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 85,
+   "won": 87,
    "lost": 62,
    "push": 0,
-   "open": 18,
-   "units": -1.53,
-   "dollars": -6.13,
+   "open": 16,
+   "units": -1.23,
+   "dollars": -4.91,
    "clv": -0.0126,
    "clv_n": 144
   },
@@ -400,6 +400,26 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Xavier Musketeers",
+   "event": "Creighton Bluejays @ Xavier Musketeers",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.57,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-23T01:30:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "SMU Mustangs",
+   "event": "Oklahoma Sooners @ SMU Mustangs",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.65,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-23T01:30:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Princeton Tigers",
@@ -629,26 +649,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-19T21:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "George Mason Patriots",
-   "event": "Towson Tigers @ George Mason Patriots",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.43,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-19T20:30:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "West Georgia Wolves",
-   "event": "West Florida Argonauts @ West Georgia Wolves",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.44,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-19T19:00:00+00:00"
   }
  ],
  "rules": {
@@ -659,10 +659,10 @@
    "on": true
   },
   "basketball": {
-   "n": 189,
-   "roi": -0.0623,
+   "n": 191,
+   "roi": -0.0552,
    "clv": -0.0014,
-   "on": false
+   "on": true
   },
   "tennis": {
    "n": 7,
@@ -4404,8 +4404,8 @@
    "odds": 1.57,
    "units": 0.25,
    "edge": 0.0058,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.143,
    "clv": 0.0001,
    "start": "2026-12-23T01:30:00+00:00"
   },
@@ -4418,8 +4418,8 @@
    "odds": 1.65,
    "units": 0.25,
    "edge": 0.0048,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.162,
    "clv": -0.0121,
    "start": "2026-12-23T01:30:00+00:00"
   },

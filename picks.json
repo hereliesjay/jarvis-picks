@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-23T06:59:38+00:00",
- "last_scan": null,
+ "updated": "2026-12-23T07:01:43+00:00",
+ "last_scan": "2026-12-23T07:01:43+00:00",
  "unit": 4.0,
  "bankroll": 207.97,
  "bank_start": 250.0,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 0,
+ "watching": 2,
  "history": [
   {
    "type": "lean",
@@ -4138,8 +4138,8 @@
    },
    {
     "sport": "COLLEGE FOOTBALL",
-    "scans": 14,
-    "prices": 127,
+    "scans": 15,
+    "prices": 129,
     "edges": 0
    },
    {
@@ -4368,6 +4368,56 @@
   "checked": 1798009148.8634288,
   "n_bets": 7
  },
- "games": [],
+ "games": [
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
+   "pick": "Louisiana Ragin Cajuns",
+   "opp": "Jacksonville State Gamecocks",
+   "start": "2026-12-23T19:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.65,
+   "prob": 0.6025,
+   "edge": -0.0059,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.65,
+   "tier": null,
+   "fair_odds": 1.66,
+   "why": [
+    "Sharp books give Louisiana Ragin Cajuns a 60% chance to win (Jacksonville State Gamecocks 40%).",
+    "Louisiana Ragin Cajuns: 9-3, 3-3 on the road.",
+    "Jacksonville State Gamecocks: 10-3, 6-0 at home."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=573c149d-01b3-456b-b4a3-0ff52dd10a66&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.62,
+    "theScore Bet": 1.65,
+    "DraftKings": 1.62
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631800731&selectionId=2113546",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=573c149d-01b3-456b-b4a3-0ff52dd10a66&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597368_3"
+   },
+   "open": [
+    "2026-12-23T07:01:43+00:00",
+    1.65,
+    0.6025
+   ],
+   "hist": [
+    [
+     "2026-12-23T07:01:43+00:00",
+     1.65,
+     0.6025
+    ]
+   ],
+   "lag": false
+  }
+ ],
  "big_parlays": []
 }

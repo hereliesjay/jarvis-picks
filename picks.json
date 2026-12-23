@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-23T20:33:11+00:00",
+ "updated": "2026-12-23T20:52:47+00:00",
  "last_scan": "2026-12-23T20:10:05+00:00",
  "unit": 4.0,
  "bankroll": 207.97,
@@ -4679,7 +4679,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "869555c0d043b4f1e82dd6bba2a02ee4|Los Angeles Clippers",
+    "sport": "NBA",
+    "event": "Golden State Warriors @ Los Angeles Clippers",
+    "pick": "Los Angeles Clippers",
+    "start": "2026-12-24T03:40:00+00:00",
+    "book": "theScore Bet",
+    "odds": 2.5,
+    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=10c7dbef-08ee-4585-ba8e-b790ca39466c&odds_numerator[0]=2&odds_denominator[0]=1",
+    "edge": -0.0266,
+    "fair_odds": 2.57,
+    "pm_odds": 2.68,
+    "cash": 1334,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 13,
+      "pnl": 5722215,
+      "roi": 0.0071,
+      "month": 330021,
+      "cash": 1334,
+      "ts": 1798058709
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4882,8 +4910,8 @@
     "month": 223545
    }
   ],
-  "checked": 1798057907.4681296,
-  "n_bets": 8
+  "checked": 1798059139.3394513,
+  "n_bets": 9
  },
  "games": [
   {

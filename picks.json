@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-23T22:49:03+00:00",
+ "updated": "2026-12-23T22:55:25+00:00",
  "last_scan": "2026-12-23T22:25:26+00:00",
  "unit": 4.0,
  "bankroll": 207.97,
@@ -4681,7 +4681,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "f1da6293477b9faa2c3a31ffa5fbf3f4|Utah Jazz",
+    "sport": "NBA",
+    "event": "Utah Jazz @ New York Knicks",
+    "pick": "Utah Jazz",
+    "start": "2026-12-24T00:40:00+00:00",
+    "book": "FanDuel",
+    "odds": 3.15,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636036525&selectionId=237484",
+    "edge": -0.0502,
+    "fair_odds": 3.32,
+    "pm_odds": 3.41,
+    "cash": 812,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 13,
+      "pnl": 5722215,
+      "roi": 0.0071,
+      "month": 330021,
+      "cash": 812,
+      "ts": 1798065502
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4884,8 +4912,8 @@
     "month": 223545
    }
   ],
-  "checked": 1798065274.7525997,
-  "n_bets": 10
+  "checked": 1798066507.5433109,
+  "n_bets": 14
  },
  "games": [
   {

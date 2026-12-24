@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-24T01:59:28+00:00",
+ "updated": "2026-12-24T02:01:31+00:00",
  "last_scan": "2026-12-23T23:48:17+00:00",
  "unit": 4.0,
  "bankroll": 208.83,
@@ -372,7 +372,7 @@
    "to_win": 0.67,
    "min_odds": 1.72,
    "start": "2026-12-24T02:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 3,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=da739948-f0d7-4e0b-893d-daa2b9daf911&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -4881,55 +4881,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Liberty Flames @ New Mexico Lobos",
-   "pick": "Liberty Flames",
-   "opp": "New Mexico Lobos",
-   "start": "2026-12-24T02:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.67,
-   "prob": 0.5845,
-   "edge": -0.0238,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.67,
-   "tier": "card",
-   "fair_odds": 1.71,
-   "why": [
-    "Sharp books give Liberty Flames a 58% chance to win (New Mexico Lobos 42%).",
-    "Liberty Flames: 11-2, 5-1 on the road.",
-    "New Mexico Lobos: 11-2, 6-1 at home."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=da739948-f0d7-4e0b-893d-daa2b9daf911&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.64,
-    "theScore Bet": 1.67,
-    "DraftKings": 1.65
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631808431&selectionId=5756646",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=da739948-f0d7-4e0b-893d-daa2b9daf911&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87593723_3"
-   },
-   "open": [
-    "2026-12-23T19:09:49+00:00",
-    1.67,
-    0.5845
-   ],
-   "hist": [
-    [
-     "2026-12-23T19:09:49+00:00",
-     1.67,
-     0.5845
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NBA",
    "event": "Indiana Pacers @ Phoenix Suns",
    "pick": "Phoenix Suns",
@@ -5249,73 +5200,5 @@
    "lag": false
   }
  ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.12,
-   "prob": 0.2171,
-   "ev": -0.1058,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.24,
-   "legs": [
-    {
-     "pick": "Golden State Warriors",
-     "event": "Golden State Warriors @ Los Angeles Clippers",
-     "sport": "NBA",
-     "odds": 1.56,
-     "prob": 0.626,
-     "start": "2026-12-24T03:40:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87768945_3",
-     "sid": [
-      null,
-      "0ML87768945_3",
-      "35229739"
-     ]
-    },
-    {
-     "pick": "Los Angeles Lakers",
-     "event": "Denver Nuggets @ Los Angeles Lakers",
-     "sport": "NBA",
-     "odds": 1.6,
-     "prob": 0.593,
-     "start": "2026-12-24T03:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87768943_1",
-     "sid": [
-      null,
-      "0ML87768943_1",
-      "35229737"
-     ]
-    },
-    {
-     "pick": "Liberty Flames",
-     "event": "Liberty Flames @ New Mexico Lobos",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.65,
-     "prob": 0.585,
-     "start": "2026-12-24T02:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593723_3",
-     "sid": [
-      null,
-      "0ML87593723_3",
-      "35157452"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87768945_3+0ML87768943_1+0ML87593723_3",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 4.14,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=90aa1c82-3af1-4566-bf49-3944f0143c21&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=745d8859-a285-4ae0-9567-8b63b879e068&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=da739948-f0d7-4e0b-893d-daa2b9daf911&odds_numerator[2]=2&odds_denominator[2]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.14,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636036537&selectionId[0]=237493&marketId[1]=42.636036553&selectionId[1]=5368712&marketId[2]=42.631808431&selectionId[2]=5756646"
-    }
-   ]
-  }
- ]
+ "big_parlays": []
 }

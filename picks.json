@@ -1,19 +1,68 @@
 {
  "version": 25,
- "updated": "2026-12-24T21:19:17+00:00",
- "last_scan": "2026-12-24T10:33:30+00:00",
+ "updated": "2026-12-24T21:23:48+00:00",
+ "last_scan": "2026-12-24T21:19:52+00:00",
  "unit": 4.0,
  "bankroll": 204.16,
  "bank_start": 250.0,
  "unit_pct": 0.02,
- "picks": [],
+ "picks": [
+  {
+   "tier": "lean",
+   "sport": "COLLEGE FOOTBALL",
+   "event": "San Diego State Aztecs @ UNLV Rebels",
+   "pick": "UNLV Rebels",
+   "book": "theScore Bet",
+   "odds": 1.47,
+   "now_odds": 1.47,
+   "prob": 0.6808,
+   "edge": 0.0008,
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.47,
+   "min_odds": 1.47,
+   "start": "2026-12-25T00:00:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=221b62d4-6b74-4fff-9300-1386ef336bba&odds_numerator[0]=2&odds_denominator[0]=1",
+   "flag": null,
+   "posted_at": "2026-12-24T21:19:52+00:00",
+   "prices": {
+    "FanDuel": 1.45,
+    "theScore Bet": 1.47,
+    "DraftKings": 1.44
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631809543&selectionId=951149",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=221b62d4-6b74-4fff-9300-1386ef336bba&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597369_1"
+   },
+   "fair_odds": 1.47,
+   "now_edge": 0.0008,
+   "open": [
+    "2026-12-24T21:19:52+00:00",
+    1.47,
+    0.6808
+   ],
+   "hist": [
+    [
+     "2026-12-24T21:19:52+00:00",
+     1.47,
+     0.6808
+    ]
+   ],
+   "injuries": [],
+   "lag": false
+  }
+ ],
  "parlays": [],
  "record": {
   "lean": {
    "won": 42,
    "lost": 35,
    "push": 0,
-   "open": 9,
+   "open": 10,
    "units": -3.23,
    "dollars": -12.9,
    "clv": -0.0018,
@@ -334,7 +383,7 @@
    "on": true
   }
  },
- "watching": 0,
+ "watching": 4,
  "history": [
   {
    "type": "lean",
@@ -4213,6 +4262,20 @@
    "profit_u": -0.25,
    "clv": -0.037,
    "start": "2026-12-24T02:00:00+00:00"
+  },
+  {
+   "type": "lean",
+   "sport": "COLLEGE FOOTBALL",
+   "pick": "UNLV Rebels",
+   "event": "San Diego State Aztecs @ UNLV Rebels",
+   "book": "theScore Bet",
+   "odds": 1.47,
+   "units": 0.25,
+   "edge": 0.0008,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2026-12-25T00:00:00+00:00"
   }
  ],
  "arbs": [],
@@ -4226,8 +4289,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 83,
-    "prices": 948,
+    "scans": 81,
+    "prices": 944,
     "edges": 0
    },
    {
@@ -4244,14 +4307,14 @@
    },
    {
     "sport": "NFL",
-    "scans": 16,
-    "prices": 108,
+    "scans": 17,
+    "prices": 110,
     "edges": 0
    },
    {
     "sport": "COLLEGE FOOTBALL",
-    "scans": 18,
-    "prices": 139,
+    "scans": 19,
+    "prices": 141,
     "edges": 0
    },
    {
@@ -4287,7 +4350,7 @@
    {
     "name": "RN1",
     "rank": 2,
-    "pnl": 13074608,
+    "pnl": 13074622,
     "vol": 1472790599,
     "roi": 0.0089,
     "month": 0
@@ -4320,9 +4383,9 @@
     "name": "BreakTheBank",
     "rank": 6,
     "pnl": 8819599,
-    "vol": 470963076,
+    "vol": 470963367,
     "roi": 0.0187,
-    "month": 1249620
+    "month": 1246474
    },
    {
     "name": "frostrizz",
@@ -4375,7 +4438,7 @@
    {
     "name": "Flaznorp",
     "rank": 13,
-    "pnl": 5714352,
+    "pnl": 5724009,
     "vol": 804607022,
     "roi": 0.0071,
     "month": 0
@@ -4391,10 +4454,10 @@
    {
     "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
     "rank": 15,
-    "pnl": 5608308,
+    "pnl": 5609393,
     "vol": 1374343657,
     "roi": 0.0041,
-    "month": 2072873
+    "month": 2845264
    },
    {
     "name": "gmanas",
@@ -4471,15 +4534,133 @@
    {
     "name": "primm",
     "rank": 25,
-    "pnl": 3729851,
+    "pnl": 3727630,
     "vol": 77578567,
-    "roi": 0.0481,
-    "month": 226897
+    "roi": 0.048,
+    "month": 320258
    }
   ],
-  "checked": 1798109500.0203302,
-  "n_bets": 6
+  "checked": 1798147194.9296238,
+  "n_bets": 4
  },
- "games": [],
+ "games": [
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "San Diego State Aztecs @ UNLV Rebels",
+   "pick": "UNLV Rebels",
+   "opp": "San Diego State Aztecs",
+   "start": "2026-12-25T00:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.47,
+   "prob": 0.6808,
+   "edge": 0.0008,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 0.94,
+   "tier": "lean",
+   "fair_odds": 1.47,
+   "why": [
+    "Sharp books give UNLV Rebels a 68% chance to win (San Diego State Aztecs 31%).",
+    "UNLV Rebels: 8-4, 4-2 at home.",
+    "San Diego State Aztecs: 6-7, 1-6 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=221b62d4-6b74-4fff-9300-1386ef336bba&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.45,
+    "theScore Bet": 1.47,
+    "DraftKings": 1.44
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631809543&selectionId=951149",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=221b62d4-6b74-4fff-9300-1386ef336bba&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597369_1"
+   },
+   "open": [
+    "2026-12-24T21:19:52+00:00",
+    1.47,
+    0.6808
+   ],
+   "hist": [
+    [
+     "2026-12-24T21:19:52+00:00",
+     1.47,
+     0.6808
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "Houston Texans @ Philadelphia Eagles",
+   "pick": "Houston Texans",
+   "opp": "Philadelphia Eagles",
+   "start": "2026-12-25T01:15:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.34,
+   "prob": 0.7294,
+   "edge": -0.0227,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.34,
+   "tier": null,
+   "fair_odds": 1.37,
+   "why": [
+    "Sharp books give Houston Texans a 73% chance to win (Philadelphia Eagles 26%).",
+    "Houston Texans: 5-9, 3-4 on the road.",
+    "Philadelphia Eagles: 4-10, 2-6 at home."
+   ],
+   "injuries": [
+    {
+     "team": "Houston Texans",
+     "list": [
+      "Ed Ingram (G, Out)",
+      "Tommy Togiai (DT, Out)",
+      "Henry To'oTo'o (LB, Out)",
+      "Marlin Klein (TE, Out)"
+     ]
+    },
+    {
+     "team": "Philadelphia Eagles",
+     "list": [
+      "Riq Woolen (CB, Out)",
+      "Jalen Carter (DT, Questionable)",
+      "Byron Young (DT, Injured Reserve)",
+      "Joe Milton III (QB, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695517_3",
+   "prices": {
+    "DraftKings": 1.34,
+    "FanDuel": 1.31,
+    "theScore Bet": 1.31
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695517_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.578646331&selectionId=179823",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b9a638fe-8aee-4606-a0bb-4db40504f875&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-24T21:19:52+00:00",
+    1.34,
+    0.7294
+   ],
+   "hist": [
+    [
+     "2026-12-24T21:19:52+00:00",
+     1.34,
+     0.7294
+    ]
+   ],
+   "lag": false
+  }
+ ],
  "big_parlays": []
 }

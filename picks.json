@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-24T01:00:25+00:00",
+ "updated": "2026-12-24T01:12:07+00:00",
  "last_scan": "2026-12-23T23:48:17+00:00",
  "unit": 4.0,
  "bankroll": 208.83,
@@ -256,7 +256,7 @@
    "to_win": 1.2,
    "min_odds": 2.29,
    "start": "2026-12-24T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636036544&selectionId=7379341",
@@ -314,7 +314,7 @@
    "to_win": 0.78,
    "min_odds": 1.78,
    "start": "2026-12-24T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87768915_3",
@@ -4673,35 +4673,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "f566c9b3cf70295263ff224411c34bfb|Toronto Raptors",
-    "sport": "NBA",
-    "event": "Toronto Raptors @ Memphis Grizzlies",
-    "pick": "Toronto Raptors",
-    "start": "2026-12-24T01:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 3.1,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636036540&selectionId=237476",
-    "edge": -0.0765,
-    "fair_odds": 3.36,
-    "pm_odds": 3.23,
-    "cash": 1064,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5257049,
-      "roi": 0.0038,
-      "month": 2210254,
-      "cash": 1064,
-      "ts": 1798073707
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4908,239 +4880,6 @@
   "n_bets": 12
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Toronto Raptors @ Memphis Grizzlies",
-   "pick": "Memphis Grizzlies",
-   "opp": "Toronto Raptors",
-   "start": "2026-12-24T01:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.42,
-   "prob": 0.6919,
-   "edge": -0.0175,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.42,
-   "tier": null,
-   "fair_odds": 1.45,
-   "why": [
-    "Sharp books give Memphis Grizzlies a 69% chance to win (Toronto Raptors 30%).",
-    "Memphis Grizzlies: 20-11, 8-8 at home, 114.7 pts/game, top: Cedric Coward 17.7 PPG.",
-    "Toronto Raptors: 12-17, 5-9 on the road, 111.6 pts/game, top: RJ Barrett 19.3 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Memphis Grizzlies",
-     "list": [
-      "Quinten Post (C, Out)",
-      "Karim Lopez (F, Out)",
-      "Lawson Lovering (C, day-to-day)",
-      "Ty Jerome (G, Out)"
-     ]
-    },
-    {
-     "team": "Toronto Raptors",
-     "list": [
-      "Jamison Battle (F, Out)",
-      "Jakob Poeltl (C, Out)",
-      "Trayce Jackson-Davis (F, Out)",
-      "Scottie Barnes (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb342ced-3062-40b2-8eb4-e814d0983633&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.39,
-    "theScore Bet": 1.42,
-    "DraftKings": 1.4
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636036540&selectionId=237491",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb342ced-3062-40b2-8eb4-e814d0983633&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87768843_1"
-   },
-   "open": [
-    "2026-12-23T19:09:49+00:00",
-    1.39,
-    0.707
-   ],
-   "hist": [
-    [
-     "2026-12-23T19:09:49+00:00",
-     1.39,
-     0.707
-    ],
-    [
-     "2026-12-23T20:10:05+00:00",
-     1.42,
-     0.6901
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Minnesota Timberwolves @ Milwaukee Bucks",
-   "pick": "Minnesota Timberwolves",
-   "opp": "Milwaukee Bucks",
-   "start": "2026-12-24T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.19,
-   "prob": 0.8232,
-   "edge": -0.0204,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.19,
-   "tier": null,
-   "fair_odds": 1.21,
-   "why": [
-    "Sharp books give Minnesota Timberwolves a 82% chance to win (Milwaukee Bucks 15%).",
-    "Minnesota Timberwolves: 20-10, 10-3 on the road, 115.9 pts/game, top: LaMelo Ball 19.4 PPG.",
-    "Milwaukee Bucks: 5-26, 4-12 at home, 109.6 pts/game, top: Kyle Kuzma 12.7 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Minnesota Timberwolves",
-     "list": [
-      "Terrence Shannon Jr. (G, Out)",
-      "Anthony Edwards (G, Out)",
-      "Donte DiVincenzo (G, Out)",
-      "Joan Beringer (F, Out)"
-     ]
-    },
-    {
-     "team": "Milwaukee Bucks",
-     "list": [
-      "Nate Ament (F, Out)",
-      "Tyler Herro (G, Out)",
-      "Caris LeVert (G, Out)",
-      "Jaime Jaquez Jr. (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87768874_3",
-   "prices": {
-    "FanDuel": 1.18,
-    "DraftKings": 1.19,
-    "theScore Bet": 1.17
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636036522&selectionId=237478",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87768874_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=24c09268-82c3-4a83-a018-7ab67be753af&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-23T19:09:49+00:00",
-    1.2,
-    0.8084
-   ],
-   "hist": [
-    [
-     "2026-12-23T19:09:49+00:00",
-     1.2,
-     0.8084
-    ],
-    [
-     "2026-12-23T20:10:05+00:00",
-     1.22,
-     0.8108
-    ],
-    [
-     "2026-12-23T22:25:26+00:00",
-     1.2,
-     0.8185
-    ],
-    [
-     "2026-12-23T23:48:17+00:00",
-     1.19,
-     0.8232
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Oklahoma City Thunder @ New Orleans Pelicans",
-   "pick": "Oklahoma City Thunder",
-   "opp": "New Orleans Pelicans",
-   "start": "2026-12-24T01:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.71,
-   "prob": 0.5633,
-   "edge": -0.0368,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.78,
-   "why": [
-    "Sharp books give Oklahoma City Thunder a 56% chance to win (New Orleans Pelicans 44%).",
-    "Oklahoma City Thunder: 15-14, 7-9 on the road, 113.4 pts/game, top: Shai Gilgeous-Alexander 30.9 PPG.",
-    "New Orleans Pelicans: 8-23, 4-14 at home, 112.8 pts/game, top: Jeremiah Fears 14.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Oklahoma City Thunder",
-     "list": [
-      "Jaylin Williams (F, Out)",
-      "Alex Caruso (G, Out)",
-      "Ajay Mitchell (G, Out)",
-      "Jalen Williams (G, Out)"
-     ]
-    },
-    {
-     "team": "New Orleans Pelicans",
-     "list": [
-      "Zion Williamson (F, Out)",
-      "Karlo Matkovic (F, Out)",
-      "Bennedict Mathurin (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87768915_3",
-   "prices": {
-    "FanDuel": 1.7,
-    "DraftKings": 1.71,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636036544&selectionId=3319741",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87768915_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=942484fd-123a-41e6-8ad1-3e00376a461a&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-23T19:09:49+00:00",
-    1.78,
-    0.5489
-   ],
-   "hist": [
-    [
-     "2026-12-23T19:09:49+00:00",
-     1.78,
-     0.5489
-    ],
-    [
-     "2026-12-23T20:10:05+00:00",
-     1.75,
-     0.5559
-    ],
-    [
-     "2026-12-23T22:25:26+00:00",
-     1.71,
-     0.5644
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE FOOTBALL",
    "event": "Liberty Flames @ New Mexico Lobos",
@@ -5519,109 +5258,14 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.06,
-   "prob": 0.2278,
-   "ev": -0.0762,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.11,
-   "legs": [
-    {
-     "pick": "Memphis Grizzlies",
-     "event": "Toronto Raptors @ Memphis Grizzlies",
-     "sport": "NBA",
-     "odds": 1.42,
-     "prob": 0.692,
-     "start": "2026-12-24T01:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb342ced-3062-40b2-8eb4-e814d0983633&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "71c27e7a-67bc-43bc-aca9-abe1b26c3ca4",
-      "bb342ced-3062-40b2-8eb4-e814d0983633",
-      "04377bf2-4345-48b7-b4ae-adea1e1e2a13"
-     ]
-    },
-    {
-     "pick": "Liberty Flames",
-     "event": "Liberty Flames @ New Mexico Lobos",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.67,
-     "prob": 0.585,
-     "start": "2026-12-24T02:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=da739948-f0d7-4e0b-893d-daa2b9daf911&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "04529659-a109-49d0-b291-a1f13d0d64c8",
-      "da739948-f0d7-4e0b-893d-daa2b9daf911",
-      "300523e8-9192-4b85-a12f-e87f7dd612b3"
-     ]
-    },
-    {
-     "pick": "Oklahoma City Thunder",
-     "event": "Oklahoma City Thunder @ New Orleans Pelicans",
-     "sport": "NBA",
-     "odds": 1.71,
-     "prob": 0.563,
-     "start": "2026-12-24T01:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=942484fd-123a-41e6-8ad1-3e00376a461a&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "f5611332-51fe-4e65-a3c7-1ef011d9f44e",
-      "942484fd-123a-41e6-8ad1-3e00376a461a",
-      "8a3b45d0-eed6-4eef-8aed-6362ddbc69e1"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb342ced-3062-40b2-8eb4-e814d0983633&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=da739948-f0d7-4e0b-893d-daa2b9daf911&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=942484fd-123a-41e6-8ad1-3e00376a461a&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.95,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87768843_1+0ML87593723_3+0ML87768915_3"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.88,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636036540&selectionId[0]=237491&marketId[1]=42.631808431&selectionId[1]=5756646&marketId[2]=42.636036544&selectionId[2]=3319741"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
    "book": "DraftKings",
-   "odds": 4.07,
-   "prob": 0.2193,
-   "ev": -0.1075,
+   "odds": 4.12,
+   "prob": 0.2171,
+   "ev": -0.1058,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.14,
+   "to_win": 6.24,
    "legs": [
-    {
-     "pick": "Minnesota Timberwolves",
-     "event": "Minnesota Timberwolves @ Milwaukee Bucks",
-     "sport": "NBA",
-     "odds": 1.19,
-     "prob": 0.823,
-     "start": "2026-12-24T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87768874_3",
-     "sid": [
-      null,
-      "0ML87768874_3",
-      "35229700"
-     ]
-    },
-    {
-     "pick": "Dallas Mavericks",
-     "event": "Dallas Mavericks @ Sacramento Kings",
-     "sport": "NBA",
-     "odds": 1.37,
-     "prob": 0.717,
-     "start": "2026-12-24T03:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87768944_3",
-     "sid": [
-      null,
-      "0ML87768944_3",
-      "35229738"
-     ]
-    },
     {
      "pick": "Golden State Warriors",
      "event": "Golden State Warriors @ Los Angeles Clippers",
@@ -5649,19 +5293,33 @@
       "0ML87768943_1",
       "35229737"
      ]
+    },
+    {
+     "pick": "Liberty Flames",
+     "event": "Liberty Flames @ New Mexico Lobos",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.65,
+     "prob": 0.585,
+     "start": "2026-12-24T02:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87593723_3",
+     "sid": [
+      null,
+      "0ML87593723_3",
+      "35157452"
+     ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87768874_3+0ML87768944_3+0ML87768945_3+0ML87768943_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87768945_3+0ML87768943_1+0ML87593723_3",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 3.97,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=24c09268-82c3-4a83-a018-7ab67be753af&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=48f604b9-b7e0-4d0a-966f-c191bda99c18&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=90aa1c82-3af1-4566-bf49-3944f0143c21&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=745d8859-a285-4ae0-9567-8b63b879e068&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 4.14,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=90aa1c82-3af1-4566-bf49-3944f0143c21&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=745d8859-a285-4ae0-9567-8b63b879e068&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=da739948-f0d7-4e0b-893d-daa2b9daf911&odds_numerator[2]=2&odds_denominator[2]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.11,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636036522&selectionId[0]=237478&marketId[1]=42.636036547&selectionId[1]=237472&marketId[2]=42.636036537&selectionId[2]=237493&marketId[3]=42.636036553&selectionId[3]=5368712"
+     "odds": 4.14,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636036537&selectionId[0]=237493&marketId[1]=42.636036553&selectionId[1]=5368712&marketId[2]=42.631808431&selectionId[2]=5756646"
     }
    ]
   }

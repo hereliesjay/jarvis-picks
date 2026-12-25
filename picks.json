@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-25T04:52:39+00:00",
- "last_scan": "2026-12-25T00:20:33+00:00",
+ "updated": "2026-12-25T05:03:46+00:00",
+ "last_scan": "2026-12-25T05:03:46+00:00",
  "unit": 4.0,
  "bankroll": 204.75,
  "bank_start": 250.0,
@@ -4283,8 +4283,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 80,
-    "prices": 1063,
+    "scans": 81,
+    "prices": 1065,
     "edges": 0
    },
    {
@@ -4525,6 +4525,75 @@
   "checked": 1798174324.039868,
   "n_bets": 7
  },
- "games": [],
+ "games": [
+  {
+   "sport": "NBA",
+   "event": "San Antonio Spurs @ New York Knicks",
+   "pick": "San Antonio Spurs",
+   "opp": "New York Knicks",
+   "start": "2026-12-25T17:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.5,
+   "prob": 0.6535,
+   "edge": -0.0197,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.5,
+   "tier": null,
+   "fair_odds": 1.53,
+   "why": [
+    "Sharp books give San Antonio Spurs a 65% chance to win (New York Knicks 34%).",
+    "San Antonio Spurs: 26-6, 14-2 on the road, 115.6 pts/game, top: Victor Wembanyama 31.6 PPG.",
+    "New York Knicks: 15-15, 7-7 at home, 109.2 pts/game, top: Jalen Brunson 25.5 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "San Antonio Spurs",
+     "list": [
+      "Maliq Brown (F, day-to-day)",
+      "Jayden Quaintance (F, Out)",
+      "De'Aaron Fox (G, Out)",
+      "Keldon Johnson (F, Out)"
+     ]
+    },
+    {
+     "team": "New York Knicks",
+     "list": [
+      "Miles McBride (G, Out)",
+      "Landry Shamet (G, Out)",
+      "Jordan Clarkson (G, Out)",
+      "Mohamed Diawara (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956072&selectionId=237471",
+   "prices": {
+    "FanDuel": 1.5,
+    "DraftKings": 1.49,
+    "theScore Bet": 1.5
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956072&selectionId=237471",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML85841544_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=685d34be-cf81-45b7-b3f1-fe46744430c9&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-25T05:03:46+00:00",
+    1.5,
+    0.6535
+   ],
+   "hist": [
+    [
+     "2026-12-25T05:03:46+00:00",
+     1.5,
+     0.6535
+    ]
+   ],
+   "lag": false
+  }
+ ],
  "big_parlays": []
 }

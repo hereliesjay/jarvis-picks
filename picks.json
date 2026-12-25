@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-25T21:18:18+00:00",
- "last_scan": "2026-12-25T20:19:51+00:00",
+ "updated": "2026-12-25T21:20:23+00:00",
+ "last_scan": "2026-12-25T21:20:23+00:00",
  "unit": 4.0,
  "bankroll": 205.5,
  "bank_start": 250.0,
@@ -53,6 +53,13 @@
      "name": "Jordan van den Berg",
      "status": "Out",
      "at": "2026-12-25T20:17:18+00:00",
+     "edge_then": 0.0064,
+     "edge_now": null
+    },
+    {
+     "name": "Kyle Monangai",
+     "status": "Out",
+     "at": "2026-12-25T21:20:23+00:00",
      "edge_then": 0.0064,
      "edge_now": null
     }
@@ -114,13 +121,13 @@
    "pick": "Los Angeles Lakers",
    "book": "FanDuel",
    "odds": 1.86,
-   "now_odds": 1.86,
+   "now_odds": 1.82,
    "prob": 0.5241,
    "edge": -0.0252,
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.86,
-   "min_odds": 1.91,
+   "min_odds": 1.85,
    "start": "2026-12-25T22:00:00+00:00",
    "started": false,
    "status": "open",
@@ -129,17 +136,17 @@
    "flag": null,
    "posted_at": "2026-12-25T20:19:51+00:00",
    "prices": {
-    "FanDuel": 1.86,
-    "DraftKings": 1.85,
-    "theScore Bet": 1.83
+    "FanDuel": 1.82,
+    "DraftKings": 1.82,
+    "theScore Bet": 1.8
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML85841557_1",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=75cd80e5-5f3c-44a6-a440-202332272e77&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.91,
-   "now_edge": -0.0252,
+   "fair_odds": 1.85,
+   "now_edge": -0.0156,
    "open": [
     "2026-12-25T20:19:51+00:00",
     1.86,
@@ -150,6 +157,11 @@
      "2026-12-25T20:19:51+00:00",
      1.86,
      0.5241
+    ],
+    [
+     "2026-12-25T21:20:23+00:00",
+     1.82,
+     0.5409
     ]
    ],
    "injuries": [],
@@ -4494,7 +4506,7 @@
    {
     "sport": "NBA",
     "scans": 83,
-    "prices": 1057,
+    "prices": 1045,
     "edges": 0
    },
    {
@@ -4543,6 +4555,33 @@
  "whales": {
   "games": [
    {
+    "key": "dfd908bad3a3bfcae9e08bf128273b18|Los Angeles Lakers",
+    "sport": "NBA",
+    "event": "Philadelphia 76ers @ Los Angeles Lakers",
+    "pick": "Los Angeles Lakers",
+    "start": "2026-12-25T22:00:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.82,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
+    "edge": -0.0156,
+    "fair_odds": 1.85,
+    "pm_odds": 1.89,
+    "cash": 965,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 6,
+      "pnl": 8950139,
+      "roi": 0.019,
+      "month": 3475868,
+      "cash": 965,
+      "ts": 1798232416
+     }
+    ]
+   },
+   {
     "key": "126f27c71e8130ef87de0d137e833d9b|Denver Broncos",
     "sport": "NFL",
     "event": "Buffalo Bills @ Denver Broncos",
@@ -4576,10 +4615,10 @@
     "pick": "Philadelphia 76ers",
     "start": "2026-12-25T22:00:00+00:00",
     "book": "theScore Bet",
-    "odds": 2.0,
+    "odds": 2.05,
     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=108f9103-a09c-4ffc-8432-e6b0f5116256&odds_numerator[0]=2&odds_denominator[0]=1",
-    "edge": -0.0482,
-    "fair_odds": 2.1,
+    "edge": -0.0587,
+    "fair_odds": 2.18,
     "pm_odds": 2.17,
     "cash": 1301,
     "n": 1,
@@ -4593,33 +4632,6 @@
       "month": 0,
       "cash": 1301,
       "ts": 1798232422
-     }
-    ]
-   },
-   {
-    "key": "dfd908bad3a3bfcae9e08bf128273b18|Los Angeles Lakers",
-    "sport": "NBA",
-    "event": "Philadelphia 76ers @ Los Angeles Lakers",
-    "pick": "Los Angeles Lakers",
-    "start": "2026-12-25T22:00:00+00:00",
-    "book": "FanDuel",
-    "odds": 1.86,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
-    "edge": -0.0252,
-    "fair_odds": 1.91,
-    "pm_odds": 1.89,
-    "cash": 965,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "BreakTheBank",
-      "rank": 6,
-      "pnl": 8950139,
-      "roi": 0.019,
-      "month": 3475868,
-      "cash": 965,
-      "ts": 1798232416
      }
     ]
    }
@@ -4905,18 +4917,18 @@
    "opp": "Philadelphia 76ers",
    "start": "2026-12-25T22:00:00+00:00",
    "book": "FanDuel",
-   "odds": 1.86,
-   "prob": 0.5241,
-   "edge": -0.0252,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
+   "odds": 1.82,
+   "prob": 0.5409,
+   "edge": -0.0156,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": "card",
-   "fair_odds": 1.91,
+   "fair_odds": 1.85,
    "why": [
-    "Sharp books give Los Angeles Lakers a 52% chance to win (Philadelphia 76ers 48%).",
+    "Sharp books give Los Angeles Lakers a 54% chance to win (Philadelphia 76ers 46%).",
     "Los Angeles Lakers: 23-7, 10-4 at home, 117.1 pts/game, top: Austin Reaves 25.1 PPG.",
     "Philadelphia 76ers: 19-11, 8-5 on the road, 110.3 pts/game, top: Tyrese Maxey 24.0 PPG."
    ],
@@ -4939,9 +4951,9 @@
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
    "prices": {
-    "FanDuel": 1.86,
-    "DraftKings": 1.85,
-    "theScore Bet": 1.83
+    "FanDuel": 1.82,
+    "DraftKings": 1.82,
+    "theScore Bet": 1.8
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
@@ -4958,6 +4970,11 @@
      "2026-12-25T20:19:51+00:00",
      1.86,
      0.5241
+    ],
+    [
+     "2026-12-25T21:20:23+00:00",
+     1.82,
+     0.5409
     ]
    ],
    "lag": false
@@ -4968,19 +4985,19 @@
    "pick": "Minnesota Timberwolves",
    "opp": "Oklahoma City Thunder",
    "start": "2026-12-26T01:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.54,
-   "prob": 0.6232,
-   "edge": -0.0402,
+   "book": "theScore Bet",
+   "odds": 1.57,
+   "prob": 0.6133,
+   "edge": -0.0371,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.6,
+   "fair_odds": 1.63,
    "why": [
-    "Sharp books give Minnesota Timberwolves a 62% chance to win (Oklahoma City Thunder 38%).",
+    "Sharp books give Minnesota Timberwolves a 61% chance to win (Oklahoma City Thunder 39%).",
     "Minnesota Timberwolves: 21-10, 10-7 at home, 115.2 pts/game, top: LaMelo Ball 19.1 PPG.",
     "Oklahoma City Thunder: 16-14, 8-9 on the road, 113.2 pts/game, top: Shai Gilgeous-Alexander 30.5 PPG."
    ],
@@ -5005,11 +5022,11 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "FanDuel": 1.54,
     "DraftKings": 1.54,
-    "theScore Bet": 1.54
+    "theScore Bet": 1.57
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
@@ -5026,6 +5043,11 @@
      "2026-12-25T20:19:51+00:00",
      1.54,
      0.6232
+    ],
+    [
+     "2026-12-25T21:20:23+00:00",
+     1.57,
+     0.6133
     ]
    ],
    "lag": false
@@ -5104,10 +5126,10 @@
    "pick": "Denver Nuggets",
    "opp": "Golden State Warriors",
    "start": "2026-12-26T03:30:00+00:00",
-   "book": "FanDuel",
+   "book": "DraftKings",
    "odds": 1.54,
-   "prob": 0.6254,
-   "edge": -0.0368,
+   "prob": 0.6243,
+   "edge": -0.0385,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -5116,7 +5138,7 @@
    "tier": null,
    "fair_odds": 1.6,
    "why": [
-    "Sharp books give Denver Nuggets a 63% chance to win (Golden State Warriors 37%).",
+    "Sharp books give Denver Nuggets a 62% chance to win (Golden State Warriors 38%).",
     "Denver Nuggets: 16-12, 10-6 on the road, 116.1 pts/game, top: Jamal Murray 26.1 PPG.",
     "Golden State Warriors: 15-15, 10-3 at home, 113.2 pts/game, top: Yaxel Lendeborg 18.3 PPG."
    ],
@@ -5141,9 +5163,9 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956102&selectionId=237492",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML85841559_3",
    "prices": {
-    "FanDuel": 1.54,
+    "FanDuel": 1.53,
     "DraftKings": 1.54,
     "theScore Bet": 1.53
    },
@@ -5172,8 +5194,8 @@
    "label": "Safest 4x+",
    "book": "DraftKings",
    "odds": 5.73,
-   "prob": 0.1535,
-   "ev": -0.1202,
+   "prob": 0.1508,
+   "ev": -0.1358,
    "units": 0.5,
    "stake": 2.0,
    "to_win": 9.46,
@@ -5197,7 +5219,7 @@
      "event": "Denver Nuggets @ Golden State Warriors",
      "sport": "NBA",
      "odds": 1.54,
-     "prob": 0.625,
+     "prob": 0.624,
      "start": "2026-12-26T03:30:00+00:00",
      "link": "https://sportsbook.draftkings.com/?outcomes=0ML85841559_3",
      "sid": [
@@ -5211,7 +5233,7 @@
      "event": "Oklahoma City Thunder @ Minnesota Timberwolves",
      "sport": "NBA",
      "odds": 1.54,
-     "prob": 0.623,
+     "prob": 0.613,
      "start": "2026-12-26T01:00:00+00:00",
      "link": "https://sportsbook.draftkings.com/?outcomes=0ML85841558_1",
      "sid": [
@@ -5239,12 +5261,12 @@
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 5.77,
+     "odds": 5.88,
      "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=9331ca8d-9dd5-4c2d-9dc5-ffc860f5a2e2&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b72e404a-7e65-4caa-81a6-63cf289ba389&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=0a3e3b97-914e-42d0-929b-bdc8ae1eba61&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 5.73,
+     "odds": 5.69,
      "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.578646365&selectionId[0]=50213&marketId[1]=42.598956102&selectionId[1]=237492&marketId[2]=42.598956099&selectionId[2]=237478&marketId[3]=42.578646354&selectionId[3]=50203"
     }
    ]

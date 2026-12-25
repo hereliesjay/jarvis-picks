@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-25T23:20:10+00:00",
- "last_scan": "2026-12-25T23:20:10+00:00",
+ "updated": "2026-12-25T23:22:15+00:00",
+ "last_scan": "2026-12-25T23:21:14+00:00",
  "unit": 4.0,
  "bankroll": 205.5,
  "bank_start": 250.0,
@@ -133,7 +133,7 @@
    "pick": "Minnesota Timberwolves",
    "book": "theScore Bet",
    "odds": 1.59,
-   "now_odds": 1.59,
+   "now_odds": 1.57,
    "prob": 0.6138,
    "edge": -0.0241,
    "units": 0.25,
@@ -150,7 +150,7 @@
    "prices": {
     "FanDuel": 1.54,
     "DraftKings": 1.56,
-    "theScore Bet": 1.59
+    "theScore Bet": 1.57
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
@@ -158,7 +158,7 @@
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "fair_odds": 1.63,
-   "now_edge": -0.0241,
+   "now_edge": -0.0356,
    "open": [
     "2026-12-25T20:19:51+00:00",
     1.54,
@@ -179,6 +179,11 @@
      "2026-12-25T22:20:45+00:00",
      1.59,
      0.6138
+    ],
+    [
+     "2026-12-25T23:21:14+00:00",
+     1.57,
+     0.6143
     ]
    ],
    "injuries": [],
@@ -4541,8 +4546,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 84,
-    "prices": 1049,
+    "scans": 85,
+    "prices": 1053,
     "edges": 0
    },
    {
@@ -4803,14 +4808,14 @@
    "opp": "Oklahoma City Thunder",
    "start": "2026-12-26T01:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.59,
-   "prob": 0.6138,
-   "edge": -0.0241,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.59,
+   "odds": 1.57,
+   "prob": 0.6143,
+   "edge": -0.0356,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
    "tier": "card",
    "fair_odds": 1.63,
    "why": [
@@ -4843,7 +4848,7 @@
    "prices": {
     "FanDuel": 1.54,
     "DraftKings": 1.56,
-    "theScore Bet": 1.59
+    "theScore Bet": 1.57
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
@@ -4870,6 +4875,11 @@
      "2026-12-25T22:20:45+00:00",
      1.59,
      0.6138
+    ],
+    [
+     "2026-12-25T23:21:14+00:00",
+     1.57,
+     0.6143
     ]
    ],
    "lag": false
@@ -4955,15 +4965,15 @@
    "start": "2026-12-26T03:40:00+00:00",
    "book": "DraftKings",
    "odds": 1.54,
-   "prob": 0.6218,
-   "edge": -0.0425,
+   "prob": 0.6237,
+   "edge": -0.0394,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.61,
+   "fair_odds": 1.6,
    "why": [
     "Sharp books give Denver Nuggets a 62% chance to win (Golden State Warriors 38%).",
     "Denver Nuggets: 16-12, 10-6 on the road, 116.1 pts/game, top: Jamal Murray 26.1 PPG.",

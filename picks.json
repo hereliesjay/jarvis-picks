@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-25T10:41:19+00:00",
+ "updated": "2026-12-25T20:17:18+00:00",
  "last_scan": "2026-12-25T07:00:49+00:00",
  "unit": 4.0,
  "bankroll": 204.75,
@@ -14,7 +14,7 @@
    "pick": "Chicago Bears",
    "book": "DraftKings",
    "odds": 1.6,
-   "now_odds": 1.6,
+   "now_odds": null,
    "prob": 0.629,
    "edge": 0.0064,
    "units": 0.25,
@@ -22,37 +22,41 @@
    "to_win": 0.6,
    "min_odds": 1.59,
    "start": "2026-12-25T18:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695452_1",
-   "flag": null,
+   "n_sharp": null,
+   "link": null,
+   "flag": "New injury since posted: Salvon Ahmed (Out), Case Keenum (Out), Jordan van den Berg (Out) \u2014 check the price moved before betting",
    "posted_at": "2026-12-25T06:00:13+00:00",
-   "prices": {
-    "DraftKings": 1.6,
-    "FanDuel": 1.57,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695452_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.578646342&selectionId=50194",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e35375f2-0ece-4225-b7e4-e017ac0bff91&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.59,
-   "now_edge": 0.0064,
-   "open": [
-    "2026-12-25T06:00:13+00:00",
-    1.6,
-    0.629
+   "now_edge": null,
+   "open": null,
+   "hist": [],
+   "injuries": [
+    {
+     "name": "Salvon Ahmed",
+     "status": "Out",
+     "at": "2026-12-25T20:17:18+00:00",
+     "edge_then": 0.0064,
+     "edge_now": null
+    },
+    {
+     "name": "Case Keenum",
+     "status": "Out",
+     "at": "2026-12-25T20:17:18+00:00",
+     "edge_then": 0.0064,
+     "edge_now": null
+    },
+    {
+     "name": "Jordan van den Berg",
+     "status": "Out",
+     "at": "2026-12-25T20:17:18+00:00",
+     "edge_then": 0.0064,
+     "edge_now": null
+    }
    ],
-   "hist": [
-    [
-     "2026-12-25T06:00:13+00:00",
-     1.6,
-     0.629
-    ]
-   ],
-   "injuries": [],
    "lag": false
   }
  ],
@@ -383,7 +387,7 @@
    "on": true
   }
  },
- "watching": 4,
+ "watching": 0,
  "history": [
   {
    "type": "lean",
@@ -4557,143 +4561,6 @@
   "checked": 1798195259.6565943,
   "n_bets": 8
  },
- "games": [
-  {
-   "sport": "NBA",
-   "event": "San Antonio Spurs @ New York Knicks",
-   "pick": "San Antonio Spurs",
-   "opp": "New York Knicks",
-   "start": "2026-12-25T17:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.5,
-   "prob": 0.6532,
-   "edge": -0.0203,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.5,
-   "tier": null,
-   "fair_odds": 1.53,
-   "why": [
-    "Sharp books give San Antonio Spurs a 65% chance to win (New York Knicks 34%).",
-    "San Antonio Spurs: 26-6, 14-2 on the road, 115.6 pts/game, top: Victor Wembanyama 31.6 PPG.",
-    "New York Knicks: 15-15, 7-7 at home, 109.2 pts/game, top: Jalen Brunson 25.5 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Maliq Brown (F, day-to-day)",
-      "Jayden Quaintance (F, Out)",
-      "De'Aaron Fox (G, Out)",
-      "Keldon Johnson (F, Out)"
-     ]
-    },
-    {
-     "team": "New York Knicks",
-     "list": [
-      "Miles McBride (G, Out)",
-      "Landry Shamet (G, Out)",
-      "Jordan Clarkson (G, Out)",
-      "Mohamed Diawara (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=685d34be-cf81-45b7-b3f1-fe46744430c9&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.47,
-    "DraftKings": 1.49,
-    "theScore Bet": 1.5
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956072&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML85841544_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=685d34be-cf81-45b7-b3f1-fe46744430c9&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-25T06:00:13+00:00",
-    1.5,
-    0.655
-   ],
-   "hist": [
-    [
-     "2026-12-25T06:00:13+00:00",
-     1.5,
-     0.655
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NFL",
-   "event": "Green Bay Packers @ Chicago Bears",
-   "pick": "Chicago Bears",
-   "opp": "Green Bay Packers",
-   "start": "2026-12-25T18:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.6,
-   "prob": 0.629,
-   "edge": 0.0064,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 1.2,
-   "tier": "lean",
-   "fair_odds": 1.59,
-   "why": [
-    "Sharp books give Chicago Bears a 63% chance to win (Green Bay Packers 37%).",
-    "Chicago Bears: 11-3, 6-1 at home.",
-    "Green Bay Packers: 8-6, 4-3 on the road."
-   ],
-   "injuries": [
-    {
-     "team": "Chicago Bears",
-     "list": [
-      "Zavier Scott (RB, Injured Reserve)",
-      "Elijah Hicks (S, Injured Reserve)",
-      "Coby Bryant (S, Injured Reserve)",
-      "Buddy Johnson (LB, Out)"
-     ]
-    },
-    {
-     "team": "Green Bay Packers",
-     "list": [
-      "Warren Brinson (DT, Questionable)",
-      "Collin Oliver (DE, Injured Reserve)",
-      "Kamal Hadden (CB, Out)",
-      "Brandon Cisse (CB, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695452_1",
-   "prices": {
-    "DraftKings": 1.6,
-    "FanDuel": 1.57,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695452_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.578646342&selectionId=50194",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e35375f2-0ece-4225-b7e4-e017ac0bff91&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-25T06:00:13+00:00",
-    1.6,
-    0.629
-   ],
-   "hist": [
-    [
-     "2026-12-25T06:00:13+00:00",
-     1.6,
-     0.629
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-25T21:50:48+00:00",
+ "updated": "2026-12-25T22:00:55+00:00",
  "last_scan": "2026-12-25T21:20:23+00:00",
  "unit": 4.0,
  "bankroll": 205.5,
@@ -129,7 +129,7 @@
    "to_win": 0.86,
    "min_odds": 1.85,
    "start": "2026-12-25T22:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
@@ -4553,35 +4553,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "dfd908bad3a3bfcae9e08bf128273b18|Los Angeles Lakers",
-    "sport": "NBA",
-    "event": "Philadelphia 76ers @ Los Angeles Lakers",
-    "pick": "Los Angeles Lakers",
-    "start": "2026-12-25T22:00:00+00:00",
-    "book": "FanDuel",
-    "odds": 1.82,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
-    "edge": -0.0156,
-    "fair_odds": 1.85,
-    "pm_odds": 1.89,
-    "cash": 3742,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "BreakTheBank",
-      "rank": 6,
-      "pnl": 8950139,
-      "roi": 0.019,
-      "month": 3475868,
-      "cash": 3742,
-      "ts": 1798233878
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -4788,74 +4760,6 @@
   "n_bets": 5
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Philadelphia 76ers @ Los Angeles Lakers",
-   "pick": "Los Angeles Lakers",
-   "opp": "Philadelphia 76ers",
-   "start": "2026-12-25T22:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.82,
-   "prob": 0.5409,
-   "edge": -0.0156,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.85,
-   "why": [
-    "Sharp books give Los Angeles Lakers a 54% chance to win (Philadelphia 76ers 46%).",
-    "Los Angeles Lakers: 23-7, 10-4 at home, 117.1 pts/game, top: Austin Reaves 25.1 PPG.",
-    "Philadelphia 76ers: 19-11, 8-5 on the road, 110.3 pts/game, top: Tyrese Maxey 24.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Los Angeles Lakers",
-     "list": [
-      "Luka Doncic (G, Out)"
-     ]
-    },
-    {
-     "team": "Philadelphia 76ers",
-     "list": [
-      "Joel Embiid (C, Out)",
-      "Ariel Hukporti (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
-   "prices": {
-    "FanDuel": 1.82,
-    "DraftKings": 1.82,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML85841557_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=75cd80e5-5f3c-44a6-a440-202332272e77&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-25T20:19:51+00:00",
-    1.86,
-    0.5241
-   ],
-   "hist": [
-    [
-     "2026-12-25T20:19:51+00:00",
-     1.86,
-     0.5241
-    ],
-    [
-     "2026-12-25T21:20:23+00:00",
-     1.82,
-     0.5409
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Oklahoma City Thunder @ Minnesota Timberwolves",

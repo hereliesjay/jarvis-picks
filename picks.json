@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-25T21:20:23+00:00",
+ "updated": "2026-12-25T21:22:47+00:00",
  "last_scan": "2026-12-25T21:20:23+00:00",
  "unit": 4.0,
  "bankroll": 205.5,
@@ -4566,7 +4566,7 @@
     "edge": -0.0156,
     "fair_odds": 1.85,
     "pm_odds": 1.89,
-    "cash": 965,
+    "cash": 221273,
     "n": 1,
     "signal": "fair",
     "whales": [
@@ -4576,8 +4576,8 @@
       "pnl": 8950139,
       "roi": 0.019,
       "month": 3475868,
-      "cash": 965,
-      "ts": 1798232416
+      "cash": 221273,
+      "ts": 1798233674
      }
     ]
    },
@@ -4593,7 +4593,7 @@
     "edge": -0.0484,
     "fair_odds": 2.57,
     "pm_odds": 2.56,
-    "cash": 280004,
+    "cash": 17373,
     "n": 1,
     "signal": "pricey",
     "whales": [
@@ -4603,35 +4603,8 @@
       "pnl": 8950139,
       "roi": 0.019,
       "month": 3475868,
-      "cash": 280004,
-      "ts": 1798232437
-     }
-    ]
-   },
-   {
-    "key": "dfd908bad3a3bfcae9e08bf128273b18|Philadelphia 76ers",
-    "sport": "NBA",
-    "event": "Philadelphia 76ers @ Los Angeles Lakers",
-    "pick": "Philadelphia 76ers",
-    "start": "2026-12-25T22:00:00+00:00",
-    "book": "theScore Bet",
-    "odds": 2.05,
-    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=108f9103-a09c-4ffc-8432-e6b0f5116256&odds_numerator[0]=2&odds_denominator[0]=1",
-    "edge": -0.0587,
-    "fair_odds": 2.18,
-    "pm_odds": 2.17,
-    "cash": 1301,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 13,
-      "pnl": 5733359,
-      "roi": 0.0071,
-      "month": 0,
-      "cash": 1301,
-      "ts": 1798232422
+      "cash": 17373,
+      "ts": 1798233655
      }
     ]
    }
@@ -4838,8 +4811,8 @@
     "month": 194332
    }
   ],
-  "checked": 1798232440.9441133,
-  "n_bets": 6
+  "checked": 1798233688.4540126,
+  "n_bets": 8
  },
  "games": [
   {
@@ -4943,7 +4916,6 @@
      "team": "Philadelphia 76ers",
      "list": [
       "Joel Embiid (C, Out)",
-      "LeBron James (F, day-to-day)",
       "Ariel Hukporti (C, Out)"
      ]
     }

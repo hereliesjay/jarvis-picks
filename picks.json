@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-25T20:50:36+00:00",
+ "updated": "2026-12-25T21:01:21+00:00",
  "last_scan": "2026-12-25T20:19:51+00:00",
  "unit": 4.0,
  "bankroll": 204.75,
@@ -4541,7 +4541,89 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "126f27c71e8130ef87de0d137e833d9b|Denver Broncos",
+    "sport": "NFL",
+    "event": "Buffalo Bills @ Denver Broncos",
+    "pick": "Denver Broncos",
+    "start": "2026-12-25T21:30:00+00:00",
+    "book": "theScore Bet",
+    "odds": 2.45,
+    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f25ec566-3d62-47d5-a65f-c73f56416712&odds_numerator[0]=2&odds_denominator[0]=1",
+    "edge": -0.0484,
+    "fair_odds": 2.57,
+    "pm_odds": 2.56,
+    "cash": 280004,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 6,
+      "pnl": 8950139,
+      "roi": 0.019,
+      "month": 3475868,
+      "cash": 280004,
+      "ts": 1798232437
+     }
+    ]
+   },
+   {
+    "key": "dfd908bad3a3bfcae9e08bf128273b18|Philadelphia 76ers",
+    "sport": "NBA",
+    "event": "Philadelphia 76ers @ Los Angeles Lakers",
+    "pick": "Philadelphia 76ers",
+    "start": "2026-12-25T22:00:00+00:00",
+    "book": "theScore Bet",
+    "odds": 2.0,
+    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=108f9103-a09c-4ffc-8432-e6b0f5116256&odds_numerator[0]=2&odds_denominator[0]=1",
+    "edge": -0.0482,
+    "fair_odds": 2.1,
+    "pm_odds": 2.17,
+    "cash": 1301,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 13,
+      "pnl": 5733359,
+      "roi": 0.0071,
+      "month": 0,
+      "cash": 1301,
+      "ts": 1798232422
+     }
+    ]
+   },
+   {
+    "key": "dfd908bad3a3bfcae9e08bf128273b18|Los Angeles Lakers",
+    "sport": "NBA",
+    "event": "Philadelphia 76ers @ Los Angeles Lakers",
+    "pick": "Los Angeles Lakers",
+    "start": "2026-12-25T22:00:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.86,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956089&selectionId=5368712",
+    "edge": -0.0252,
+    "fair_odds": 1.91,
+    "pm_odds": 1.89,
+    "cash": 965,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 6,
+      "pnl": 8950139,
+      "roi": 0.019,
+      "month": 3475868,
+      "cash": 965,
+      "ts": 1798232416
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4744,8 +4826,8 @@
     "month": 194332
    }
   ],
-  "checked": 1798231208.74733,
-  "n_bets": 5
+  "checked": 1798232440.9441133,
+  "n_bets": 6
  },
  "games": [
   {

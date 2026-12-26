@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-26T22:25:33+00:00",
+ "updated": "2026-12-26T22:30:36+00:00",
  "last_scan": "2026-12-26T22:25:32+00:00",
  "unit": 4.0,
  "bankroll": 205.86,
@@ -5077,55 +5077,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Marshall Thundering Herd @ Central Michigan Chippewas",
-   "pick": "Marshall Thundering Herd",
-   "opp": "Central Michigan Chippewas",
-   "start": "2026-12-26T22:30:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.42,
-   "prob": 0.687,
-   "edge": -0.0245,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.42,
-   "tier": null,
-   "fair_odds": 1.46,
-   "why": [
-    "Sharp books give Marshall Thundering Herd a 69% chance to win (Central Michigan Chippewas 30%).",
-    "Marshall Thundering Herd: 7-5, 3-3 on the road.",
-    "Central Michigan Chippewas: 6-6, 4-2 at home."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8b666a87-b046-4b50-9172-61f996a89391&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.41,
-    "theScore Bet": 1.42,
-    "DraftKings": 1.42
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631816092&selectionId=532782",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8b666a87-b046-4b50-9172-61f996a89391&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597367_3"
-   },
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.42,
-    0.687
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.42,
-     0.687
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Tampa Bay Lightning @ Florida Panthers",
    "pick": "Tampa Bay Lightning",
@@ -6223,25 +6174,25 @@
   {
    "label": "Safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.01,
-   "prob": 0.2386,
-   "ev": -0.0442,
+   "odds": 4.13,
+   "prob": 0.2328,
+   "ev": -0.0392,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.01,
+   "to_win": 6.25,
    "legs": [
     {
-     "pick": "Marshall Thundering Herd",
-     "event": "Marshall Thundering Herd @ Central Michigan Chippewas",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.42,
-     "prob": 0.687,
-     "start": "2026-12-26T22:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8b666a87-b046-4b50-9172-61f996a89391&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Minnesota Wild",
+     "event": "Winnipeg Jets @ Minnesota Wild",
+     "sport": "NHL",
+     "odds": 1.48,
+     "prob": 0.667,
+     "start": "2026-12-27T00:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd4a416b-3932-4357-b4cb-3891986f4f1b&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "3bd8b235-bbda-4222-8098-63e8161aa634",
-      "8b666a87-b046-4b50-9172-61f996a89391",
-      "be04ef6f-24ed-48bb-a206-1ecd22ae223a"
+      "6c4f9577-5846-4fe4-a23d-1d565494d1d9",
+      "dd4a416b-3932-4357-b4cb-3891986f4f1b",
+      "eda53e80-88ef-49eb-bc88-eb6b61aded9f"
      ]
     },
     {
@@ -6259,6 +6210,73 @@
      ]
     },
     {
+     "pick": "Montr\u00e9al Canadiens",
+     "event": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+     "sport": "NHL",
+     "odds": 1.69,
+     "prob": 0.579,
+     "start": "2026-12-27T00:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5eb69483-18a4-4ed9-a573-7cbbb8881195&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "34ef07d4-d4c9-48cb-be80-b0b3534f9350",
+      "5eb69483-18a4-4ed9-a573-7cbbb8881195",
+      "43443994-7711-4a80-ad58-fb9d6958aea2"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd4a416b-3932-4357-b4cb-3891986f4f1b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=5eb69483-18a4-4ed9-a573-7cbbb8881195&odds_numerator[2]=2&odds_denominator[2]=1",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.97,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801457_1+0ML87798335_1+0ML87801465_1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 3.85,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636546840&selectionId[0]=25604&marketId[1]=42.636502623&selectionId[1]=237475&marketId[2]=42.636546848&selectionId[2]=25598"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "theScore Bet",
+   "odds": 4.06,
+   "prob": 0.2272,
+   "ev": -0.0786,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.11,
+   "legs": [
+    {
+     "pick": "UCF Knights",
+     "event": "Minnesota Golden Gophers @ UCF Knights",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.54,
+     "prob": 0.631,
+     "start": "2026-12-27T00:30:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=773eae91-56bd-47b4-9b7a-45f6d7354222&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "122f14d9-171d-4c1a-9cfa-d5ef33ba255a",
+      "773eae91-56bd-47b4-9b7a-45f6d7354222",
+      "7cd84475-b564-4baa-86b6-716fa22ba01b"
+     ]
+    },
+    {
+     "pick": "Washington Capitals",
+     "event": "Columbus Blue Jackets @ Washington Capitals",
+     "sport": "NHL",
+     "odds": 1.54,
+     "prob": 0.625,
+     "start": "2026-12-27T01:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ef255897-83b4-4bfc-9b75-ca256124a049&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "41d314ef-fa53-4ea5-bad9-9f3c99223654",
+      "ef255897-83b4-4bfc-9b75-ca256124a049",
+      "a8ade219-8adf-4f73-aff4-cd430b660b77"
+     ]
+    },
+    {
      "pick": "New Jersey Devils",
      "event": "New Jersey Devils @ Buffalo Sabres",
      "sport": "NHL",
@@ -6273,84 +6291,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8b666a87-b046-4b50-9172-61f996a89391&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=23c88d6f-d1fb-4946-87b4-542277c5a366&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=773eae91-56bd-47b4-9b7a-45f6d7354222&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ef255897-83b4-4bfc-9b75-ca256124a049&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=23c88d6f-d1fb-4946-87b4-542277c5a366&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.86,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87597367_3+0ML87798335_1+0ML87801449_3"
+     "odds": 3.98,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87597372_1+0ML87801461_1+0ML87801449_3"
     },
     {
      "book": "FanDuel",
-     "odds": 3.84,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631816092&selectionId[0]=532782&marketId[1]=42.636502623&selectionId[1]=237475&marketId[2]=42.636546836&selectionId[2]=25586"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.04,
-   "prob": 0.2326,
-   "ev": -0.0594,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.09,
-   "legs": [
-    {
-     "pick": "Minnesota Wild",
-     "event": "Winnipeg Jets @ Minnesota Wild",
-     "sport": "NHL",
-     "odds": 1.48,
-     "prob": 0.667,
-     "start": "2026-12-27T00:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd4a416b-3932-4357-b4cb-3891986f4f1b&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "6c4f9577-5846-4fe4-a23d-1d565494d1d9",
-      "dd4a416b-3932-4357-b4cb-3891986f4f1b",
-      "eda53e80-88ef-49eb-bc88-eb6b61aded9f"
-     ]
-    },
-    {
-     "pick": "Calgary Flames",
-     "event": "Vancouver Canucks @ Calgary Flames",
-     "sport": "NHL",
-     "odds": 1.57,
-     "prob": 0.618,
-     "start": "2026-12-27T03:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=baa8ab68-b3fd-469f-9999-3c723adf1275&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "14b3d6d2-9c07-4d9c-84ae-394764a14980",
-      "baa8ab68-b3fd-469f-9999-3c723adf1275",
-      "671e84b8-f775-4a9f-8bd0-ab81fc7f14de"
-     ]
-    },
-    {
-     "pick": "Dallas Mavericks",
-     "event": "Phoenix Suns @ Dallas Mavericks",
-     "sport": "NBA",
-     "odds": 1.74,
-     "prob": 0.564,
-     "start": "2026-12-27T01:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "b14c9671-b628-49b9-a969-6517f800de17",
-      "c893b967-2088-4444-8518-b32a33db26ea",
-      "9940012b-e5a9-430d-b826-3fa7ecadb634"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd4a416b-3932-4357-b4cb-3891986f4f1b&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=baa8ab68-b3fd-469f-9999-3c723adf1275&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.89,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801457_1+0ML87801464_1+0ML87798337_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.91,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636546840&selectionId[0]=25604&marketId[1]=42.636546814&selectionId[1]=25601&marketId[2]=42.636502600&selectionId[2]=237472"
+     "odds": 3.98,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631817092&selectionId[0]=1339617&marketId[1]=42.636546867&selectionId[1]=25610&marketId[2]=42.636546836&selectionId[2]=25586"
     }
    ]
   }

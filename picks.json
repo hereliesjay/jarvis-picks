@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-26T04:13:38+00:00",
+ "updated": "2026-12-26T04:17:38+00:00",
  "last_scan": "2026-12-26T00:21:17+00:00",
  "unit": 4.0,
- "bankroll": 205.0,
+ "bankroll": 203.75,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -142,7 +142,7 @@
    "min_odds": 1.63,
    "start": "2026-12-26T01:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -267,11 +267,11 @@
   },
   "card": {
    "won": 91,
-   "lost": 69,
+   "lost": 70,
    "push": 0,
-   "open": 17,
-   "units": -2.34,
-   "dollars": -9.35,
+   "open": 16,
+   "units": -2.59,
+   "dollars": -10.35,
    "clv": -0.0116,
    "clv_n": 156
   },
@@ -287,6 +287,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Minnesota Timberwolves",
+   "event": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "sport": "NBA",
+   "odds": 1.59,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-26T01:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Los Angeles Lakers",
@@ -526,16 +536,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-22T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Hawai'i Rainbow Warriors",
-   "event": "UC Irvine Anteaters @ Hawai'i Rainbow Warriors",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.88,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-21T03:00:00+00:00"
   }
  ],
  "rules": {
@@ -4515,8 +4515,8 @@
    "odds": 1.59,
    "units": 0.25,
    "edge": -0.0241,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.032,
    "start": "2026-12-26T01:10:00+00:00"
   },

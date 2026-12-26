@@ -1,242 +1,55 @@
 {
  "version": 25,
- "updated": "2026-12-26T05:55:50+00:00",
- "last_scan": "2026-12-26T00:21:17+00:00",
+ "updated": "2026-12-26T06:00:57+00:00",
+ "last_scan": "2026-12-26T06:00:57+00:00",
  "unit": 4.0,
  "bankroll": 204.43,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
   {
-   "tier": "lean",
-   "sport": "NFL",
-   "event": "Green Bay Packers @ Chicago Bears",
-   "pick": "Chicago Bears",
-   "book": "DraftKings",
-   "odds": 1.6,
-   "now_odds": null,
-   "prob": 0.629,
-   "edge": 0.0064,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.6,
-   "min_odds": 1.59,
-   "start": "2026-12-25T18:00:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": null,
-   "link": null,
-   "flag": "New injury since posted: Salvon Ahmed (Out), Case Keenum (Out), Jordan van den Berg (Out) \u2014 check the price moved before betting",
-   "posted_at": "2026-12-25T06:00:13+00:00",
-   "prices": {},
-   "links": {},
-   "fair_odds": 1.59,
-   "now_edge": null,
-   "open": null,
-   "hist": [],
-   "injuries": [
-    {
-     "name": "Salvon Ahmed",
-     "status": "Out",
-     "at": "2026-12-25T20:17:18+00:00",
-     "edge_then": 0.0064,
-     "edge_now": null
-    },
-    {
-     "name": "Case Keenum",
-     "status": "Out",
-     "at": "2026-12-25T20:17:18+00:00",
-     "edge_then": 0.0064,
-     "edge_now": null
-    },
-    {
-     "name": "Jordan van den Berg",
-     "status": "Out",
-     "at": "2026-12-25T20:17:18+00:00",
-     "edge_then": 0.0064,
-     "edge_now": null
-    },
-    {
-     "name": "Kyle Monangai",
-     "status": "Out",
-     "at": "2026-12-25T21:20:23+00:00",
-     "edge_then": 0.0064,
-     "edge_now": null
-    }
-   ],
-   "lag": false
-  },
-  {
    "tier": "card",
-   "sport": "NFL",
-   "event": "Buffalo Bills @ Denver Broncos",
-   "pick": "Buffalo Bills",
-   "book": "DraftKings",
-   "odds": 1.6,
-   "now_odds": null,
-   "prob": 0.6116,
-   "edge": -0.0215,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.6,
-   "min_odds": 1.64,
-   "start": "2026-12-25T21:30:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": null,
-   "link": null,
-   "flag": null,
-   "posted_at": "2026-12-25T20:19:51+00:00",
-   "prices": {},
-   "links": {},
-   "fair_odds": 1.64,
-   "now_edge": null,
-   "open": null,
-   "hist": [],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NBA",
-   "event": "Philadelphia 76ers @ Los Angeles Lakers",
-   "pick": "Los Angeles Lakers",
+   "sport": "SOCCER",
+   "event": "Leeds United @ Aston Villa",
+   "pick": "Aston Villa",
    "book": "FanDuel",
-   "odds": 1.86,
-   "now_odds": null,
-   "prob": 0.5241,
-   "edge": -0.0252,
+   "odds": 2.15,
+   "now_odds": 2.15,
+   "prob": 0.4516,
+   "edge": -0.029,
    "units": 0.25,
    "stake": 1.0,
-   "to_win": 0.86,
-   "min_odds": 1.91,
-   "start": "2026-12-25T22:00:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": null,
-   "link": null,
-   "flag": null,
-   "posted_at": "2026-12-25T20:19:51+00:00",
-   "prices": {},
-   "links": {},
-   "fair_odds": 1.91,
-   "now_edge": null,
-   "open": null,
-   "hist": [],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NBA",
-   "event": "Oklahoma City Thunder @ Minnesota Timberwolves",
-   "pick": "Minnesota Timberwolves",
-   "book": "theScore Bet",
-   "odds": 1.59,
-   "now_odds": 1.57,
-   "prob": 0.6138,
-   "edge": -0.0241,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.59,
-   "min_odds": 1.63,
-   "start": "2026-12-26T01:10:00+00:00",
-   "started": true,
-   "status": "lost",
+   "to_win": 1.15,
+   "min_odds": 2.22,
+   "start": "2026-12-26T12:30:00+00:00",
+   "started": false,
+   "status": "open",
    "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633490865&selectionId=63908",
    "flag": null,
-   "posted_at": "2026-12-25T22:20:45+00:00",
+   "posted_at": "2026-12-26T06:00:57+00:00",
    "prices": {
-    "FanDuel": 1.57,
-    "DraftKings": 1.56,
-    "theScore Bet": 1.57
+    "FanDuel": 2.15,
+    "DraftKings": 2.05,
+    "theScore Bet": 2.1
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML85841558_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1"
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633490865&selectionId=63908",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87686558_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e86f67d2-b633-45b5-a411-fcc56f2cca2b&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.63,
-   "now_edge": -0.0355,
+   "fair_odds": 2.21,
+   "now_edge": -0.029,
    "open": [
-    "2026-12-25T20:19:51+00:00",
-    1.54,
-    0.6232
+    "2026-12-26T06:00:57+00:00",
+    2.15,
+    0.4516
    ],
    "hist": [
     [
-     "2026-12-25T20:19:51+00:00",
-     1.54,
-     0.6232
-    ],
-    [
-     "2026-12-25T21:20:23+00:00",
-     1.57,
-     0.6133
-    ],
-    [
-     "2026-12-25T22:20:45+00:00",
-     1.59,
-     0.6138
-    ],
-    [
-     "2026-12-25T23:21:14+00:00",
-     1.57,
-     0.6143
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NFL",
-   "event": "Los Angeles Rams @ Seattle Seahawks",
-   "pick": "Seattle Seahawks",
-   "book": "theScore Bet",
-   "odds": 1.54,
-   "now_odds": 1.5,
-   "prob": 0.6441,
-   "edge": -0.0081,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.54,
-   "min_odds": 1.53,
-   "start": "2026-12-26T01:15:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9331ca8d-9dd5-4c2d-9dc5-ffc860f5a2e2&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-25T20:19:51+00:00",
-   "prices": {
-    "DraftKings": 1.5,
-    "FanDuel": 1.5,
-    "theScore Bet": 1.5
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695443_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.578646365&selectionId=50213",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=9331ca8d-9dd5-4c2d-9dc5-ffc860f5a2e2&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.53,
-   "now_edge": -0.0181,
-   "open": [
-    "2026-12-25T20:19:51+00:00",
-    1.54,
-    0.6441
-   ],
-   "hist": [
-    [
-     "2026-12-25T20:19:51+00:00",
-     1.54,
-     0.6441
-    ],
-    [
-     "2026-12-25T23:20:10+00:00",
-     1.5,
-     0.6546
+     "2026-12-26T06:00:57+00:00",
+     2.15,
+     0.4516
     ]
    ],
    "injuries": [],
@@ -269,7 +82,7 @@
    "won": 92,
    "lost": 70,
    "push": 0,
-   "open": 15,
+   "open": 16,
    "units": -2.45,
    "dollars": -9.81,
    "clv": -0.0116,
@@ -570,7 +383,7 @@
    "on": true
   }
  },
- "watching": 6,
+ "watching": 15,
  "history": [
   {
    "type": "lean",
@@ -4533,27 +4346,152 @@
    "profit_u": 0.135,
    "clv": 0.0093,
    "start": "2026-12-26T01:15:00+00:00"
+  },
+  {
+   "type": "card",
+   "sport": "SOCCER",
+   "pick": "Aston Villa",
+   "event": "Leeds United @ Aston Villa",
+   "book": "FanDuel",
+   "odds": 2.15,
+   "units": 0.25,
+   "edge": -0.029,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2026-12-26T12:30:00+00:00"
   }
  ],
- "arbs": [],
+ "arbs": [
+  {
+   "event": "Sunderland @ Everton",
+   "sport": "SOCCER",
+   "start": "2026-12-26T15:00:00+00:00",
+   "profit": 0.3512,
+   "sides": [
+    {
+     "pick": "Everton",
+     "book": "DraftKings",
+     "odds": 1.95,
+     "share": 0.6929,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686561_1"
+    },
+    {
+     "pick": "Sunderland",
+     "book": "FanDuel",
+     "odds": 4.4,
+     "share": 0.3071,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633500026&selectionId=62783"
+    }
+   ]
+  },
+  {
+   "event": "Bournemouth @ Tottenham Hotspur",
+   "sport": "SOCCER",
+   "start": "2026-12-26T15:00:00+00:00",
+   "profit": 0.3211,
+   "sides": [
+    {
+     "pick": "Bournemouth",
+     "book": "DraftKings",
+     "odds": 3.2,
+     "share": 0.4128,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686554_3"
+    },
+    {
+     "pick": "Tottenham Hotspur",
+     "book": "DraftKings",
+     "odds": 2.25,
+     "share": 0.5872,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686554_1"
+    }
+   ]
+  },
+  {
+   "event": "Brighton and Hove Albion @ Fulham",
+   "sport": "SOCCER",
+   "start": "2026-12-26T15:00:00+00:00",
+   "profit": 0.3009,
+   "sides": [
+    {
+     "pick": "Brighton and Hove Albion",
+     "book": "DraftKings",
+     "odds": 1.83,
+     "share": 0.7109,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686553_3"
+    },
+    {
+     "pick": "Fulham",
+     "book": "FanDuel",
+     "odds": 4.5,
+     "share": 0.2891,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633497103&selectionId=56764"
+    }
+   ]
+  },
+  {
+   "event": "Brentford @ Ipswich Town",
+   "sport": "SOCCER",
+   "start": "2026-12-26T15:00:00+00:00",
+   "profit": 0.2389,
+   "sides": [
+    {
+     "pick": "Brentford",
+     "book": "FanDuel",
+     "odds": 1.67,
+     "share": 0.7419,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633492970&selectionId=78864"
+    },
+    {
+     "pick": "Ipswich Town",
+     "book": "FanDuel",
+     "odds": 4.8,
+     "share": 0.2581,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633492970&selectionId=48324"
+    }
+   ]
+  },
+  {
+   "event": "Liverpool @ Hull City",
+   "sport": "SOCCER",
+   "start": "2026-12-26T17:30:00+00:00",
+   "profit": 0.2191,
+   "sides": [
+    {
+     "pick": "Hull City",
+     "book": "FanDuel",
+     "odds": 6.0,
+     "share": 0.2032,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633774098&selectionId=70385"
+    },
+    {
+     "pick": "Liverpool",
+     "book": "DraftKings",
+     "odds": 1.53,
+     "share": 0.7968,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686552_3"
+    }
+   ]
+  }
+ ],
  "edge_sources": {
   "sports": [
    {
     "sport": "COLLEGE BASKETBALL",
-    "scans": 60,
-    "prices": 1777,
+    "scans": 59,
+    "prices": 1771,
     "edges": 6
    },
    {
     "sport": "NFL",
-    "scans": 21,
-    "prices": 120,
+    "scans": 20,
+    "prices": 118,
     "edges": 0
    },
    {
     "sport": "COLLEGE FOOTBALL",
-    "scans": 19,
-    "prices": 141,
+    "scans": 20,
+    "prices": 143,
     "edges": 0
    },
    {
@@ -4570,8 +4508,8 @@
    },
    {
     "sport": "SOCCER",
-    "scans": 14,
-    "prices": 103,
+    "scans": 15,
+    "prices": 121,
     "edges": 0
    },
    {
@@ -4800,6 +4738,124 @@
   "checked": 1798264532.8358626,
   "n_bets": 10
  },
- "games": [],
- "big_parlays": []
+ "games": [
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "Virginia Cavaliers @ Northwestern Wildcats",
+   "pick": "Northwestern Wildcats",
+   "opp": "Virginia Cavaliers",
+   "start": "2026-12-26T17:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.7,
+   "prob": 0.5656,
+   "edge": -0.0384,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.77,
+   "why": [
+    "Sharp books give Northwestern Wildcats a 57% chance to win (Virginia Cavaliers 43%).",
+    "Northwestern Wildcats: 7-5, 6-1 at home.",
+    "Virginia Cavaliers: 7-5, 1-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597370_1",
+   "prices": {
+    "FanDuel": 1.64,
+    "theScore Bet": 1.69,
+    "DraftKings": 1.7
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631810033&selectionId=661962",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6d854725-7201-4847-8279-7b61b107fe89&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597370_1"
+   },
+   "open": [
+    "2026-12-26T06:00:57+00:00",
+    1.7,
+    0.5656
+   ],
+   "hist": [
+    [
+     "2026-12-26T06:00:57+00:00",
+     1.7,
+     0.5656
+    ]
+   ],
+   "lag": false
+  }
+ ],
+ "big_parlays": [
+  {
+   "label": "Safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.34,
+   "prob": 0.214,
+   "ev": -0.0705,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.69,
+   "legs": [
+    {
+     "pick": "Liverpool",
+     "event": "Liverpool @ Hull City",
+     "sport": "SOCCER",
+     "odds": 1.53,
+     "prob": 0.649,
+     "start": "2026-12-26T17:30:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686552_3",
+     "sid": [
+      null,
+      "0ML87686552_3",
+      "35195514"
+     ]
+    },
+    {
+     "pick": "Brentford",
+     "event": "Brentford @ Ipswich Town",
+     "sport": "SOCCER",
+     "odds": 1.67,
+     "prob": 0.583,
+     "start": "2026-12-26T15:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686557_3",
+     "sid": [
+      null,
+      "0ML87686557_3",
+      "35195516"
+     ]
+    },
+    {
+     "pick": "Northwestern Wildcats",
+     "event": "Virginia Cavaliers @ Northwestern Wildcats",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.7,
+     "prob": 0.566,
+     "start": "2026-12-26T17:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597370_1",
+     "sid": [
+      null,
+      "0ML87597370_1",
+      "35159069"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87686552_3+0ML87686557_3+0ML87597370_1",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 4.05,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3fa5e030-d65f-4d56-89c3-f4190c8cfaa4&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=47ceae26-660f-447f-8a87-5a7de1258cc3&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=6d854725-7201-4847-8279-7b61b107fe89&odds_numerator[2]=2&odds_denominator[2]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.05,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633774098&selectionId[0]=56323&marketId[1]=42.633492970&selectionId[1]=78864&marketId[2]=42.631810033&selectionId[2]=661962"
+    }
+   ]
+  }
+ ]
 }

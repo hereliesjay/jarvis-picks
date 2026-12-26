@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-26T06:00:57+00:00",
- "last_scan": "2026-12-26T06:00:57+00:00",
+ "updated": "2026-12-26T06:16:04+00:00",
+ "last_scan": "2026-12-26T06:16:04+00:00",
  "unit": 4.0,
  "bankroll": 204.43,
  "bank_start": 250.0,
@@ -383,7 +383,7 @@
    "on": true
   }
  },
- "watching": 15,
+ "watching": 17,
  "history": [
   {
    "type": "lean",
@@ -4502,8 +4502,8 @@
    },
    {
     "sport": "NBA",
-    "scans": 85,
-    "prices": 1041,
+    "scans": 86,
+    "prices": 1043,
     "edges": 0
    },
    {
@@ -4787,31 +4787,98 @@
     ]
    ],
    "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Portland Trail Blazers @ Washington Wizards",
+   "pick": "Portland Trail Blazers",
+   "opp": "Washington Wizards",
+   "start": "2026-12-26T18:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.47,
+   "prob": 0.6711,
+   "edge": -0.0134,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.47,
+   "tier": null,
+   "fair_odds": 1.49,
+   "why": [
+    "Sharp books give Portland Trail Blazers a 67% chance to win (Washington Wizards 32%).",
+    "Portland Trail Blazers: 17-13, 10-7 on the road, 112.9 pts/game, top: Deni Avdija 23.4 PPG.",
+    "Washington Wizards: 11-20, 5-11 on the road, 108.9 pts/game, top: Anthony Davis 24.3 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Portland Trail Blazers",
+     "list": [
+      "Damian Lillard (G, Out)",
+      "Vit Krejci (G, Out)",
+      "Shaedon Sharpe (G, Out)"
+     ]
+    },
+    {
+     "team": "Washington Wizards",
+     "list": [
+      "Anthony Davis (F, day-to-day)",
+      "Kyshawn George (F, day-to-day)",
+      "Tristan Vukcevic (F, Out)",
+      "Justin Champagnie (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636502607&selectionId=237480",
+   "prices": {
+    "DraftKings": 1.45,
+    "FanDuel": 1.47,
+    "theScore Bet": 1.44
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87798181_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636502607&selectionId=237480",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=f591ddd6-528b-46e8-8e40-bacbdbfe9690&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-26T06:16:04+00:00",
+    1.47,
+    0.6711
+   ],
+   "hist": [
+    [
+     "2026-12-26T06:16:04+00:00",
+     1.47,
+     0.6711
+    ]
+   ],
+   "lag": false
   }
  ],
  "big_parlays": [
   {
    "label": "Safest 4x+",
    "book": "DraftKings",
-   "odds": 4.34,
-   "prob": 0.214,
-   "ev": -0.0705,
+   "odds": 4.12,
+   "prob": 0.2213,
+   "ev": -0.089,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.69,
+   "to_win": 6.23,
    "legs": [
     {
-     "pick": "Liverpool",
-     "event": "Liverpool @ Hull City",
-     "sport": "SOCCER",
-     "odds": 1.53,
-     "prob": 0.649,
-     "start": "2026-12-26T17:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686552_3",
+     "pick": "Portland Trail Blazers",
+     "event": "Portland Trail Blazers @ Washington Wizards",
+     "sport": "NBA",
+     "odds": 1.45,
+     "prob": 0.671,
+     "start": "2026-12-26T18:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798181_3",
      "sid": [
       null,
-      "0ML87686552_3",
-      "35195514"
+      "0ML87798181_3",
+      "35242987"
      ]
     },
     {
@@ -4843,17 +4910,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87686552_3+0ML87686557_3+0ML87597370_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87798181_3+0ML87686557_3+0ML87597370_1",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.05,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3fa5e030-d65f-4d56-89c3-f4190c8cfaa4&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=47ceae26-660f-447f-8a87-5a7de1258cc3&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=6d854725-7201-4847-8279-7b61b107fe89&odds_numerator[2]=2&odds_denominator[2]=1"
+     "odds": 3.94,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=f591ddd6-528b-46e8-8e40-bacbdbfe9690&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=47ceae26-660f-447f-8a87-5a7de1258cc3&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=6d854725-7201-4847-8279-7b61b107fe89&odds_numerator[2]=2&odds_denominator[2]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.05,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.633774098&selectionId[0]=56323&marketId[1]=42.633492970&selectionId[1]=78864&marketId[2]=42.631810033&selectionId[2]=661962"
+     "odds": 4.03,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636502607&selectionId[0]=237480&marketId[1]=42.633492970&selectionId[1]=78864&marketId[2]=42.631810033&selectionId[2]=661962"
     }
    ]
   }

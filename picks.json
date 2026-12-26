@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-26T01:08:37+00:00",
+ "updated": "2026-12-26T01:10:40+00:00",
  "last_scan": "2026-12-26T00:21:17+00:00",
  "unit": 4.0,
  "bankroll": 205.5,
@@ -141,7 +141,7 @@
    "to_win": 0.59,
    "min_odds": 1.63,
    "start": "2026-12-26T01:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -4829,89 +4829,6 @@
   "n_bets": 8
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Oklahoma City Thunder @ Minnesota Timberwolves",
-   "pick": "Minnesota Timberwolves",
-   "opp": "Oklahoma City Thunder",
-   "start": "2026-12-26T01:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.57,
-   "prob": 0.6143,
-   "edge": -0.0355,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.63,
-   "why": [
-    "Sharp books give Minnesota Timberwolves a 61% chance to win (Oklahoma City Thunder 39%).",
-    "Minnesota Timberwolves: 21-10, 10-7 at home, 115.2 pts/game, top: LaMelo Ball 19.1 PPG.",
-    "Oklahoma City Thunder: 16-14, 8-9 on the road, 113.2 pts/game, top: Shai Gilgeous-Alexander 30.5 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Minnesota Timberwolves",
-     "list": [
-      "Jonathan Kuminga (F, Out)",
-      "Terrence Shannon Jr. (G, Out)",
-      "Bones Hyland (G, Out)",
-      "Joan Beringer (F, Out)"
-     ]
-    },
-    {
-     "team": "Oklahoma City Thunder",
-     "list": [
-      "Jaylin Williams (F, Out)",
-      "Ajay Mitchell (G, Out)",
-      "Jalen Williams (G, Out)",
-      "Thomas Sorber (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
-   "prices": {
-    "FanDuel": 1.57,
-    "DraftKings": 1.56,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML85841558_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-25T20:19:51+00:00",
-    1.54,
-    0.6232
-   ],
-   "hist": [
-    [
-     "2026-12-25T20:19:51+00:00",
-     1.54,
-     0.6232
-    ],
-    [
-     "2026-12-25T21:20:23+00:00",
-     1.57,
-     0.6133
-    ],
-    [
-     "2026-12-25T22:20:45+00:00",
-     1.59,
-     0.6138
-    ],
-    [
-     "2026-12-25T23:21:14+00:00",
-     1.57,
-     0.6143
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NFL",
    "event": "Los Angeles Rams @ Seattle Seahawks",

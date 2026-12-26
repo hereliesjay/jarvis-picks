@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-26T00:07:19+00:00",
- "last_scan": "2026-12-25T23:21:14+00:00",
+ "updated": "2026-12-26T00:21:17+00:00",
+ "last_scan": "2026-12-26T00:21:17+00:00",
  "unit": 4.0,
  "bankroll": 205.5,
  "bank_start": 250.0,
@@ -148,7 +148,7 @@
    "flag": null,
    "posted_at": "2026-12-25T22:20:45+00:00",
    "prices": {
-    "FanDuel": 1.54,
+    "FanDuel": 1.57,
     "DraftKings": 1.56,
     "theScore Bet": 1.57
    },
@@ -158,7 +158,7 @@
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "fair_odds": 1.63,
-   "now_edge": -0.0356,
+   "now_edge": -0.0355,
    "open": [
     "2026-12-25T20:19:51+00:00",
     1.54,
@@ -4545,12 +4545,6 @@
     "edges": 6
    },
    {
-    "sport": "NBA",
-    "scans": 85,
-    "prices": 1053,
-    "edges": 0
-   },
-   {
     "sport": "NFL",
     "scans": 21,
     "prices": 120,
@@ -4566,6 +4560,12 @@
     "sport": "NHL",
     "scans": 78,
     "prices": 912,
+    "edges": 0
+   },
+   {
+    "sport": "NBA",
+    "scans": 85,
+    "prices": 1041,
     "edges": 0
    },
    {
@@ -4807,10 +4807,10 @@
    "pick": "Minnesota Timberwolves",
    "opp": "Oklahoma City Thunder",
    "start": "2026-12-26T01:10:00+00:00",
-   "book": "theScore Bet",
+   "book": "FanDuel",
    "odds": 1.57,
    "prob": 0.6143,
-   "edge": -0.0356,
+   "edge": -0.0355,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -4844,9 +4844,9 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4b9d9486-f2c1-4573-b3ab-b7952580fdee&odds_numerator[0]=2&odds_denominator[0]=1",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956099&selectionId=237478",
    "prices": {
-    "FanDuel": 1.54,
+    "FanDuel": 1.57,
     "DraftKings": 1.56,
     "theScore Bet": 1.57
    },
@@ -4966,7 +4966,7 @@
    "book": "DraftKings",
    "odds": 1.54,
    "prob": 0.6237,
-   "edge": -0.0394,
+   "edge": -0.0395,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,

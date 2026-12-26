@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-26T03:11:46+00:00",
+ "updated": "2026-12-26T03:32:13+00:00",
  "last_scan": "2026-12-26T00:21:17+00:00",
  "unit": 4.0,
  "bankroll": 205.0,
@@ -4594,7 +4594,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "85a2379bc49135f2759709e55af0c4c6|Golden State Warriors",
+    "sport": "NBA",
+    "event": "Denver Nuggets @ Golden State Warriors",
+    "pick": "Golden State Warriors",
+    "start": "2026-12-26T03:40:00+00:00",
+    "book": "FanDuel",
+    "odds": 2.6,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.598956102&selectionId=237493",
+    "edge": -0.0216,
+    "fair_odds": 2.66,
+    "pm_odds": 2.43,
+    "cash": 14390,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 5109534,
+      "roi": 0.0037,
+      "month": 1895751,
+      "cash": 14390,
+      "ts": 1798255793
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -4797,8 +4825,8 @@
     "month": 0
    }
   ],
-  "checked": 1798254689.6024818,
-  "n_bets": 8
+  "checked": 1798255914.1468325,
+  "n_bets": 10
  },
  "games": [
   {

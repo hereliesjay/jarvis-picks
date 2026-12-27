@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-27T22:33:25+00:00",
+ "updated": "2026-12-27T22:43:15+00:00",
  "last_scan": "2026-12-27T22:25:58+00:00",
  "unit": 4.0,
- "bankroll": 201.81,
+ "bankroll": 200.56,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -53,7 +53,7 @@
    "min_odds": 1.71,
    "start": "2026-12-27T20:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -359,11 +359,11 @@
   },
   "card": {
    "won": 97,
-   "lost": 74,
+   "lost": 75,
    "push": 0,
-   "open": 22,
-   "units": -2.47,
-   "dollars": -9.89,
+   "open": 21,
+   "units": -2.72,
+   "dollars": -10.89,
    "clv": -0.0112,
    "clv_n": 166
   },
@@ -379,6 +379,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Philadelphia Flyers",
+   "event": "Philadelphia Flyers @ Chicago Blackhawks",
+   "sport": "NHL",
+   "odds": 1.67,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-27T20:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Chelsea",
@@ -618,16 +628,6 @@
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-23T03:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Xavier Musketeers",
-   "event": "Creighton Bluejays @ Xavier Musketeers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.57,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-23T01:30:00+00:00"
   }
  ],
  "rules": {
@@ -650,8 +650,8 @@
    "on": true
   },
   "icehockey": {
-   "n": 42,
-   "roi": -0.0407,
+   "n": 43,
+   "roi": -0.063,
    "clv": null,
    "on": true
   },
@@ -4775,8 +4775,8 @@
    "odds": 1.67,
    "units": 0.25,
    "edge": -0.0217,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0493,
    "start": "2026-12-27T20:10:00+00:00"
   },

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T22:53:50+00:00",
+ "updated": "2026-12-27T23:10:55+00:00",
  "last_scan": "2026-12-27T22:25:58+00:00",
  "unit": 4.0,
  "bankroll": 200.56,
@@ -4924,35 +4924,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "0bc6f06ce733090aebc162502efa0d7d|New York Knicks",
-    "sport": "NBA",
-    "event": "Brooklyn Nets @ New York Knicks",
-    "pick": "New York Knicks",
-    "start": "2026-12-27T23:10:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.24,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813456_1",
-    "edge": -0.0184,
-    "fair_odds": 1.26,
-    "pm_odds": 1.3,
-    "cash": 2178,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "Flaznorp",
-      "rank": 13,
-      "pnl": 6072432,
-      "roi": 0.0075,
-      "month": 286682,
-      "cash": 2178,
-      "ts": 1798411768
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -5159,399 +5131,6 @@
   "n_bets": 8
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Edmonton Oilers @ Columbus Blue Jackets",
-   "pick": "Edmonton Oilers",
-   "opp": "Columbus Blue Jackets",
-   "start": "2026-12-27T23:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.57,
-   "prob": 0.625,
-   "edge": -0.0187,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.57,
-   "tier": null,
-   "fair_odds": 1.6,
-   "why": [
-    "Sharp books give Edmonton Oilers a 63% chance to win (Columbus Blue Jackets 37%).",
-    "Edmonton Oilers: 27-8-4, 15-3-2 on the road, top: Leon Draisaitl 32 Goals.",
-    "Columbus Blue Jackets: 18-18-1, 10-9-1 at home, top: Kent Johnson 13 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Edmonton Oilers",
-     "list": [
-      "Shakir Mukhamadullin (D, Out)",
-      "Trent Frederic (C, Injured Reserve)",
-      "Frederik Andersen (G, Injured Reserve)",
-      "Zach Hyman (LW, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Columbus Blue Jackets",
-     "list": [
-      "Adam Fantilli (C, Out)",
-      "Dmitri Voronkov (LW, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.56,
-    "FanDuel": 1.54,
-    "theScore Bet": 1.57
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801479_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636564163&selectionId=25603",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.57,
-    0.624
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.57,
-     0.624
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Brooklyn Nets @ New York Knicks",
-   "pick": "New York Knicks",
-   "opp": "Brooklyn Nets",
-   "start": "2026-12-27T23:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.24,
-   "prob": 0.7916,
-   "edge": -0.0184,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.24,
-   "tier": null,
-   "fair_odds": 1.26,
-   "why": [
-    "Sharp books give New York Knicks a 79% chance to win (Brooklyn Nets 19%).",
-    "New York Knicks: 15-16, 7-8 at home, 108.6 pts/game, top: Jalen Brunson 25.7 PPG.",
-    "Brooklyn Nets: 12-19, 7-8 on the road, 109.9 pts/game, top: Julius Randle 22.5 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "New York Knicks",
-     "list": [
-      "Mohamed Diawara (F, Out)",
-      "Miles McBride (G, Out)"
-     ]
-    },
-    {
-     "team": "Brooklyn Nets",
-     "list": [
-      "Nolan Traore (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813456_1",
-   "prices": {
-    "FanDuel": 1.22,
-    "DraftKings": 1.24,
-    "theScore Bet": 1.22
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674100&selectionId=237482",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87813456_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1debcbb3-0225-4658-b801-9f045006a797&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.23,
-    0.7957
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.23,
-     0.7957
-    ],
-    [
-     "2026-12-27T20:48:35+00:00",
-     1.24,
-     0.7916
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Charlotte Hornets @ Miami Heat",
-   "pick": "Miami Heat",
-   "opp": "Charlotte Hornets",
-   "start": "2026-12-27T23:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.25,
-   "prob": 0.7887,
-   "edge": -0.0141,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.25,
-   "tier": null,
-   "fair_odds": 1.27,
-   "why": [
-    "Sharp books give Miami Heat a 79% chance to win (Charlotte Hornets 19%).",
-    "Miami Heat: 20-11, 13-4 at home, 117.4 pts/game, top: Giannis Antetokounmpo 27.2 PPG.",
-    "Charlotte Hornets: 12-18, 4-9 on the road, 105.0 pts/game, top: Brandon Miller 19.5 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Charlotte Hornets",
-     "list": [
-      "Naz Reid (C, Out)",
-      "Moussa Diabate (F, Out)",
-      "Coby White (G, Out)",
-      "Kon Knueppel (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813455_1",
-   "prices": {
-    "FanDuel": 1.22,
-    "DraftKings": 1.25,
-    "theScore Bet": 1.24
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674232&selectionId=237486",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87813455_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5b6b6efc-00a2-43b5-8577-eda6316ede5e&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.25,
-    0.7863
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.25,
-     0.7863
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Washington Wizards @ Cleveland Cavaliers",
-   "pick": "Cleveland Cavaliers",
-   "opp": "Washington Wizards",
-   "start": "2026-12-27T23:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.27,
-   "prob": 0.779,
-   "edge": -0.0107,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.27,
-   "tier": null,
-   "fair_odds": 1.28,
-   "why": [
-    "Sharp books give Cleveland Cavaliers a 78% chance to win (Washington Wizards 20%).",
-    "Cleveland Cavaliers: 14-17, 5-9 on the road, 115.3 pts/game, top: Donovan Mitchell 25.0 PPG.",
-    "Washington Wizards: 12-20, 5-11 on the road, 109.3 pts/game, top: Anthony Davis 24.3 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Cleveland Cavaliers",
-     "list": [
-      "Jaylon Tyson (G, Out)",
-      "Nae'Qwan Tomlin (F, Out)"
-     ]
-    },
-    {
-     "team": "Washington Wizards",
-     "list": [
-      "Tristan Vukcevic (F, Out)",
-      "Kyshawn George (F, Out)",
-      "Justin Champagnie (F, Out)",
-      "Jamir Watkins (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674090&selectionId=60424",
-   "prices": {
-    "FanDuel": 1.27,
-    "DraftKings": 1.25,
-    "theScore Bet": 1.24
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674090&selectionId=60424",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87813454_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=59be4557-dc11-4ab6-bd15-a5bf2dcd1b9c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.27,
-    0.7771
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.27,
-     0.7771
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Milwaukee Bucks @ Orlando Magic",
-   "pick": "Orlando Magic",
-   "opp": "Milwaukee Bucks",
-   "start": "2026-12-27T23:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.31,
-   "prob": 0.7457,
-   "edge": -0.0231,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.31,
-   "tier": null,
-   "fair_odds": 1.34,
-   "why": [
-    "Sharp books give Orlando Magic a 75% chance to win (Milwaukee Bucks 24%).",
-    "Orlando Magic: 16-14, 4-9 at home, 109.1 pts/game, top: Desmond Bane 19.8 PPG.",
-    "Milwaukee Bucks: 5-27, 1-14 on the road, 109.2 pts/game, top: Tyler Herro 20.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Orlando Magic",
-     "list": [
-      "Jase Richardson (G, Out)",
-      "Franz Wagner (F, Out)",
-      "Paolo Banchero (F, Out)",
-      "Goga Bitadze (C, Out)"
-     ]
-    },
-    {
-     "team": "Milwaukee Bucks",
-     "list": [
-      "Kyle Kuzma (F, Out)",
-      "Ousmane Dieng (F, Out)",
-      "Jaime Jaquez Jr. (F, Out)",
-      "Myles Turner (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813457_1",
-   "prices": {
-    "FanDuel": 1.3,
-    "DraftKings": 1.31,
-    "theScore Bet": 1.31
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674087&selectionId=237475",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87813457_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0d605313-393d-44c9-8739-ef9d4bf99102&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.31,
-    0.7457
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.31,
-     0.7457
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Utah Jazz @ Sacramento Kings",
-   "pick": "Utah Jazz",
-   "opp": "Sacramento Kings",
-   "start": "2026-12-27T23:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.69,
-   "prob": 0.5721,
-   "edge": -0.0332,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.75,
-   "why": [
-    "Sharp books give Utah Jazz a 57% chance to win (Sacramento Kings 43%).",
-    "Utah Jazz: 8-24, 5-11 on the road, 111.4 pts/game, top: Keyonte George 20.2 PPG.",
-    "Sacramento Kings: 4-25, 2-14 at home, 106.8 pts/game, top: Darius Acuff Jr. 24.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Utah Jazz",
-     "list": [
-      "Jusuf Nurkic (C, Out)",
-      "Josh Green (G, Out)",
-      "Darryn Peterson (G, Out)"
-     ]
-    },
-    {
-     "team": "Sacramento Kings",
-     "list": [
-      "Leaky Black (F, Out)",
-      "Keegan Murray (F, Out)",
-      "Ben Simmons (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674096&selectionId=237484",
-   "prices": {
-    "FanDuel": 1.69,
-    "DraftKings": 1.68,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674096&selectionId=237484",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87813458_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b6bdbfb6-81a9-44d7-8923-b66080d5b147&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.69,
-    0.5732
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.69,
-     0.5732
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "Boston Bruins @ New Jersey Devils",
@@ -6303,39 +5882,92 @@
   {
    "label": "Safest 4x+",
    "book": "DraftKings",
-   "odds": 4.0,
-   "prob": 0.2302,
-   "ev": -0.0783,
+   "odds": 4.01,
+   "prob": 0.2264,
+   "ev": -0.0915,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.01,
+   "to_win": 6.03,
    "legs": [
     {
-     "pick": "New York Knicks",
-     "event": "Brooklyn Nets @ New York Knicks",
-     "sport": "NBA",
-     "odds": 1.24,
-     "prob": 0.792,
-     "start": "2026-12-27T23:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813456_1",
+     "pick": "Ottawa Senators",
+     "event": "Ottawa Senators @ New York Islanders",
+     "sport": "NHL",
+     "odds": 1.51,
+     "prob": 0.64,
+     "start": "2026-12-28T00:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801481_3",
      "sid": [
       null,
-      "0ML87813456_1",
-      "35250065"
+      "0ML87801481_3",
+      "35244454"
      ]
     },
     {
-     "pick": "Orlando Magic",
-     "event": "Milwaukee Bucks @ Orlando Magic",
-     "sport": "NBA",
-     "odds": 1.31,
-     "prob": 0.746,
-     "start": "2026-12-27T23:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813457_1",
+     "pick": "New Jersey Devils",
+     "event": "Boston Bruins @ New Jersey Devils",
+     "sport": "NHL",
+     "odds": 1.51,
+     "prob": 0.639,
+     "start": "2026-12-28T00:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801473_1",
      "sid": [
       null,
-      "0ML87813457_1",
-      "35250066"
+      "0ML87801473_1",
+      "35244453"
+     ]
+    },
+    {
+     "pick": "Los Angeles Lakers",
+     "event": "Memphis Grizzlies @ Los Angeles Lakers",
+     "sport": "NBA",
+     "odds": 1.76,
+     "prob": 0.553,
+     "start": "2026-12-28T02:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813475_1",
+     "sid": [
+      null,
+      "0ML87813475_1",
+      "35250074"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801481_3+0ML87801473_1+0ML87813475_1",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 4.17,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4bfd7a90-85b5-4c47-8083-c827fc7ee226&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c29492e9-2ef0-4057-9c7c-38aceb95d5d1&odds_numerator[2]=2&odds_denominator[2]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.04,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636564072&selectionId[0]=25599&marketId[1]=42.636564150&selectionId[1]=25586&marketId[2]=42.636674093&selectionId[2]=5368712"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.6,
+   "prob": 0.1963,
+   "ev": -0.0959,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 7.21,
+   "legs": [
+    {
+     "pick": "Denver Nuggets",
+     "event": "Indiana Pacers @ Denver Nuggets",
+     "sport": "NBA",
+     "odds": 1.19,
+     "prob": 0.819,
+     "start": "2026-12-28T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813472_1",
+     "sid": [
+      null,
+      "0ML87813472_1",
+      "35250071"
      ]
     },
     {
@@ -6365,86 +5997,33 @@
       "0ML87813471_1",
       "35250070"
      ]
+    },
+    {
+     "pick": "Colorado Avalanche",
+     "event": "Colorado Avalanche @ Anaheim Ducks",
+     "sport": "NHL",
+     "odds": 1.57,
+     "prob": 0.615,
+     "start": "2026-12-28T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801483_3",
+     "sid": [
+      null,
+      "0ML87801483_3",
+      "35244455"
+     ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87813456_1+0ML87813457_1+0ML84695572_3+0ML87813471_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87813472_1+0ML84695572_3+0ML87813471_1+0ML87801483_3",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 3.84,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=1debcbb3-0225-4658-b801-9f045006a797&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=0d605313-393d-44c9-8739-ef9d4bf99102&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=26359470-59ce-402c-a9af-cbedb6d99eb6&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=678670d3-b8dd-4342-a6e7-450d555a4753&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 4.53,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b1cd3556-f058-4c1e-ad34-ac23102bcfee&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=26359470-59ce-402c-a9af-cbedb6d99eb6&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=678670d3-b8dd-4342-a6e7-450d555a4753&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ab4169f6-a7b2-4f9d-9f61-04e5b35a0817&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.79,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636674100&selectionId[0]=237482&marketId[1]=42.636674087&selectionId[1]=237475&marketId[2]=42.634228820&selectionId[2]=50207&marketId[3]=42.636674106&selectionId[3]=237471"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.06,
-   "prob": 0.229,
-   "ev": -0.0703,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.12,
-   "legs": [
-    {
-     "pick": "Ottawa Senators",
-     "event": "Ottawa Senators @ New York Islanders",
-     "sport": "NHL",
-     "odds": 1.53,
-     "prob": 0.64,
-     "start": "2026-12-28T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "9394b25a-ba31-489c-bcb3-83ca94c8fc78",
-      "b885a091-d2f5-421b-951a-7b3fb0b557d3",
-      "293097d3-817b-4d17-8030-bdf83c0adf43"
-     ]
-    },
-    {
-     "pick": "Edmonton Oilers",
-     "event": "Edmonton Oilers @ Columbus Blue Jackets",
-     "sport": "NHL",
-     "odds": 1.57,
-     "prob": 0.625,
-     "start": "2026-12-27T23:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "8bf4dc20-bbf7-4baf-842c-07a32edda6d8",
-      "5275fd68-7ce8-448e-9606-a42757344fd3",
-      "d43a193f-22fa-4378-b397-712ba1af4b13"
-     ]
-    },
-    {
-     "pick": "Utah Jazz",
-     "event": "Utah Jazz @ Sacramento Kings",
-     "sport": "NBA",
-     "odds": 1.69,
-     "prob": 0.572,
-     "start": "2026-12-27T23:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b6bdbfb6-81a9-44d7-8923-b66080d5b147&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "1a5784fc-1ea6-42d1-8d24-ed2e4a923696",
-      "b6bdbfb6-81a9-44d7-8923-b66080d5b147",
-      "f4168ac0-ff93-4040-b5fc-60d5a8df55d2"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b6bdbfb6-81a9-44d7-8923-b66080d5b147&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.96,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801481_3+0ML87801479_3+0ML87813458_3"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.93,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636564072&selectionId[0]=25599&marketId[1]=42.636564163&selectionId[1]=25603&marketId[2]=42.636674096&selectionId[2]=237484"
+     "odds": 4.36,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636674081&selectionId[0]=237492&marketId[1]=42.634228820&selectionId[1]=50207&marketId[2]=42.636674106&selectionId[2]=237471&marketId[3]=42.636564188&selectionId[3]=25602"
     }
    ]
   }

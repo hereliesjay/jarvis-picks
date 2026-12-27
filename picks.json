@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T00:23:29+00:00",
+ "updated": "2026-12-27T00:30:35+00:00",
  "last_scan": "2026-12-26T23:48:29+00:00",
  "unit": 4.0,
  "bankroll": 204.61,
@@ -5120,55 +5120,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Minnesota Golden Gophers @ UCF Knights",
-   "pick": "UCF Knights",
-   "opp": "Minnesota Golden Gophers",
-   "start": "2026-12-27T00:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.54,
-   "prob": 0.6312,
-   "edge": -0.028,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.58,
-   "why": [
-    "Sharp books give UCF Knights a 63% chance to win (Minnesota Golden Gophers 37%).",
-    "UCF Knights: 6-6, 5-2 at home.",
-    "Minnesota Golden Gophers: 6-6, 1-4 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631817092&selectionId=1339617",
-   "prices": {
-    "FanDuel": 1.54,
-    "theScore Bet": 1.54,
-    "DraftKings": 1.54
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631817092&selectionId=1339617",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=773eae91-56bd-47b4-9b7a-45f6d7354222&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597372_1"
-   },
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.54,
-    0.6312
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.54,
-     0.6312
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Columbus Blue Jackets @ Washington Capitals",
    "pick": "Washington Capitals",
@@ -5636,26 +5587,12 @@
    "label": "Safest 4x+",
    "book": "DraftKings",
    "odds": 4.06,
-   "prob": 0.222,
-   "ev": -0.0997,
+   "prob": 0.2187,
+   "ev": -0.1129,
    "units": 0.5,
    "stake": 2.0,
    "to_win": 6.11,
    "legs": [
-    {
-     "pick": "UCF Knights",
-     "event": "Minnesota Golden Gophers @ UCF Knights",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.54,
-     "prob": 0.631,
-     "start": "2026-12-27T00:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597372_1",
-     "sid": [
-      null,
-      "0ML87597372_1",
-      "35159071"
-     ]
-    },
     {
      "pick": "Washington Capitals",
      "event": "Columbus Blue Jackets @ Washington Capitals",
@@ -5668,59 +5605,6 @@
       null,
       "0ML87801461_1",
       "35244445"
-     ]
-    },
-    {
-     "pick": "Dallas Mavericks",
-     "event": "Phoenix Suns @ Dallas Mavericks",
-     "sport": "NBA",
-     "odds": 1.71,
-     "prob": 0.564,
-     "start": "2026-12-27T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798337_1",
-     "sid": [
-      null,
-      "0ML87798337_1",
-      "35243025"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87597372_1+0ML87801461_1+0ML87798337_1",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 4.13,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=773eae91-56bd-47b4-9b7a-45f6d7354222&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ef255897-83b4-4bfc-9b75-ca256124a049&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[2]=2&odds_denominator[2]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 4.1,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631817092&selectionId[0]=1339617&marketId[1]=42.636546867&selectionId[1]=25610&marketId[2]=42.636502600&selectionId[2]=237472"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.88,
-   "prob": 0.1783,
-   "ev": -0.1294,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 7.76,
-   "legs": [
-    {
-     "pick": "Memphis Grizzlies",
-     "event": "Memphis Grizzlies @ Los Angeles Clippers",
-     "sport": "NBA",
-     "odds": 1.27,
-     "prob": 0.769,
-     "start": "2026-12-27T03:40:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798338_3",
-     "sid": [
-      null,
-      "0ML87798338_3",
-      "35243026"
      ]
     },
     {
@@ -5738,45 +5622,31 @@
      ]
     },
     {
-     "pick": "Calgary Flames",
-     "event": "Vancouver Canucks @ Calgary Flames",
-     "sport": "NHL",
-     "odds": 1.56,
-     "prob": 0.618,
-     "start": "2026-12-27T03:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801464_1",
+     "pick": "Dallas Mavericks",
+     "event": "Phoenix Suns @ Dallas Mavericks",
+     "sport": "NBA",
+     "odds": 1.71,
+     "prob": 0.564,
+     "start": "2026-12-27T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798337_1",
      "sid": [
       null,
-      "0ML87801464_1",
-      "35244446"
-     ]
-    },
-    {
-     "pick": "Vegas Golden Knights",
-     "event": "Vegas Golden Knights @ San Jose Sharks",
-     "sport": "NHL",
-     "odds": 1.6,
-     "prob": 0.603,
-     "start": "2026-12-27T03:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801467_3",
-     "sid": [
-      null,
-      "0ML87801467_3",
-      "35244448"
+      "0ML87798337_1",
+      "35243025"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87798338_3+0ML87798336_3+0ML87801464_1+0ML87801467_3",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801461_1+0ML87798336_3+0ML87798337_1",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.87,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=a0dbbaf5-a9a0-47a4-bb17-320a2e28a07e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=529a5ecf-05ca-4192-aea6-131b67e287eb&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=baa8ab68-b3fd-469f-9999-3c723adf1275&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=609e25ce-4b7b-4dcc-9fad-f880ac1ad5d9&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 4.1,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ef255897-83b4-4bfc-9b75-ca256124a049&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=529a5ecf-05ca-4192-aea6-131b67e287eb&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[2]=2&odds_denominator[2]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.92,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636502603&selectionId[0]=237491&marketId[1]=42.636502611&selectionId[1]=237474&marketId[2]=42.636546814&selectionId[2]=25601&marketId[3]=42.636546913&selectionId[3]=13305501"
+     "odds": 4.15,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636546867&selectionId[0]=25610&marketId[1]=42.636502611&selectionId[1]=237474&marketId[2]=42.636502600&selectionId[2]=237472"
     }
    ]
   }

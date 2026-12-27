@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T03:22:28+00:00",
+ "updated": "2026-12-27T03:40:36+00:00",
  "last_scan": "2026-12-26T23:48:29+00:00",
  "unit": 4.0,
  "bankroll": 201.67,
@@ -4884,35 +4884,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "ab2c8ee57af001c27ae4db05e15e3b00|Los Angeles Clippers",
-    "sport": "NBA",
-    "event": "Memphis Grizzlies @ Los Angeles Clippers",
-    "pick": "Los Angeles Clippers",
-    "start": "2026-12-27T03:40:00+00:00",
-    "book": "DraftKings",
-    "odds": 3.95,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798338_1",
-    "edge": -0.1661,
-    "fair_odds": 4.74,
-    "pm_odds": 4.55,
-    "cash": 33000,
-    "n": 1,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5608824,
-      "roi": 0.0041,
-      "month": 1978278,
-      "cash": 33000,
-      "ts": 1798326934
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -5118,65 +5090,6 @@
   "checked": 1798341729.8613496,
   "n_bets": 17
  },
- "games": [
-  {
-   "sport": "NBA",
-   "event": "Memphis Grizzlies @ Los Angeles Clippers",
-   "pick": "Memphis Grizzlies",
-   "opp": "Los Angeles Clippers",
-   "start": "2026-12-27T03:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.28,
-   "prob": 0.7689,
-   "edge": -0.0158,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.28,
-   "tier": null,
-   "fair_odds": 1.3,
-   "why": [
-    "Sharp books give Memphis Grizzlies a 77% chance to win (Los Angeles Clippers 21%).",
-    "Memphis Grizzlies: 21-11, 12-3 on the road, 115.5 pts/game, top: Cedric Coward 17.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Memphis Grizzlies",
-     "list": [
-      "Quinten Post (C, Out)",
-      "Karim Lopez (F, Out)",
-      "Lawson Lovering (C, day-to-day)",
-      "Ty Jerome (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636502603&selectionId=237491",
-   "prices": {
-    "DraftKings": 1.27,
-    "theScore Bet": 1.26,
-    "FanDuel": 1.28
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87798338_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a0dbbaf5-a9a0-47a4-bb17-320a2e28a07e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636502603&selectionId=237491"
-   },
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.28,
-    0.7689
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.28,
-     0.7689
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

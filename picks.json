@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T00:00:58+00:00",
+ "updated": "2026-12-27T00:10:02+00:00",
  "last_scan": "2026-12-26T23:48:29+00:00",
  "unit": 4.0,
  "bankroll": 204.61,
@@ -299,7 +299,7 @@
    "to_win": 0.65,
    "min_odds": 1.66,
    "start": "2026-12-27T00:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -5120,74 +5120,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Toronto Raptors @ Orlando Magic",
-   "pick": "Orlando Magic",
-   "opp": "Toronto Raptors",
-   "start": "2026-12-27T00:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.65,
-   "prob": 0.6029,
-   "edge": -0.0051,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.65,
-   "tier": "card",
-   "fair_odds": 1.66,
-   "why": [
-    "Sharp books give Orlando Magic a 60% chance to win (Toronto Raptors 40%).",
-    "Orlando Magic: 15-14, 3-9 at home, 109.6 pts/game, top: Desmond Bane 19.5 PPG.",
-    "Toronto Raptors: 12-18, 5-10 on the road, 111.3 pts/game, top: RJ Barrett 19.3 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Orlando Magic",
-     "list": [
-      "Jase Richardson (G, Out)",
-      "Franz Wagner (F, Out)",
-      "Paolo Banchero (F, Out)",
-      "Goga Bitadze (C, Out)"
-     ]
-    },
-    {
-     "team": "Toronto Raptors",
-     "list": [
-      "Jamison Battle (F, Out)",
-      "Trayce Jackson-Davis (F, Out)",
-      "Scottie Barnes (F, Out)",
-      "Kawhi Leonard (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.62,
-    "FanDuel": 1.61,
-    "theScore Bet": 1.65
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87798335_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636502623&selectionId=237475",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.65,
-    0.6029
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.65,
-     0.6029
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "COLLEGE FOOTBALL",
    "event": "Minnesota Golden Gophers @ UCF Knights",
    "pick": "UCF Knights",
@@ -5704,13 +5636,13 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.09,
-   "prob": 0.2296,
-   "ev": -0.0607,
+   "book": "DraftKings",
+   "odds": 4.06,
+   "prob": 0.222,
+   "ev": -0.0997,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.18,
+   "to_win": 6.11,
    "legs": [
     {
      "pick": "UCF Knights",
@@ -5719,66 +5651,13 @@
      "odds": 1.54,
      "prob": 0.631,
      "start": "2026-12-27T00:30:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=773eae91-56bd-47b4-9b7a-45f6d7354222&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597372_1",
      "sid": [
-      "122f14d9-171d-4c1a-9cfa-d5ef33ba255a",
-      "773eae91-56bd-47b4-9b7a-45f6d7354222",
-      "7cd84475-b564-4baa-86b6-716fa22ba01b"
+      null,
+      "0ML87597372_1",
+      "35159071"
      ]
     },
-    {
-     "pick": "Vegas Golden Knights",
-     "event": "Vegas Golden Knights @ San Jose Sharks",
-     "sport": "NHL",
-     "odds": 1.61,
-     "prob": 0.603,
-     "start": "2026-12-27T03:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=609e25ce-4b7b-4dcc-9fad-f880ac1ad5d9&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "26e0483c-9104-407e-9c49-92c2bf6ed35b",
-      "609e25ce-4b7b-4dcc-9fad-f880ac1ad5d9",
-      "60a17afc-5dc5-48d7-b3df-598ff45a3a69"
-     ]
-    },
-    {
-     "pick": "Orlando Magic",
-     "event": "Toronto Raptors @ Orlando Magic",
-     "sport": "NBA",
-     "odds": 1.65,
-     "prob": 0.603,
-     "start": "2026-12-27T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "eba28adf-8385-431c-ad42-8ec282c7e5dc",
-      "1cf43900-f8de-4dcc-8e0e-23d27387057f",
-      "83c65f54-f138-4aac-b17a-1f2ea637c349"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=773eae91-56bd-47b4-9b7a-45f6d7354222&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=609e25ce-4b7b-4dcc-9fad-f880ac1ad5d9&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[2]=2&odds_denominator[2]=1",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.99,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87597372_1+0ML87801467_3+0ML87798335_1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.94,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631817092&selectionId[0]=1339617&marketId[1]=42.636546913&selectionId[1]=13305501&marketId[2]=42.636502623&selectionId[2]=237475"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.06,
-   "prob": 0.2187,
-   "ev": -0.1129,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.11,
-   "legs": [
     {
      "pick": "Washington Capitals",
      "event": "Columbus Blue Jackets @ Washington Capitals",
@@ -5791,20 +5670,6 @@
       null,
       "0ML87801461_1",
       "35244445"
-     ]
-    },
-    {
-     "pick": "Detroit Pistons",
-     "event": "Detroit Pistons @ Chicago Bulls",
-     "sport": "NBA",
-     "odds": 1.54,
-     "prob": 0.622,
-     "start": "2026-12-27T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798336_3",
-     "sid": [
-      null,
-      "0ML87798336_3",
-      "35243024"
      ]
     },
     {
@@ -5822,17 +5687,98 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801461_1+0ML87798336_3+0ML87798337_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87597372_1+0ML87801461_1+0ML87798337_1",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.1,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ef255897-83b4-4bfc-9b75-ca256124a049&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=529a5ecf-05ca-4192-aea6-131b67e287eb&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[2]=2&odds_denominator[2]=1"
+     "odds": 4.13,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=773eae91-56bd-47b4-9b7a-45f6d7354222&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ef255897-83b4-4bfc-9b75-ca256124a049&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[2]=2&odds_denominator[2]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.15,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636546867&selectionId[0]=25610&marketId[1]=42.636502611&selectionId[1]=237474&marketId[2]=42.636502600&selectionId[2]=237472"
+     "odds": 4.1,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631817092&selectionId[0]=1339617&marketId[1]=42.636546867&selectionId[1]=25610&marketId[2]=42.636502600&selectionId[2]=237472"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.88,
+   "prob": 0.1783,
+   "ev": -0.1294,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 7.76,
+   "legs": [
+    {
+     "pick": "Memphis Grizzlies",
+     "event": "Memphis Grizzlies @ Los Angeles Clippers",
+     "sport": "NBA",
+     "odds": 1.27,
+     "prob": 0.769,
+     "start": "2026-12-27T03:40:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798338_3",
+     "sid": [
+      null,
+      "0ML87798338_3",
+      "35243026"
+     ]
+    },
+    {
+     "pick": "Detroit Pistons",
+     "event": "Detroit Pistons @ Chicago Bulls",
+     "sport": "NBA",
+     "odds": 1.54,
+     "prob": 0.622,
+     "start": "2026-12-27T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87798336_3",
+     "sid": [
+      null,
+      "0ML87798336_3",
+      "35243024"
+     ]
+    },
+    {
+     "pick": "Calgary Flames",
+     "event": "Vancouver Canucks @ Calgary Flames",
+     "sport": "NHL",
+     "odds": 1.56,
+     "prob": 0.618,
+     "start": "2026-12-27T03:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801464_1",
+     "sid": [
+      null,
+      "0ML87801464_1",
+      "35244446"
+     ]
+    },
+    {
+     "pick": "Vegas Golden Knights",
+     "event": "Vegas Golden Knights @ San Jose Sharks",
+     "sport": "NHL",
+     "odds": 1.6,
+     "prob": 0.603,
+     "start": "2026-12-27T03:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801467_3",
+     "sid": [
+      null,
+      "0ML87801467_3",
+      "35244448"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87798338_3+0ML87798336_3+0ML87801464_1+0ML87801467_3",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 4.87,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=a0dbbaf5-a9a0-47a4-bb17-320a2e28a07e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=529a5ecf-05ca-4192-aea6-131b67e287eb&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=baa8ab68-b3fd-469f-9999-3c723adf1275&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=609e25ce-4b7b-4dcc-9fad-f880ac1ad5d9&odds_numerator[3]=2&odds_denominator[3]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.92,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636502603&selectionId[0]=237491&marketId[1]=42.636502611&selectionId[1]=237474&marketId[2]=42.636546814&selectionId[2]=25601&marketId[3]=42.636546913&selectionId[3]=13305501"
     }
    ]
   }

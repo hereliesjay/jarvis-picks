@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-27T22:19:51+00:00",
- "last_scan": "2026-12-27T21:00:06+00:00",
+ "updated": "2026-12-27T22:25:59+00:00",
+ "last_scan": "2026-12-27T22:25:58+00:00",
  "unit": 4.0,
  "bankroll": 201.81,
  "bank_start": 250.0,
@@ -74,7 +74,7 @@
    "pick": "Las Vegas Raiders",
    "book": "theScore Bet",
    "odds": 1.69,
-   "now_odds": 1.69,
+   "now_odds": null,
    "prob": 0.5817,
    "edge": -0.0168,
    "units": 0.25,
@@ -84,34 +84,16 @@
    "start": "2026-12-27T21:05:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bd3ec408-7454-49c6-a97d-2c828238122c&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-27T19:47:42+00:00",
-   "prices": {
-    "DraftKings": 1.66,
-    "FanDuel": 1.68,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695688_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228800&selectionId=27443341",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bd3ec408-7454-49c6-a97d-2c828238122c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.72,
-   "now_edge": -0.0168,
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.69,
-    0.5817
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.69,
-     0.5817
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -122,7 +104,7 @@
    "pick": "Kansas City Chiefs",
    "book": "theScore Bet",
    "odds": 2.33,
-   "now_odds": 2.33,
+   "now_odds": null,
    "prob": 0.4261,
    "edge": -0.0072,
    "units": 0.25,
@@ -132,34 +114,16 @@
    "start": "2026-12-27T21:25:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b5f81740-8e29-40e5-8aea-30c685a5c38c&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-27T19:47:42+00:00",
-   "prices": {
-    "DraftKings": 2.21,
-    "FanDuel": 2.24,
-    "theScore Bet": 2.33
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695705_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228810&selectionId=50214",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b5f81740-8e29-40e5-8aea-30c685a5c38c&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 2.35,
-   "now_edge": -0.0072,
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    2.33,
-    0.4261
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     2.33,
-     0.4261
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -223,7 +187,7 @@
    "pick": "Ottawa Senators",
    "book": "theScore Bet",
    "odds": 1.54,
-   "now_odds": 1.54,
+   "now_odds": 1.53,
    "prob": 0.6378,
    "edge": -0.0178,
    "units": 0.25,
@@ -240,7 +204,7 @@
    "prices": {
     "DraftKings": 1.51,
     "FanDuel": 1.51,
-    "theScore Bet": 1.54
+    "theScore Bet": 1.53
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801481_3",
@@ -248,7 +212,7 @@
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "fair_odds": 1.56,
-   "now_edge": -0.0143,
+   "now_edge": -0.0201,
    "open": [
     "2026-12-27T19:47:41+00:00",
     1.54,
@@ -259,6 +223,11 @@
      "2026-12-27T19:47:41+00:00",
      1.54,
      0.6378
+    ],
+    [
+     "2026-12-27T22:25:58+00:00",
+     1.53,
+     0.6405
     ]
    ],
    "injuries": [],
@@ -693,7 +662,7 @@
    "on": true
   }
  },
- "watching": 40,
+ "watching": 34,
  "history": [
   {
    "type": "lean",
@@ -4906,15 +4875,9 @@
     "edges": 6
    },
    {
-    "sport": "NBA",
-    "scans": 87,
-    "prices": 1058,
-    "edges": 0
-   },
-   {
     "sport": "NHL",
-    "scans": 83,
-    "prices": 996,
+    "scans": 84,
+    "prices": 1006,
     "edges": 0
    },
    {
@@ -4927,6 +4890,12 @@
     "sport": "SOCCER",
     "scans": 17,
     "prices": 130,
+    "edges": 0
+   },
+   {
+    "sport": "NBA",
+    "scans": 86,
+    "prices": 1036,
     "edges": 0
    },
    {
@@ -5170,8 +5139,8 @@
    "start": "2026-12-27T23:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.57,
-   "prob": 0.6244,
-   "edge": -0.0196,
+   "prob": 0.625,
+   "edge": -0.0187,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -5180,7 +5149,7 @@
    "tier": null,
    "fair_odds": 1.6,
    "why": [
-    "Sharp books give Edmonton Oilers a 62% chance to win (Columbus Blue Jackets 38%).",
+    "Sharp books give Edmonton Oilers a 63% chance to win (Columbus Blue Jackets 37%).",
     "Edmonton Oilers: 27-8-4, 15-3-2 on the road, top: Leon Draisaitl 32 Goals.",
     "Columbus Blue Jackets: 18-18-1, 10-9-1 at home, top: Kent Johnson 13 Goals."
    ],
@@ -5206,7 +5175,7 @@
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.56,
-    "FanDuel": 1.55,
+    "FanDuel": 1.54,
     "theScore Bet": 1.57
    },
    "links": {
@@ -5563,17 +5532,17 @@
    "start": "2026-12-28T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.54,
-   "prob": 0.6333,
-   "edge": -0.0247,
+   "prob": 0.639,
+   "edge": -0.0159,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.54,
    "tier": null,
-   "fair_odds": 1.58,
+   "fair_odds": 1.56,
    "why": [
-    "Sharp books give New Jersey Devils a 63% chance to win (Boston Bruins 37%).",
+    "Sharp books give New Jersey Devils a 64% chance to win (Boston Bruins 36%).",
     "New Jersey Devils: 27-12-0, 16-5-0 at home, top: Nico Hischier 19 Goals.",
     "Boston Bruins: 20-17-1, 7-7-1 on the road, top: Morgan Geekie 12 Goals."
    ],
@@ -5630,8 +5599,8 @@
    "start": "2026-12-28T00:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.85,
-   "prob": 0.5237,
-   "edge": -0.0311,
+   "prob": 0.5232,
+   "edge": -0.0321,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -5697,14 +5666,14 @@
    "opp": "New York Islanders",
    "start": "2026-12-28T00:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.54,
-   "prob": 0.6401,
-   "edge": -0.0143,
+   "odds": 1.53,
+   "prob": 0.6405,
+   "edge": -0.0201,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
-   "to_win": 0.54,
+   "to_win": 0.53,
    "tier": "card",
    "fair_odds": 1.56,
    "why": [
@@ -5735,7 +5704,7 @@
    "prices": {
     "DraftKings": 1.51,
     "FanDuel": 1.51,
-    "theScore Bet": 1.54
+    "theScore Bet": 1.53
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801481_3",
@@ -5752,6 +5721,11 @@
      "2026-12-27T19:47:41+00:00",
      1.54,
      0.6378
+    ],
+    [
+     "2026-12-27T22:25:58+00:00",
+     1.53,
+     0.6405
     ]
    ],
    "lag": false
@@ -5905,17 +5879,17 @@
    "start": "2026-12-28T01:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.57,
-   "prob": 0.616,
-   "edge": -0.0329,
+   "prob": 0.6147,
+   "edge": -0.035,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.62,
+   "fair_odds": 1.63,
    "why": [
-    "Sharp books give Colorado Avalanche a 62% chance to win (Anaheim Ducks 38%).",
+    "Sharp books give Colorado Avalanche a 61% chance to win (Anaheim Ducks 39%).",
     "Colorado Avalanche: 22-9-5, 10-7-1 on the road, top: Artturi Lehkonen 21 Goals.",
     "Anaheim Ducks: 18-18-3, 9-7-2 at home, top: Cutter Gauthier 31 Goals."
    ],
@@ -6382,18 +6356,18 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.01,
-   "prob": 0.2319,
-   "ev": -0.0705,
+   "odds": 4.06,
+   "prob": 0.229,
+   "ev": -0.0703,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.02,
+   "to_win": 6.12,
    "legs": [
     {
      "pick": "Ottawa Senators",
      "event": "Ottawa Senators @ New York Islanders",
      "sport": "NHL",
-     "odds": 1.54,
+     "odds": 1.53,
      "prob": 0.64,
      "start": "2026-12-28T00:10:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -6404,17 +6378,17 @@
      ]
     },
     {
-     "pick": "New Jersey Devils",
-     "event": "Boston Bruins @ New Jersey Devils",
+     "pick": "Edmonton Oilers",
+     "event": "Edmonton Oilers @ Columbus Blue Jackets",
      "sport": "NHL",
-     "odds": 1.54,
-     "prob": 0.633,
-     "start": "2026-12-28T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4bfd7a90-85b5-4c47-8083-c827fc7ee226&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.57,
+     "prob": 0.625,
+     "start": "2026-12-27T23:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "53af1fbe-d040-400a-a06d-ab52d3880ef2",
-      "4bfd7a90-85b5-4c47-8083-c827fc7ee226",
-      "076b3e73-ac07-44b7-9b65-faf1df2fa7c5"
+      "8bf4dc20-bbf7-4baf-842c-07a32edda6d8",
+      "5275fd68-7ce8-448e-9606-a42757344fd3",
+      "d43a193f-22fa-4378-b397-712ba1af4b13"
      ]
     },
     {
@@ -6432,17 +6406,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4bfd7a90-85b5-4c47-8083-c827fc7ee226&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b6bdbfb6-81a9-44d7-8923-b66080d5b147&odds_numerator[2]=2&odds_denominator[2]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b6bdbfb6-81a9-44d7-8923-b66080d5b147&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.83,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801481_3+0ML87801473_1+0ML87813458_3"
+     "odds": 3.96,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87801481_3+0ML87801479_3+0ML87813458_3"
     },
     {
      "book": "FanDuel",
-     "odds": 3.85,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636564072&selectionId[0]=25599&marketId[1]=42.636564150&selectionId[1]=25586&marketId[2]=42.636674096&selectionId[2]=237484"
+     "odds": 3.93,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636564072&selectionId[0]=25599&marketId[1]=42.636564163&selectionId[1]=25603&marketId[2]=42.636674096&selectionId[2]=237484"
     }
    ]
   }

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-27T20:50:57+00:00",
- "last_scan": "2026-12-27T20:48:35+00:00",
+ "updated": "2026-12-27T21:00:06+00:00",
+ "last_scan": "2026-12-27T21:00:06+00:00",
  "unit": 4.0,
  "bankroll": 201.81,
  "bank_start": 250.0,
@@ -239,7 +239,7 @@
    "posted_at": "2026-12-27T19:47:42+00:00",
    "prices": {
     "DraftKings": 1.51,
-    "FanDuel": 1.52,
+    "FanDuel": 1.51,
     "theScore Bet": 1.54
    },
    "links": {
@@ -247,8 +247,8 @@
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636564072&selectionId=25599",
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.57,
-   "now_edge": -0.0178,
+   "fair_odds": 1.56,
+   "now_edge": -0.0143,
    "open": [
     "2026-12-27T19:47:41+00:00",
     1.54,
@@ -4907,14 +4907,14 @@
    },
    {
     "sport": "NBA",
-    "scans": 88,
-    "prices": 1080,
+    "scans": 87,
+    "prices": 1058,
     "edges": 0
    },
    {
     "sport": "NHL",
-    "scans": 82,
-    "prices": 984,
+    "scans": 83,
+    "prices": 996,
     "edges": 0
    },
    {
@@ -5359,15 +5359,15 @@
    "pick": "St Louis Blues",
    "opp": "New York Rangers",
    "start": "2026-12-27T22:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.5532,
-   "edge": -0.0374,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "book": "theScore Bet",
+   "odds": 1.77,
+   "prob": 0.5511,
+   "edge": -0.0246,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.77,
    "tier": null,
    "fair_odds": 1.81,
    "why": [
@@ -5392,11 +5392,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801475_1",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fe7cd2ec-1319-481e-8c20-0daba87bed97&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.74,
-    "FanDuel": 1.73,
-    "theScore Bet": 1.74
+    "FanDuel": 1.76,
+    "theScore Bet": 1.77
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801475_1",
@@ -5413,6 +5413,11 @@
      "2026-12-27T19:47:41+00:00",
      1.74,
      0.5532
+    ],
+    [
+     "2026-12-27T21:00:06+00:00",
+     1.77,
+     0.5511
     ]
    ],
    "lag": false
@@ -5423,10 +5428,10 @@
    "pick": "Edmonton Oilers",
    "opp": "Columbus Blue Jackets",
    "start": "2026-12-27T23:10:00+00:00",
-   "book": "FanDuel",
+   "book": "theScore Bet",
    "odds": 1.57,
-   "prob": 0.624,
-   "edge": -0.0203,
+   "prob": 0.6244,
+   "edge": -0.0196,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -5458,10 +5463,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636564163&selectionId=25603",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5275fd68-7ce8-448e-9606-a42757344fd3&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.56,
-    "FanDuel": 1.57,
+    "FanDuel": 1.55,
     "theScore Bet": 1.57
    },
    "links": {
@@ -5819,17 +5824,17 @@
    "start": "2026-12-28T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.54,
-   "prob": 0.637,
-   "edge": -0.019,
+   "prob": 0.6333,
+   "edge": -0.0247,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.54,
    "tier": null,
-   "fair_odds": 1.57,
+   "fair_odds": 1.58,
    "why": [
-    "Sharp books give New Jersey Devils a 64% chance to win (Boston Bruins 36%).",
+    "Sharp books give New Jersey Devils a 63% chance to win (Boston Bruins 37%).",
     "New Jersey Devils: 27-12-0, 16-5-0 at home, top: Nico Hischier 19 Goals.",
     "Boston Bruins: 20-17-1, 7-7-1 on the road, top: Morgan Geekie 12 Goals."
    ],
@@ -5886,17 +5891,17 @@
    "start": "2026-12-28T00:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.85,
-   "prob": 0.5257,
-   "edge": -0.0274,
+   "prob": 0.5237,
+   "edge": -0.0311,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.9,
+   "fair_odds": 1.91,
    "why": [
-    "Sharp books give Dallas Stars a 53% chance to win (Montr\u00e9al Canadiens 47%).",
+    "Sharp books give Dallas Stars a 52% chance to win (Montr\u00e9al Canadiens 48%).",
     "Dallas Stars: 22-12-2, 9-5-2 on the road, top: Wyatt Johnston 17 Goals.",
     "Montr\u00e9al Canadiens: 19-12-8, 8-8-4 at home, top: Nick Suzuki 15 Goals."
    ],
@@ -5954,15 +5959,15 @@
    "start": "2026-12-28T00:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.54,
-   "prob": 0.6378,
-   "edge": -0.0178,
+   "prob": 0.6401,
+   "edge": -0.0143,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.54,
    "tier": "card",
-   "fair_odds": 1.57,
+   "fair_odds": 1.56,
    "why": [
     "Sharp books give Ottawa Senators a 64% chance to win (New York Islanders 36%).",
     "Ottawa Senators: 23-10-5, 11-6-1 on the road, top: Tim Stutzle 20 Goals.",
@@ -5990,7 +5995,7 @@
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
     "DraftKings": 1.51,
-    "FanDuel": 1.52,
+    "FanDuel": 1.51,
     "theScore Bet": 1.54
    },
    "links": {
@@ -6161,8 +6166,8 @@
    "start": "2026-12-28T01:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.57,
-   "prob": 0.6163,
-   "edge": -0.0323,
+   "prob": 0.616,
+   "edge": -0.0329,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -6638,8 +6643,8 @@
    "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.01,
-   "prob": 0.2364,
-   "ev": -0.0527,
+   "prob": 0.2358,
+   "ev": -0.0548,
    "units": 0.5,
    "stake": 2.0,
    "to_win": 6.02,
@@ -6649,7 +6654,7 @@
      "event": "Ottawa Senators @ New York Islanders",
      "sport": "NHL",
      "odds": 1.54,
-     "prob": 0.638,
+     "prob": 0.64,
      "start": "2026-12-28T00:10:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
@@ -6663,7 +6668,7 @@
      "event": "Boston Bruins @ New Jersey Devils",
      "sport": "NHL",
      "odds": 1.54,
-     "prob": 0.637,
+     "prob": 0.633,
      "start": "2026-12-28T00:10:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4bfd7a90-85b5-4c47-8083-c827fc7ee226&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
@@ -6696,7 +6701,7 @@
     },
     {
      "book": "FanDuel",
-     "odds": 3.86,
+     "odds": 3.83,
      "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636564072&selectionId[0]=25599&marketId[1]=42.636564150&selectionId[1]=25586&marketId[2]=42.634228800&selectionId[2]=27443341"
     }
    ]

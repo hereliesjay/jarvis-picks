@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-27T03:43:01+00:00",
+ "updated": "2026-12-27T03:45:58+00:00",
  "last_scan": "2026-12-26T23:48:29+00:00",
  "unit": 4.0,
- "bankroll": 201.67,
+ "bankroll": 200.96,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -83,7 +83,7 @@
    "min_odds": 1.47,
    "start": "2026-12-27T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd4a416b-3932-4357-b4cb-3891986f4f1b&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -189,7 +189,7 @@
    "min_odds": 1.79,
    "start": "2026-12-27T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5eb69483-18a4-4ed9-a573-7cbbb8881195&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -242,7 +242,7 @@
    "min_odds": 2.27,
    "start": "2026-12-27T00:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636546848&selectionId=25600",
    "flag": null,
@@ -348,7 +348,7 @@
    "min_odds": 1.78,
    "start": "2026-12-27T01:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -430,12 +430,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 94,
-   "lost": 72,
+   "won": 96,
+   "lost": 74,
    "push": 0,
-   "open": 19,
-   "units": -2.5,
-   "dollars": -10.01,
+   "open": 15,
+   "units": -2.65,
+   "dollars": -10.58,
    "clv": -0.0114,
    "clv_n": 163
   },
@@ -453,6 +453,16 @@
  "recent": [
   {
    "tier": "card",
+   "pick": "Dallas Mavericks",
+   "event": "Phoenix Suns @ Dallas Mavericks",
+   "sport": "NBA",
+   "odds": 1.74,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-27T01:10:00+00:00"
+  },
+  {
+   "tier": "card",
    "pick": "Orlando Magic",
    "event": "Toronto Raptors @ Orlando Magic",
    "sport": "NBA",
@@ -463,10 +473,40 @@
   },
   {
    "tier": "card",
+   "pick": "Minnesota Wild",
+   "event": "Winnipeg Jets @ Minnesota Wild",
+   "sport": "NHL",
+   "odds": 1.48,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-27T00:00:00+00:00"
+  },
+  {
+   "tier": "card",
    "pick": "New Jersey Devils",
    "event": "New Jersey Devils @ Buffalo Sabres",
    "sport": "NHL",
    "odds": 1.7,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-27T00:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Montr\u00e9al Canadiens",
+   "event": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+   "sport": "NHL",
+   "odds": 1.69,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-27T00:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Toronto Maple Leafs",
+   "event": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+   "sport": "NHL",
+   "odds": 2.32,
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-27T00:00:00+00:00"
@@ -660,46 +700,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-23T01:30:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Princeton Tigers",
-   "event": "Temple Owls @ Princeton Tigers",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.91,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-23T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Drake Bulldogs",
-   "event": "Southern Illinois Salukis @ Drake Bulldogs",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.59,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-23T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Rhode Island Rams",
-   "event": "Buffalo Bulls @ Rhode Island Rams",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.4,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-22T23:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Stony Brook Seawolves",
-   "event": "Stony Brook Seawolves @ Brown Bears",
-   "sport": "COLLEGE BASKETBALL",
-   "odds": 1.45,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-22T21:00:00+00:00"
   }
  ],
  "rules": {
@@ -4735,8 +4735,8 @@
    "odds": 1.48,
    "units": 0.25,
    "edge": -0.016,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0025,
    "start": "2026-12-27T00:00:00+00:00"
   },
@@ -4763,8 +4763,8 @@
    "odds": 1.69,
    "units": 0.25,
    "edge": -0.0211,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.172,
    "clv": -0.0471,
    "start": "2026-12-27T00:00:00+00:00"
   },
@@ -4777,8 +4777,8 @@
    "odds": 2.32,
    "units": 0.25,
    "edge": -0.0238,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0119,
    "start": "2026-12-27T00:00:00+00:00"
   },
@@ -4819,8 +4819,8 @@
    "odds": 1.74,
    "units": 0.25,
    "edge": -0.0179,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.185,
    "clv": 0.0017,
    "start": "2026-12-27T01:10:00+00:00"
   }

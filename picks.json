@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T20:48:35+00:00",
+ "updated": "2026-12-27T20:50:57+00:00",
  "last_scan": "2026-12-27T20:48:35+00:00",
  "unit": 4.0,
  "bankroll": 201.81,
@@ -395,8 +395,8 @@
    "open": 22,
    "units": -2.47,
    "dollars": -9.89,
-   "clv": -0.0116,
-   "clv_n": 164
+   "clv": -0.0118,
+   "clv_n": 165
   },
   "parlay": {
    "won": 5,
@@ -4822,7 +4822,7 @@
    "edge": -0.0168,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": -0.0425,
    "start": "2026-12-27T21:05:00+00:00"
   },
   {
@@ -4967,8 +4967,8 @@
     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b5f81740-8e29-40e5-8aea-30c685a5c38c&odds_numerator[0]=2&odds_denominator[0]=1",
     "edge": -0.0072,
     "fair_odds": 2.35,
-    "pm_odds": 2.38,
-    "cash": 54513,
+    "pm_odds": 2.22,
+    "cash": 267519,
     "n": 1,
     "signal": "fair",
     "whales": [
@@ -4978,8 +4978,35 @@
       "pnl": 8344859,
       "roi": 0.0177,
       "month": 5029791,
-      "cash": 54513,
-      "ts": 1798401068
+      "cash": 267519,
+      "ts": 1798404506
+     }
+    ]
+   },
+   {
+    "key": "f6dae664b09deb354075b57032fdf18c|San Antonio Spurs",
+    "sport": "NBA",
+    "event": "Atlanta Hawks @ San Antonio Spurs",
+    "pick": "San Antonio Spurs",
+    "start": "2026-12-28T00:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.58,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813471_1",
+    "edge": -0.0219,
+    "fair_odds": 1.62,
+    "pm_odds": 1.59,
+    "cash": 1603,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 13,
+      "pnl": 6072432,
+      "roi": 0.0075,
+      "month": 286682,
+      "cash": 1603,
+      "ts": 1798404307
      }
     ]
    }
@@ -5186,8 +5213,8 @@
     "month": 0
    }
   ],
-  "checked": 1798403301.2419198,
-  "n_bets": 10
+  "checked": 1798404519.7083569,
+  "n_bets": 11
  },
  "games": [
   {

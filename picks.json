@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T21:05:10+00:00",
+ "updated": "2026-12-27T21:09:35+00:00",
  "last_scan": "2026-12-27T21:00:06+00:00",
  "unit": 4.0,
  "bankroll": 201.81,
@@ -395,8 +395,8 @@
    "open": 22,
    "units": -2.47,
    "dollars": -9.89,
-   "clv": -0.0118,
-   "clv_n": 165
+   "clv": -0.0112,
+   "clv_n": 166
   },
   "parlay": {
    "won": 5,
@@ -4836,7 +4836,7 @@
    "edge": -0.0072,
    "status": "open",
    "profit_u": 0.0,
-   "clv": null,
+   "clv": 0.0875,
    "start": "2026-12-27T21:25:00+00:00"
   },
   {
@@ -4968,7 +4968,7 @@
     "edge": -0.0072,
     "fair_odds": 2.35,
     "pm_odds": 2.22,
-    "cash": 267519,
+    "cash": 272012,
     "n": 1,
     "signal": "fair",
     "whales": [
@@ -4978,26 +4978,26 @@
       "pnl": 8344859,
       "roi": 0.0177,
       "month": 5029791,
-      "cash": 267519,
-      "ts": 1798404506
+      "cash": 272012,
+      "ts": 1798405169
      }
     ]
    },
    {
-    "key": "f6dae664b09deb354075b57032fdf18c|San Antonio Spurs",
+    "key": "905903cb978f25e3d19378be9f4d166a|Philadelphia 76ers",
     "sport": "NBA",
-    "event": "Atlanta Hawks @ San Antonio Spurs",
-    "pick": "San Antonio Spurs",
-    "start": "2026-12-28T00:10:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.58,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87813471_1",
-    "edge": -0.0219,
-    "fair_odds": 1.62,
-    "pm_odds": 1.59,
-    "cash": 1603,
+    "event": "Philadelphia 76ers @ Los Angeles Clippers",
+    "pick": "Philadelphia 76ers",
+    "start": "2026-12-28T02:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.27,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674235&selectionId=40274538",
+    "edge": -0.0139,
+    "fair_odds": 1.29,
+    "pm_odds": 1.32,
+    "cash": 1413,
     "n": 1,
-    "signal": "pricey",
+    "signal": "fair",
     "whales": [
      {
       "trader": "Flaznorp",
@@ -5005,8 +5005,8 @@
       "pnl": 6072432,
       "roi": 0.0075,
       "month": 286682,
-      "cash": 1603,
-      "ts": 1798404307
+      "cash": 1413,
+      "ts": 1798405208
      }
     ]
    }
@@ -5213,7 +5213,7 @@
     "month": 0
    }
   ],
-  "checked": 1798404519.7083569,
+  "checked": 1798405754.5689142,
   "n_bets": 11
  },
  "games": [

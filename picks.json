@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T20:08:05+00:00",
+ "updated": "2026-12-27T20:10:08+00:00",
  "last_scan": "2026-12-27T19:47:41+00:00",
  "unit": 4.0,
  "bankroll": 201.81,
@@ -52,7 +52,7 @@
    "to_win": 0.67,
    "min_odds": 1.76,
    "start": "2026-12-27T20:10:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2f978039-ee46-43a1-8fe7-1c63f1373d8b&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -5203,74 +5203,6 @@
   "n_bets": 11
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Philadelphia Flyers @ Chicago Blackhawks",
-   "pick": "Philadelphia Flyers",
-   "opp": "Chicago Blackhawks",
-   "start": "2026-12-27T20:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.571,
-   "edge": -0.0064,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.74,
-   "tier": "card",
-   "fair_odds": 1.75,
-   "why": [
-    "Sharp books give Philadelphia Flyers a 57% chance to win (Chicago Blackhawks 43%).",
-    "Philadelphia Flyers: 15-17-7, 6-10-3 on the road, top: Matvei Michkov 16 Goals.",
-    "Chicago Blackhawks: 13-21-2, 8-9-1 at home, top: Roman Kantserov 15 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Philadelphia Flyers",
-     "list": [
-      "Owen Tippett (RW, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Chicago Blackhawks",
-     "list": [
-      "Bowen Byram (D, Injured Reserve)",
-      "Connor Bedard (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801469_3",
-   "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.68,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801469_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636564134&selectionId=25589",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2f978039-ee46-43a1-8fe7-1c63f1373d8b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T08:21:43+00:00",
-    1.67,
-    0.5858
-   ],
-   "hist": [
-    [
-     "2026-12-27T08:21:43+00:00",
-     1.67,
-     0.5858
-    ],
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.74,
-     0.571
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Oklahoma City Thunder @ Houston Rockets",

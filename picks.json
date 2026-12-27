@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-27T08:08:34+00:00",
- "last_scan": "2026-12-27T06:01:00+00:00",
+ "updated": "2026-12-27T08:21:43+00:00",
+ "last_scan": "2026-12-27T08:21:43+00:00",
  "unit": 4.0,
  "bankroll": 200.96,
  "bank_start": 250.0,
@@ -383,7 +383,7 @@
    "on": true
   }
  },
- "watching": 17,
+ "watching": 19,
  "history": [
   {
    "type": "lean",
@@ -4528,8 +4528,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 81,
-    "prices": 992,
+    "scans": 82,
+    "prices": 994,
     "edges": 0
    },
    {
@@ -5183,6 +5183,70 @@
     ]
    ],
    "lag": false
+  },
+  {
+   "sport": "NHL",
+   "event": "Philadelphia Flyers @ Chicago Blackhawks",
+   "pick": "Philadelphia Flyers",
+   "opp": "Chicago Blackhawks",
+   "start": "2026-12-27T20:10:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.67,
+   "prob": 0.5858,
+   "edge": -0.0217,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.67,
+   "tier": null,
+   "fair_odds": 1.71,
+   "why": [
+    "Sharp books give Philadelphia Flyers a 59% chance to win (Chicago Blackhawks 41%).",
+    "Philadelphia Flyers: 15-17-7, 6-10-3 on the road, top: Matvei Michkov 16 Goals.",
+    "Chicago Blackhawks: 13-21-2, 8-9-1 at home, top: Roman Kantserov 15 Goals."
+   ],
+   "injuries": [
+    {
+     "team": "Philadelphia Flyers",
+     "list": [
+      "Owen Tippett (RW, Injured Reserve)",
+      "Dan Vladar (G, Injured Reserve)"
+     ]
+    },
+    {
+     "team": "Chicago Blackhawks",
+     "list": [
+      "Bowen Byram (D, Injured Reserve)",
+      "Connor Bedard (C, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2f978039-ee46-43a1-8fe7-1c63f1373d8b&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.65,
+    "FanDuel": 1.66,
+    "theScore Bet": 1.67
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801469_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636564134&selectionId=25589",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2f978039-ee46-43a1-8fe7-1c63f1373d8b&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-27T08:21:43+00:00",
+    1.67,
+    0.5858
+   ],
+   "hist": [
+    [
+     "2026-12-27T08:21:43+00:00",
+     1.67,
+     0.5858
+    ]
+   ],
+   "lag": false
   }
  ],
  "big_parlays": [
@@ -5256,12 +5320,12 @@
   {
    "label": "Next safest 4x+",
    "book": "DraftKings",
-   "odds": 4.59,
-   "prob": 0.2064,
-   "ev": -0.0522,
+   "odds": 4.41,
+   "prob": 0.2124,
+   "ev": -0.0643,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 7.19,
+   "to_win": 6.81,
    "legs": [
     {
      "pick": "Tampa Bay Buccaneers",
@@ -5278,6 +5342,20 @@
      ]
     },
     {
+     "pick": "Philadelphia Flyers",
+     "event": "Philadelphia Flyers @ Chicago Blackhawks",
+     "sport": "NHL",
+     "odds": 1.65,
+     "prob": 0.586,
+     "start": "2026-12-27T20:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801469_3",
+     "sid": [
+      null,
+      "0ML87801469_3",
+      "35244449"
+     ]
+    },
+    {
      "pick": "Chelsea",
      "event": "Chelsea @ Coventry City",
      "sport": "SOCCER",
@@ -5290,33 +5368,19 @@
       "0ML87686560_3",
       "35195521"
      ]
-    },
-    {
-     "pick": "New York Jets",
-     "event": "New England Patriots @ New York Jets",
-     "sport": "NFL",
-     "odds": 1.72,
-     "prob": 0.569,
-     "start": "2026-12-27T18:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695624_1",
-     "sid": [
-      null,
-      "0ML84695624_1",
-      "34118191"
-     ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695499_3+0ML87686560_3+0ML84695624_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695499_3+0ML87801469_3+0ML87686560_3",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.37,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=540eed77-64a3-4d71-8acf-45c6d7f94f06&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=81b0d033-787d-4b89-aefc-f55cebff551c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=6718525c-b9bb-43f3-889c-8004a8fa1ae2&odds_numerator[2]=2&odds_denominator[2]=1"
+     "odds": 4.27,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=540eed77-64a3-4d71-8acf-45c6d7f94f06&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=2f978039-ee46-43a1-8fe7-1c63f1373d8b&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=81b0d033-787d-4b89-aefc-f55cebff551c&odds_numerator[2]=2&odds_denominator[2]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.4,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634228739&selectionId[0]=50190&marketId[1]=42.633774287&selectionId[1]=55190&marketId[2]=42.634228770&selectionId[2]=50202"
+     "odds": 4.35,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634228739&selectionId[0]=50190&marketId[1]=42.636564134&selectionId[1]=25589&marketId[2]=42.633774287&selectionId[2]=55190"
     }
    ]
   }

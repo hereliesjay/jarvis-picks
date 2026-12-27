@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T21:18:43+00:00",
+ "updated": "2026-12-27T21:25:48+00:00",
  "last_scan": "2026-12-27T21:00:06+00:00",
  "unit": 4.0,
  "bankroll": 201.81,
@@ -130,7 +130,7 @@
    "to_win": 1.33,
    "min_odds": 2.35,
    "start": "2026-12-27T21:25:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b5f81740-8e29-40e5-8aea-30c685a5c38c&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -4957,33 +4957,6 @@
  "whales": {
   "games": [
    {
-    "key": "fc7cce3ae7c73cc7151357829e11b6d5|Kansas City Chiefs",
-    "sport": "NFL",
-    "event": "San Francisco 49ers @ Kansas City Chiefs",
-    "pick": "Kansas City Chiefs",
-    "start": "2026-12-27T21:25:00+00:00",
-    "book": "theScore Bet",
-    "odds": 2.33,
-    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b5f81740-8e29-40e5-8aea-30c685a5c38c&odds_numerator[0]=2&odds_denominator[0]=1",
-    "edge": -0.0072,
-    "fair_odds": 2.35,
-    "pm_odds": 2.22,
-    "cash": 272012,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "BreakTheBank",
-      "rank": 8,
-      "pnl": 8344859,
-      "roi": 0.0177,
-      "month": 5029791,
-      "cash": 272012,
-      "ts": 1798405169
-     }
-    ]
-   },
-   {
     "key": "905903cb978f25e3d19378be9f4d166a|Philadelphia 76ers",
     "sport": "NBA",
     "event": "Philadelphia 76ers @ Los Angeles Clippers",
@@ -5217,74 +5190,6 @@
   "n_bets": 11
  },
  "games": [
-  {
-   "sport": "NFL",
-   "event": "San Francisco 49ers @ Kansas City Chiefs",
-   "pick": "San Francisco 49ers",
-   "opp": "Kansas City Chiefs",
-   "start": "2026-12-27T21:25:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.7,
-   "prob": 0.5739,
-   "edge": -0.0243,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.7,
-   "tier": null,
-   "fair_odds": 1.74,
-   "why": [
-    "Sharp books give San Francisco 49ers a 57% chance to win (Kansas City Chiefs 43%).",
-    "San Francisco 49ers: 13-1, 5-1 on the road.",
-    "Kansas City Chiefs: 9-5, 5-1 at home."
-   ],
-   "injuries": [
-    {
-     "team": "San Francisco 49ers",
-     "list": [
-      "Dominick Puni (G, Out)",
-      "Kurtis Rourke (QB, Out)",
-      "Deebo Samuel Sr. (WR, Out)",
-      "Khalid Kareem (DE, Out)"
-     ]
-    },
-    {
-     "team": "Kansas City Chiefs",
-     "list": [
-      "Garrett Nussmeier (QB, Out)",
-      "Harrison Butker (PK, Out)",
-      "Diego Pounds (OT, Out)",
-      "Omarr Norman-Lott (DT, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695705_3",
-   "prices": {
-    "DraftKings": 1.7,
-    "FanDuel": 1.68,
-    "theScore Bet": 1.65
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695705_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228810&selectionId=43010249",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=942203cb-353e-41f6-83f6-f8cb171dbcda&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-27T19:47:41+00:00",
-    1.7,
-    0.5739
-   ],
-   "hist": [
-    [
-     "2026-12-27T19:47:41+00:00",
-     1.7,
-     0.5739
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "New York Rangers @ St Louis Blues",

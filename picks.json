@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-27T05:45:10+00:00",
- "last_scan": "2026-12-26T23:48:29+00:00",
+ "updated": "2026-12-27T06:01:00+00:00",
+ "last_scan": "2026-12-27T06:01:00+00:00",
  "unit": 4.0,
  "bankroll": 200.96,
  "bank_start": 250.0,
@@ -10,404 +10,53 @@
   {
    "tier": "card",
    "sport": "SOCCER",
-   "event": "Leeds United @ Aston Villa",
-   "pick": "Aston Villa",
-   "book": "FanDuel",
-   "odds": 2.15,
-   "now_odds": null,
-   "prob": 0.4516,
-   "edge": -0.029,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 1.15,
-   "min_odds": 2.22,
-   "start": "2026-12-26T12:30:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": null,
-   "link": null,
-   "flag": null,
-   "posted_at": "2026-12-26T06:00:57+00:00",
-   "prices": {},
-   "links": {},
-   "fair_odds": 2.21,
-   "now_edge": null,
-   "open": null,
-   "hist": [],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NBA",
-   "event": "Charlotte Hornets @ Atlanta Hawks",
-   "pick": "Atlanta Hawks",
-   "book": "theScore Bet",
-   "odds": 1.48,
-   "now_odds": null,
-   "prob": 0.6647,
-   "edge": -0.0162,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.48,
-   "min_odds": 1.51,
-   "start": "2026-12-26T20:40:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": null,
-   "link": null,
-   "flag": null,
-   "posted_at": "2026-12-26T19:49:41+00:00",
-   "prices": {},
-   "links": {},
-   "fair_odds": 1.5,
-   "now_edge": null,
-   "open": null,
-   "hist": [],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Winnipeg Jets @ Minnesota Wild",
-   "pick": "Minnesota Wild",
-   "book": "theScore Bet",
-   "odds": 1.48,
-   "now_odds": 1.44,
-   "prob": 0.6649,
-   "edge": -0.016,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.48,
-   "min_odds": 1.47,
-   "start": "2026-12-27T00:00:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd4a416b-3932-4357-b4cb-3891986f4f1b&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-26T19:49:41+00:00",
-   "prices": {
-    "DraftKings": 1.41,
-    "FanDuel": 1.43,
-    "theScore Bet": 1.44
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801457_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636546840&selectionId=25604",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=dd4a416b-3932-4357-b4cb-3891986f4f1b&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.47,
-   "now_edge": -0.0188,
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.48,
-    0.6649
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.48,
-     0.6649
-    ],
-    [
-     "2026-12-26T23:48:29+00:00",
-     1.44,
-     0.6814
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "New Jersey Devils @ Buffalo Sabres",
-   "pick": "New Jersey Devils",
+   "event": "Chelsea @ Coventry City",
+   "pick": "Chelsea",
    "book": "DraftKings",
-   "odds": 1.7,
-   "now_odds": 1.71,
-   "prob": 0.5774,
-   "edge": -0.0184,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.7,
-   "min_odds": 1.73,
-   "start": "2026-12-27T00:00:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87801449_3",
-   "flag": null,
-   "posted_at": "2026-12-26T19:49:41+00:00",
-   "prices": {
-    "DraftKings": 1.68,
-    "FanDuel": 1.69,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801449_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636546836&selectionId=25586",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=23c88d6f-d1fb-4946-87b4-542277c5a366&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.73,
-   "now_edge": -0.0109,
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.7,
-    0.5774
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.7,
-     0.5774
-    ],
-    [
-     "2026-12-26T21:00:58+00:00",
-     1.71,
-     0.5793
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
-   "pick": "Montr\u00e9al Canadiens",
-   "book": "theScore Bet",
    "odds": 1.69,
-   "now_odds": 1.72,
-   "prob": 0.5792,
-   "edge": -0.0211,
+   "now_odds": 1.69,
+   "prob": 0.5784,
+   "edge": -0.0225,
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.69,
-   "min_odds": 1.79,
-   "start": "2026-12-27T00:00:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5eb69483-18a4-4ed9-a573-7cbbb8881195&odds_numerator[0]=2&odds_denominator[0]=1",
+   "min_odds": 1.73,
+   "start": "2026-12-27T14:00:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686560_3",
    "flag": null,
-   "posted_at": "2026-12-26T19:49:41+00:00",
+   "posted_at": "2026-12-27T06:01:00+00:00",
    "prices": {
-    "DraftKings": 1.7,
-    "FanDuel": 1.72,
-    "theScore Bet": 1.71
+    "FanDuel": 1.67,
+    "DraftKings": 1.69,
+    "theScore Bet": 1.67
    },
    "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801465_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636546848&selectionId=25598",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5eb69483-18a4-4ed9-a573-7cbbb8881195&odds_numerator[0]=2&odds_denominator[0]=1"
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633774287&selectionId=55190",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87686560_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=81b0d033-787d-4b89-aefc-f55cebff551c&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.79,
-   "now_edge": -0.0377,
+   "fair_odds": 1.73,
+   "now_edge": -0.0225,
    "open": [
-    "2026-12-26T19:49:41+00:00",
+    "2026-12-27T06:01:00+00:00",
     1.69,
-    0.5792
+    0.5784
    ],
    "hist": [
     [
-     "2026-12-26T19:49:41+00:00",
+     "2026-12-27T06:01:00+00:00",
      1.69,
-     0.5792
-    ],
-    [
-     "2026-12-26T23:48:29+00:00",
-     1.72,
-     0.5595
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NHL",
-   "event": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
-   "pick": "Toronto Maple Leafs",
-   "book": "FanDuel",
-   "odds": 2.32,
-   "now_odds": 2.2,
-   "prob": 0.4208,
-   "edge": -0.0238,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 1.32,
-   "min_odds": 2.27,
-   "start": "2026-12-27T00:00:00+00:00",
-   "started": true,
-   "status": "lost",
-   "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636546848&selectionId=25600",
-   "flag": null,
-   "posted_at": "2026-12-26T19:49:41+00:00",
-   "prices": {
-    "DraftKings": 2.2,
-    "FanDuel": 2.15,
-    "theScore Bet": 2.2
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87801465_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636546848&selectionId=25600",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=3b84e052-89d5-4809-a255-6ff13ef3f0cf&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 2.27,
-   "now_edge": -0.0308,
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    2.32,
-    0.4208
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     2.32,
-     0.4208
-    ],
-    [
-     "2026-12-26T21:00:58+00:00",
-     2.28,
-     0.42
-    ],
-    [
-     "2026-12-26T23:48:29+00:00",
-     2.2,
-     0.4405
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NBA",
-   "event": "Toronto Raptors @ Orlando Magic",
-   "pick": "Orlando Magic",
-   "book": "theScore Bet",
-   "odds": 1.65,
-   "now_odds": 1.65,
-   "prob": 0.6029,
-   "edge": -0.0051,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.65,
-   "min_odds": 1.66,
-   "start": "2026-12-27T00:10:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-26T19:49:41+00:00",
-   "prices": {
-    "DraftKings": 1.62,
-    "FanDuel": 1.61,
-    "theScore Bet": 1.65
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87798335_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636502623&selectionId=237475",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=1cf43900-f8de-4dcc-8e0e-23d27387057f&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.66,
-   "now_edge": -0.0051,
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.65,
-    0.6029
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.65,
-     0.6029
-    ]
-   ],
-   "injuries": [],
-   "lag": false
-  },
-  {
-   "tier": "card",
-   "sport": "NBA",
-   "event": "Phoenix Suns @ Dallas Mavericks",
-   "pick": "Dallas Mavericks",
-   "book": "theScore Bet",
-   "odds": 1.74,
-   "now_odds": 1.74,
-   "prob": 0.5644,
-   "edge": -0.0179,
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.74,
-   "min_odds": 1.78,
-   "start": "2026-12-27T01:10:00+00:00",
-   "started": true,
-   "status": "won",
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[0]=2&odds_denominator[0]=1",
-   "flag": null,
-   "posted_at": "2026-12-26T19:49:41+00:00",
-   "prices": {
-    "DraftKings": 1.71,
-    "theScore Bet": 1.74,
-    "FanDuel": 1.74
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87798337_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c893b967-2088-4444-8518-b32a33db26ea&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636502600&selectionId=237472"
-   },
-   "fair_odds": 1.77,
-   "now_edge": -0.0179,
-   "open": [
-    "2026-12-26T19:49:41+00:00",
-    1.74,
-    0.5644
-   ],
-   "hist": [
-    [
-     "2026-12-26T19:49:41+00:00",
-     1.74,
-     0.5644
+     0.5784
     ]
    ],
    "injuries": [],
    "lag": false
   }
  ],
- "parlays": [
-  {
-   "sport": "icehockey_nhl",
-   "label": "NHL",
-   "book": "theScore Bet",
-   "odds": 2.53,
-   "prob": 0.3861,
-   "ev": -0.0229,
-   "units": 0.5,
-   "legs": [
-    {
-     "pick": "New Jersey Devils",
-     "event": "New Jersey Devils @ Buffalo Sabres",
-     "odds": 1.71,
-     "start": "2026-12-27T00:00:00+00:00"
-    },
-    {
-     "pick": "Minnesota Wild",
-     "event": "Winnipeg Jets @ Minnesota Wild",
-     "odds": 1.48,
-     "start": "2026-12-27T00:00:00+00:00"
-    }
-   ],
-   "stake": 2.0,
-   "to_win": 3.06
-  }
- ],
+ "parlays": [],
  "record": {
   "lean": {
    "won": 44,
@@ -433,7 +82,7 @@
    "won": 96,
    "lost": 74,
    "push": 0,
-   "open": 15,
+   "open": 16,
    "units": -2.65,
    "dollars": -10.58,
    "clv": -0.0114,
@@ -734,7 +383,7 @@
    "on": true
   }
  },
- "watching": 30,
+ "watching": 17,
  "history": [
   {
    "type": "lean",
@@ -4823,28 +4472,53 @@
    "profit_u": 0.185,
    "clv": 0.0017,
    "start": "2026-12-27T01:10:00+00:00"
+  },
+  {
+   "type": "card",
+   "sport": "SOCCER",
+   "pick": "Chelsea",
+   "event": "Chelsea @ Coventry City",
+   "book": "DraftKings",
+   "odds": 1.69,
+   "units": 0.25,
+   "edge": -0.0225,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2026-12-27T14:00:00+00:00"
   }
  ],
- "arbs": [],
+ "arbs": [
+  {
+   "event": "Nottingham Forest @ Manchester United",
+   "sport": "SOCCER",
+   "start": "2026-12-27T16:30:00+00:00",
+   "profit": 0.2982,
+   "sides": [
+    {
+     "pick": "Manchester United",
+     "book": "DraftKings",
+     "odds": 2.1,
+     "share": 0.6182,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686559_1"
+    },
+    {
+     "pick": "Nottingham Forest",
+     "book": "theScore Bet",
+     "odds": 3.4,
+     "share": 0.3818,
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=245e830a-6b08-4b1b-9b25-5d56c804d46e&odds_numerator[0]=2&odds_denominator[0]=1"
+    }
+   ]
+  }
+ ],
  "edge_sources": {
   "sports": [
    {
     "sport": "COLLEGE BASKETBALL",
-    "scans": 56,
-    "prices": 1703,
+    "scans": 54,
+    "prices": 1686,
     "edges": 6
-   },
-   {
-    "sport": "NHL",
-    "scans": 82,
-    "prices": 998,
-    "edges": 0
-   },
-   {
-    "sport": "COLLEGE FOOTBALL",
-    "scans": 19,
-    "prices": 145,
-    "edges": 0
    },
    {
     "sport": "NBA",
@@ -4853,15 +4527,27 @@
     "edges": 0
    },
    {
+    "sport": "NHL",
+    "scans": 81,
+    "prices": 992,
+    "edges": 0
+   },
+   {
     "sport": "NFL",
+    "scans": 19,
+    "prices": 124,
+    "edges": 0
+   },
+   {
+    "sport": "COLLEGE FOOTBALL",
     "scans": 18,
-    "prices": 112,
+    "prices": 136,
     "edges": 0
    },
    {
     "sport": "SOCCER",
-    "scans": 16,
-    "prices": 124,
+    "scans": 17,
+    "prices": 130,
     "edges": 0
    },
    {
@@ -5090,6 +4776,549 @@
   "checked": 1798350291.4123812,
   "n_bets": 16
  },
- "games": [],
- "big_parlays": []
+ "games": [
+  {
+   "sport": "NFL",
+   "event": "Arizona Cardinals @ New Orleans Saints",
+   "pick": "New Orleans Saints",
+   "opp": "Arizona Cardinals",
+   "start": "2026-12-27T18:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.31,
+   "prob": 0.7367,
+   "edge": -0.0349,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.36,
+   "why": [
+    "Sharp books give New Orleans Saints a 74% chance to win (Arizona Cardinals 25%).",
+    "New Orleans Saints: 4-10, 1-6 at home.",
+    "Arizona Cardinals: 4-10, 3-4 on the road."
+   ],
+   "injuries": [
+    {
+     "team": "New Orleans Saints",
+     "list": [
+      "Martin Emerson Jr. (CB, Injured Reserve)",
+      "Anfernee Jennings (LB, Out)",
+      "Barion Brown (WR, Out)",
+      "Tyler Shough (QB, Out)"
+     ]
+    },
+    {
+     "team": "Arizona Cardinals",
+     "list": [
+      "Andrew Wingard (S, Questionable)",
+      "Karson Sharar (LB, Out)",
+      "Kedon Slovis (QB, Out)",
+      "Jayden Williams (OT, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7e57f1da-c7c4-4e05-82c0-0378a996ee88&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.29,
+    "FanDuel": 1.29,
+    "theScore Bet": 1.31
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695440_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228759&selectionId=50196",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=7e57f1da-c7c4-4e05-82c0-0378a996ee88&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-27T06:01:00+00:00",
+    1.31,
+    0.7367
+   ],
+   "hist": [
+    [
+     "2026-12-27T06:01:00+00:00",
+     1.31,
+     0.7367
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "Tampa Bay Buccaneers @ Atlanta Falcons",
+   "pick": "Tampa Bay Buccaneers",
+   "opp": "Atlanta Falcons",
+   "start": "2026-12-27T18:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.58,
+   "prob": 0.6268,
+   "edge": -0.0096,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.58,
+   "tier": null,
+   "fair_odds": 1.6,
+   "why": [
+    "Sharp books give Tampa Bay Buccaneers a 63% chance to win (Atlanta Falcons 37%).",
+    "Tampa Bay Buccaneers: 5-9, 3-3 on the road.",
+    "Atlanta Falcons: 4-10, 1-6 at home."
+   ],
+   "injuries": [
+    {
+     "team": "Tampa Bay Buccaneers",
+     "list": [
+      "Alex Anzalone (LB, Questionable)",
+      "Antoine Winfield Jr. (S, Out)",
+      "Bucky Irving (RB, Out)",
+      "Tristan Wirfs (OT, Injured Reserve)"
+     ]
+    },
+    {
+     "team": "Atlanta Falcons",
+     "list": [
+      "Billy Bowman Jr. (CB, Out)",
+      "Bijan Robinson (RB, Out)",
+      "Drake London (WR, Out)",
+      "C.J. Henderson (CB, Questionable)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695499_3",
+   "prices": {
+    "DraftKings": 1.58,
+    "FanDuel": 1.57,
+    "theScore Bet": 1.53
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695499_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228739&selectionId=50190",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=540eed77-64a3-4d71-8acf-45c6d7f94f06&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-27T06:01:00+00:00",
+    1.58,
+    0.6268
+   ],
+   "hist": [
+    [
+     "2026-12-27T06:01:00+00:00",
+     1.58,
+     0.6268
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "Cleveland Browns @ Baltimore Ravens",
+   "pick": "Baltimore Ravens",
+   "opp": "Cleveland Browns",
+   "start": "2026-12-27T18:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.65,
+   "prob": 0.6005,
+   "edge": -0.0091,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.65,
+   "tier": null,
+   "fair_odds": 1.67,
+   "why": [
+    "Sharp books give Baltimore Ravens a 60% chance to win (Cleveland Browns 40%).",
+    "Baltimore Ravens: 4-9-1, 1-5 at home.",
+    "Cleveland Browns: 8-6, 2-5 on the road."
+   ],
+   "injuries": [
+    {
+     "team": "Baltimore Ravens",
+     "list": [
+      "Mike Green (LB, Injured Reserve)",
+      "Nate Wiggins (CB, Out)",
+      "Jaylinn Hawkins (S, Out)",
+      "Marlon Humphrey (CB, Questionable)"
+     ]
+    },
+    {
+     "team": "Cleveland Browns",
+     "list": [
+      "Mike Hall Jr. (DT, Out)",
+      "Tyson Campbell (CB, Out)",
+      "Tytus Howard (OT, Questionable)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695596_1",
+   "prices": {
+    "DraftKings": 1.65,
+    "FanDuel": 1.64,
+    "theScore Bet": 1.65
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695596_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228790&selectionId=50205",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=faedf41d-6f24-4d5a-8dab-1d8ac2883b93&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-27T06:01:00+00:00",
+    1.65,
+    0.6005
+   ],
+   "hist": [
+    [
+     "2026-12-27T06:01:00+00:00",
+     1.65,
+     0.6005
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "Carolina Panthers @ Pittsburgh Steelers",
+   "pick": "Carolina Panthers",
+   "opp": "Pittsburgh Steelers",
+   "start": "2026-12-27T18:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.65,
+   "prob": 0.5903,
+   "edge": -0.026,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.69,
+   "why": [
+    "Sharp books give Carolina Panthers a 59% chance to win (Pittsburgh Steelers 41%).",
+    "Carolina Panthers: 8-6, 4-3 on the road.",
+    "Pittsburgh Steelers: 8-5-1, 6-0-1 at home."
+   ],
+   "injuries": [
+    {
+     "team": "Carolina Panthers",
+     "list": [
+      "Ikem Ekwonu (OT, Questionable)",
+      "Jaycee Horn (CB, Injured Reserve)",
+      "Darren Waller (TE, Doubtful)",
+      "Patrick Jones II (LB, Out)"
+     ]
+    },
+    {
+     "team": "Pittsburgh Steelers",
+     "list": [
+      "Sean Murphy-Bunting (CB, Injured Reserve)",
+      "Pat Freiermuth (TE, Out)",
+      "Donte Kent (CB, Out)",
+      "Mason McCormick (G, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695505_3",
+   "prices": {
+    "DraftKings": 1.65,
+    "FanDuel": 1.64,
+    "theScore Bet": 1.61
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695505_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228780&selectionId=50198",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=a6499084-5cac-422c-a652-8e5d56e0c2a9&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-27T06:01:00+00:00",
+    1.65,
+    0.5903
+   ],
+   "hist": [
+    [
+     "2026-12-27T06:01:00+00:00",
+     1.65,
+     0.5903
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "Los Angeles Chargers @ Miami Dolphins",
+   "pick": "Los Angeles Chargers",
+   "opp": "Miami Dolphins",
+   "start": "2026-12-27T18:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.47,
+   "prob": 0.6738,
+   "edge": -0.0095,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.47,
+   "tier": null,
+   "fair_odds": 1.48,
+   "why": [
+    "Sharp books give Los Angeles Chargers a 67% chance to win (Miami Dolphins 32%).",
+    "Los Angeles Chargers: 2-12, 2-5 on the road.",
+    "Miami Dolphins: 1-13, 0-6 at home."
+   ],
+   "injuries": [
+    {
+     "team": "Los Angeles Chargers",
+     "list": [
+      "Isaiah World (OT, Out)",
+      "Daiyan Henley (LB, Out)",
+      "Kimani Vidal (RB, Questionable)",
+      "David Njoku (TE, Questionable)"
+     ]
+    },
+    {
+     "team": "Miami Dolphins",
+     "list": [
+      "Trey Moore (LB, Questionable)",
+      "Jonah Savaiinaea (G, Out)",
+      "Zayne Anderson (S, Out)",
+      "Jalen Reagor (WR, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695625_3",
+   "prices": {
+    "DraftKings": 1.47,
+    "FanDuel": 1.45,
+    "theScore Bet": 1.44
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695625_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228749&selectionId=12481798",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0880c45a-16fc-42c8-abec-f757b4d81046&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-27T06:01:00+00:00",
+    1.47,
+    0.6738
+   ],
+   "hist": [
+    [
+     "2026-12-27T06:01:00+00:00",
+     1.47,
+     0.6738
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NFL",
+   "event": "New England Patriots @ New York Jets",
+   "pick": "New York Jets",
+   "opp": "New England Patriots",
+   "start": "2026-12-27T18:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.72,
+   "prob": 0.5692,
+   "edge": -0.021,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.72,
+   "tier": null,
+   "fair_odds": 1.76,
+   "why": [
+    "Sharp books give New York Jets a 57% chance to win (New England Patriots 43%).",
+    "New York Jets: 5-9, 1-5 at home.",
+    "New England Patriots: 8-6, 4-4 on the road."
+   ],
+   "injuries": [
+    {
+     "team": "New York Jets",
+     "list": [
+      "Dylan Parham (G, Doubtful)",
+      "Anez Cooper (G, Injured Reserve)",
+      "Tyler Baron (DE, Out)",
+      "David Bailey (LB, Questionable)"
+     ]
+    },
+    {
+     "team": "New England Patriots",
+     "list": [
+      "Reggie Gilliam (FB, Injured Reserve)",
+      "Christian Gonzalez (CB, Questionable)",
+      "TreVeyon Henderson (RB, Injured Reserve)",
+      "Rhamondre Stevenson (RB, Questionable)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695624_1",
+   "prices": {
+    "DraftKings": 1.72,
+    "FanDuel": 1.68,
+    "theScore Bet": 1.71
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695624_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6718525c-b9bb-43f3-889c-8004a8fa1ae2&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-27T06:01:00+00:00",
+    1.72,
+    0.5692
+   ],
+   "hist": [
+    [
+     "2026-12-27T06:01:00+00:00",
+     1.72,
+     0.5692
+    ]
+   ],
+   "lag": false
+  }
+ ],
+ "big_parlays": [
+  {
+   "label": "Safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.0,
+   "prob": 0.2389,
+   "ev": -0.044,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 6.0,
+   "legs": [
+    {
+     "pick": "Los Angeles Chargers",
+     "event": "Los Angeles Chargers @ Miami Dolphins",
+     "sport": "NFL",
+     "odds": 1.47,
+     "prob": 0.674,
+     "start": "2026-12-27T18:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695625_3",
+     "sid": [
+      null,
+      "0ML84695625_3",
+      "34118192"
+     ]
+    },
+    {
+     "pick": "Baltimore Ravens",
+     "event": "Cleveland Browns @ Baltimore Ravens",
+     "sport": "NFL",
+     "odds": 1.65,
+     "prob": 0.601,
+     "start": "2026-12-27T18:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695596_1",
+     "sid": [
+      null,
+      "0ML84695596_1",
+      "34118163"
+     ]
+    },
+    {
+     "pick": "Carolina Panthers",
+     "event": "Carolina Panthers @ Pittsburgh Steelers",
+     "sport": "NFL",
+     "odds": 1.65,
+     "prob": 0.59,
+     "start": "2026-12-27T18:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695505_3",
+     "sid": [
+      null,
+      "0ML84695505_3",
+      "34118072"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695625_3+0ML84695596_1+0ML84695505_3",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 3.83,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0880c45a-16fc-42c8-abec-f757b4d81046&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=faedf41d-6f24-4d5a-8dab-1d8ac2883b93&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=a6499084-5cac-422c-a652-8e5d56e0c2a9&odds_numerator[2]=2&odds_denominator[2]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 3.9,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634228749&selectionId[0]=12481798&marketId[1]=42.634228790&selectionId[1]=50205&marketId[2]=42.634228780&selectionId[2]=50198"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.59,
+   "prob": 0.2064,
+   "ev": -0.0522,
+   "units": 0.5,
+   "stake": 2.0,
+   "to_win": 7.19,
+   "legs": [
+    {
+     "pick": "Tampa Bay Buccaneers",
+     "event": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "sport": "NFL",
+     "odds": 1.58,
+     "prob": 0.627,
+     "start": "2026-12-27T18:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695499_3",
+     "sid": [
+      null,
+      "0ML84695499_3",
+      "34118066"
+     ]
+    },
+    {
+     "pick": "Chelsea",
+     "event": "Chelsea @ Coventry City",
+     "sport": "SOCCER",
+     "odds": 1.69,
+     "prob": 0.578,
+     "start": "2026-12-27T14:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87686560_3",
+     "sid": [
+      null,
+      "0ML87686560_3",
+      "35195521"
+     ]
+    },
+    {
+     "pick": "New York Jets",
+     "event": "New England Patriots @ New York Jets",
+     "sport": "NFL",
+     "odds": 1.72,
+     "prob": 0.569,
+     "start": "2026-12-27T18:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695624_1",
+     "sid": [
+      null,
+      "0ML84695624_1",
+      "34118191"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695499_3+0ML87686560_3+0ML84695624_1",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 4.37,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=540eed77-64a3-4d71-8acf-45c6d7f94f06&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=81b0d033-787d-4b89-aefc-f55cebff551c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=6718525c-b9bb-43f3-889c-8004a8fa1ae2&odds_numerator[2]=2&odds_denominator[2]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.4,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.634228739&selectionId[0]=50190&marketId[1]=42.633774287&selectionId[1]=55190&marketId[2]=42.634228770&selectionId[2]=50202"
+    }
+   ]
+  }
+ ]
 }

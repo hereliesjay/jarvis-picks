@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-27T23:20:34+00:00",
+ "updated": "2026-12-27T23:35:10+00:00",
  "last_scan": "2026-12-27T22:25:58+00:00",
  "unit": 4.0,
  "bankroll": 200.56,
@@ -4924,7 +4924,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "c15b99332759d26013dbcfb249f371cb|Detroit Pistons",
+    "sport": "NBA",
+    "event": "Portland Trail Blazers @ Detroit Pistons",
+    "pick": "Detroit Pistons",
+    "start": "2026-12-28T00:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.85,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674084&selectionId=237474",
+    "edge": -0.0401,
+    "fair_odds": 1.93,
+    "pm_odds": 1.92,
+    "cash": 1142,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 8,
+      "pnl": 8344859,
+      "roi": 0.0177,
+      "month": 5029791,
+      "cash": 1142,
+      "ts": 1798414222
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5127,8 +5155,8 @@
     "month": 0
    }
   ],
-  "checked": 1798413239.6962595,
-  "n_bets": 10
+  "checked": 1798414480.3242862,
+  "n_bets": 8
  },
  "games": [
   {

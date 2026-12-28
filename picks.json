@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-28T01:11:17+00:00",
+ "updated": "2026-12-28T01:17:44+00:00",
  "last_scan": "2026-12-27T23:48:07+00:00",
  "unit": 4.0,
  "bankroll": 203.09,
@@ -4941,11 +4941,20 @@
     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a166b382-4a42-41d7-9161-3913a71ce86b&odds_numerator[0]=2&odds_denominator[0]=1",
     "edge": -0.038,
     "fair_odds": 2.7,
-    "pm_odds": 2.63,
-    "cash": 33028,
-    "n": 1,
+    "pm_odds": 2.51,
+    "cash": 404347,
+    "n": 2,
     "signal": "pricey",
     "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 8,
+      "pnl": 8344859,
+      "roi": 0.0177,
+      "month": 5029791,
+      "cash": 371319,
+      "ts": 1798420531
+     },
      {
       "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
       "rank": 12,
@@ -4954,6 +4963,33 @@
       "month": 2166781,
       "cash": 33028,
       "ts": 1798417987
+     }
+    ]
+   },
+   {
+    "key": "63b6ce78d173fb2b424ca34daf663502|Los Angeles Lakers",
+    "sport": "NBA",
+    "event": "Memphis Grizzlies @ Los Angeles Lakers",
+    "pick": "Los Angeles Lakers",
+    "start": "2026-12-28T02:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.83,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636674093&selectionId=5368712",
+    "edge": -0.0268,
+    "fair_odds": 1.88,
+    "pm_odds": 1.85,
+    "cash": 1622,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 13,
+      "pnl": 6072432,
+      "roi": 0.0075,
+      "month": 286682,
+      "cash": 1622,
+      "ts": 1798420549
      }
     ]
    }
@@ -5160,8 +5196,8 @@
     "month": 0
    }
   ],
-  "checked": 1798419402.8676298,
-  "n_bets": 15
+  "checked": 1798420641.681165,
+  "n_bets": 13
  },
  "games": [
   {

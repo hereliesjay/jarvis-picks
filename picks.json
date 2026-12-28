@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-28T20:44:32+00:00",
- "last_scan": "2026-12-28T20:03:22+00:00",
+ "updated": "2026-12-28T21:00:39+00:00",
+ "last_scan": "2026-12-28T21:00:39+00:00",
  "unit": 4.0,
  "bankroll": 204.47,
  "bank_start": 250.0,
@@ -701,7 +701,7 @@
    "on": true
   }
  },
- "watching": 30,
+ "watching": 32,
  "history": [
   {
    "type": "lean",
@@ -5049,15 +5049,15 @@
     "edges": 5
    },
    {
-    "sport": "NBA",
-    "scans": 87,
-    "prices": 1046,
-    "edges": 0
-   },
-   {
     "sport": "NHL",
     "scans": 85,
     "prices": 990,
+    "edges": 0
+   },
+   {
+    "sport": "NBA",
+    "scans": 86,
+    "prices": 1036,
     "edges": 0
    },
    {
@@ -5068,8 +5068,8 @@
    },
    {
     "sport": "NFL",
-    "scans": 19,
-    "prices": 128,
+    "scans": 20,
+    "prices": 130,
     "edges": 0
    },
    {
@@ -6071,6 +6071,74 @@
    "lag": false
   },
   {
+   "sport": "NFL",
+   "event": "New York Giants @ Detroit Lions",
+   "pick": "Detroit Lions",
+   "opp": "New York Giants",
+   "start": "2026-12-29T01:15:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.31,
+   "prob": 0.7469,
+   "edge": -0.0216,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.31,
+   "tier": null,
+   "fair_odds": 1.34,
+   "why": [
+    "Sharp books give Detroit Lions a 75% chance to win (New York Giants 24%).",
+    "Detroit Lions: 11-3, 7-1 at home.",
+    "New York Giants: 8-5-1, 3-2-1 on the road."
+   ],
+   "injuries": [
+    {
+     "team": "Detroit Lions",
+     "list": [
+      "Amon-Ra St. Brown (WR, Questionable)",
+      "Penei Sewell (OT, Injured Reserve)",
+      "Giovanni Manu (OT, Out)",
+      "Thomas Harper (S, Injured Reserve)"
+     ]
+    },
+    {
+     "team": "New York Giants",
+     "list": [
+      "Jon Runyan (G, Out)",
+      "Deonte Banks (CB, Out)",
+      "Paulson Adebo (CB, Out)",
+      "Darnell Mooney (WR, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695649_1",
+   "prices": {
+    "DraftKings": 1.31,
+    "FanDuel": 1.29,
+    "theScore Bet": 1.31
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML84695649_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228830&selectionId=50193",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=97aaf9c2-2ff2-4cdc-957a-f81b50caf1fc&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2026-12-28T21:00:39+00:00",
+    1.31,
+    0.7469
+   ],
+   "hist": [
+    [
+     "2026-12-28T21:00:39+00:00",
+     1.31,
+     0.7469
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NBA",
    "event": "Golden State Warriors @ Phoenix Suns",
    "pick": "Phoenix Suns",
@@ -6391,82 +6459,82 @@
   },
   {
    "label": "Next safest 4x+",
-   "book": "theScore Bet",
-   "odds": 4.06,
-   "prob": 0.2237,
-   "ev": -0.0919,
+   "book": "DraftKings",
+   "odds": 4.05,
+   "prob": 0.2251,
+   "ev": -0.0886,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.12,
+   "to_win": 6.1,
    "legs": [
     {
-     "pick": "Boston Celtics",
-     "event": "Cleveland Cavaliers @ Boston Celtics",
-     "sport": "NBA",
-     "odds": 1.24,
-     "prob": 0.779,
-     "start": "2026-12-29T01:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ad4d7e4-615e-43be-989a-faa6c7a03fdd&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Arizona Wildcats",
+     "event": "Duke Blue Devils @ Arizona Wildcats",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.23,
+     "prob": 0.806,
+     "start": "2026-12-28T22:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1",
      "sid": [
-      "3c5a39f2-4133-46f9-aa4d-df07a492be05",
-      "4ad4d7e4-615e-43be-989a-faa6c7a03fdd",
-      "e768b88d-b352-400b-bb68-e6b289d5c591"
+      null,
+      "0ML87597377_1",
+      "35159073"
      ]
     },
     {
-     "pick": "Los Angeles Kings",
-     "event": "Los Angeles Kings @ Vancouver Canucks",
-     "sport": "NHL",
-     "odds": 1.43,
-     "prob": 0.687,
-     "start": "2026-12-29T02:40:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=06372eb3-f147-409a-963f-ecdbc88ba81b&odds_numerator[0]=2&odds_denominator[0]=1",
+     "pick": "Detroit Lions",
+     "event": "New York Giants @ Detroit Lions",
+     "sport": "NFL",
+     "odds": 1.31,
+     "prob": 0.747,
+     "start": "2026-12-29T01:15:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695649_1",
      "sid": [
-      "abb8a09c-645c-47d2-8a1a-0da8bae238aa",
-      "06372eb3-f147-409a-963f-ecdbc88ba81b",
-      "ef9c221e-1256-4a53-9006-35364141d1f6"
-     ]
-    },
-    {
-     "pick": "Carolina Hurricanes",
-     "event": "Tampa Bay Lightning @ Carolina Hurricanes",
-     "sport": "NHL",
-     "odds": 1.44,
-     "prob": 0.683,
-     "start": "2026-12-29T00:10:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=967a4e94-d18c-4b46-b4ea-d633a4c792bb&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "ffcf06c0-978d-4340-8750-476146861d72",
-      "967a4e94-d18c-4b46-b4ea-d633a4c792bb",
-      "940f6cc6-0f10-4eb2-8107-4d0b84128600"
+      null,
+      "0ML84695649_1",
+      "34118216"
      ]
     },
     {
      "pick": "Toronto Raptors",
      "event": "New Orleans Pelicans @ Toronto Raptors",
      "sport": "NBA",
-     "odds": 1.59,
+     "odds": 1.58,
      "prob": 0.612,
      "start": "2026-12-29T00:40:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=109c5e97-6c4b-45aa-a80c-141c2f906b69&odds_numerator[0]=2&odds_denominator[0]=1",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87820714_1",
      "sid": [
-      "c1f95634-2204-4a3f-ad84-9b01c8b518a7",
-      "109c5e97-6c4b-45aa-a80c-141c2f906b69",
-      "e031ca2a-2d60-43f8-85f9-2fbec397e771"
+      null,
+      "0ML87820714_1",
+      "35253447"
+     ]
+    },
+    {
+     "pick": "Washington Capitals",
+     "event": "Edmonton Oilers @ Washington Capitals",
+     "sport": "NHL",
+     "odds": 1.59,
+     "prob": 0.611,
+     "start": "2026-12-29T00:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828400_1",
+     "sid": [
+      null,
+      "0ML87828400_1",
+      "35254659"
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ad4d7e4-615e-43be-989a-faa6c7a03fdd&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=06372eb3-f147-409a-963f-ecdbc88ba81b&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=967a4e94-d18c-4b46-b4ea-d633a4c792bb&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=109c5e97-6c4b-45aa-a80c-141c2f906b69&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1+0ML84695649_1+0ML87820714_1+0ML87828400_1",
    "alts": [
     {
-     "book": "DraftKings",
-     "odds": 3.98,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87820715_1+0ML87828404_3+0ML87828394_1+0ML87820714_1"
+     "book": "theScore Bet",
+     "odds": 3.97,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=bdf131dc-b9b4-48b4-a5ef-33c4c782b376&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=97aaf9c2-2ff2-4cdc-957a-f81b50caf1fc&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=109c5e97-6c4b-45aa-a80c-141c2f906b69&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=6cf00bf8-42d8-4303-971e-ea6e010bb1f6&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.95,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636940478&selectionId[0]=60427&marketId[1]=42.636564286&selectionId[1]=25613&marketId[2]=42.636564326&selectionId[2]=25607&marketId[3]=42.636940472&selectionId[3]=237476"
+     "odds": 3.86,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631820188&selectionId[0]=36229139&marketId[1]=42.634228830&selectionId[1]=50193&marketId[2]=42.636940472&selectionId[2]=237476&marketId[3]=42.636564273&selectionId[3]=25610"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-28T21:35:49+00:00",
+ "updated": "2026-12-28T21:46:22+00:00",
  "last_scan": "2026-12-28T21:00:39+00:00",
  "unit": 4.0,
  "bankroll": 204.47,
@@ -5098,7 +5098,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "300f25965fc41a09de342864c6acebca|Arizona Wildcats",
+    "sport": "COLLEGE FOOTBALL",
+    "event": "Duke Blue Devils @ Arizona Wildcats",
+    "pick": "Arizona Wildcats",
+    "start": "2026-12-28T22:00:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.23,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1",
+    "edge": -0.0083,
+    "fair_odds": 1.24,
+    "pm_odds": 1.25,
+    "cash": 240000,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 5373009,
+      "roi": 0.0039,
+      "month": 295262,
+      "cash": 240000,
+      "ts": 1798494214
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5301,7 +5329,7 @@
     "month": 0
    }
   ],
-  "checked": 1798493106.9176965,
+  "checked": 1798494356.1705492,
   "n_bets": 10
  },
  "games": [

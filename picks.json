@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-28T21:46:22+00:00",
+ "updated": "2026-12-28T22:00:27+00:00",
  "last_scan": "2026-12-28T21:00:39+00:00",
  "unit": 4.0,
  "bankroll": 204.47,
@@ -5098,35 +5098,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "300f25965fc41a09de342864c6acebca|Arizona Wildcats",
-    "sport": "COLLEGE FOOTBALL",
-    "event": "Duke Blue Devils @ Arizona Wildcats",
-    "pick": "Arizona Wildcats",
-    "start": "2026-12-28T22:00:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.23,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1",
-    "edge": -0.0083,
-    "fair_odds": 1.24,
-    "pm_odds": 1.25,
-    "cash": 240000,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5373009,
-      "roi": 0.0039,
-      "month": 295262,
-      "cash": 240000,
-      "ts": 1798494214
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -5333,104 +5305,6 @@
   "n_bets": 10
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Charleston Southern Buccaneers @ Old Dominion Monarchs",
-   "pick": "Old Dominion Monarchs",
-   "opp": "Charleston Southern Buccaneers",
-   "start": "2026-12-28T22:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.14,
-   "prob": 0.8818,
-   "edge": 0.0053,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.28,
-   "tier": null,
-   "fair_odds": 1.13,
-   "why": [
-    "Sharp books give Old Dominion Monarchs a 88% chance to win.",
-    "Old Dominion Monarchs: 10-4, 7-0 at home, 72.9 pts/game, top: Zacch Wiggins 14.9 PPG.",
-    "Charleston Southern Buccaneers: 7-8, 1-7 on the road, 79.4 pts/game, top: Anthony Ruffolo 20.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149015&selectionId=1096367",
-   "prices": {
-    "DraftKings": 1.13,
-    "theScore Bet": 1.11,
-    "FanDuel": 1.14
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87806825_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=730c9354-d140-4109-8d45-0828979c1a7e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149015&selectionId=1096367"
-   },
-   "open": [
-    "2026-12-28T20:03:22+00:00",
-    1.14,
-    0.8818
-   ],
-   "hist": [
-    [
-     "2026-12-28T20:03:22+00:00",
-     1.14,
-     0.8818
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Duke Blue Devils @ Arizona Wildcats",
-   "pick": "Arizona Wildcats",
-   "opp": "Duke Blue Devils",
-   "start": "2026-12-28T22:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.23,
-   "prob": 0.8063,
-   "edge": -0.0083,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.23,
-   "tier": null,
-   "fair_odds": 1.24,
-   "why": [
-    "Sharp books give Arizona Wildcats a 81% chance to win (Duke Blue Devils 17%).",
-    "Arizona Wildcats: 9-3, 6-1 at home.",
-    "Duke Blue Devils: 7-5, 3-3 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1",
-   "prices": {
-    "FanDuel": 1.19,
-    "theScore Bet": 1.2,
-    "DraftKings": 1.23
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631820188&selectionId=36229139",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bdf131dc-b9b4-48b4-a5ef-33c4c782b376&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1"
-   },
-   "open": [
-    "2026-12-28T20:03:22+00:00",
-    1.23,
-    0.8063
-   ],
-   "hist": [
-    [
-     "2026-12-28T20:03:22+00:00",
-     1.23,
-     0.8063
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "Detroit Red Wings @ Buffalo Sabres",
@@ -6487,82 +6361,82 @@
   },
   {
    "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.05,
-   "prob": 0.2251,
-   "ev": -0.0886,
+   "book": "theScore Bet",
+   "odds": 4.06,
+   "prob": 0.2237,
+   "ev": -0.0919,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.1,
+   "to_win": 6.12,
    "legs": [
     {
-     "pick": "Arizona Wildcats",
-     "event": "Duke Blue Devils @ Arizona Wildcats",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.23,
-     "prob": 0.806,
-     "start": "2026-12-28T22:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1",
+     "pick": "Boston Celtics",
+     "event": "Cleveland Cavaliers @ Boston Celtics",
+     "sport": "NBA",
+     "odds": 1.24,
+     "prob": 0.779,
+     "start": "2026-12-29T01:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ad4d7e4-615e-43be-989a-faa6c7a03fdd&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "0ML87597377_1",
-      "35159073"
+      "3c5a39f2-4133-46f9-aa4d-df07a492be05",
+      "4ad4d7e4-615e-43be-989a-faa6c7a03fdd",
+      "e768b88d-b352-400b-bb68-e6b289d5c591"
      ]
     },
     {
-     "pick": "Detroit Lions",
-     "event": "New York Giants @ Detroit Lions",
-     "sport": "NFL",
-     "odds": 1.31,
-     "prob": 0.747,
-     "start": "2026-12-29T01:15:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695649_1",
+     "pick": "Los Angeles Kings",
+     "event": "Los Angeles Kings @ Vancouver Canucks",
+     "sport": "NHL",
+     "odds": 1.43,
+     "prob": 0.687,
+     "start": "2026-12-29T02:40:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=06372eb3-f147-409a-963f-ecdbc88ba81b&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "0ML84695649_1",
-      "34118216"
+      "abb8a09c-645c-47d2-8a1a-0da8bae238aa",
+      "06372eb3-f147-409a-963f-ecdbc88ba81b",
+      "ef9c221e-1256-4a53-9006-35364141d1f6"
+     ]
+    },
+    {
+     "pick": "Carolina Hurricanes",
+     "event": "Tampa Bay Lightning @ Carolina Hurricanes",
+     "sport": "NHL",
+     "odds": 1.44,
+     "prob": 0.683,
+     "start": "2026-12-29T00:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=967a4e94-d18c-4b46-b4ea-d633a4c792bb&odds_numerator[0]=2&odds_denominator[0]=1",
+     "sid": [
+      "ffcf06c0-978d-4340-8750-476146861d72",
+      "967a4e94-d18c-4b46-b4ea-d633a4c792bb",
+      "940f6cc6-0f10-4eb2-8107-4d0b84128600"
      ]
     },
     {
      "pick": "Toronto Raptors",
      "event": "New Orleans Pelicans @ Toronto Raptors",
      "sport": "NBA",
-     "odds": 1.58,
+     "odds": 1.59,
      "prob": 0.612,
      "start": "2026-12-29T00:40:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87820714_1",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=109c5e97-6c4b-45aa-a80c-141c2f906b69&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      null,
-      "0ML87820714_1",
-      "35253447"
-     ]
-    },
-    {
-     "pick": "Washington Capitals",
-     "event": "Edmonton Oilers @ Washington Capitals",
-     "sport": "NHL",
-     "odds": 1.59,
-     "prob": 0.611,
-     "start": "2026-12-29T00:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828400_1",
-     "sid": [
-      null,
-      "0ML87828400_1",
-      "35254659"
+      "c1f95634-2204-4a3f-ad84-9b01c8b518a7",
+      "109c5e97-6c4b-45aa-a80c-141c2f906b69",
+      "e031ca2a-2d60-43f8-85f9-2fbec397e771"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87597377_1+0ML84695649_1+0ML87820714_1+0ML87828400_1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ad4d7e4-615e-43be-989a-faa6c7a03fdd&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=06372eb3-f147-409a-963f-ecdbc88ba81b&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=967a4e94-d18c-4b46-b4ea-d633a4c792bb&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=109c5e97-6c4b-45aa-a80c-141c2f906b69&odds_numerator[3]=2&odds_denominator[3]=1",
    "alts": [
     {
-     "book": "theScore Bet",
-     "odds": 3.97,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=bdf131dc-b9b4-48b4-a5ef-33c4c782b376&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=97aaf9c2-2ff2-4cdc-957a-f81b50caf1fc&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=109c5e97-6c4b-45aa-a80c-141c2f906b69&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=6cf00bf8-42d8-4303-971e-ea6e010bb1f6&odds_numerator[3]=2&odds_denominator[3]=1"
+     "book": "DraftKings",
+     "odds": 3.98,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87820715_1+0ML87828404_3+0ML87828394_1+0ML87820714_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.86,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631820188&selectionId[0]=36229139&marketId[1]=42.634228830&selectionId[1]=50193&marketId[2]=42.636940472&selectionId[2]=237476&marketId[3]=42.636564273&selectionId[3]=25610"
+     "odds": 3.95,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636940478&selectionId[0]=60427&marketId[1]=42.636564286&selectionId[1]=25613&marketId[2]=42.636564326&selectionId[2]=25607&marketId[3]=42.636940472&selectionId[3]=237476"
     }
    ]
   }

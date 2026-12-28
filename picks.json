@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-28T03:41:20+00:00",
+ "updated": "2026-12-28T03:46:19+00:00",
  "last_scan": "2026-12-27T23:48:07+00:00",
  "unit": 4.0,
- "bankroll": 203.76,
+ "bankroll": 202.51,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -201,7 +201,7 @@
    "min_odds": 1.57,
    "start": "2026-12-28T00:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 4,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b885a091-d2f5-421b-951a-7b3fb0b557d3&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -364,11 +364,11 @@
   },
   "card": {
    "won": 100,
-   "lost": 75,
+   "lost": 76,
    "push": 0,
-   "open": 18,
-   "units": -2.08,
-   "dollars": -8.33,
+   "open": 17,
+   "units": -2.33,
+   "dollars": -9.33,
    "clv": -0.0113,
    "clv_n": 170
   },
@@ -392,6 +392,16 @@
    "odds": 1.54,
    "units": 0.25,
    "status": "won",
+   "start": "2026-12-28T00:10:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "Ottawa Senators",
+   "event": "Ottawa Senators @ New York Islanders",
+   "sport": "NHL",
+   "odds": 1.54,
+   "units": 0.25,
+   "status": "lost",
    "start": "2026-12-28T00:10:00+00:00"
   },
   {
@@ -623,16 +633,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-24T00:40:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Oregon State Beavers",
-   "event": "Stanford Cardinal @ Oregon State Beavers",
-   "sport": "COLLEGE FOOTBALL",
-   "odds": 1.91,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-24T00:30:00+00:00"
   }
  ],
  "rules": {
@@ -4836,8 +4836,8 @@
    "odds": 1.54,
    "units": 0.25,
    "edge": -0.0178,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0085,
    "start": "2026-12-28T00:10:00+00:00"
   },

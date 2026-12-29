@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-29T03:36:37+00:00",
+ "updated": "2026-12-29T03:40:41+00:00",
  "last_scan": "2026-12-28T23:48:56+00:00",
  "unit": 4.0,
  "bankroll": 209.39,
@@ -360,7 +360,7 @@
    "to_win": 0.48,
    "min_odds": 1.46,
    "start": "2026-12-29T03:40:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=74134ce1-fe4a-400a-a99d-07311f90a9cc&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -5100,44 +5100,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "0089ab0a60332be8537d525b8b1f2d65|Denver Nuggets",
-    "sport": "NBA",
-    "event": "Minnesota Timberwolves @ Denver Nuggets",
-    "pick": "Denver Nuggets",
-    "start": "2026-12-29T03:40:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.42,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87820717_1",
-    "edge": -0.022,
-    "fair_odds": 1.45,
-    "pm_odds": 1.47,
-    "cash": 458706,
-    "n": 2,
-    "signal": "pricey",
-    "whales": [
-     {
-      "trader": "BreakTheBank",
-      "rank": 4,
-      "pnl": 9900787,
-      "roi": 0.021,
-      "month": 4649241,
-      "cash": 323000,
-      "ts": 1798514379
-     },
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5388369,
-      "roi": 0.0039,
-      "month": 588241,
-      "cash": 135706,
-      "ts": 1798514379
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -5343,79 +5306,6 @@
   "checked": 1798515362.2133563,
   "n_bets": 11
  },
- "games": [
-  {
-   "sport": "NBA",
-   "event": "Minnesota Timberwolves @ Denver Nuggets",
-   "pick": "Denver Nuggets",
-   "opp": "Minnesota Timberwolves",
-   "start": "2026-12-29T03:40:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.42,
-   "prob": 0.6887,
-   "edge": -0.022,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.42,
-   "tier": "card",
-   "fair_odds": 1.45,
-   "why": [
-    "Sharp books give Denver Nuggets a 69% chance to win (Minnesota Timberwolves 30%).",
-    "Denver Nuggets: 18-12, 6-6 at home, 116.4 pts/game, top: Jamal Murray 26.6 PPG.",
-    "Minnesota Timberwolves: 21-12, 11-4 on the road, 114.9 pts/game, top: LaMelo Ball 19.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Denver Nuggets",
-     "list": [
-      "Rui Hachimura (F, Out)",
-      "Trevon Brazile (F, Out)",
-      "Spencer Jones (F, Out)"
-     ]
-    },
-    {
-     "team": "Minnesota Timberwolves",
-     "list": [
-      "Jonathan Kuminga (F, Out)",
-      "Joan Beringer (F, Out)",
-      "Jaylen Clark (G, Out)",
-      "Terrence Shannon Jr. (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87820717_1",
-   "prices": {
-    "FanDuel": 1.41,
-    "DraftKings": 1.42,
-    "theScore Bet": 1.42
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636940475&selectionId=237492",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87820717_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=74134ce1-fe4a-400a-a99d-07311f90a9cc&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-28T20:03:22+00:00",
-    1.48,
-    0.6627
-   ],
-   "hist": [
-    [
-     "2026-12-28T20:03:22+00:00",
-     1.48,
-     0.6627
-    ],
-    [
-     "2026-12-28T23:48:56+00:00",
-     1.42,
-     0.6887
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

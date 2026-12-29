@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-29T07:00:54+00:00",
- "last_scan": "2026-12-29T06:00:24+00:00",
+ "updated": "2026-12-29T07:03:01+00:00",
+ "last_scan": "2026-12-29T07:01:59+00:00",
  "unit": 4.0,
  "bankroll": 209.93,
  "bank_start": 250.0,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 2,
+ "watching": 4,
  "history": [
   {
    "type": "lean",
@@ -4690,8 +4690,8 @@
    },
    {
     "sport": "COLLEGE FOOTBALL",
-    "scans": 18,
-    "prices": 57,
+    "scans": 19,
+    "prices": 59,
     "edges": 0
    },
    {
@@ -4960,6 +4960,55 @@
      "2026-12-29T06:00:24+00:00",
      1.19,
      0.8332
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE FOOTBALL",
+   "event": "East Carolina Pirates @ South Carolina Gamecocks",
+   "pick": "South Carolina Gamecocks",
+   "opp": "East Carolina Pirates",
+   "start": "2026-12-29T19:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.17,
+   "prob": 0.8455,
+   "edge": -0.0108,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.0,
+   "to_win": 0.17,
+   "tier": null,
+   "fair_odds": 1.18,
+   "why": [
+    "Sharp books give South Carolina Gamecocks a 85% chance to win (East Carolina Pirates 13%).",
+    "South Carolina Gamecocks: 6-6, 4-3 at home.",
+    "East Carolina Pirates: 7-5, 3-3 on the road."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597378_1",
+   "prices": {
+    "FanDuel": 1.16,
+    "theScore Bet": 1.13,
+    "DraftKings": 1.17
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631817700&selectionId=550999",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=931b3ba9-89be-4d8a-b493-47fa7159d1c0&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597378_1"
+   },
+   "open": [
+    "2026-12-29T07:01:59+00:00",
+    1.17,
+    0.8455
+   ],
+   "hist": [
+    [
+     "2026-12-29T07:01:59+00:00",
+     1.17,
+     0.8455
     ]
    ],
    "lag": false

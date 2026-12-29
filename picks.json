@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-29T10:24:58+00:00",
+ "updated": "2026-12-29T19:52:49+00:00",
  "last_scan": "2026-12-29T07:01:59+00:00",
  "unit": 4.0,
  "bankroll": 208.68,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 4,
+ "watching": 0,
  "history": [
   {
    "type": "lean",
@@ -4914,105 +4914,6 @@
   "checked": 1798539880.2584686,
   "n_bets": 9
  },
- "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Virginia Cavaliers @ Clemson Tigers",
-   "pick": "Virginia Cavaliers",
-   "opp": "Clemson Tigers",
-   "start": "2026-12-29T17:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.19,
-   "prob": 0.8332,
-   "edge": -0.0085,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.19,
-   "tier": null,
-   "fair_odds": 1.2,
-   "why": [
-    "Sharp books give Virginia Cavaliers a 83% chance to win (Clemson Tigers 14%).",
-    "Virginia Cavaliers: 12-1, 1-0 on the road, 84.2 pts/game, top: Sam Lewis 16.1 PPG.",
-    "Clemson Tigers: 7-7, 6-2 at home, 70.0 pts/game, top: Ace Buckner 16.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806836_3",
-   "prices": {
-    "DraftKings": 1.19,
-    "theScore Bet": 1.17,
-    "FanDuel": 1.18
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87806836_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=01681c53-2aa5-403d-9357-8b56beb8ed82&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637151334&selectionId=332651"
-   },
-   "open": [
-    "2026-12-29T06:00:24+00:00",
-    1.19,
-    0.8332
-   ],
-   "hist": [
-    [
-     "2026-12-29T06:00:24+00:00",
-     1.19,
-     0.8332
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "East Carolina Pirates @ South Carolina Gamecocks",
-   "pick": "South Carolina Gamecocks",
-   "opp": "East Carolina Pirates",
-   "start": "2026-12-29T19:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.17,
-   "prob": 0.8455,
-   "edge": -0.0108,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.17,
-   "tier": null,
-   "fair_odds": 1.18,
-   "why": [
-    "Sharp books give South Carolina Gamecocks a 85% chance to win (East Carolina Pirates 13%).",
-    "South Carolina Gamecocks: 6-6, 4-3 at home.",
-    "East Carolina Pirates: 7-5, 3-3 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597378_1",
-   "prices": {
-    "FanDuel": 1.16,
-    "theScore Bet": 1.13,
-    "DraftKings": 1.17
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631817700&selectionId=550999",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=931b3ba9-89be-4d8a-b493-47fa7159d1c0&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597378_1"
-   },
-   "open": [
-    "2026-12-29T07:01:59+00:00",
-    1.17,
-    0.8455
-   ],
-   "hist": [
-    [
-     "2026-12-29T07:01:59+00:00",
-     1.17,
-     0.8455
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

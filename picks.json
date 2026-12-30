@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-30T00:27:33+00:00",
+ "updated": "2026-12-30T00:30:37+00:00",
  "last_scan": "2026-12-29T23:48:42+00:00",
  "unit": 4.0,
  "bankroll": 208.68,
@@ -5531,54 +5531,6 @@
  "games": [
   {
    "sport": "COLLEGE BASKETBALL",
-   "event": "Northwestern St Demons @ Stephen F. Austin Lumberjacks",
-   "pick": "Stephen F. Austin Lumberjacks",
-   "opp": "Northwestern St Demons",
-   "start": "2026-12-30T00:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.28,
-   "prob": 0.7779,
-   "edge": -0.0042,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 0.56,
-   "tier": null,
-   "fair_odds": 1.29,
-   "why": [
-    "Sharp books give Stephen F. Austin Lumberjacks a 78% chance to win (Northwestern St Demons 20%).",
-    "Stephen F. Austin Lumberjacks: 8-5, 4-1 at home, 81.7 pts/game, top: Erik Makke 17.3 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637409365&selectionId=739709",
-   "prices": {
-    "DraftKings": 1.27,
-    "theScore Bet": 1.26,
-    "FanDuel": 1.28
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87806862_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bd922e26-27fc-4560-9bf4-3def9b64b056&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637409365&selectionId=739709"
-   },
-   "open": [
-    "2026-12-29T19:59:46+00:00",
-    1.28,
-    0.7779
-   ],
-   "hist": [
-    [
-     "2026-12-29T19:59:46+00:00",
-     1.28,
-     0.7779
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
    "event": "Chicago St Cougars @ Northwestern Wildcats",
    "pick": "Northwestern Wildcats",
    "opp": "Chicago St Cougars",
@@ -7529,41 +7481,13 @@
   {
    "label": "Next safest 4x+",
    "book": "DraftKings",
-   "odds": 4.02,
-   "prob": 0.2318,
-   "ev": -0.0689,
+   "odds": 4.01,
+   "prob": 0.2288,
+   "ev": -0.0836,
    "units": 0.5,
    "stake": 2.0,
-   "to_win": 6.03,
+   "to_win": 6.01,
    "legs": [
-    {
-     "pick": "UCLA Bruins",
-     "event": "San Diego St Aztecs @ UCLA Bruins",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.22,
-     "prob": 0.821,
-     "start": "2026-12-30T03:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806889_1",
-     "sid": [
-      null,
-      "0ML87806889_1",
-      "35247117"
-     ]
-    },
-    {
-     "pick": "Stephen F. Austin Lumberjacks",
-     "event": "Northwestern St Demons @ Stephen F. Austin Lumberjacks",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.27,
-     "prob": 0.778,
-     "start": "2026-12-30T00:30:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806862_1",
-     "sid": [
-      null,
-      "0ML87806862_1",
-      "35247090"
-     ]
-    },
     {
      "pick": "Colorado Avalanche",
      "event": "St Louis Blues @ Colorado Avalanche",
@@ -7579,31 +7503,45 @@
      ]
     },
     {
-     "pick": "Philadelphia Flyers",
-     "event": "Philadelphia Flyers @ Seattle Kraken",
+     "pick": "Vegas Golden Knights",
+     "event": "Vegas Golden Knights @ Chicago Blackhawks",
      "sport": "NHL",
-     "odds": 1.74,
-     "prob": 0.551,
-     "start": "2026-12-30T02:50:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828420_3",
+     "odds": 1.6,
+     "prob": 0.607,
+     "start": "2026-12-30T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828414_3",
      "sid": [
       null,
-      "0ML87828420_3",
-      "35254671"
+      "0ML87828414_3",
+      "35254668"
+     ]
+    },
+    {
+     "pick": "Houston Rockets",
+     "event": "Houston Rockets @ Los Angeles Lakers",
+     "sport": "NBA",
+     "odds": 1.68,
+     "prob": 0.572,
+     "start": "2026-12-30T03:40:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87832123_3",
+     "sid": [
+      null,
+      "0ML87832123_3",
+      "35258678"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87806889_1+0ML87806862_1+0ML87828426_1+0ML87828420_3",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87828426_1+0ML87828414_3+0ML87832123_3",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 3.83,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=e8be157b-d51e-4108-9b76-0a1788b47ed6&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=bd922e26-27fc-4560-9bf4-3def9b64b056&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ac47534a-69e7-41c2-88f2-88d76982d9b2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=1cfb4941-6891-4b6a-97cf-dfb0813905d5&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 3.98,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=ac47534a-69e7-41c2-88f2-88d76982d9b2&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=461def7f-d737-4f2c-8101-b329fb5565ba&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=bbf54f81-da60-4c66-ab67-9f7d26f4f7de&odds_numerator[2]=2&odds_denominator[2]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.97,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637155296&selectionId[0]=697690&marketId[1]=42.637409365&selectionId[1]=739709&marketId[2]=42.636862418&selectionId[2]=25602&marketId[3]=42.636862697&selectionId[3]=25589"
+     "odds": 3.95,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636862418&selectionId[0]=25602&marketId[1]=42.636862406&selectionId[1]=13305501&marketId[2]=42.637125665&selectionId[2]=237488"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-30T03:53:05+00:00",
+ "updated": "2026-12-30T03:57:02+00:00",
  "last_scan": "2026-12-29T23:48:42+00:00",
  "unit": 4.5,
- "bankroll": 212.93,
+ "bankroll": 213.93,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -268,7 +268,7 @@
    "min_odds": 1.83,
    "start": "2026-12-30T01:10:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 4,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828418_1",
    "flag": null,
@@ -504,12 +504,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 110,
+   "won": 111,
    "lost": 79,
    "push": 0,
-   "open": 19,
-   "units": -1.48,
-   "dollars": -6.65,
+   "open": 18,
+   "units": -1.28,
+   "dollars": -5.75,
    "clv": -0.0112,
    "clv_n": 185
   },
@@ -525,6 +525,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Calgary Flames",
+   "event": "San Jose Sharks @ Calgary Flames",
+   "sport": "NHL",
+   "odds": 1.8,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-30T01:10:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Atlanta Hawks",
@@ -761,16 +771,6 @@
    "event": "Winnipeg Jets @ Minnesota Wild",
    "sport": "NHL",
    "odds": 1.48,
-   "units": 0.25,
-   "status": "lost",
-   "start": "2026-12-27T00:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "New Jersey Devils",
-   "event": "New Jersey Devils @ Buffalo Sabres",
-   "sport": "NHL",
-   "odds": 1.7,
    "units": 0.25,
    "status": "lost",
    "start": "2026-12-27T00:00:00+00:00"
@@ -5215,8 +5215,8 @@
    "odds": 1.8,
    "units": 0.25,
    "edge": -0.0107,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.2,
    "clv": -0.01,
    "start": "2026-12-30T01:10:00+00:00"
   },

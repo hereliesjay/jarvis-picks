@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-30T23:53:23+00:00",
+ "updated": "2026-12-30T23:56:48+00:00",
  "last_scan": "2026-12-30T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 212.58,
@@ -5331,7 +5331,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "9a72878e17a23550f37b45ef493181a6|Detroit Pistons",
+    "sport": "NBA",
+    "event": "New Orleans Pelicans @ Detroit Pistons",
+    "pick": "Detroit Pistons",
+    "start": "2026-12-31T00:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.24,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839591_1",
+    "edge": -0.0187,
+    "fair_odds": 1.26,
+    "pm_odds": 1.27,
+    "cash": 88157,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10005448,
+      "roi": 0.0212,
+      "month": 4015636,
+      "cash": 88157,
+      "ts": 1798674900
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5534,8 +5562,8 @@
     "month": 0
    }
   ],
-  "checked": 1798673768.7850583,
-  "n_bets": 9
+  "checked": 1798674991.4352345,
+  "n_bets": 13
  },
  "games": [
   {

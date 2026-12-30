@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-30T21:52:17+00:00",
+ "updated": "2026-12-30T21:54:44+00:00",
  "last_scan": "2026-12-30T21:00:35+00:00",
  "unit": 4.0,
  "bankroll": 211.95,
@@ -5367,7 +5367,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "9a72878e17a23550f37b45ef493181a6|Detroit Pistons",
+    "sport": "NBA",
+    "event": "New Orleans Pelicans @ Detroit Pistons",
+    "pick": "Detroit Pistons",
+    "start": "2026-12-31T00:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.25,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637283336&selectionId=237474",
+    "edge": -0.0207,
+    "fair_odds": 1.28,
+    "pm_odds": 1.32,
+    "cash": 1782,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 12,
+      "pnl": 6514245,
+      "roi": 0.0081,
+      "month": 105149,
+      "cash": 1782,
+      "ts": 1798667485
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5570,8 +5598,8 @@
     "month": 0
    }
   ],
-  "checked": 1798666338.4298642,
-  "n_bets": 8
+  "checked": 1798667605.690909,
+  "n_bets": 9
  },
  "games": [
   {

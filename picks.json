@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-30T02:03:58+00:00",
+ "updated": "2026-12-30T02:10:25+00:00",
  "last_scan": "2026-12-29T23:48:42+00:00",
  "unit": 4.0,
  "bankroll": 208.68,
@@ -5335,7 +5335,7 @@
    {
     "name": "RN1",
     "rank": 2,
-    "pnl": 13225292,
+    "pnl": 13280386,
     "vol": 1472790599,
     "roi": 0.009,
     "month": 0
@@ -5351,10 +5351,10 @@
    {
     "name": "BreakTheBank",
     "rank": 4,
-    "pnl": 9828690,
+    "pnl": 9817584,
     "vol": 471192226,
-    "roi": 0.0209,
-    "month": 3422236
+    "roi": 0.0208,
+    "month": 4096449
    },
    {
     "name": "mintblade",
@@ -5415,14 +5415,22 @@
    {
     "name": "Flaznorp",
     "rank": 12,
-    "pnl": 6224121,
+    "pnl": 6482684,
     "vol": 804607022,
-    "roi": 0.0077,
+    "roi": 0.0081,
     "month": 0
    },
    {
-    "name": "beachboy4",
+    "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
     "rank": 13,
+    "pnl": 5912803,
+    "vol": 1374343657,
+    "roi": 0.0043,
+    "month": 1109911
+   },
+   {
+    "name": "beachboy4",
+    "rank": 14,
     "pnl": 5833300,
     "vol": 238876940,
     "roi": 0.0244,
@@ -5430,18 +5438,10 @@
    },
    {
     "name": "KeyTransporter",
-    "rank": 14,
+    "rank": 15,
     "pnl": 5711460,
     "vol": 20086062,
     "roi": 0.2843,
-    "month": 0
-   },
-   {
-    "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-    "rank": 15,
-    "pnl": 5487208,
-    "vol": 1374343657,
-    "roi": 0.004,
     "month": 0
    },
    {
@@ -5506,7 +5506,7 @@
     "pnl": 3854086,
     "vol": 115486465,
     "roi": 0.0334,
-    "month": 78285
+    "month": 87811
    },
    {
     "name": "Inaccuratestake",
@@ -5525,137 +5525,10 @@
     "month": 0
    }
   ],
-  "checked": 1798595393.1003351,
-  "n_bets": 11
+  "checked": 1798596607.6563442,
+  "n_bets": 13
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "St Louis Blues @ Colorado Avalanche",
-   "pick": "Colorado Avalanche",
-   "opp": "St Louis Blues",
-   "start": "2026-12-30T02:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.49,
-   "prob": 0.6592,
-   "edge": -0.0178,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.49,
-   "tier": null,
-   "fair_odds": 1.52,
-   "why": [
-    "Sharp books give Colorado Avalanche a 66% chance to win (St Louis Blues 34%).",
-    "Colorado Avalanche: 22-10-5, 12-2-4 at home, top: Artturi Lehkonen 21 Goals.",
-    "St Louis Blues: 21-15-4, 9-8-2 on the road, top: Jimmy Snuggerud 21 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Colorado Avalanche",
-     "list": [
-      "Mackenzie Blackwood (G, Injured Reserve)",
-      "Trent Miner (G, Out)"
-     ]
-    },
-    {
-     "team": "St Louis Blues",
-     "list": [
-      "Dillon Dube (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828426_1",
-   "prices": {
-    "DraftKings": 1.49,
-    "theScore Bet": 1.48,
-    "FanDuel": 1.47
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87828426_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ac47534a-69e7-41c2-88f2-88d76982d9b2&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862418&selectionId=25602"
-   },
-   "open": [
-    "2026-12-29T19:59:46+00:00",
-    1.49,
-    0.6573
-   ],
-   "hist": [
-    [
-     "2026-12-29T19:59:46+00:00",
-     1.49,
-     0.6573
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "New Jersey Devils @ Utah Mammoth",
-   "pick": "Utah Mammoth",
-   "opp": "New Jersey Devils",
-   "start": "2026-12-30T02:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.85,
-   "prob": 0.5302,
-   "edge": -0.0191,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give Utah Mammoth a 53% chance to win (New Jersey Devils 47%).",
-    "Utah Mammoth: 20-15-5, 10-3-3 at home, top: Logan Cooley 18 Goals.",
-    "New Jersey Devils: 27-13-0, 11-7-0 on the road, top: Nico Hischier 19 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Utah Mammoth",
-     "list": [
-      "Michael Carcone (LW, Injured Reserve)",
-      "Maveric Lamoureux (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "New Jersey Devils",
-     "list": [
-      "Luke Hughes (D, Out)",
-      "Brett Pesce (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828416_1",
-   "prices": {
-    "DraftKings": 1.85,
-    "theScore Bet": 1.83,
-    "FanDuel": 1.83
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87828416_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=92940c1e-209a-42aa-8003-bd398e3f890c&odds_numerator[0]=2&odds_denominator[0]=1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862705&selectionId=83920082"
-   },
-   "open": [
-    "2026-12-29T19:59:46+00:00",
-    1.85,
-    0.5297
-   ],
-   "hist": [
-    [
-     "2026-12-29T19:59:46+00:00",
-     1.85,
-     0.5297
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NHL",
    "event": "Philadelphia Flyers @ Seattle Kraken",
@@ -6305,87 +6178,6 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.05,
-   "prob": 0.2281,
-   "ev": -0.0765,
-   "units": 0.5,
-   "stake": 2.0,
-   "to_win": 6.1,
-   "legs": [
-    {
-     "pick": "UCLA Bruins",
-     "event": "San Diego St Aztecs @ UCLA Bruins",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.22,
-     "prob": 0.821,
-     "start": "2026-12-30T03:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806889_1",
-     "sid": [
-      null,
-      "0ML87806889_1",
-      "35247117"
-     ]
-    },
-    {
-     "pick": "Portland Trail Blazers",
-     "event": "Brooklyn Nets @ Portland Trail Blazers",
-     "sport": "NBA",
-     "odds": 1.28,
-     "prob": 0.766,
-     "start": "2026-12-30T03:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87832121_1",
-     "sid": [
-      null,
-      "0ML87832121_1",
-      "35258676"
-     ]
-    },
-    {
-     "pick": "Colorado Avalanche",
-     "event": "St Louis Blues @ Colorado Avalanche",
-     "sport": "NHL",
-     "odds": 1.49,
-     "prob": 0.659,
-     "start": "2026-12-30T02:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828426_1",
-     "sid": [
-      null,
-      "0ML87828426_1",
-      "35254669"
-     ]
-    },
-    {
-     "pick": "Philadelphia Flyers",
-     "event": "Philadelphia Flyers @ Seattle Kraken",
-     "sport": "NHL",
-     "odds": 1.74,
-     "prob": 0.551,
-     "start": "2026-12-30T02:50:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828420_3",
-     "sid": [
-      null,
-      "0ML87828420_3",
-      "35254671"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87806889_1+0ML87832121_1+0ML87828426_1+0ML87828420_3",
-   "alts": [
-    {
-     "book": "theScore Bet",
-     "odds": 3.83,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=e8be157b-d51e-4108-9b76-0a1788b47ed6&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=2ca33410-14be-47df-809f-3eed8bb62ca5&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ac47534a-69e7-41c2-88f2-88d76982d9b2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=1cfb4941-6891-4b6a-97cf-dfb0813905d5&odds_numerator[3]=2&odds_denominator[3]=1"
-    },
-    {
-     "book": "FanDuel",
-     "odds": 3.91,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637155296&selectionId[0]=697690&marketId[1]=42.637125659&selectionId[1]=237480&marketId[2]=42.636862418&selectionId[2]=25602&marketId[3]=42.636862697&selectionId[3]=25589"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.06,
    "prob": 0.2253,

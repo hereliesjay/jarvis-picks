@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-30T10:43:27+00:00",
+ "updated": "2026-12-30T19:45:14+00:00",
  "last_scan": "2026-12-30T06:00:09+00:00",
  "unit": 4.0,
  "bankroll": 211.95,
@@ -334,7 +334,7 @@
    "on": true
   }
  },
- "watching": 4,
+ "watching": 0,
  "history": [
   {
    "type": "lean",
@@ -5054,103 +5054,6 @@
   "checked": 1798627374.5857005,
   "n_bets": 17
  },
- "games": [
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Louisville Cardinals @ Auburn Tigers",
-   "pick": "Auburn Tigers",
-   "opp": "Louisville Cardinals",
-   "start": "2026-12-30T16:30:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.21,
-   "prob": 0.8166,
-   "edge": -0.0119,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.21,
-   "tier": null,
-   "fair_odds": 1.22,
-   "why": [
-    "Sharp books give Auburn Tigers a 82% chance to win (Louisville Cardinals 16%).",
-    "Auburn Tigers: 8-4, 4-2 at home.",
-    "Louisville Cardinals: 8-4, 3-2 on the road."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597381_1",
-   "prices": {
-    "FanDuel": 1.17,
-    "theScore Bet": 1.18,
-    "DraftKings": 1.21
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631803183&selectionId=484732",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4e7aaf8c-8885-4e9d-86b1-248b7ab6278b&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597381_1"
-   },
-   "open": [
-    "2026-12-30T06:00:09+00:00",
-    1.21,
-    0.8166
-   ],
-   "hist": [
-    [
-     "2026-12-30T06:00:09+00:00",
-     1.21,
-     0.8166
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Chattanooga Mocs @ Western Carolina Catamounts",
-   "pick": "Western Carolina Catamounts",
-   "opp": "Chattanooga Mocs",
-   "start": "2026-12-30T18:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.72,
-   "prob": 0.5754,
-   "edge": -0.0103,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.72,
-   "tier": null,
-   "fair_odds": 1.74,
-   "why": [
-    "Sharp books give Western Carolina Catamounts a 58% chance to win (Chattanooga Mocs 42%).",
-    "Western Carolina Catamounts: 7-7, 5-1 at home, 81.0 pts/game, top: Jaeden Roberts 14.1 PPG.",
-    "Chattanooga Mocs: 8-6, 2-2 on the road, 82.3 pts/game, top: Kobe McDowell-White 14.7 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637540142&selectionId=3482833",
-   "prices": {
-    "FanDuel": 1.72,
-    "DraftKings": 1.69
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637540142&selectionId=3482833",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87855034_1"
-   },
-   "open": [
-    "2026-12-30T06:00:09+00:00",
-    1.72,
-    0.5754
-   ],
-   "hist": [
-    [
-     "2026-12-30T06:00:09+00:00",
-     1.72,
-     0.5754
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

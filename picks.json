@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-30T03:32:29+00:00",
+ "updated": "2026-12-30T03:40:35+00:00",
  "last_scan": "2026-12-29T23:48:42+00:00",
  "unit": 4.5,
  "bankroll": 212.93,
@@ -411,7 +411,7 @@
    "to_win": 0.98,
    "min_odds": 1.75,
    "start": "2026-12-30T03:40:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bbf54f81-da60-4c66-ab67-9f7d26f4f7de&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -5528,79 +5528,6 @@
   "checked": 1798601530.7458906,
   "n_bets": 18
  },
- "games": [
-  {
-   "sport": "NBA",
-   "event": "Houston Rockets @ Los Angeles Lakers",
-   "pick": "Houston Rockets",
-   "opp": "Los Angeles Lakers",
-   "start": "2026-12-30T03:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.7,
-   "prob": 0.572,
-   "edge": -0.0277,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.75,
-   "why": [
-    "Sharp books give Houston Rockets a 57% chance to win (Los Angeles Lakers 43%).",
-    "Houston Rockets: 22-9, 8-6 on the road, 117.7 pts/game, top: Alperen Sengun 23.0 PPG.",
-    "Los Angeles Lakers: 24-8, 11-5 at home, 116.5 pts/game, top: Luka Doncic 36.0 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Houston Rockets",
-     "list": [
-      "Tari Eason (F, Out)"
-     ]
-    },
-    {
-     "team": "Los Angeles Lakers",
-     "list": [
-      "Cameron Carr (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637125665&selectionId=237488",
-   "prices": {
-    "FanDuel": 1.7,
-    "theScore Bet": 1.69,
-    "DraftKings": 1.68
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637125665&selectionId=237488",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=bbf54f81-da60-4c66-ab67-9f7d26f4f7de&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87832123_3"
-   },
-   "open": [
-    "2026-12-29T19:59:46+00:00",
-    1.87,
-    0.5307
-   ],
-   "hist": [
-    [
-     "2026-12-29T19:59:46+00:00",
-     1.87,
-     0.5307
-    ],
-    [
-     "2026-12-29T21:00:06+00:00",
-     1.87,
-     0.5199
-    ],
-    [
-     "2026-12-29T23:48:42+00:00",
-     1.7,
-     0.572
-    ]
-   ],
-   "lag": false
-  }
- ],
+ "games": [],
  "big_parlays": []
 }

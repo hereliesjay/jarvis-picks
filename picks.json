@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-30T22:22:27+00:00",
- "last_scan": "2026-12-30T21:00:35+00:00",
+ "updated": "2026-12-30T22:25:36+00:00",
+ "last_scan": "2026-12-30T22:25:36+00:00",
  "unit": 4.0,
  "bankroll": 211.95,
  "bank_start": 250.0,
@@ -727,7 +727,7 @@
    "on": true
   }
  },
- "watching": 83,
+ "watching": 79,
  "history": [
   {
    "type": "lean",
@@ -5320,7 +5320,7 @@
    {
     "sport": "NHL",
     "scans": 83,
-    "prices": 1014,
+    "prices": 1012,
     "edges": 0
    },
    {
@@ -6508,17 +6508,17 @@
    "start": "2026-12-31T00:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.54,
-   "prob": 0.6362,
-   "edge": -0.0202,
+   "prob": 0.6335,
+   "edge": -0.0244,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.0,
    "to_win": 0.54,
    "tier": null,
-   "fair_odds": 1.57,
+   "fair_odds": 1.58,
    "why": [
-    "Sharp books give Florida Panthers a 64% chance to win (Buffalo Sabres 36%).",
+    "Sharp books give Florida Panthers a 63% chance to win (Buffalo Sabres 37%).",
     "Florida Panthers: 23-11-5, 12-5-0 at home, top: Sam Reinhart 18 Goals.",
     "Buffalo Sabres: 20-14-5, 10-5-5 on the road, top: Tage Thompson 24 Goals."
    ],
@@ -6731,15 +6731,15 @@
    "start": "2026-12-31T00:40:00+00:00",
    "book": "DraftKings",
    "odds": 1.74,
-   "prob": 0.5604,
-   "edge": -0.025,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.0,
-   "to_win": 0.74,
+   "prob": 0.558,
+   "edge": -0.0291,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.78,
+   "fair_odds": 1.79,
    "why": [
     "Sharp books give Edmonton Oilers a 56% chance to win (Boston Bruins 44%).",
     "Edmonton Oilers: 28-9-4, 16-4-2 on the road, top: Leon Draisaitl 32 Goals.",
@@ -7562,12 +7562,12 @@
    "pick": "Seattle Kraken",
    "opp": "Vancouver Canucks",
    "start": "2026-12-31T02:40:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.89,
-   "prob": 0.5172,
-   "edge": -0.0224,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
+   "book": "FanDuel",
+   "odds": 1.87,
+   "prob": 0.5182,
+   "edge": -0.031,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
@@ -7597,11 +7597,11 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828424_3",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862647&selectionId=40119153",
    "prices": {
-    "DraftKings": 1.89,
-    "FanDuel": 1.88,
-    "theScore Bet": 1.83
+    "DraftKings": 1.85,
+    "FanDuel": 1.87,
+    "theScore Bet": 1.87
    },
    "links": {
     "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87828424_3",
@@ -7618,6 +7618,11 @@
      "2026-12-30T19:49:51+00:00",
      1.89,
      0.5172
+    ],
+    [
+     "2026-12-30T22:25:36+00:00",
+     1.87,
+     0.5182
     ]
    ],
    "lag": false
@@ -7630,8 +7635,8 @@
    "start": "2026-12-31T03:10:00+00:00",
    "book": "theScore Bet",
    "odds": 1.67,
-   "prob": 0.5912,
-   "edge": -0.0128,
+   "prob": 0.5933,
+   "edge": -0.0091,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -7861,8 +7866,8 @@
    "label": "Next safest 4x+",
    "book": "theScore Bet",
    "odds": 4.01,
-   "prob": 0.2282,
-   "ev": -0.0839,
+   "prob": 0.2272,
+   "ev": -0.0878,
    "units": 0.5,
    "stake": 2.0,
    "to_win": 6.03,
@@ -7914,7 +7919,7 @@
      "event": "Buffalo Sabres @ Florida Panthers",
      "sport": "NHL",
      "odds": 1.54,
-     "prob": 0.636,
+     "prob": 0.634,
      "start": "2026-12-31T00:10:00+00:00",
      "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c6a44924-4761-4141-957a-39fe5bcdfe27&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [

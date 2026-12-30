@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-30T02:10:25+00:00",
+ "updated": "2026-12-30T02:30:55+00:00",
  "last_scan": "2026-12-29T23:48:42+00:00",
  "unit": 4.0,
  "bankroll": 208.68,
@@ -5322,7 +5322,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "d71e6cdb6fb61191229763c7fbf314cb|Houston Rockets",
+    "sport": "NBA",
+    "event": "Houston Rockets @ Los Angeles Lakers",
+    "pick": "Houston Rockets",
+    "start": "2026-12-30T03:40:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.7,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637125665&selectionId=237488",
+    "edge": -0.0277,
+    "fair_odds": 1.75,
+    "pm_odds": 1.89,
+    "cash": 843,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "Flaznorp",
+      "rank": 12,
+      "pnl": 6482684,
+      "roi": 0.0081,
+      "month": 0,
+      "cash": 843,
+      "ts": 1798597731
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5525,8 +5553,8 @@
     "month": 0
    }
   ],
-  "checked": 1798596607.6563442,
-  "n_bets": 13
+  "checked": 1798597832.5292094,
+  "n_bets": 14
  },
  "games": [
   {

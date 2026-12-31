@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T00:00:52+00:00",
+ "updated": "2026-12-31T00:10:57+00:00",
  "last_scan": "2026-12-30T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 212.58,
@@ -5331,35 +5331,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "9a72878e17a23550f37b45ef493181a6|Detroit Pistons",
-    "sport": "NBA",
-    "event": "New Orleans Pelicans @ Detroit Pistons",
-    "pick": "Detroit Pistons",
-    "start": "2026-12-31T00:10:00+00:00",
-    "book": "DraftKings",
-    "odds": 1.24,
-    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839591_1",
-    "edge": -0.0187,
-    "fair_odds": 1.26,
-    "pm_odds": 1.27,
-    "cash": 88157,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "BreakTheBank",
-      "rank": 4,
-      "pnl": 10005448,
-      "roi": 0.0212,
-      "month": 4015636,
-      "cash": 88157,
-      "ts": 1798674900
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -5566,136 +5538,6 @@
   "n_bets": 13
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Buffalo Sabres @ Florida Panthers",
-   "pick": "Florida Panthers",
-   "opp": "Buffalo Sabres",
-   "start": "2026-12-31T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.54,
-   "prob": 0.6335,
-   "edge": -0.0244,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.61,
-   "tier": null,
-   "fair_odds": 1.58,
-   "why": [
-    "Sharp books give Florida Panthers a 63% chance to win (Buffalo Sabres 37%).",
-    "Florida Panthers: 23-11-5, 12-5-0 at home, top: Sam Reinhart 18 Goals.",
-    "Buffalo Sabres: 20-14-5, 10-5-5 on the road, top: Tage Thompson 24 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Buffalo Sabres",
-     "list": [
-      "Josh Norris (C, Injured Reserve)",
-      "Jack Quinn (RW, Out)",
-      "Mattias Samuelsson (D, Injured Reserve)",
-      "Noah Ostlund (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828430_1",
-   "prices": {
-    "DraftKings": 1.54,
-    "FanDuel": 1.52,
-    "theScore Bet": 1.54
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87828430_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862672&selectionId=25608",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c6a44924-4761-4141-957a-39fe5bcdfe27&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-30T19:49:51+00:00",
-    1.54,
-    0.6362
-   ],
-   "hist": [
-    [
-     "2026-12-30T19:49:51+00:00",
-     1.54,
-     0.6362
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "New Orleans Pelicans @ Detroit Pistons",
-   "pick": "Detroit Pistons",
-   "opp": "New Orleans Pelicans",
-   "start": "2026-12-31T00:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.24,
-   "prob": 0.7914,
-   "edge": -0.0187,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.27,
-   "tier": null,
-   "fair_odds": 1.26,
-   "why": [
-    "Sharp books give Detroit Pistons a 79% chance to win (New Orleans Pelicans 19%).",
-    "Detroit Pistons: 19-13, 8-7 at home, 111.2 pts/game, top: Duncan Robinson 15.2 PPG.",
-    "New Orleans Pelicans: 8-26, 4-15 at home, 111.8 pts/game, top: Zion Williamson 22.3 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Detroit Pistons",
-     "list": [
-      "Ugonna Onyenso (C, day-to-day)",
-      "John Collins (F, Out)",
-      "Taurean Prince (F, Out)",
-      "Cade Cunningham (G, Out)"
-     ]
-    },
-    {
-     "team": "New Orleans Pelicans",
-     "list": [
-      "Michael Porter Jr. (F, Out)",
-      "Saddiq Bey (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839591_1",
-   "prices": {
-    "FanDuel": 1.22,
-    "DraftKings": 1.24,
-    "theScore Bet": 1.24
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637283336&selectionId=237474",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87839591_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=810dbfdc-3b3f-4762-9da0-0b162b156101&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-30T19:49:51+00:00",
-    1.25,
-    0.7822
-   ],
-   "hist": [
-    [
-     "2026-12-30T19:49:51+00:00",
-     1.25,
-     0.7822
-    ],
-    [
-     "2026-12-30T23:48:28+00:00",
-     1.24,
-     0.7914
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Duke Blue Devils @ Georgia Tech Yellow Jackets",

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T21:09:49+00:00",
+ "updated": "2026-12-31T21:11:53+00:00",
  "last_scan": "2026-12-31T21:00:53+00:00",
  "unit": 4.5,
  "bankroll": 217.32,
@@ -5606,79 +5606,6 @@
   "n_bets": 20
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Denver Nuggets @ Minnesota Timberwolves",
-   "pick": "Denver Nuggets",
-   "opp": "Minnesota Timberwolves",
-   "start": "2026-12-31T21:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.75,
-   "prob": 0.5616,
-   "edge": -0.0173,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.84,
-   "tier": null,
-   "fair_odds": 1.78,
-   "why": [
-    "Sharp books give Denver Nuggets a 56% chance to win (Minnesota Timberwolves 44%).",
-    "Denver Nuggets: 18-13, 11-6 on the road, 115.9 pts/game, top: Jamal Murray 26.3 PPG.",
-    "Minnesota Timberwolves: 22-12, 10-8 at home, 114.9 pts/game, top: LaMelo Ball 18.8 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Denver Nuggets",
-     "list": [
-      "Rui Hachimura (F, Out)",
-      "Derrick Jones Jr. (F, Out)",
-      "Trevon Brazile (F, Out)",
-      "Spencer Jones (F, Out)"
-     ]
-    },
-    {
-     "team": "Minnesota Timberwolves",
-     "list": [
-      "Jaylen Clark (G, Out)",
-      "Bones Hyland (G, Out)",
-      "Jonathan Kuminga (F, Out)",
-      "Joan Beringer (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455851&selectionId=237492",
-   "prices": {
-    "FanDuel": 1.75,
-    "DraftKings": 1.71,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455851&selectionId=237492",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87839601_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=af1193e5-0e13-449b-84aa-584f463f6561&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.8,
-    0.5349
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.8,
-     0.5349
-    ],
-    [
-     "2026-12-31T21:00:53+00:00",
-     1.75,
-     0.5616
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "SE Missouri St Redhawks @ Eastern Illinois Panthers",

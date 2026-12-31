@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-31T04:44:49+00:00",
+ "updated": "2026-12-31T04:47:50+00:00",
  "last_scan": "2026-12-30T23:48:28+00:00",
  "unit": 4.5,
- "bankroll": 213.4,
+ "bankroll": 213.92,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -305,7 +305,7 @@
    "min_odds": 1.43,
    "start": "2026-12-31T02:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "won",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=30c9b259-84ae-48e0-b1af-2cd53b9d9189&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -387,12 +387,12 @@
    "clv_n": 1
   },
   "card": {
-   "won": 117,
+   "won": 118,
    "lost": 83,
    "push": 0,
-   "open": 16,
-   "units": -1.39,
-   "dollars": -6.23,
+   "open": 15,
+   "units": -1.28,
+   "dollars": -5.76,
    "clv": -0.0106,
    "clv_n": 193
   },
@@ -408,6 +408,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "SIU-Edwardsville Cougars",
+   "event": "Lindenwood Lions @ SIU-Edwardsville Cougars",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.42,
+   "units": 0.25,
+   "status": "won",
+   "start": "2026-12-31T02:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Virginia Tech Hokies",
@@ -647,16 +657,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-28T19:00:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Golden State Warriors",
-   "event": "Minnesota Timberwolves @ Golden State Warriors",
-   "sport": "NBA",
-   "odds": 2.0,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-28T01:40:00+00:00"
   }
  ],
  "rules": {
@@ -667,8 +667,8 @@
    "on": true
   },
   "basketball": {
-   "n": 207,
-   "roi": -0.0564,
+   "n": 208,
+   "roi": -0.0541,
    "clv": -0.0011,
    "on": true
   },
@@ -5252,8 +5252,8 @@
    "odds": 1.42,
    "units": 0.25,
    "edge": -0.0003,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "won",
+   "profit_u": 0.105,
    "clv": -0.0092,
    "start": "2026-12-31T02:00:00+00:00"
   },

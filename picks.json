@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-31T03:43:16+00:00",
+ "updated": "2026-12-31T03:46:09+00:00",
  "last_scan": "2026-12-30T23:48:28+00:00",
  "unit": 4.5,
- "bankroll": 215.9,
+ "bankroll": 213.4,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -209,7 +209,7 @@
    "min_odds": 2.07,
    "start": "2026-12-31T01:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b61807af-a573-4697-a038-ff18de06a850&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
@@ -257,7 +257,7 @@
    "min_odds": 1.44,
    "start": "2026-12-31T01:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637546008&selectionId=2328616",
    "flag": null,
@@ -388,11 +388,11 @@
   },
   "card": {
    "won": 117,
-   "lost": 81,
+   "lost": 83,
    "push": 0,
-   "open": 18,
-   "units": -0.89,
-   "dollars": -3.98,
+   "open": 16,
+   "units": -1.39,
+   "dollars": -6.23,
    "clv": -0.0106,
    "clv_n": 193
   },
@@ -408,6 +408,26 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Virginia Tech Hokies",
+   "event": "Louisville Cardinals @ Virginia Tech Hokies",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 2.1,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-31T01:00:00+00:00"
+  },
+  {
+   "tier": "card",
+   "pick": "VCU Rams",
+   "event": "VCU Rams @ St. Bonaventure Bonnies",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 1.43,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-31T01:00:00+00:00"
+  },
   {
    "tier": "card",
    "pick": "Oakland Golden Grizzlies",
@@ -637,26 +657,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-28T01:40:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Jacksonville Jaguars",
-   "event": "Jacksonville Jaguars @ Dallas Cowboys",
-   "sport": "NFL",
-   "odds": 1.56,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-28T01:20:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "San Antonio Spurs",
-   "event": "Atlanta Hawks @ San Antonio Spurs",
-   "sport": "NBA",
-   "odds": 1.54,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-28T00:10:00+00:00"
   }
  ],
  "rules": {
@@ -667,9 +667,9 @@
    "on": true
   },
   "basketball": {
-   "n": 205,
-   "roi": -0.0472,
-   "clv": -0.0014,
+   "n": 207,
+   "roi": -0.0564,
+   "clv": -0.0011,
    "on": true
   },
   "tennis": {
@@ -5224,8 +5224,8 @@
    "odds": 2.1,
    "units": 0.25,
    "edge": 0.0167,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.024,
    "start": "2026-12-31T01:00:00+00:00"
   },
@@ -5238,8 +5238,8 @@
    "odds": 1.43,
    "units": 0.25,
    "edge": -0.0034,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": 0.0215,
    "start": "2026-12-31T01:00:00+00:00"
   },

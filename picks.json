@@ -1,9 +1,9 @@
 {
  "version": 25,
- "updated": "2026-12-31T23:02:52+00:00",
+ "updated": "2026-12-31T23:10:49+00:00",
  "last_scan": "2026-12-31T22:25:54+00:00",
  "unit": 4.5,
- "bankroll": 216.07,
+ "bankroll": 214.82,
  "bank_start": 250.0,
  "unit_pct": 0.02,
  "picks": [
@@ -113,7 +113,7 @@
    "min_odds": 2.11,
    "start": "2026-12-31T21:00:00+00:00",
    "started": true,
-   "status": "open",
+   "status": "lost",
    "n_sharp": null,
    "link": null,
    "flag": null,
@@ -308,11 +308,11 @@
   },
   "card": {
    "won": 118,
-   "lost": 83,
+   "lost": 84,
    "push": 0,
-   "open": 17,
-   "units": -1.28,
-   "dollars": -5.76,
+   "open": 16,
+   "units": -1.53,
+   "dollars": -6.89,
    "clv": -0.0107,
    "clv_n": 195
   },
@@ -328,6 +328,16 @@
   }
  },
  "recent": [
+  {
+   "tier": "card",
+   "pick": "Sacramento St Hornets",
+   "event": "CSU Northridge Matadors @ Sacramento St Hornets",
+   "sport": "COLLEGE BASKETBALL",
+   "odds": 2.1,
+   "units": 0.25,
+   "status": "lost",
+   "start": "2026-12-31T21:00:00+00:00"
+  },
   {
    "tier": "lean",
    "pick": "UT-Arlington Mavericks",
@@ -567,16 +577,6 @@
    "units": 0.25,
    "status": "won",
    "start": "2026-12-29T00:10:00+00:00"
-  },
-  {
-   "tier": "card",
-   "pick": "Detroit Red Wings",
-   "event": "Detroit Red Wings @ Buffalo Sabres",
-   "sport": "NHL",
-   "odds": 2.15,
-   "units": 0.25,
-   "status": "won",
-   "start": "2026-12-29T00:10:00+00:00"
   }
  ],
  "rules": {
@@ -587,10 +587,10 @@
    "on": true
   },
   "basketball": {
-   "n": 209,
-   "roi": -0.0587,
-   "clv": -0.0011,
-   "on": true
+   "n": 210,
+   "roi": -0.0631,
+   "clv": -0.0013,
+   "on": false
   },
   "tennis": {
    "n": 7,
@@ -5242,8 +5242,8 @@
    "odds": 2.1,
    "units": 0.25,
    "edge": -0.002,
-   "status": "open",
-   "profit_u": 0.0,
+   "status": "lost",
+   "profit_u": -0.25,
    "clv": -0.0333,
    "start": "2026-12-31T21:00:00+00:00"
   },
@@ -5570,135 +5570,6 @@
   "n_bets": 20
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Colorado Avalanche @ Utah Mammoth",
-   "pick": "Colorado Avalanche",
-   "opp": "Utah Mammoth",
-   "start": "2026-12-31T23:10:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.77,
-   "prob": 0.5543,
-   "edge": -0.0188,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.87,
-   "tier": null,
-   "fair_odds": 1.8,
-   "why": [
-    "Sharp books give Colorado Avalanche a 55% chance to win (Utah Mammoth 45%).",
-    "Colorado Avalanche: 23-10-5, 10-8-1 on the road, top: Artturi Lehkonen 21 Goals.",
-    "Utah Mammoth: 21-15-5, 11-3-3 at home, top: Logan Cooley 19 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Colorado Avalanche",
-     "list": [
-      "Mackenzie Blackwood (G, Injured Reserve)",
-      "Trent Miner (G, Out)"
-     ]
-    },
-    {
-     "team": "Utah Mammoth",
-     "list": [
-      "Michael Carcone (LW, Injured Reserve)",
-      "Maveric Lamoureux (D, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2958e1d8-a7bd-4e24-a447-bfce9e330847&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.76,
-    "theScore Bet": 1.77
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856102_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862467&selectionId=25602",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2958e1d8-a7bd-4e24-a447-bfce9e330847&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.77,
-    0.5509
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.77,
-     0.5509
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Brooklyn Nets @ Sacramento Kings",
-   "pick": "Brooklyn Nets",
-   "opp": "Sacramento Kings",
-   "start": "2026-12-31T23:10:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.51,
-   "prob": 0.6449,
-   "edge": -0.0262,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.55,
-   "why": [
-    "Sharp books give Brooklyn Nets a 64% chance to win (Sacramento Kings 35%).",
-    "Brooklyn Nets: 12-21, 7-10 on the road, 110.1 pts/game, top: Julius Randle 22.6 PPG.",
-    "Sacramento Kings: 4-27, 2-16 at home, 106.4 pts/game, top: Darius Acuff Jr. 24.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Brooklyn Nets",
-     "list": [
-      "Nolan Traore (G, Out)"
-     ]
-    },
-    {
-     "team": "Sacramento Kings",
-     "list": [
-      "De'Andre Hunter (F, Out)",
-      "Leaky Black (F, Out)",
-      "Gabe Vincent (G, Out)",
-      "Ben Simmons (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455863&selectionId=6500320",
-   "prices": {
-    "FanDuel": 1.51,
-    "DraftKings": 1.51,
-    "theScore Bet": 1.51
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455863&selectionId=6500320",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87839602_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb92b876-c632-4979-b1e1-72004adf5aca&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.51,
-    0.6419
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.51,
-     0.6419
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "UConn Huskies @ Butler Bulldogs",
@@ -6353,11 +6224,11 @@
    "label": "Safest 4x+",
    "book": "FanDuel",
    "odds": 4.02,
-   "prob": 0.2366,
-   "ev": -0.049,
+   "prob": 0.2359,
+   "ev": -0.0523,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.8,
+   "to_win": 6.79,
    "legs": [
     {
      "pick": "Los Angeles Lakers",
@@ -6371,6 +6242,20 @@
       null,
       "5368712",
       "36480685"
+     ]
+    },
+    {
+     "pick": "UC Santa Barbara Gauchos",
+     "event": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.23,
+     "prob": 0.802,
+     "start": "2027-01-01T02:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637778200&selectionId=4389435",
+     "sid": [
+      null,
+      "4389435",
+      "36485516"
      ]
     },
     {
@@ -6402,126 +6287,31 @@
      ]
     },
     {
-     "pick": "Idaho Vandals",
-     "event": "Utah Tech Trailblazers @ Idaho Vandals",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.41,
-     "prob": 0.699,
-     "start": "2027-01-01T02:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637778306&selectionId=711059",
-     "sid": [
-      null,
-      "711059",
-      "36485517"
-     ]
-    },
-    {
-     "pick": "Brooklyn Nets",
-     "event": "Brooklyn Nets @ Sacramento Kings",
-     "sport": "NBA",
-     "odds": 1.51,
-     "prob": 0.645,
-     "start": "2026-12-31T23:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455863&selectionId=6500320",
-     "sid": [
-      null,
-      "6500320",
-      "36480682"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637455860&selectionId[0]=5368712&marketId[1]=42.637772922&selectionId[1]=332194&marketId[2]=42.637778164&selectionId[2]=716977&marketId[3]=42.637778306&selectionId[3]=711059&marketId[4]=42.637455863&selectionId[4]=6500320",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.9,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87839603_3+0ML87863574_3+0ML87863577_3+0ML87863579_1+0ML87839602_3"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.86,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0ded75a4-912d-43d3-afd7-8a24c2207d98&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4eab370c-51eb-4211-938d-755de6a1b8c8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=d1f5a175-b5ed-41df-9177-95ebee2fda6f&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=6a1d26cb-d19f-4c68-8d63-e4331f64134e&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=fb92b876-c632-4979-b1e1-72004adf5aca&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.21,
-   "prob": 0.2133,
-   "ev": -0.1011,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.23,
-   "legs": [
-    {
-     "pick": "Cincinnati Bengals",
-     "event": "Baltimore Ravens @ Cincinnati Bengals",
-     "sport": "NFL",
-     "odds": 1.16,
-     "prob": 0.831,
-     "start": "2027-01-01T01:16:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695550_1",
-     "sid": [
-      null,
-      "0ML84695550_1",
-      "34118117"
-     ]
-    },
-    {
-     "pick": "Wichita St Shockers",
-     "event": "North Texas Mean Green @ Wichita St Shockers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.2,
-     "prob": 0.82,
-     "start": "2027-01-01T01:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863576_1",
-     "sid": [
-      null,
-      "0ML87863576_1",
-      "35272958"
-     ]
-    },
-    {
      "pick": "Winnipeg Jets",
      "event": "Winnipeg Jets @ Calgary Flames",
      "sport": "NHL",
-     "odds": 1.74,
+     "odds": 1.73,
      "prob": 0.561,
      "start": "2027-01-01T01:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856101_3",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862434&selectionId=5662327",
      "sid": [
       null,
-      "0ML87856101_3",
-      "35269746"
-     ]
-    },
-    {
-     "pick": "Dallas Stars",
-     "event": "New York Rangers @ Dallas Stars",
-     "sport": "NHL",
-     "odds": 1.74,
-     "prob": 0.558,
-     "start": "2027-01-01T02:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856110_1",
-     "sid": [
-      null,
-      "0ML87856110_1",
-      "35269757"
+      "5662327",
+      "36472130"
      ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695550_1+0ML87863576_1+0ML87856101_3+0ML87856110_1",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637455860&selectionId[0]=5368712&marketId[1]=42.637778200&selectionId[1]=4389435&marketId[2]=42.637772922&selectionId[2]=332194&marketId[3]=42.637778164&selectionId[3]=716977&marketId[4]=42.636862434&selectionId[4]=5662327",
    "alts": [
     {
-     "book": "theScore Bet",
-     "odds": 4.11,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3d98c075-c8ae-4008-b256-17d33d06b896&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4eede2c9-b431-48d5-a87f-fccee5c2f309&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b5298d99-3ce4-46d4-a2c5-bbfa2d66bc0e&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=2ebf6e45-80a5-4ed8-a849-0ce898b7b749&odds_numerator[3]=2&odds_denominator[3]=1"
+     "book": "DraftKings",
+     "odds": 3.95,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87839603_3+0ML87863578_3+0ML87863574_3+0ML87863577_3+0ML87856101_3"
     },
     {
-     "book": "FanDuel",
-     "odds": 4.1,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636180053&selectionId[0]=50210&marketId[1]=42.637778015&selectionId[1]=697639&marketId[2]=42.636862434&selectionId[2]=5662327&marketId[3]=42.636862428&selectionId[3]=25612"
+     "book": "theScore Bet",
+     "odds": 3.82,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0ded75a4-912d-43d3-afd7-8a24c2207d98&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=91fdc6f5-ab18-4962-a35d-c017627fbc7d&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4eab370c-51eb-4211-938d-755de6a1b8c8&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=d1f5a175-b5ed-41df-9177-95ebee2fda6f&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=b5298d99-3ce4-46d4-a2c5-bbfa2d66bc0e&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T00:37:52+00:00",
+ "updated": "2026-12-31T00:40:56+00:00",
  "last_scan": "2026-12-30T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 212.58,
@@ -5331,35 +5331,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "4e10de9a396f152d6bb6b718c7a30d2f|Toronto Raptors",
-    "sport": "NBA",
-    "event": "Washington Wizards @ Toronto Raptors",
-    "pick": "Toronto Raptors",
-    "start": "2026-12-31T00:40:00+00:00",
-    "book": "theScore Bet",
-    "odds": 1.36,
-    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0e951a1d-7237-40cd-8cca-9c12b9c2a484&odds_numerator[0]=2&odds_denominator[0]=1",
-    "edge": -0.0162,
-    "fair_odds": 1.38,
-    "pm_odds": 1.43,
-    "cash": 3309,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5577947,
-      "roi": 0.0041,
-      "month": 1329392,
-      "cash": 3309,
-      "ts": 1798677193
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -5566,152 +5538,6 @@
   "n_bets": 13
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Edmonton Oilers @ Boston Bruins",
-   "pick": "Edmonton Oilers",
-   "opp": "Boston Bruins",
-   "start": "2026-12-31T00:40:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.558,
-   "edge": -0.0291,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.79,
-   "why": [
-    "Sharp books give Edmonton Oilers a 56% chance to win (Boston Bruins 44%).",
-    "Edmonton Oilers: 28-9-4, 16-4-2 on the road, top: Leon Draisaitl 32 Goals.",
-    "Boston Bruins: 21-17-1, 13-10-0 at home, top: Fraser Minten 13 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Edmonton Oilers",
-     "list": [
-      "Shakir Mukhamadullin (D, Injured Reserve)",
-      "Trent Frederic (C, Injured Reserve)",
-      "Frederik Andersen (G, Injured Reserve)",
-      "Zach Hyman (LW, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Boston Bruins",
-     "list": [
-      "Will Borgen (D, Injured Reserve)",
-      "Hampus Lindholm (D, Injured Reserve)",
-      "Nikita Zadorov (D, Injured Reserve)",
-      "Elias Lindholm (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828433_3",
-   "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.73,
-    "theScore Bet": 1.74
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87828433_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862650&selectionId=25603",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=78a46265-7066-4681-a594-273a4e936ecd&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-30T19:49:51+00:00",
-    1.74,
-    0.5604
-   ],
-   "hist": [
-    [
-     "2026-12-30T19:49:51+00:00",
-     1.74,
-     0.5604
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Washington Wizards @ Toronto Raptors",
-   "pick": "Toronto Raptors",
-   "opp": "Washington Wizards",
-   "start": "2026-12-31T00:40:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.36,
-   "prob": 0.7234,
-   "edge": -0.0162,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.41,
-   "tier": null,
-   "fair_odds": 1.38,
-   "why": [
-    "Sharp books give Toronto Raptors a 72% chance to win (Washington Wizards 26%).",
-    "Toronto Raptors: 13-19, 8-8 at home, 110.3 pts/game, top: RJ Barrett 20.0 PPG.",
-    "Washington Wizards: 12-21, 5-12 on the road, 109.2 pts/game, top: Trae Young 17.4 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Toronto Raptors",
-     "list": [
-      "Immanuel Quickley (G, Out)",
-      "Scottie Barnes (F, Out)",
-      "Trayce Jackson-Davis (F, Out)",
-      "Kawhi Leonard (F, Out)"
-     ]
-    },
-    {
-     "team": "Washington Wizards",
-     "list": [
-      "Draymond Green (PF, Out)",
-      "Will Riley (G, Out)",
-      "Kyshawn George (F, Out)",
-      "Felix Okpara (F, day-to-day)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0e951a1d-7237-40cd-8cca-9c12b9c2a484&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.33,
-    "DraftKings": 1.34,
-    "theScore Bet": 1.36
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637283342&selectionId=237476",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87839592_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0e951a1d-7237-40cd-8cca-9c12b9c2a484&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-30T19:49:51+00:00",
-    1.31,
-    0.7395
-   ],
-   "hist": [
-    [
-     "2026-12-30T19:49:51+00:00",
-     1.31,
-     0.7395
-    ],
-    [
-     "2026-12-30T21:00:35+00:00",
-     1.33,
-     0.7364
-    ],
-    [
-     "2026-12-30T23:48:28+00:00",
-     1.36,
-     0.7234
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE BASKETBALL",
    "event": "Stetson Hatters @ Arkansas-Little Rock Trojans",
@@ -6707,53 +6533,39 @@
   {
    "label": "Next safest 4x+",
    "book": "theScore Bet",
-   "odds": 4.03,
-   "prob": 0.2349,
-   "ev": -0.0529,
+   "odds": 4.04,
+   "prob": 0.2292,
+   "ev": -0.0745,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.82,
+   "to_win": 6.83,
    "legs": [
     {
-     "pick": "Arkansas-Little Rock Trojans",
-     "event": "Stetson Hatters @ Arkansas-Little Rock Trojans",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.25,
-     "prob": 0.777,
-     "start": "2026-12-31T01:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2154b3bd-1457-4c17-9b1d-8a699a4240f3&odds_numerator[0]=2&odds_denominator[0]=1",
-     "sid": [
-      "efcfaad7-a152-4251-bd6f-1750d89bbcec",
-      "2154b3bd-1457-4c17-9b1d-8a699a4240f3",
-      "0ed75bbc-9f9e-4000-82de-e85802c84a42"
-     ]
-    },
-    {
-     "pick": "Toronto Raptors",
-     "event": "Washington Wizards @ Toronto Raptors",
+     "pick": "Houston Rockets",
+     "event": "Houston Rockets @ Golden State Warriors",
      "sport": "NBA",
-     "odds": 1.36,
-     "prob": 0.723,
-     "start": "2026-12-31T00:40:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0e951a1d-7237-40cd-8cca-9c12b9c2a484&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.57,
+     "prob": 0.622,
+     "start": "2026-12-31T03:10:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=588bc6c6-a3dc-4f21-b4f4-0c61e84b983d&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "491d0feb-e45f-4a81-885a-260d1253947f",
-      "0e951a1d-7237-40cd-8cca-9c12b9c2a484",
-      "a2b373b5-6d50-4e3a-a65f-74a447a684a9"
+      "7cd2b66c-e45f-4e76-9fa4-6ff61b6d9584",
+      "588bc6c6-a3dc-4f21-b4f4-0c61e84b983d",
+      "64a8e7bf-4dc1-424c-84ea-c9fd1d8b9d0b"
      ]
     },
     {
-     "pick": "SIU-Edwardsville Cougars",
-     "event": "Lindenwood Lions @ SIU-Edwardsville Cougars",
+     "pick": "GW Revolutionaries",
+     "event": "GW Revolutionaries @ Loyola (Chi) Ramblers",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.42,
-     "prob": 0.704,
-     "start": "2026-12-31T02:00:00+00:00",
-     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=30c9b259-84ae-48e0-b1af-2cd53b9d9189&odds_numerator[0]=2&odds_denominator[0]=1",
+     "odds": 1.54,
+     "prob": 0.621,
+     "start": "2026-12-31T01:00:00+00:00",
+     "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=04279e6a-a3dd-4629-b5a8-19be4a63472c&odds_numerator[0]=2&odds_denominator[0]=1",
      "sid": [
-      "19ccdc88-82ce-4bc5-9280-ed4929af2496",
-      "30c9b259-84ae-48e0-b1af-2cd53b9d9189",
-      "774c2c2c-c87b-404c-aa10-102a2e54de07"
+      "d741b499-bc76-4842-a911-1cf7d05187bf",
+      "04279e6a-a3dd-4629-b5a8-19be4a63472c",
+      "f2e7627e-89c8-413b-99cf-4d361d2fea17"
      ]
     },
     {
@@ -6771,17 +6583,17 @@
      ]
     }
    ],
-   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=2154b3bd-1457-4c17-9b1d-8a699a4240f3&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=0e951a1d-7237-40cd-8cca-9c12b9c2a484&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=30c9b259-84ae-48e0-b1af-2cd53b9d9189&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=b9181d13-5e1c-4355-a3b3-e447cc8463f5&odds_numerator[3]=2&odds_denominator[3]=1",
+   "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=588bc6c6-a3dc-4f21-b4f4-0c61e84b983d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=04279e6a-a3dd-4629-b5a8-19be4a63472c&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b9181d13-5e1c-4355-a3b3-e447cc8463f5&odds_numerator[2]=2&odds_denominator[2]=1",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.9,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87855069_1+0ML87839592_1+0ML87855072_1+0ML87828434_1"
+     "odds": 3.96,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87839596_3+0ML87855066_3+0ML87828434_1"
     },
     {
      "book": "FanDuel",
-     "odds": 3.8,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637546276&selectionId[0]=42010368&marketId[1]=42.637283342&selectionId[1]=237476&marketId[2]=42.637546699&selectionId[2]=3574260&marketId[3]=42.636862580&selectionId[3]=25613"
+     "odds": 3.97,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637283339&selectionId[0]=237488&marketId[1]=42.637546241&selectionId[1]=63703906&marketId[2]=42.636862580&selectionId[2]=25613"
     }
    ]
   }

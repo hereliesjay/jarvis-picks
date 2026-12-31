@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T01:55:12+00:00",
+ "updated": "2026-12-31T02:00:40+00:00",
  "last_scan": "2026-12-30T23:48:28+00:00",
  "unit": 4.5,
  "bankroll": 214.3,
@@ -304,7 +304,7 @@
    "to_win": 0.47,
    "min_odds": 1.43,
    "start": "2026-12-31T02:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=30c9b259-84ae-48e0-b1af-2cd53b9d9189&odds_numerator[0]=2&odds_denominator[0]=1",
@@ -5331,7 +5331,62 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "3a1916abebfd93832e2e4509c09135a8|New York Knicks",
+    "sport": "NBA",
+    "event": "New York Knicks @ Utah Jazz",
+    "pick": "New York Knicks",
+    "start": "2026-12-31T02:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.48,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637283348&selectionId=237482",
+    "edge": -0.0094,
+    "fair_odds": 1.49,
+    "pm_odds": 1.47,
+    "cash": 57200,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 5582126,
+      "roi": 0.0041,
+      "month": 792719,
+      "cash": 57200,
+      "ts": 1798682377
+     }
+    ]
+   },
+   {
+    "key": "2067f17f6f4960ab53cebd83111bac60|Phoenix Suns",
+    "sport": "NBA",
+    "event": "Philadelphia 76ers @ Phoenix Suns",
+    "pick": "Phoenix Suns",
+    "start": "2026-12-31T02:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 1.62,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637283345&selectionId=237487",
+    "edge": -0.013,
+    "fair_odds": 1.64,
+    "pm_odds": 1.69,
+    "cash": 13624,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10465504,
+      "roi": 0.0222,
+      "month": 4460690,
+      "cash": 13624,
+      "ts": 1798682382
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5344,10 +5399,10 @@
    {
     "name": "RN1",
     "rank": 2,
-    "pnl": 13295700,
+    "pnl": 13301460,
     "vol": 1472790599,
     "roi": 0.009,
-    "month": 0
+    "month": 154239
    },
    {
     "name": "kch123",
@@ -5360,10 +5415,10 @@
    {
     "name": "BreakTheBank",
     "rank": 4,
-    "pnl": 10005448,
-    "vol": 471213286,
-    "roi": 0.0212,
-    "month": 4015636
+    "pnl": 10465504,
+    "vol": 471213411,
+    "roi": 0.0222,
+    "month": 4460690
    },
    {
     "name": "mintblade",
@@ -5424,10 +5479,10 @@
    {
     "name": "Flaznorp",
     "rank": 12,
-    "pnl": 6514245,
+    "pnl": 6748840,
     "vol": 804607022,
-    "roi": 0.0081,
-    "month": 105149
+    "roi": 0.0084,
+    "month": 70860
    },
    {
     "name": "beachboy4",
@@ -5448,10 +5503,10 @@
    {
     "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
     "rank": 15,
-    "pnl": 5577947,
+    "pnl": 5582126,
     "vol": 1374343657,
     "roi": 0.0041,
-    "month": 1329392
+    "month": 792719
    },
    {
     "name": "gmanas",
@@ -5512,10 +5567,10 @@
    {
     "name": "ndb1",
     "rank": 23,
-    "pnl": 3874087,
-    "vol": 115489102,
+    "pnl": 3874231,
+    "vol": 115493904,
     "roi": 0.0335,
-    "month": 94219
+    "month": 133637
    },
    {
     "name": "Inaccuratestake",
@@ -5534,106 +5589,10 @@
     "month": 0
    }
   ],
-  "checked": 1798681189.206803,
-  "n_bets": 19
+  "checked": 1798682420.830179,
+  "n_bets": 17
  },
  "games": [
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Lindenwood Lions @ SIU-Edwardsville Cougars",
-   "pick": "SIU-Edwardsville Cougars",
-   "opp": "Lindenwood Lions",
-   "start": "2026-12-31T02:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.42,
-   "prob": 0.704,
-   "edge": -0.0003,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.94,
-   "tier": "card",
-   "fair_odds": 1.42,
-   "why": [
-    "Sharp books give SIU-Edwardsville Cougars a 70% chance to win (Lindenwood Lions 28%).",
-    "SIU-Edwardsville Cougars: 7-8, 7-1 at home, 71.3 pts/game, top: Jordan Pickett 12.0 PPG.",
-    "Lindenwood Lions: 6-9, 1-7 on the road, 78.2 pts/game, top: Shamiere Green 11.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=30c9b259-84ae-48e0-b1af-2cd53b9d9189&odds_numerator[0]=2&odds_denominator[0]=1",
-   "prices": {
-    "FanDuel": 1.41,
-    "DraftKings": 1.39,
-    "theScore Bet": 1.42
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637546699&selectionId=3574260",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87855072_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=30c9b259-84ae-48e0-b1af-2cd53b9d9189&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-30T19:49:51+00:00",
-    1.42,
-    0.704
-   ],
-   "hist": [
-    [
-     "2026-12-30T19:49:51+00:00",
-     1.42,
-     0.704
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Morehead St Eagles @ Tenn-Martin Skyhawks",
-   "pick": "Tenn-Martin Skyhawks",
-   "opp": "Morehead St Eagles",
-   "start": "2026-12-31T02:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.19,
-   "prob": 0.834,
-   "edge": -0.0075,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.21,
-   "tier": null,
-   "fair_odds": 1.2,
-   "why": [
-    "Sharp books give Tenn-Martin Skyhawks a 83% chance to win (Morehead St Eagles 14%)."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637546814&selectionId=37225950",
-   "prices": {
-    "FanDuel": 1.19,
-    "DraftKings": 1.18,
-    "theScore Bet": 1.15
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637546814&selectionId=37225950",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87855073_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5e2e6a5c-2248-404f-8d76-d2aff546ee07&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-30T19:49:51+00:00",
-    1.19,
-    0.834
-   ],
-   "hist": [
-    [
-     "2026-12-30T19:49:51+00:00",
-     1.19,
-     0.834
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "New York Knicks @ Utah Jazz",
@@ -6044,82 +6003,68 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.02,
-   "prob": 0.2395,
-   "ev": -0.0367,
+   "book": "DraftKings",
+   "odds": 4.09,
+   "prob": 0.2248,
+   "ev": -0.08,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.8,
+   "to_win": 6.96,
    "legs": [
     {
-     "pick": "Tenn-Martin Skyhawks",
-     "event": "Morehead St Eagles @ Tenn-Martin Skyhawks",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.19,
-     "prob": 0.834,
-     "start": "2026-12-31T02:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637546814&selectionId=37225950",
-     "sid": [
-      null,
-      "37225950",
-      "36482831"
-     ]
-    },
-    {
-     "pick": "SIU-Edwardsville Cougars",
-     "event": "Lindenwood Lions @ SIU-Edwardsville Cougars",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.41,
-     "prob": 0.704,
-     "start": "2026-12-31T02:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637546699&selectionId=3574260",
-     "sid": [
-      null,
-      "3574260",
-      "36482830"
-     ]
-    },
-    {
-     "pick": "New York Knicks",
-     "event": "New York Knicks @ Utah Jazz",
+     "pick": "Houston Rockets",
+     "event": "Houston Rockets @ Golden State Warriors",
      "sport": "NBA",
-     "odds": 1.48,
-     "prob": 0.669,
-     "start": "2026-12-31T02:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637283348&selectionId=237482",
+     "odds": 1.57,
+     "prob": 0.622,
+     "start": "2026-12-31T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839596_3",
      "sid": [
       null,
-      "237482",
-      "36478213"
+      "0ML87839596_3",
+      "35262247"
      ]
     },
     {
      "pick": "Phoenix Suns",
      "event": "Philadelphia 76ers @ Phoenix Suns",
      "sport": "NBA",
-     "odds": 1.62,
+     "odds": 1.58,
      "prob": 0.609,
      "start": "2026-12-31T02:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637283345&selectionId=237487",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839594_1",
      "sid": [
       null,
-      "237487",
-      "36478214"
+      "0ML87839594_1",
+      "35262245"
+     ]
+    },
+    {
+     "pick": "Los Angeles Kings",
+     "event": "Toronto Maple Leafs @ Los Angeles Kings",
+     "sport": "NHL",
+     "odds": 1.65,
+     "prob": 0.593,
+     "start": "2026-12-31T03:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87828434_1",
+     "sid": [
+      null,
+      "0ML87828434_1",
+      "35254677"
      ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637546814&selectionId[0]=37225950&marketId[1]=42.637546699&selectionId[1]=3574260&marketId[2]=42.637283348&selectionId[2]=237482&marketId[3]=42.637283345&selectionId[3]=237487",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87839596_3+0ML87839594_1+0ML87828434_1",
    "alts": [
     {
-     "book": "DraftKings",
-     "odds": 3.81,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87855073_1+0ML87855072_1+0ML87839595_3+0ML87839594_1"
+     "book": "theScore Bet",
+     "odds": 4.22,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=588bc6c6-a3dc-4f21-b4f4-0c61e84b983d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=05625750-1b7d-4c5f-83fa-837e55b7a76f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b9181d13-5e1c-4355-a3b3-e447cc8463f5&odds_numerator[2]=2&odds_denominator[2]=1"
     },
     {
-     "book": "theScore Bet",
-     "odds": 3.89,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=5e2e6a5c-2248-404f-8d76-d2aff546ee07&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=30c9b259-84ae-48e0-b1af-2cd53b9d9189&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ea0a8ba4-dfc6-4dc7-ace2-e1609d09e3cc&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=05625750-1b7d-4c5f-83fa-837e55b7a76f&odds_numerator[3]=2&odds_denominator[3]=1"
+     "book": "FanDuel",
+     "odds": 4.09,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637283339&selectionId[0]=237488&marketId[1]=42.637283345&selectionId[1]=237487&marketId[2]=42.636862580&selectionId[2]=25613"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T19:49:32+00:00",
+ "updated": "2026-12-31T19:56:54+00:00",
  "last_scan": "2026-12-31T19:37:20+00:00",
  "unit": 4.5,
  "bankroll": 218.57,
@@ -5453,7 +5453,35 @@
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "d1a909f847c9085dbe2bc5f154f47fe5|Indiana Pacers",
+    "sport": "NBA",
+    "event": "Orlando Magic @ Indiana Pacers",
+    "pick": "Indiana Pacers",
+    "start": "2026-12-31T20:10:00+00:00",
+    "book": "DraftKings",
+    "odds": 1.8,
+    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839600_1",
+    "edge": -0.0435,
+    "fair_odds": 1.88,
+    "pm_odds": 1.96,
+    "cash": 252446,
+    "n": 1,
+    "signal": "pricey",
+    "whales": [
+     {
+      "trader": "BreakTheBank",
+      "rank": 4,
+      "pnl": 10988884,
+      "roi": 0.0233,
+      "month": 4392034,
+      "cash": 252446,
+      "ts": 1798746975
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5656,7 +5684,7 @@
     "month": 0
    }
   ],
-  "checked": 1798745754.3017387,
+  "checked": 1798746997.011608,
   "n_bets": 16
  },
  "games": [

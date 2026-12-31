@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T10:14:22+00:00",
+ "updated": "2026-12-31T19:08:20+00:00",
  "last_scan": "2026-12-31T06:15:46+00:00",
  "unit": 4.5,
  "bankroll": 218.57,
@@ -14,7 +14,7 @@
    "pick": "Florida Gators",
    "book": "FanDuel",
    "odds": 1.78,
-   "now_odds": 1.78,
+   "now_odds": null,
    "prob": 0.5625,
    "edge": 0.0013,
    "units": 0.25,
@@ -22,36 +22,18 @@
    "to_win": 0.88,
    "min_odds": 1.78,
    "start": "2026-12-31T17:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631803789&selectionId=484733",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-31T06:00:04+00:00",
-   "prices": {
-    "FanDuel": 1.78,
-    "theScore Bet": 1.77,
-    "DraftKings": 1.74
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631803789&selectionId=484733",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ba5e2012-9416-4af8-8553-ca33694de29a&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597362_3"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.78,
-   "now_edge": 0.0013,
-   "open": [
-    "2026-12-31T06:00:04+00:00",
-    1.78,
-    0.5625
-   ],
-   "hist": [
-    [
-     "2026-12-31T06:00:04+00:00",
-     1.78,
-     0.5625
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   }
@@ -383,7 +365,7 @@
    "on": true
   }
  },
- "watching": 10,
+ "watching": 0,
  "history": [
   {
    "type": "lean",
@@ -5243,354 +5225,6 @@
   "checked": 1798712042.6308868,
   "n_bets": 14
  },
- "games": [
-  {
-   "sport": "COLLEGE FOOTBALL",
-   "event": "Florida Gators @ Nebraska Cornhuskers",
-   "pick": "Florida Gators",
-   "opp": "Nebraska Cornhuskers",
-   "start": "2026-12-31T17:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.78,
-   "prob": 0.5625,
-   "edge": 0.0013,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.76,
-   "tier": "lean",
-   "fair_odds": 1.78,
-   "why": [
-    "Sharp books give Florida Gators a 56% chance to win (Nebraska Cornhuskers 44%).",
-    "Florida Gators: 8-4, 4-1 on the road.",
-    "Nebraska Cornhuskers: 7-5, 5-2 at home."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631803789&selectionId=484733",
-   "prices": {
-    "FanDuel": 1.78,
-    "theScore Bet": 1.77,
-    "DraftKings": 1.74
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631803789&selectionId=484733",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ba5e2012-9416-4af8-8553-ca33694de29a&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87597362_3"
-   },
-   "open": [
-    "2026-12-31T06:00:04+00:00",
-    1.78,
-    0.5625
-   ],
-   "hist": [
-    [
-     "2026-12-31T06:00:04+00:00",
-     1.78,
-     0.5625
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Troy Trojans @ Appalachian St Mountaineers",
-   "pick": "Appalachian St Mountaineers",
-   "opp": "Troy Trojans",
-   "start": "2026-12-31T18:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.24,
-   "prob": 0.8132,
-   "edge": 0.0083,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.54,
-   "tier": null,
-   "fair_odds": 1.23,
-   "why": [
-    "Sharp books give Appalachian St Mountaineers a 81% chance to win (Troy Trojans 16%).",
-    "Troy Trojans: 6-8, 0-3 on the road, 72.6 pts/game, top: Donovan Oday 18.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637758288&selectionId=719465",
-   "prices": {
-    "FanDuel": 1.24,
-    "DraftKings": 1.2
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637758288&selectionId=719465",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863541_1"
-   },
-   "open": [
-    "2026-12-31T06:00:04+00:00",
-    1.24,
-    0.8132
-   ],
-   "hist": [
-    [
-     "2026-12-31T06:00:04+00:00",
-     1.24,
-     0.8132
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Southern Miss Golden Eagles @ Georgia St Panthers",
-   "pick": "Georgia St Panthers",
-   "opp": "Southern Miss Golden Eagles",
-   "start": "2026-12-31T18:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.33,
-   "prob": 0.7386,
-   "edge": -0.0177,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.37,
-   "tier": null,
-   "fair_odds": 1.35,
-   "why": [
-    "Sharp books give Georgia St Panthers a 74% chance to win (Southern Miss Golden Eagles 24%).",
-    "Southern Miss Golden Eagles: 6-9, 1-4 on the road, 74.6 pts/game, top: Jalyke Gaines-Wyatt 14.9 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863540_1",
-   "prices": {
-    "FanDuel": 1.31,
-    "DraftKings": 1.33
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637758168&selectionId=707381",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863540_1"
-   },
-   "open": [
-    "2026-12-31T06:00:04+00:00",
-    1.33,
-    0.7386
-   ],
-   "hist": [
-    [
-     "2026-12-31T06:00:04+00:00",
-     1.33,
-     0.7386
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Monmouth Hawks @ Stony Brook Seawolves",
-   "pick": "Stony Brook Seawolves",
-   "opp": "Monmouth Hawks",
-   "start": "2026-12-31T18:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.3,
-   "prob": 0.7476,
-   "edge": -0.0282,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.34,
-   "why": [
-    "Sharp books give Stony Brook Seawolves a 75% chance to win (Monmouth Hawks 23%).",
-    "Stony Brook Seawolves: 10-4, 8-0 at home, 76.2 pts/game, top: Morris Ugusuk 13.6 PPG.",
-    "Monmouth Hawks: 2-12, 1-8 on the road, 65.1 pts/game, top: Stefanos Spartalis 13.6 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637758059&selectionId=728491",
-   "prices": {
-    "FanDuel": 1.3,
-    "theScore Bet": 1.29,
-    "DraftKings": 1.29
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637758059&selectionId=728491",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=7cbc6533-a46b-47a8-8f2b-bdf8c2e21c1f&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863539_1"
-   },
-   "open": [
-    "2026-12-31T06:00:04+00:00",
-    1.3,
-    0.7476
-   ],
-   "hist": [
-    [
-     "2026-12-31T06:00:04+00:00",
-     1.3,
-     0.7476
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "San Antonio Spurs @ Charlotte Hornets",
-   "pick": "San Antonio Spurs",
-   "opp": "Charlotte Hornets",
-   "start": "2026-12-31T18:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.27,
-   "prob": 0.77,
-   "edge": -0.0221,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.3,
-   "tier": null,
-   "fair_odds": 1.3,
-   "why": [
-    "Sharp books give San Antonio Spurs a 77% chance to win (Charlotte Hornets 21%).",
-    "San Antonio Spurs: 29-6, 16-2 on the road, 115.6 pts/game, top: Victor Wembanyama 31.7 PPG.",
-    "Charlotte Hornets: 14-18, 9-9 at home, 105.7 pts/game, top: Brandon Miller 19.9 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Jayden Quaintance (F, Out)",
-      "Keldon Johnson (F, Out)",
-      "Maliq Brown (F, day-to-day)",
-      "De'Aaron Fox (G, Out)"
-     ]
-    },
-    {
-     "team": "Charlotte Hornets",
-     "list": [
-      "Kon Knueppel (G, Out)",
-      "Coby White (G, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839597_3",
-   "prices": {
-    "FanDuel": 1.25,
-    "DraftKings": 1.27,
-    "theScore Bet": 1.26
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455869&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87839597_3",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=d695923e-0be4-476e-9476-24664c8bf1d4&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-31T06:15:46+00:00",
-    1.27,
-    0.77
-   ],
-   "hist": [
-    [
-     "2026-12-31T06:15:46+00:00",
-     1.27,
-     0.77
-    ]
-   ],
-   "lag": false
-  }
- ],
- "big_parlays": [
-  {
-   "label": "Safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.55,
-   "prob": 0.1945,
-   "ev": -0.1153,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.99,
-   "legs": [
-    {
-     "pick": "Appalachian St Mountaineers",
-     "event": "Troy Trojans @ Appalachian St Mountaineers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.2,
-     "prob": 0.813,
-     "start": "2026-12-31T18:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863541_1",
-     "sid": [
-      null,
-      "0ML87863541_1",
-      "35272923"
-     ]
-    },
-    {
-     "pick": "San Antonio Spurs",
-     "event": "San Antonio Spurs @ Charlotte Hornets",
-     "sport": "NBA",
-     "odds": 1.27,
-     "prob": 0.77,
-     "start": "2026-12-31T18:10:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839597_3",
-     "sid": [
-      null,
-      "0ML87839597_3",
-      "35262248"
-     ]
-    },
-    {
-     "pick": "Stony Brook Seawolves",
-     "event": "Monmouth Hawks @ Stony Brook Seawolves",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.29,
-     "prob": 0.748,
-     "start": "2026-12-31T18:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863539_1",
-     "sid": [
-      null,
-      "0ML87863539_1",
-      "35272921"
-     ]
-    },
-    {
-     "pick": "Georgia St Panthers",
-     "event": "Southern Miss Golden Eagles @ Georgia St Panthers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.33,
-     "prob": 0.739,
-     "start": "2026-12-31T18:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863540_1",
-     "sid": [
-      null,
-      "0ML87863540_1",
-      "35272922"
-     ]
-    },
-    {
-     "pick": "Florida Gators",
-     "event": "Florida Gators @ Nebraska Cornhuskers",
-     "sport": "COLLEGE FOOTBALL",
-     "odds": 1.74,
-     "prob": 0.563,
-     "start": "2026-12-31T17:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87597362_3",
-     "sid": [
-      null,
-      "0ML87597362_3",
-      "35159062"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87863541_1+0ML87839597_3+0ML87863539_1+0ML87863540_1+0ML87597362_3",
-   "alts": [
-    {
-     "book": "FanDuel",
-     "odds": 4.7,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637758288&selectionId[0]=719465&marketId[1]=42.637455869&selectionId[1]=237471&marketId[2]=42.637758059&selectionId[2]=728491&marketId[3]=42.637758168&selectionId[3]=707381&marketId[4]=42.631803789&selectionId[4]=484733"
-    }
-   ]
-  }
- ]
+ "games": [],
+ "big_parlays": []
 }

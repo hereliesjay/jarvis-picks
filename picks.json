@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T22:49:23+00:00",
+ "updated": "2026-12-31T23:00:29+00:00",
  "last_scan": "2026-12-31T22:25:54+00:00",
  "unit": 4.5,
  "bankroll": 216.07,
@@ -202,7 +202,7 @@
    "to_win": 0.85,
    "min_odds": 1.76,
    "start": "2026-12-31T23:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777636&selectionId=716828",
@@ -250,7 +250,7 @@
    "to_win": 0.53,
    "min_odds": 1.47,
    "start": "2026-12-31T23:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 2,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777337&selectionId=1095272",
@@ -5571,199 +5571,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Charlotte 49ers @ Florida Atlantic Owls",
-   "pick": "Charlotte 49ers",
-   "opp": "Florida Atlantic Owls",
-   "start": "2026-12-31T23:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.68,
-   "prob": 0.5804,
-   "edge": -0.025,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.76,
-   "tier": null,
-   "fair_odds": 1.72,
-   "why": [
-    "Sharp books give Charlotte 49ers a 58% chance to win (Florida Atlantic Owls 42%).",
-    "Charlotte 49ers: 12-2, 3-0 on the road, 78.3 pts/game, top: Keyshuan Tillery 21.6 PPG.",
-    "Florida Atlantic Owls: 8-6, 7-1 at home, 80.9 pts/game, top: Kanaan Carlyle 20.0 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777583&selectionId=13110",
-   "prices": {
-    "FanDuel": 1.68,
-    "theScore Bet": 1.67,
-    "DraftKings": 1.67
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777583&selectionId=13110",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4606fc1f-ad10-4a81-a7ae-b614ed48941e&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863570_3"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.68,
-    0.5804
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.68,
-     0.5804
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Western Kentucky Hilltoppers @ Kennesaw St Owls",
-   "pick": "Western Kentucky Hilltoppers",
-   "opp": "Kennesaw St Owls",
-   "start": "2026-12-31T23:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.76,
-   "prob": 0.5687,
-   "edge": 0.001,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.71,
-   "tier": "lean",
-   "fair_odds": 1.76,
-   "why": [
-    "Sharp books give Western Kentucky Hilltoppers a 57% chance to win (Kennesaw St Owls 43%).",
-    "Western Kentucky Hilltoppers: 10-4, 0-4 on the road, 82.4 pts/game, top: Teagan Moore 21.1 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777636&selectionId=716828",
-   "prices": {
-    "FanDuel": 1.76,
-    "theScore Bet": 1.74,
-    "DraftKings": 1.73
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777636&selectionId=716828",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ddd8db6a-09d5-4438-ab0b-20e4a986e4d5&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863573_3"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.76,
-    0.5687
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.76,
-     0.5687
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "UC Irvine Anteaters @ Long Beach St 49ers",
-   "pick": "UC Irvine Anteaters",
-   "opp": "Long Beach St 49ers",
-   "start": "2026-12-31T23:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.2,
-   "prob": 0.8364,
-   "edge": 0.0037,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.45,
-   "tier": null,
-   "fair_odds": 1.2,
-   "why": [
-    "Sharp books give UC Irvine Anteaters a 84% chance to win (Long Beach St 49ers 14%).",
-    "UC Irvine Anteaters: 10-3, 2-1 on the road, 81.2 pts/game, top: Jovan Jester Jr. 12.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777479&selectionId=734340",
-   "prices": {
-    "FanDuel": 1.2,
-    "theScore Bet": 1.15,
-    "DraftKings": 1.18
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777479&selectionId=734340",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6fadc1b0-a718-457a-b148-83a232bfb57c&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863572_3"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.2,
-    0.8364
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.2,
-     0.8364
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "N Colorado Bears @ Montana Grizzlies",
-   "pick": "Montana Grizzlies",
-   "opp": "N Colorado Bears",
-   "start": "2026-12-31T23:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.47,
-   "prob": 0.6806,
-   "edge": 0.0005,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 1.06,
-   "tier": "lean",
-   "fair_odds": 1.47,
-   "why": [
-    "Sharp books give Montana Grizzlies a 68% chance to win (N Colorado Bears 31%).",
-    "Montana Grizzlies: 6-7, 3-2 at home, 69.5 pts/game, top: Jordan Clark 11.8 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777337&selectionId=1095272",
-   "prices": {
-    "FanDuel": 1.47,
-    "theScore Bet": 1.47,
-    "DraftKings": 1.44
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777337&selectionId=1095272",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2114101e-6fd5-41c7-9693-952cbe9ad89f&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863571_1"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.47,
-    0.6806
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.47,
-     0.6806
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Colorado Avalanche @ Utah Mammoth",
    "pick": "Colorado Avalanche",
@@ -6545,25 +6352,25 @@
   {
    "label": "Safest 4x+",
    "book": "FanDuel",
-   "odds": 4.04,
-   "prob": 0.246,
-   "ev": -0.006,
+   "odds": 4.02,
+   "prob": 0.2366,
+   "ev": -0.049,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.84,
+   "to_win": 6.8,
    "legs": [
     {
-     "pick": "UC Santa Barbara Gauchos",
-     "event": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.23,
-     "prob": 0.802,
-     "start": "2027-01-01T02:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637778200&selectionId=4389435",
+     "pick": "Los Angeles Lakers",
+     "event": "Los Angeles Lakers @ New Orleans Pelicans",
+     "sport": "NBA",
+     "odds": 1.18,
+     "prob": 0.837,
+     "start": "2027-01-01T01:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455860&selectionId=5368712",
      "sid": [
       null,
-      "4389435",
-      "36485516"
+      "5368712",
+      "36480685"
      ]
     },
     {
@@ -6581,73 +6388,6 @@
      ]
     },
     {
-     "pick": "Montana Grizzlies",
-     "event": "N Colorado Bears @ Montana Grizzlies",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.47,
-     "prob": 0.681,
-     "start": "2026-12-31T23:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777337&selectionId=1095272",
-     "sid": [
-      null,
-      "1095272",
-      "36485502"
-     ]
-    },
-    {
-     "pick": "Western Kentucky Hilltoppers",
-     "event": "Western Kentucky Hilltoppers @ Kennesaw St Owls",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.76,
-     "prob": 0.569,
-     "start": "2026-12-31T23:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777636&selectionId=716828",
-     "sid": [
-      null,
-      "716828",
-      "36485507"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637778200&selectionId[0]=4389435&marketId[1]=42.637772922&selectionId[1]=332194&marketId[2]=42.637777337&selectionId[2]=1095272&marketId[3]=42.637777636&selectionId[3]=716828",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.8,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87863578_3+0ML87863574_3+0ML87863571_1+0ML87863573_3"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.87,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=91fdc6f5-ab18-4962-a35d-c017627fbc7d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4eab370c-51eb-4211-938d-755de6a1b8c8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2114101e-6fd5-41c7-9693-952cbe9ad89f&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=ddd8db6a-09d5-4438-ab0b-20e4a986e4d5&odds_numerator[3]=2&odds_denominator[3]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.02,
-   "prob": 0.2366,
-   "ev": -0.0494,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.79,
-   "legs": [
-    {
-     "pick": "UC Irvine Anteaters",
-     "event": "UC Irvine Anteaters @ Long Beach St 49ers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.2,
-     "prob": 0.836,
-     "start": "2026-12-31T23:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777479&selectionId=734340",
-     "sid": [
-      null,
-      "734340",
-      "36485505"
-     ]
-    },
-    {
      "pick": "Tennessee St Tigers",
      "event": "Tennessee St Tigers @ Southern Indiana Screaming Eagles",
      "sport": "COLLEGE BASKETBALL",
@@ -6659,6 +6399,20 @@
       null,
       "716977",
       "36485515"
+     ]
+    },
+    {
+     "pick": "Idaho Vandals",
+     "event": "Utah Tech Trailblazers @ Idaho Vandals",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.41,
+     "prob": 0.699,
+     "start": "2027-01-01T02:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637778306&selectionId=711059",
+     "sid": [
+      null,
+      "711059",
+      "36485517"
      ]
     },
     {
@@ -6674,33 +6428,100 @@
       "6500320",
       "36480682"
      ]
-    },
-    {
-     "pick": "Colorado Avalanche",
-     "event": "Colorado Avalanche @ Utah Mammoth",
-     "sport": "NHL",
-     "odds": 1.76,
-     "prob": 0.554,
-     "start": "2026-12-31T23:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862467&selectionId=25602",
-     "sid": [
-      null,
-      "25602",
-      "36472131"
-     ]
     }
    ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637777479&selectionId[0]=734340&marketId[1]=42.637778164&selectionId[1]=716977&marketId[2]=42.637455863&selectionId[2]=6500320&marketId[3]=42.636862467&selectionId[3]=25602",
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637455860&selectionId[0]=5368712&marketId[1]=42.637772922&selectionId[1]=332194&marketId[2]=42.637778164&selectionId[2]=716977&marketId[3]=42.637778306&selectionId[3]=711059&marketId[4]=42.637455863&selectionId[4]=6500320",
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.91,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87863572_3+0ML87863577_3+0ML87839602_3+0ML87856102_3"
+     "odds": 3.9,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87839603_3+0ML87863574_3+0ML87863577_3+0ML87863579_1+0ML87839602_3"
     },
     {
      "book": "theScore Bet",
-     "odds": 3.81,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6fadc1b0-a718-457a-b148-83a232bfb57c&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=d1f5a175-b5ed-41df-9177-95ebee2fda6f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=fb92b876-c632-4979-b1e1-72004adf5aca&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=2958e1d8-a7bd-4e24-a447-bfce9e330847&odds_numerator[3]=2&odds_denominator[3]=1"
+     "odds": 3.86,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0ded75a4-912d-43d3-afd7-8a24c2207d98&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4eab370c-51eb-4211-938d-755de6a1b8c8&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=d1f5a175-b5ed-41df-9177-95ebee2fda6f&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=6a1d26cb-d19f-4c68-8d63-e4331f64134e&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=fb92b876-c632-4979-b1e1-72004adf5aca&odds_numerator[4]=2&odds_denominator[4]=1"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.21,
+   "prob": 0.2133,
+   "ev": -0.1011,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 7.23,
+   "legs": [
+    {
+     "pick": "Cincinnati Bengals",
+     "event": "Baltimore Ravens @ Cincinnati Bengals",
+     "sport": "NFL",
+     "odds": 1.16,
+     "prob": 0.831,
+     "start": "2027-01-01T01:16:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695550_1",
+     "sid": [
+      null,
+      "0ML84695550_1",
+      "34118117"
+     ]
+    },
+    {
+     "pick": "Wichita St Shockers",
+     "event": "North Texas Mean Green @ Wichita St Shockers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.2,
+     "prob": 0.82,
+     "start": "2027-01-01T01:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863576_1",
+     "sid": [
+      null,
+      "0ML87863576_1",
+      "35272958"
+     ]
+    },
+    {
+     "pick": "Winnipeg Jets",
+     "event": "Winnipeg Jets @ Calgary Flames",
+     "sport": "NHL",
+     "odds": 1.74,
+     "prob": 0.561,
+     "start": "2027-01-01T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856101_3",
+     "sid": [
+      null,
+      "0ML87856101_3",
+      "35269746"
+     ]
+    },
+    {
+     "pick": "Dallas Stars",
+     "event": "New York Rangers @ Dallas Stars",
+     "sport": "NHL",
+     "odds": 1.74,
+     "prob": 0.558,
+     "start": "2027-01-01T02:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856110_1",
+     "sid": [
+      null,
+      "0ML87856110_1",
+      "35269757"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695550_1+0ML87863576_1+0ML87856101_3+0ML87856110_1",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 4.11,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3d98c075-c8ae-4008-b256-17d33d06b896&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4eede2c9-b431-48d5-a87f-fccee5c2f309&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=b5298d99-3ce4-46d4-a2c5-bbfa2d66bc0e&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=2ebf6e45-80a5-4ed8-a849-0ce898b7b749&odds_numerator[3]=2&odds_denominator[3]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.1,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636180053&selectionId[0]=50210&marketId[1]=42.637778015&selectionId[1]=697639&marketId[2]=42.636862434&selectionId[2]=5662327&marketId[3]=42.636862428&selectionId[3]=25612"
     }
    ]
   }

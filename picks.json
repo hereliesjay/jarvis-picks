@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2026-12-31T22:20:44+00:00",
- "last_scan": "2026-12-31T21:00:53+00:00",
+ "updated": "2026-12-31T22:25:54+00:00",
+ "last_scan": "2026-12-31T22:25:54+00:00",
  "unit": 4.5,
  "bankroll": 216.07,
  "bank_start": 250.0,
@@ -134,7 +134,7 @@
    "pick": "Creighton Bluejays",
    "book": "FanDuel",
    "odds": 1.73,
-   "now_odds": 1.73,
+   "now_odds": null,
    "prob": 0.5764,
    "edge": -0.0029,
    "units": 0.25,
@@ -144,34 +144,16 @@
    "start": "2026-12-31T22:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637771770&selectionId=352167",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-31T19:15:34+00:00",
-   "prices": {
-    "DraftKings": 1.7,
-    "FanDuel": 1.73,
-    "theScore Bet": 1.71
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863566_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637771770&selectionId=352167",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=d7650c73-8891-46dc-bbea-408c72868c28&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.74,
-   "now_edge": -0.0029,
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.73,
-    0.5764
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.73,
-     0.5764
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.73,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -182,7 +164,7 @@
    "pick": "Eastern Washington Eagles",
    "book": "theScore Bet",
    "odds": 1.44,
-   "now_odds": 1.44,
+   "now_odds": null,
    "prob": 0.6919,
    "edge": -0.0037,
    "units": 0.25,
@@ -192,34 +174,16 @@
    "start": "2026-12-31T22:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 2,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5ac47d7a-54ce-4ebc-8b8e-995dbb44036b&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2026-12-31T19:15:34+00:00",
-   "prices": {
-    "FanDuel": 1.42,
-    "theScore Bet": 1.44,
-    "DraftKings": 1.42
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637777014&selectionId=673361",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=5ac47d7a-54ce-4ebc-8b8e-995dbb44036b&odds_numerator[0]=2&odds_denominator[0]=1",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863568_1"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.45,
-   "now_edge": -0.0037,
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.44,
-    0.6919
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.44,
-     0.6919
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -647,7 +611,7 @@
    "on": true
   }
  },
- "watching": 50,
+ "watching": 34,
  "history": [
   {
    "type": "lean",
@@ -5363,8 +5327,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 81,
-    "prices": 982,
+    "scans": 82,
+    "prices": 988,
     "edges": 0
    },
    {
@@ -5805,17 +5769,17 @@
    "pick": "Colorado Avalanche",
    "opp": "Utah Mammoth",
    "start": "2026-12-31T23:10:00+00:00",
-   "book": "DraftKings",
+   "book": "theScore Bet",
    "odds": 1.77,
-   "prob": 0.5509,
-   "edge": -0.025,
+   "prob": 0.5543,
+   "edge": -0.0188,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.87,
    "tier": null,
-   "fair_odds": 1.82,
+   "fair_odds": 1.8,
    "why": [
     "Sharp books give Colorado Avalanche a 55% chance to win (Utah Mammoth 45%).",
     "Colorado Avalanche: 23-10-5, 10-8-1 on the road, top: Artturi Lehkonen 21 Goals.",
@@ -5838,10 +5802,10 @@
     }
    ],
    "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856102_3",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2958e1d8-a7bd-4e24-a447-bfce9e330847&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "DraftKings": 1.77,
-    "FanDuel": 1.77,
+    "DraftKings": 1.74,
+    "FanDuel": 1.76,
     "theScore Bet": 1.77
    },
    "links": {
@@ -6033,15 +5997,15 @@
    "start": "2027-01-01T01:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.74,
-   "prob": 0.5595,
-   "edge": -0.0265,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "prob": 0.5608,
+   "edge": -0.0242,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.83,
    "tier": null,
-   "fair_odds": 1.79,
+   "fair_odds": 1.78,
    "why": [
     "Sharp books give Winnipeg Jets a 56% chance to win (Calgary Flames 44%).",
     "Winnipeg Jets: 20-16-5, 10-8-3 on the road, top: Kyle Connor 27 Goals.",
@@ -6445,17 +6409,17 @@
    "start": "2027-01-01T02:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.74,
-   "prob": 0.5547,
-   "edge": -0.0348,
+   "prob": 0.5581,
+   "edge": -0.0289,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.8,
+   "fair_odds": 1.79,
    "why": [
-    "Sharp books give Dallas Stars a 55% chance to win (New York Rangers 45%).",
+    "Sharp books give Dallas Stars a 56% chance to win (New York Rangers 44%).",
     "Dallas Stars: 22-13-3, 13-7-0 at home, top: Wyatt Johnston 21 Goals.",
     "New York Rangers: 21-16-3, 7-10-2 on the road, top: Alexis Lafreniere 18 Goals."
    ],
@@ -6662,12 +6626,12 @@
   {
    "label": "Next safest 4x+",
    "book": "FanDuel",
-   "odds": 4.04,
-   "prob": 0.2351,
-   "ev": -0.05,
+   "odds": 4.02,
+   "prob": 0.2366,
+   "ev": -0.0494,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.84,
+   "to_win": 6.79,
    "legs": [
     {
      "pick": "UC Irvine Anteaters",
@@ -6715,8 +6679,8 @@
      "pick": "Colorado Avalanche",
      "event": "Colorado Avalanche @ Utah Mammoth",
      "sport": "NHL",
-     "odds": 1.77,
-     "prob": 0.551,
+     "odds": 1.76,
+     "prob": 0.554,
      "start": "2026-12-31T23:10:00+00:00",
      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862467&selectionId=25602",
      "sid": [
@@ -6730,7 +6694,7 @@
    "alts": [
     {
      "book": "DraftKings",
-     "odds": 3.97,
+     "odds": 3.91,
      "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87863572_3+0ML87863577_3+0ML87839602_3+0ML87856102_3"
     },
     {

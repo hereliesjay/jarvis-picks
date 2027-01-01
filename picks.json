@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2027-01-01T20:03:04+00:00",
+ "updated": "2027-01-01T20:10:09+00:00",
  "last_scan": "2027-01-01T19:47:34+00:00",
  "unit": 4.5,
  "bankroll": 217.81,
@@ -5532,35 +5532,7 @@
   }
  },
  "whales": {
-  "games": [
-   {
-    "key": "opid1500023472910144|Chicago Blackhawks",
-    "sport": "NHL",
-    "event": "Chicago Blackhawks vs Boston Bruins",
-    "pick": "Chicago Blackhawks",
-    "start": "2027-01-01T20:10:00+00:00",
-    "book": "FanDuel",
-    "odds": 2.1,
-    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376298&selectionId=25591",
-    "edge": -0.0099,
-    "fair_odds": 2.12,
-    "pm_odds": 2.13,
-    "cash": 77440,
-    "n": 1,
-    "signal": "fair",
-    "whales": [
-     {
-      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "rank": 15,
-      "pnl": 5652744,
-      "roi": 0.0041,
-      "month": 1026990,
-      "cash": 77440,
-      "ts": 1798833307
-     }
-    ]
-   }
-  ],
+  "games": [],
   "traders": [
    {
     "name": "swisstony",
@@ -5767,72 +5739,6 @@
   "n_bets": 9
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "Chicago Blackhawks vs Boston Bruins",
-   "pick": "Boston Bruins",
-   "opp": "Chicago Blackhawks",
-   "start": "2027-01-01T20:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.8,
-   "prob": 0.5285,
-   "edge": -0.0486,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give Boston Bruins a 53% chance to win (Chicago Blackhawks 47%).",
-    "Boston Bruins: 21-18-1, 8-7-1 on the road, top: Fraser Minten 13 Goals.",
-    "Chicago Blackhawks: 14-22-2, 5-12-1 on the road, top: Roman Kantserov 15 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Boston Bruins",
-     "list": [
-      "Will Borgen (D, Injured Reserve)",
-      "Hampus Lindholm (D, Injured Reserve)",
-      "Nikita Zadorov (D, Injured Reserve)",
-      "Elias Lindholm (C, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Chicago Blackhawks",
-     "list": [
-      "Bowen Byram (D, Injured Reserve)",
-      "Connor Bedard (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856114_3",
-   "prices": {
-    "DraftKings": 1.8,
-    "FanDuel": 1.76,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856114_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376298&selectionId=25596",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c20f3733-e3bf-40ae-bf2a-5840687d931e&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.8,
-    0.5295
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.8,
-     0.5295
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "COLLEGE FOOTBALL",
    "event": "Georgia Bulldogs vs BYU Cougars",

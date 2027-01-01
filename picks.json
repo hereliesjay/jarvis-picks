@@ -1,19 +1,68 @@
 {
  "version": 25,
- "updated": "2027-01-01T06:53:05+00:00",
- "last_scan": "2027-01-01T06:00:16+00:00",
+ "updated": "2027-01-01T07:02:11+00:00",
+ "last_scan": "2027-01-01T07:02:11+00:00",
  "unit": 4.5,
  "bankroll": 217.81,
  "bank_start": 250.0,
  "unit_pct": 0.02,
- "picks": [],
+ "picks": [
+  {
+   "tier": "lean",
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+   "pick": "Quinnipiac Bobcats",
+   "book": "theScore Bet",
+   "odds": 1.65,
+   "now_odds": 1.65,
+   "prob": 0.6069,
+   "edge": 0.0015,
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.73,
+   "min_odds": 1.65,
+   "start": "2027-01-01T19:00:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 2,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8926baf-2464-45b8-87f8-0829d64f32ac&odds_numerator[0]=2&odds_denominator[0]=1",
+   "flag": null,
+   "posted_at": "2027-01-01T07:02:11+00:00",
+   "prices": {
+    "FanDuel": 1.62,
+    "DraftKings": 1.6,
+    "theScore Bet": 1.65
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929546&selectionId=4571309",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873701_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8926baf-2464-45b8-87f8-0829d64f32ac&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "fair_odds": 1.65,
+   "now_edge": 0.0015,
+   "open": [
+    "2027-01-01T07:02:11+00:00",
+    1.65,
+    0.6069
+   ],
+   "hist": [
+    [
+     "2027-01-01T07:02:11+00:00",
+     1.65,
+     0.6069
+    ]
+   ],
+   "injuries": [],
+   "lag": false
+  }
+ ],
  "parlays": [],
  "record": {
   "lean": {
    "won": 49,
    "lost": 37,
    "push": 0,
-   "open": 11,
+   "open": 12,
    "units": -2.65,
    "dollars": -11.93,
    "clv": -0.0027,
@@ -334,7 +383,7 @@
    "on": true
   }
  },
- "watching": 2,
+ "watching": 9,
  "history": [
   {
    "type": "lean",
@@ -5039,6 +5088,20 @@
    "profit_u": 0.0,
    "clv": null,
    "start": "2027-01-01T03:20:00+00:00"
+  },
+  {
+   "type": "lean",
+   "sport": "COLLEGE BASKETBALL",
+   "pick": "Quinnipiac Bobcats",
+   "event": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+   "book": "theScore Bet",
+   "odds": 1.65,
+   "units": 0.25,
+   "edge": 0.0015,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2027-01-01T19:00:00+00:00"
   }
  ],
  "arbs": [],
@@ -5046,8 +5109,8 @@
   "sports": [
    {
     "sport": "COLLEGE BASKETBALL",
-    "scans": 51,
-    "prices": 1602,
+    "scans": 52,
+    "prices": 1609,
     "edges": 5
    },
    {
@@ -5355,7 +5418,285 @@
     ]
    ],
    "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Canisius Golden Griffins @ Marist Red Foxes",
+   "pick": "Marist Red Foxes",
+   "opp": "Canisius Golden Griffins",
+   "start": "2027-01-01T19:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.13,
+   "prob": 0.887,
+   "edge": 0.0023,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 0.29,
+   "tier": null,
+   "fair_odds": 1.13,
+   "why": [
+    "Sharp books give Marist Red Foxes a 89% chance to win.",
+    "Marist Red Foxes: 4-9, 3-2 at home, 60.3 pts/game, top: Dywane Chess 13.1 PPG.",
+    "Canisius Golden Griffins: 4-10, 1-6 on the road, 65.1 pts/game, top: Clinton Efinda 14.4 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873697_1",
+   "prices": {
+    "FanDuel": 1.11,
+    "DraftKings": 1.13,
+    "theScore Bet": 1.1
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929253&selectionId=692687",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873697_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=84b46bb4-d6b3-4ccd-b807-1f46b934b006&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T07:02:11+00:00",
+    1.13,
+    0.887
+   ],
+   "hist": [
+    [
+     "2027-01-01T07:02:11+00:00",
+     1.13,
+     0.887
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Merrimack Warriors @ Manhattan Jaspers",
+   "pick": "Merrimack Warriors",
+   "opp": "Manhattan Jaspers",
+   "start": "2027-01-01T19:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.6,
+   "prob": 0.6216,
+   "edge": -0.0055,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.68,
+   "tier": null,
+   "fair_odds": 1.61,
+   "why": [
+    "Sharp books give Merrimack Warriors a 62% chance to win (Manhattan Jaspers 38%).",
+    "Merrimack Warriors: 6-8, 3-3 on the road, 64.1 pts/game, top: AJ Lesburt Jr. 14.1 PPG.",
+    "Manhattan Jaspers: 7-7, 2-3 at home, 71.4 pts/game, top: Josiah Sabino 13.6 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929571&selectionId=26808803",
+   "prices": {
+    "FanDuel": 1.6,
+    "DraftKings": 1.58,
+    "theScore Bet": 1.57
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929571&selectionId=26808803",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873699_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c91694a1-e781-46ef-b0a3-96a49a8013e2&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T07:02:11+00:00",
+    1.6,
+    0.6216
+   ],
+   "hist": [
+    [
+     "2027-01-01T07:02:11+00:00",
+     1.6,
+     0.6216
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+   "pick": "Sacred Heart Pioneers",
+   "opp": "Niagara Purple Eagles",
+   "start": "2027-01-01T19:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.53,
+   "prob": 0.6477,
+   "edge": -0.009,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.6,
+   "tier": null,
+   "fair_odds": 1.54,
+   "why": [
+    "Sharp books give Sacred Heart Pioneers a 65% chance to win (Niagara Purple Eagles 35%).",
+    "Sacred Heart Pioneers: 4-10, 2-4 at home, 76.4 pts/game, top: Jaylen Robinson 13.8 PPG.",
+    "Niagara Purple Eagles: 6-7, 2-4 on the road, 74.1 pts/game, top: Logan Woods 13.4 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=edae8907-0bc1-4d25-a905-b9ed1edb5652&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.5,
+    "DraftKings": 1.51,
+    "theScore Bet": 1.53
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929404&selectionId=2329362",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873700_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=edae8907-0bc1-4d25-a905-b9ed1edb5652&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T07:02:11+00:00",
+    1.53,
+    0.6477
+   ],
+   "hist": [
+    [
+     "2027-01-01T07:02:11+00:00",
+     1.53,
+     0.6477
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+   "pick": "Quinnipiac Bobcats",
+   "opp": "Saint Peter's Peacocks",
+   "start": "2027-01-01T19:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.65,
+   "prob": 0.6069,
+   "edge": 0.0015,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 1.46,
+   "tier": "lean",
+   "fair_odds": 1.65,
+   "why": [
+    "Sharp books give Quinnipiac Bobcats a 61% chance to win (Saint Peter's Peacocks 39%).",
+    "Quinnipiac Bobcats: 5-9, 3-3 at home, 68.1 pts/game, top: Keith McKnight 14.9 PPG.",
+    "Saint Peter's Peacocks: 3-9, 1-6 on the road, 60.3 pts/game, top: Bryce Eaton 13.1 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8926baf-2464-45b8-87f8-0829d64f32ac&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "FanDuel": 1.62,
+    "DraftKings": 1.6,
+    "theScore Bet": 1.65
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929546&selectionId=4571309",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873701_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8926baf-2464-45b8-87f8-0829d64f32ac&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T07:02:11+00:00",
+    1.65,
+    0.6069
+   ],
+   "hist": [
+    [
+     "2027-01-01T07:02:11+00:00",
+     1.65,
+     0.6069
+    ]
+   ],
+   "lag": false
   }
  ],
- "big_parlays": []
+ "big_parlays": [
+  {
+   "label": "Safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.77,
+   "prob": 0.1916,
+   "ev": -0.0859,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 8.49,
+   "legs": [
+    {
+     "pick": "Notre Dame Fighting Irish",
+     "event": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+     "sport": "COLLEGE FOOTBALL",
+     "odds": 1.25,
+     "prob": 0.784,
+     "start": "2027-01-01T17:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87583330_1",
+     "sid": [
+      null,
+      "0ML87583330_1",
+      "35153457"
+     ]
+    },
+    {
+     "pick": "Sacred Heart Pioneers",
+     "event": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.51,
+     "prob": 0.648,
+     "start": "2027-01-01T19:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873700_1",
+     "sid": [
+      null,
+      "0ML87873700_1",
+      "35277670"
+     ]
+    },
+    {
+     "pick": "Merrimack Warriors",
+     "event": "Merrimack Warriors @ Manhattan Jaspers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.58,
+     "prob": 0.622,
+     "start": "2027-01-01T19:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873699_3",
+     "sid": [
+      null,
+      "0ML87873699_3",
+      "35277669"
+     ]
+    },
+    {
+     "pick": "Quinnipiac Bobcats",
+     "event": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.6,
+     "prob": 0.607,
+     "start": "2027-01-01T19:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873701_1",
+     "sid": [
+      null,
+      "0ML87873701_1",
+      "35277671"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87583330_1+0ML87873700_1+0ML87873699_3+0ML87873701_1",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 4.95,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6a384e63-65bc-4853-b481-5e04543dc953&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=edae8907-0bc1-4d25-a905-b9ed1edb5652&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=c91694a1-e781-46ef-b0a3-96a49a8013e2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=f8926baf-2464-45b8-87f8-0829d64f32ac&odds_numerator[3]=2&odds_denominator[3]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.82,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631967213&selectionId[0]=484735&marketId[1]=42.637929404&selectionId[1]=2329362&marketId[2]=42.637929571&selectionId[2]=26808803&marketId[3]=42.637929546&selectionId[3]=4571309"
+    }
+   ]
+  }
+ ]
 }

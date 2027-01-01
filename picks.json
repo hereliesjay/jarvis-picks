@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2027-01-01T07:14:33+00:00",
- "last_scan": "2027-01-01T07:02:11+00:00",
+ "updated": "2027-01-01T07:17:39+00:00",
+ "last_scan": "2027-01-01T07:17:39+00:00",
  "unit": 4.5,
  "bankroll": 217.81,
  "bank_start": 250.0,
@@ -383,7 +383,7 @@
    "on": true
   }
  },
- "watching": 9,
+ "watching": 11,
  "history": [
   {
    "type": "lean",
@@ -5127,8 +5127,8 @@
    },
    {
     "sport": "NHL",
-    "scans": 82,
-    "prices": 988,
+    "scans": 83,
+    "prices": 990,
     "edges": 0
    },
    {
@@ -5611,6 +5611,62 @@
      "2027-01-01T07:02:11+00:00",
      1.65,
      0.6069
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NHL",
+   "event": "Florida Panthers @ Nashville Predators",
+   "pick": "Florida Panthers",
+   "opp": "Nashville Predators",
+   "start": "2027-01-01T19:10:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.8,
+   "prob": 0.5427,
+   "edge": -0.0231,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.84,
+   "why": [
+    "Sharp books give Florida Panthers a 54% chance to win (Nashville Predators 46%).",
+    "Florida Panthers: 24-11-5, 13-5-0 at home, top: Sam Reinhart 19 Goals.",
+    "Nashville Predators: 21-10-9, 12-4-5 on the road, top: Steven Stamkos 20 Goals."
+   ],
+   "injuries": [
+    {
+     "team": "Nashville Predators",
+     "list": [
+      "Ross Colton (C, day-to-day)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856104_3",
+   "prices": {
+    "DraftKings": 1.8,
+    "FanDuel": 1.79,
+    "theScore Bet": 1.77
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856104_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376279&selectionId=25608",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2225acf9-d600-4998-bc1d-6f876e2ad773&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T07:17:39+00:00",
+    1.8,
+    0.5427
+   ],
+   "hist": [
+    [
+     "2027-01-01T07:17:39+00:00",
+     1.8,
+     0.5427
     ]
    ],
    "lag": false

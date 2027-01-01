@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2027-01-01T02:06:15+00:00",
+ "updated": "2027-01-01T02:10:19+00:00",
  "last_scan": "2027-01-01T01:15:58+00:00",
  "unit": 4.5,
  "bankroll": 217.81,
@@ -5534,73 +5534,6 @@
   "n_bets": 7
  },
  "games": [
-  {
-   "sport": "NHL",
-   "event": "New York Rangers @ Dallas Stars",
-   "pick": "Dallas Stars",
-   "opp": "New York Rangers",
-   "start": "2027-01-01T02:10:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.74,
-   "prob": 0.5581,
-   "edge": -0.0289,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.79,
-   "why": [
-    "Sharp books give Dallas Stars a 56% chance to win (New York Rangers 44%).",
-    "Dallas Stars: 22-13-3, 13-7-0 at home, top: Wyatt Johnston 21 Goals.",
-    "New York Rangers: 21-16-3, 7-10-2 on the road, top: Alexis Lafreniere 18 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "Dallas Stars",
-     "list": [
-      "Mikko Rantanen (RW, Injured Reserve)",
-      "Jason Robertson (LW, Injured Reserve)",
-      "Matt Duchene (C, Injured Reserve)",
-      "Radek Faksa (C, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "New York Rangers",
-     "list": [
-      "Eeli Tolvanen (RW, Injured Reserve)",
-      "Alberts Smits (D, Injured Reserve)",
-      "Aidan Thompson (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856110_1",
-   "prices": {
-    "DraftKings": 1.74,
-    "FanDuel": 1.73,
-    "theScore Bet": 1.74
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856110_1",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862428&selectionId=25612",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2ebf6e45-80a5-4ed8-a849-0ce898b7b749&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.74,
-    0.5547
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.74,
-     0.5547
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "New York Knicks @ Phoenix Suns",

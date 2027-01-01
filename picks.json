@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2027-01-01T19:47:34+00:00",
+ "updated": "2027-01-01T20:00:39+00:00",
  "last_scan": "2027-01-01T19:47:34+00:00",
  "unit": 4.5,
  "bankroll": 217.81,
@@ -52,7 +52,7 @@
    "to_win": 1.24,
    "min_odds": 2.13,
    "start": "2027-01-01T20:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376298&selectionId=25591",
@@ -5768,60 +5768,6 @@
  },
  "games": [
   {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Siena Saints vs Iona Gaels",
-   "pick": "Siena Saints",
-   "opp": "Iona Gaels",
-   "start": "2027-01-01T20:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.3,
-   "prob": 0.762,
-   "edge": -0.0094,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.25,
-   "stake": 1.12,
-   "to_win": 0.34,
-   "tier": null,
-   "fair_odds": 1.31,
-   "why": [
-    "Sharp books give Siena Saints a 76% chance to win (Iona Gaels 22%).",
-    "Siena Saints: 11-4, 5-0 at home, 86.6 pts/game, top: Tim Ibukunoluwa 22.0 PPG.",
-    "Iona Gaels: 6-9, 0-8 on the road, 66.0 pts/game, top: Kevon Vanderhorst 15.1 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 2,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=276228",
-   "prices": {
-    "FanDuel": 1.3,
-    "DraftKings": 1.28,
-    "theScore Bet": 1.28
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=276228",
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873703_1",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=39cfe622-f78a-4f79-a376-6dcca00444f2&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.3,
-    0.7487
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.3,
-     0.7487
-    ],
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.3,
-     0.762
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Chicago Blackhawks vs Boston Bruins",
    "pick": "Boston Bruins",
@@ -7438,101 +7384,6 @@
      "book": "theScore Bet",
      "odds": 3.88,
      "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8ef77b2e-ea6a-463d-85ea-4cd1df42b08d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ad98ed1b-38a4-45cc-9216-b48414168cbe&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=44c811d7-4e54-4efe-9bc6-6076d4264a3b&odds_numerator[3]=2&odds_denominator[3]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.01,
-   "prob": 0.2167,
-   "ev": -0.132,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 6.76,
-   "legs": [
-    {
-     "pick": "Philadelphia 76ers",
-     "event": "Philadelphia 76ers @ Milwaukee Bucks",
-     "sport": "NBA",
-     "odds": 1.15,
-     "prob": 0.837,
-     "start": "2027-01-02T01:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672627&selectionId=40274538",
-     "sid": [
-      null,
-      "40274538",
-      "36483907"
-     ]
-    },
-    {
-     "pick": "Toronto Raptors",
-     "event": "Los Angeles Clippers @ Toronto Raptors",
-     "sport": "NBA",
-     "odds": 1.25,
-     "prob": 0.777,
-     "start": "2027-01-02T00:40:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672624&selectionId=237476",
-     "sid": [
-      null,
-      "237476",
-      "36483909"
-     ]
-    },
-    {
-     "pick": "Siena Saints",
-     "event": "Siena Saints vs Iona Gaels",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.3,
-     "prob": 0.762,
-     "start": "2027-01-01T20:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=276228",
-     "sid": [
-      null,
-      "276228",
-      "36488002"
-     ]
-    },
-    {
-     "pick": "Detroit Pistons",
-     "event": "Orlando Magic @ Detroit Pistons",
-     "sport": "NBA",
-     "odds": 1.41,
-     "prob": 0.692,
-     "start": "2027-01-02T00:40:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672630&selectionId=237474",
-     "sid": [
-      null,
-      "237474",
-      "36483906"
-     ]
-    },
-    {
-     "pick": "Longwood Lancers",
-     "event": "Longwood Lancers vs Charleston Southern Buccaneers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.52,
-     "prob": 0.631,
-     "start": "2027-01-01T22:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930535&selectionId=5145589",
-     "sid": [
-      null,
-      "5145589",
-      "36488011"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637672627&selectionId[0]=40274538&marketId[1]=42.637672624&selectionId[1]=237476&marketId[2]=42.637929849&selectionId[2]=276228&marketId[3]=42.637672630&selectionId[3]=237474&marketId[4]=42.637930535&selectionId[4]=5145589",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.99,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87859493_3+0ML87859492_1+0ML87873703_1+0ML87859491_1+0ML87873706_1"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.97,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6c0ef180-eb0b-4d6a-a22b-5c1f917eeb77&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b009cf62-aaba-4308-92b8-4547fdd4beaa&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=39cfe622-f78a-4f79-a376-6dcca00444f2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=97066001-e44e-4a64-9748-c47b12c3b1aa&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=b06fffde-d02c-4e3b-b593-10a89cae02d1&odds_numerator[4]=2&odds_denominator[4]=1"
     }
    ]
   }

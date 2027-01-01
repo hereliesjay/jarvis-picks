@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2026-12-31T23:52:42+00:00",
+ "updated": "2027-01-01T00:00:47+00:00",
  "last_scan": "2026-12-31T23:48:38+00:00",
  "unit": 4.5,
  "bankroll": 214.82,
@@ -5536,55 +5536,6 @@
  "games": [
   {
    "sport": "COLLEGE BASKETBALL",
-   "event": "UConn Huskies @ Butler Bulldogs",
-   "pick": "UConn Huskies",
-   "opp": "Butler Bulldogs",
-   "start": "2027-01-01T00:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.27,
-   "prob": 0.7924,
-   "edge": 0.0063,
-   "value": "fair",
-   "value_txt": "Fair price",
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 0.61,
-   "tier": null,
-   "fair_odds": 1.26,
-   "why": [
-    "Sharp books give UConn Huskies a 79% chance to win (Butler Bulldogs 19%).",
-    "UConn Huskies: 9-4, 0-1 on the road, 81.8 pts/game, top: Braylon Mullins 17.4 PPG.",
-    "Butler Bulldogs: 8-6, 7-2 at home, 81.5 pts/game, top: Jalen Jackson 17.0 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 3,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637772922&selectionId=332194",
-   "prices": {
-    "DraftKings": 1.25,
-    "FanDuel": 1.27,
-    "theScore Bet": 1.24
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87863574_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637772922&selectionId=332194",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=4eab370c-51eb-4211-938d-755de6a1b8c8&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "open": [
-    "2026-12-31T19:15:33+00:00",
-    1.27,
-    0.7924
-   ],
-   "hist": [
-    [
-     "2026-12-31T19:15:33+00:00",
-     1.27,
-     0.7924
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
    "event": "North Texas Mean Green @ Wichita St Shockers",
    "pick": "Wichita St Shockers",
    "opp": "North Texas Mean Green",
@@ -6201,109 +6152,56 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "FanDuel",
-   "odds": 4.03,
-   "prob": 0.2355,
-   "ev": -0.0506,
+   "book": "DraftKings",
+   "odds": 4.01,
+   "prob": 0.2207,
+   "ev": -0.1157,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.82,
+   "to_win": 6.76,
    "legs": [
+    {
+     "pick": "Cincinnati Bengals",
+     "event": "Baltimore Ravens @ Cincinnati Bengals",
+     "sport": "NFL",
+     "odds": 1.16,
+     "prob": 0.831,
+     "start": "2027-01-01T01:16:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML84695550_1",
+     "sid": [
+      null,
+      "0ML84695550_1",
+      "34118117"
+     ]
+    },
     {
      "pick": "Los Angeles Lakers",
      "event": "Los Angeles Lakers @ New Orleans Pelicans",
      "sport": "NBA",
-     "odds": 1.21,
+     "odds": 1.19,
      "prob": 0.826,
      "start": "2027-01-01T01:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455860&selectionId=5368712",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839603_3",
      "sid": [
       null,
-      "5368712",
-      "36480685"
+      "0ML87839603_3",
+      "35262254"
      ]
     },
     {
      "pick": "Wichita St Shockers",
      "event": "North Texas Mean Green @ Wichita St Shockers",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.19,
+     "odds": 1.2,
      "prob": 0.82,
      "start": "2027-01-01T01:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637778015&selectionId=697639",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863576_1",
      "sid": [
       null,
-      "697639",
-      "36485512"
+      "0ML87863576_1",
+      "35272958"
      ]
     },
-    {
-     "pick": "UConn Huskies",
-     "event": "UConn Huskies @ Butler Bulldogs",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.27,
-     "prob": 0.792,
-     "start": "2027-01-01T00:00:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637772922&selectionId=332194",
-     "sid": [
-      null,
-      "332194",
-      "36485439"
-     ]
-    },
-    {
-     "pick": "Tennessee St Tigers",
-     "event": "Tennessee St Tigers @ Southern Indiana Screaming Eagles",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.26,
-     "prob": 0.791,
-     "start": "2027-01-01T01:30:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637778164&selectionId=716977",
-     "sid": [
-      null,
-      "716977",
-      "36485515"
-     ]
-    },
-    {
-     "pick": "Oklahoma City Thunder",
-     "event": "Miami Heat @ Oklahoma City Thunder",
-     "sport": "NBA",
-     "odds": 1.75,
-     "prob": 0.555,
-     "start": "2027-01-01T01:10:00+00:00",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637455872&selectionId=3319741",
-     "sid": [
-      null,
-      "3319741",
-      "36480688"
-     ]
-    }
-   ],
-   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637455860&selectionId[0]=5368712&marketId[1]=42.637778015&selectionId[1]=697639&marketId[2]=42.637772922&selectionId[2]=332194&marketId[3]=42.637778164&selectionId[3]=716977&marketId[4]=42.637455872&selectionId[4]=3319741",
-   "alts": [
-    {
-     "book": "DraftKings",
-     "odds": 3.98,
-     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87839603_3+0ML87863576_1+0ML87863574_3+0ML87863577_3+0ML87839604_1"
-    },
-    {
-     "book": "theScore Bet",
-     "odds": 3.66,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=0ded75a4-912d-43d3-afd7-8a24c2207d98&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=4eede2c9-b431-48d5-a87f-fccee5c2f309&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4eab370c-51eb-4211-938d-755de6a1b8c8&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=d1f5a175-b5ed-41df-9177-95ebee2fda6f&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=7e257792-4998-4b01-87af-76f4df554c5a&odds_numerator[4]=2&odds_denominator[4]=1"
-    }
-   ]
-  },
-  {
-   "label": "Next safest 4x+",
-   "book": "DraftKings",
-   "odds": 4.21,
-   "prob": 0.2189,
-   "ev": -0.0787,
-   "units": 0.5,
-   "stake": 2.25,
-   "to_win": 7.22,
-   "legs": [
     {
      "pick": "Idaho Vandals",
      "event": "Utah Tech Trailblazers @ Idaho Vandals",
@@ -6331,6 +6229,59 @@
       "0ML87856101_3",
       "35269746"
      ]
+    }
+   ],
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML84695550_1+0ML87839603_3+0ML87863576_1+0ML87863579_1+0ML87856101_3",
+   "alts": [
+    {
+     "book": "theScore Bet",
+     "odds": 3.82,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=3d98c075-c8ae-4008-b256-17d33d06b896&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=0ded75a4-912d-43d3-afd7-8a24c2207d98&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=4eede2c9-b431-48d5-a87f-fccee5c2f309&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=6a1d26cb-d19f-4c68-8d63-e4331f64134e&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=b5298d99-3ce4-46d4-a2c5-bbfa2d66bc0e&odds_numerator[4]=2&odds_denominator[4]=1"
+    },
+    {
+     "book": "FanDuel",
+     "odds": 4.04,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.636180053&selectionId[0]=50210&marketId[1]=42.637455860&selectionId[1]=5368712&marketId[2]=42.637778015&selectionId[2]=697639&marketId[3]=42.637778306&selectionId[3]=711059&marketId[4]=42.636862434&selectionId[4]=5662327"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "DraftKings",
+   "odds": 4.73,
+   "prob": 0.1965,
+   "ev": -0.0698,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 8.4,
+   "legs": [
+    {
+     "pick": "UC Santa Barbara Gauchos",
+     "event": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.22,
+     "prob": 0.802,
+     "start": "2027-01-01T02:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863578_3",
+     "sid": [
+      null,
+      "0ML87863578_3",
+      "35272960"
+     ]
+    },
+    {
+     "pick": "Tennessee St Tigers",
+     "event": "Tennessee St Tigers @ Southern Indiana Screaming Eagles",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.26,
+     "prob": 0.791,
+     "start": "2027-01-01T01:30:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87863577_3",
+     "sid": [
+      null,
+      "0ML87863577_3",
+      "35272959"
+     ]
     },
     {
      "pick": "Dallas Stars",
@@ -6345,19 +6296,33 @@
       "0ML87856110_1",
       "35269757"
      ]
+    },
+    {
+     "pick": "Oklahoma City Thunder",
+     "event": "Miami Heat @ Oklahoma City Thunder",
+     "sport": "NBA",
+     "odds": 1.77,
+     "prob": 0.555,
+     "start": "2027-01-01T01:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87839604_1",
+     "sid": [
+      null,
+      "0ML87839604_1",
+      "35262255"
+     ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87863579_1+0ML87856101_3+0ML87856110_1",
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87863578_3+0ML87863577_3+0ML87856110_1+0ML87839604_1",
    "alts": [
     {
      "book": "theScore Bet",
-     "odds": 4.3,
-     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6a1d26cb-d19f-4c68-8d63-e4331f64134e&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b5298d99-3ce4-46d4-a2c5-bbfa2d66bc0e&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2ebf6e45-80a5-4ed8-a849-0ce898b7b749&odds_numerator[2]=2&odds_denominator[2]=1"
+     "odds": 4.66,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=91fdc6f5-ab18-4962-a35d-c017627fbc7d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=d1f5a175-b5ed-41df-9177-95ebee2fda6f&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=2ebf6e45-80a5-4ed8-a849-0ce898b7b749&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=7e257792-4998-4b01-87af-76f4df554c5a&odds_numerator[3]=2&odds_denominator[3]=1"
     },
     {
      "book": "FanDuel",
-     "odds": 4.22,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637778306&selectionId[0]=711059&marketId[1]=42.636862434&selectionId[1]=5662327&marketId[2]=42.636862428&selectionId[2]=25612"
+     "odds": 4.69,
+     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637778200&selectionId[0]=4389435&marketId[1]=42.637778164&selectionId[1]=716977&marketId[2]=42.636862428&selectionId[2]=25612&marketId[3]=42.637455872&selectionId[3]=3319741"
     }
    ]
   }

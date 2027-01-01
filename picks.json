@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2027-01-01T19:41:35+00:00",
- "last_scan": "2027-01-01T19:41:34+00:00",
+ "updated": "2027-01-01T19:44:38+00:00",
+ "last_scan": "2027-01-01T19:42:35+00:00",
  "unit": 4.5,
  "bankroll": 217.81,
  "bank_start": 250.0,
@@ -54,21 +54,22 @@
    "start": "2027-01-01T20:00:00+00:00",
    "started": false,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362090&selectionId=25591",
+   "n_sharp": 4,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376298&selectionId=25591",
    "flag": null,
    "posted_at": "2027-01-01T19:41:35+00:00",
    "prices": {
-    "FanDuel": 2.1,
     "DraftKings": 2.05,
+    "FanDuel": 2.1,
     "theScore Bet": 2.05
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362090&selectionId=25591",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269759?outcomes=0ML87856114_1"
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856114_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376298&selectionId=25591",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=0010e6fb-ea1a-444f-972f-65472a0588f1&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 2.13,
-   "now_edge": -0.012,
+   "fair_odds": 2.12,
+   "now_edge": -0.0099,
    "open": [
     "2027-01-01T19:41:34+00:00",
     2.1,
@@ -97,25 +98,26 @@
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.98,
-   "min_odds": 1.93,
+   "min_odds": 1.92,
    "start": "2027-01-01T21:00:00+00:00",
    "started": false,
    "status": "open",
-   "n_sharp": 5,
-   "link": null,
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=af820054-bec7-4a86-9ef2-248da8d49413&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
    "posted_at": "2027-01-01T19:41:35+00:00",
    "prices": {
+    "DraftKings": 1.85,
     "FanDuel": 1.85,
-    "DraftKings": 1.847,
     "theScore Bet": 1.87
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362071&selectionId=25615",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269761?outcomes=0ML87856106_1"
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856106_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376273&selectionId=25615",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=af820054-bec7-4a86-9ef2-248da8d49413&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "fair_odds": 1.92,
-   "now_edge": -0.0263,
+   "now_edge": -0.0259,
    "open": [
     "2027-01-01T19:41:34+00:00",
     1.87,
@@ -144,25 +146,26 @@
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.98,
-   "min_odds": 1.9,
+   "min_odds": 1.88,
    "start": "2027-01-01T22:00:00+00:00",
    "started": false,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929976&selectionId=42324447",
    "flag": null,
    "posted_at": "2027-01-01T19:41:35+00:00",
    "prices": {
     "FanDuel": 1.87,
-    "DraftKings": 1.833,
+    "DraftKings": 1.83,
     "theScore Bet": 1.8
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277677?outcomes=0ML87873707_3"
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929976&selectionId=42324447",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873707_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=cf612d61-b8eb-4491-87c8-d5ed6829bcb5&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.89,
-   "now_edge": -0.0106,
+   "fair_odds": 1.87,
+   "now_edge": -0.0003,
    "open": [
     "2027-01-01T19:41:34+00:00",
     1.87,
@@ -173,6 +176,64 @@
      "2027-01-01T19:41:34+00:00",
      1.87,
      0.5291
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.87,
+     0.5346
+    ]
+   ],
+   "injuries": [],
+   "lag": false
+  },
+  {
+   "tier": "card",
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Longwood Lancers vs Charleston Southern Buccaneers",
+   "pick": "Longwood Lancers",
+   "book": "theScore Bet",
+   "odds": 1.54,
+   "now_odds": 1.54,
+   "prob": 0.6314,
+   "edge": -0.0277,
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.61,
+   "min_odds": 1.59,
+   "start": "2027-01-01T22:00:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 2,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b06fffde-d02c-4e3b-b593-10a89cae02d1&odds_numerator[0]=2&odds_denominator[0]=1",
+   "flag": null,
+   "posted_at": "2027-01-01T19:42:35+00:00",
+   "prices": {
+    "theScore Bet": 1.54,
+    "DraftKings": 1.52,
+    "FanDuel": 1.52
+   },
+   "links": {
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b06fffde-d02c-4e3b-b593-10a89cae02d1&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873706_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930535&selectionId=5145589"
+   },
+   "fair_odds": 1.58,
+   "now_edge": -0.0277,
+   "open": [
+    "2027-01-01T19:41:34+00:00",
+    1.541,
+    0.6244
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:41:34+00:00",
+     1.541,
+     0.6244
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.54,
+     0.6314
     ]
    ],
    "injuries": [],
@@ -185,31 +246,32 @@
    "pick": "Minnesota Wild",
    "book": "theScore Bet",
    "odds": 1.444,
-   "now_odds": 1.444,
+   "now_odds": 1.44,
    "prob": 0.675,
    "edge": -0.0254,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.5,
-   "min_odds": 1.49,
+   "min_odds": 1.48,
    "start": "2027-01-01T23:00:00+00:00",
    "started": false,
    "status": "open",
-   "n_sharp": 5,
-   "link": null,
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
    "posted_at": "2027-01-01T19:41:35+00:00",
    "prices": {
+    "DraftKings": 1.43,
     "FanDuel": 1.43,
-    "DraftKings": 1.435,
-    "theScore Bet": 1.444
+    "theScore Bet": 1.44
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362062&selectionId=25604",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269762?outcomes=0ML87856108_3"
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856108_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376287&selectionId=25604",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.48,
-   "now_edge": -0.0254,
+   "fair_odds": 1.47,
+   "now_edge": -0.0215,
    "open": [
     "2027-01-01T19:41:34+00:00",
     1.444,
@@ -220,6 +282,59 @@
      "2027-01-01T19:41:34+00:00",
      1.444,
      0.675
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.44,
+     0.6795
+    ]
+   ],
+   "injuries": [],
+   "lag": false
+  },
+  {
+   "tier": "card",
+   "sport": "NBA",
+   "event": "Orlando Magic @ Detroit Pistons",
+   "pick": "Detroit Pistons",
+   "book": "FanDuel",
+   "odds": 1.41,
+   "now_odds": 1.41,
+   "prob": 0.6924,
+   "edge": -0.0237,
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.46,
+   "min_odds": 1.45,
+   "start": "2027-01-02T00:40:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672630&selectionId=237474",
+   "flag": null,
+   "posted_at": "2027-01-01T19:42:35+00:00",
+   "prices": {
+    "FanDuel": 1.41,
+    "DraftKings": 1.39,
+    "theScore Bet": 1.4
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672630&selectionId=237474",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87859491_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=97066001-e44e-4a64-9748-c47b12c3b1aa&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "fair_odds": 1.44,
+   "now_edge": -0.0237,
+   "open": [
+    "2027-01-01T19:42:35+00:00",
+    1.41,
+    0.6924
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.41,
+     0.6924
     ]
    ],
    "injuries": [],
@@ -252,7 +367,7 @@
    "won": 119,
    "lost": 84,
    "push": 0,
-   "open": 19,
+   "open": 21,
    "units": -1.42,
    "dollars": -6.39,
    "clv": -0.0107,
@@ -553,7 +668,7 @@
    "on": true
   }
  },
- "watching": 24,
+ "watching": 61,
  "history": [
   {
    "type": "lean",
@@ -5317,6 +5432,20 @@
   },
   {
    "type": "card",
+   "sport": "COLLEGE BASKETBALL",
+   "pick": "Longwood Lancers",
+   "event": "Longwood Lancers vs Charleston Southern Buccaneers",
+   "book": "theScore Bet",
+   "odds": 1.54,
+   "units": 0.25,
+   "edge": -0.0277,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2027-01-01T22:00:00+00:00"
+  },
+  {
+   "type": "card",
    "sport": "NHL",
    "pick": "Minnesota Wild",
    "event": "Pittsburgh Penguins vs Minnesota Wild",
@@ -5328,6 +5457,20 @@
    "profit_u": 0.0,
    "clv": null,
    "start": "2027-01-01T23:00:00+00:00"
+  },
+  {
+   "type": "card",
+   "sport": "NBA",
+   "pick": "Detroit Pistons",
+   "event": "Orlando Magic @ Detroit Pistons",
+   "book": "FanDuel",
+   "odds": 1.41,
+   "units": 0.25,
+   "edge": -0.0237,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2027-01-02T00:40:00+00:00"
   }
  ],
  "arbs": [],
@@ -5335,26 +5478,26 @@
   "sports": [
    {
     "sport": "COLLEGE BASKETBALL",
-    "scans": 52,
-    "prices": 1609,
-    "edges": 5
-   },
-   {
-    "sport": "SOCCER",
-    "scans": 15,
-    "prices": 107,
-    "edges": 0
+    "scans": 51,
+    "prices": 1530,
+    "edges": 6
    },
    {
     "sport": "NBA",
     "scans": 90,
-    "prices": 1080,
+    "prices": 1070,
     "edges": 0
    },
    {
     "sport": "NHL",
     "scans": 83,
-    "prices": 990,
+    "prices": 992,
+    "edges": 0
+   },
+   {
+    "sport": "SOCCER",
+    "scans": 14,
+    "prices": 87,
     "edges": 0
    },
    {
@@ -5384,12 +5527,40 @@
   ],
   "books": {
    "DraftKings": 1,
-   "FanDuel": 5,
+   "FanDuel": 6,
    "theScore Bet": 2
   }
  },
  "whales": {
-  "games": [],
+  "games": [
+   {
+    "key": "opid1500023472910144|Chicago Blackhawks",
+    "sport": "NHL",
+    "event": "Chicago Blackhawks vs Boston Bruins",
+    "pick": "Chicago Blackhawks",
+    "start": "2027-01-01T20:10:00+00:00",
+    "book": "FanDuel",
+    "odds": 2.1,
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376298&selectionId=25591",
+    "edge": -0.0099,
+    "fair_odds": 2.12,
+    "pm_odds": 2.13,
+    "cash": 30837,
+    "n": 1,
+    "signal": "fair",
+    "whales": [
+     {
+      "trader": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "rank": 15,
+      "pnl": 5652744,
+      "roi": 0.0041,
+      "month": 1026990,
+      "cash": 30837,
+      "ts": 1798832476
+     }
+    ]
+   }
+  ],
   "traders": [
    {
     "name": "swisstony",
@@ -5402,10 +5573,10 @@
    {
     "name": "RN1",
     "rank": 2,
-    "pnl": 13298351,
+    "pnl": 13296421,
     "vol": 1472790599,
     "roi": 0.009,
-    "month": 98618
+    "month": 94481
    },
    {
     "name": "kch123",
@@ -5421,7 +5592,7 @@
     "pnl": 10153656,
     "vol": 471213411,
     "roi": 0.0215,
-    "month": 3127794
+    "month": 3451116
    },
    {
     "name": "mintblade",
@@ -5482,9 +5653,9 @@
    {
     "name": "Flaznorp",
     "rank": 12,
-    "pnl": 6885363,
+    "pnl": 6961478,
     "vol": 804607359,
-    "roi": 0.0086,
+    "roi": 0.0087,
     "month": 0
    },
    {
@@ -5506,10 +5677,10 @@
    {
     "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
     "rank": 15,
-    "pnl": 5678109,
+    "pnl": 5652744,
     "vol": 1374345026,
     "roi": 0.0041,
-    "month": 1123457
+    "month": 1026990
    },
    {
     "name": "gmanas",
@@ -5570,10 +5741,10 @@
    {
     "name": "ndb1",
     "rank": 23,
-    "pnl": 3883448,
-    "vol": 115498031,
-    "roi": 0.0336,
-    "month": 110722
+    "pnl": 3890882,
+    "vol": 115498071,
+    "roi": 0.0337,
+    "month": 88092
    },
    {
     "name": "Inaccuratestake",
@@ -5592,20 +5763,74 @@
     "month": 0
    }
   ],
-  "checked": 1798798683.258479,
-  "n_bets": 15
+  "checked": 1798832555.9693623,
+  "n_bets": 8
  },
  "games": [
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Siena Saints vs Iona Gaels",
+   "pick": "Siena Saints",
+   "opp": "Iona Gaels",
+   "start": "2027-01-01T20:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.3,
+   "prob": 0.762,
+   "edge": -0.0094,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.34,
+   "tier": null,
+   "fair_odds": 1.31,
+   "why": [
+    "Sharp books give Siena Saints a 76% chance to win (Iona Gaels 22%).",
+    "Siena Saints: 11-4, 5-0 at home, 86.6 pts/game, top: Tim Ibukunoluwa 22.0 PPG.",
+    "Iona Gaels: 6-9, 0-8 on the road, 66.0 pts/game, top: Kevon Vanderhorst 15.1 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=276228",
+   "prices": {
+    "FanDuel": 1.3,
+    "DraftKings": 1.28,
+    "theScore Bet": 1.28
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=276228",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873703_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=39cfe622-f78a-4f79-a376-6dcca00444f2&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:41:34+00:00",
+    1.3,
+    0.7487
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:41:34+00:00",
+     1.3,
+     0.7487
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.3,
+     0.762
+    ]
+   ],
+   "lag": false
+  },
   {
    "sport": "NHL",
    "event": "Chicago Blackhawks vs Boston Bruins",
    "pick": "Boston Bruins",
    "opp": "Chicago Blackhawks",
-   "start": "2027-01-01T20:00:00+00:00",
+   "start": "2027-01-01T20:10:00+00:00",
    "book": "DraftKings",
    "odds": 1.8,
-   "prob": 0.5295,
-   "edge": -0.0468,
+   "prob": 0.5285,
+   "edge": -0.0486,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -5636,16 +5861,17 @@
      ]
     }
    ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/event/35269759?outcomes=0ML87856114_3",
+   "n_sharp": 4,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856114_3",
    "prices": {
-    "FanDuel": 1.76,
     "DraftKings": 1.8,
+    "FanDuel": 1.76,
     "theScore Bet": 1.8
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362090&selectionId=25596",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269759?outcomes=0ML87856114_3"
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856114_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376298&selectionId=25596",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=c20f3733-e3bf-40ae-bf2a-5840687d931e&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "open": [
     "2027-01-01T19:41:34+00:00",
@@ -5657,182 +5883,6 @@
      "2027-01-01T19:41:34+00:00",
      1.8,
      0.5295
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Siena Saints vs Iona Gaels",
-   "pick": "Siena Saints",
-   "opp": "Iona Gaels",
-   "start": "2027-01-01T20:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.3,
-   "prob": 0.7487,
-   "edge": -0.0267,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.34,
-   "why": [
-    "Sharp books give Siena Saints a 75% chance to win (Iona Gaels 23%).",
-    "Siena Saints: 11-4, 5-0 at home, 86.6 pts/game, top: Tim Ibukunoluwa 22.0 PPG.",
-    "Iona Gaels: 6-9, 0-8 on the road, 66.0 pts/game, top: Kevon Vanderhorst 15.1 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 4,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707640&selectionId=276228",
-   "prices": {
-    "FanDuel": 1.3,
-    "DraftKings": 1.283,
-    "theScore Bet": 1.278
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707640&selectionId=276228",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277673?outcomes=0ML87873703_1"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.3,
-    0.7487
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.3,
-     0.7487
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "San Jose Sharks vs Philadelphia Flyers",
-   "pick": "San Jose Sharks",
-   "opp": "Philadelphia Flyers",
-   "start": "2027-01-01T21:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.87,
-   "prob": 0.5207,
-   "edge": -0.0263,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.92,
-   "why": [
-    "Sharp books give San Jose Sharks a 52% chance to win (Philadelphia Flyers 48%).",
-    "San Jose Sharks: 21-19-3, 11-7-1 at home, top: Will Smith 19 Goals.",
-    "Philadelphia Flyers: 15-19-7, 6-12-3 on the road, top: Matvei Michkov 16 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "San Jose Sharks",
-     "list": [
-      "Michael Misa (C, day-to-day)",
-      "Zack Ostapchuk (C, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Philadelphia Flyers",
-     "list": [
-      "Owen Tippett (RW, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": null,
-   "prices": {
-    "FanDuel": 1.85,
-    "DraftKings": 1.847,
-    "theScore Bet": 1.87
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362071&selectionId=25615",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269761?outcomes=0ML87856106_1"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.87,
-    0.5207
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.87,
-     0.5207
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NHL",
-   "event": "Anaheim Ducks vs New Jersey Devils",
-   "pick": "New Jersey Devils",
-   "opp": "Anaheim Ducks",
-   "start": "2027-01-01T21:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.69,
-   "prob": 0.5693,
-   "edge": -0.0379,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.76,
-   "why": [
-    "Sharp books give New Jersey Devils a 57% chance to win (Anaheim Ducks 43%).",
-    "New Jersey Devils: 27-14-0, 11-8-0 on the road, top: Nico Hischier 20 Goals.",
-    "Anaheim Ducks: 19-19-3, 10-8-2 at home, top: Cutter Gauthier 32 Goals."
-   ],
-   "injuries": [
-    {
-     "team": "New Jersey Devils",
-     "list": [
-      "Anton Silaev (D, Injured Reserve)",
-      "Luke Hughes (D, day-to-day)",
-      "Brett Pesce (D, Injured Reserve)"
-     ]
-    },
-    {
-     "team": "Anaheim Ducks",
-     "list": [
-      "Ville Husso (G, Out)",
-      "Troy Terry (RW, Injured Reserve)",
-      "Jeff Malott (LW, Injured Reserve)",
-      "Tim Washe (C, Injured Reserve)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": null,
-   "prices": {
-    "FanDuel": 1.67,
-    "DraftKings": 1.676,
-    "theScore Bet": 1.69
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362097&selectionId=25586",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269760?outcomes=0ML87856112_3"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.69,
-    0.5693
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.69,
-     0.5693
     ]
    ],
    "lag": false
@@ -5939,33 +5989,34 @@
    "pick": "Radford Highlanders",
    "opp": "Presbyterian Blue Hose",
    "start": "2027-01-01T21:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.833,
-   "prob": 0.5219,
-   "edge": -0.0433,
+   "book": "theScore Bet",
+   "odds": 1.83,
+   "prob": 0.5224,
+   "edge": -0.0441,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
    "stake": 0.0,
    "to_win": 0.0,
    "tier": null,
-   "fair_odds": 1.92,
+   "fair_odds": 1.91,
    "why": [
     "Sharp books give Radford Highlanders a 52% chance to win (Presbyterian Blue Hose 48%).",
     "Radford Highlanders: 7-9, 4-1 at home, 74.9 pts/game, top: Mathieu Grujicic 13.4 PPG.",
     "Presbyterian Blue Hose: 7-8, 1-7 on the road, 79.5 pts/game, top: Carl Parrish 15.9 PPG."
    ],
    "injuries": [],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/event/35277675?outcomes=0ML87873705_1",
+   "n_sharp": 2,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e1c26052-7120-4e8e-9383-3231446e9584&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "FanDuel": 1.82,
-    "DraftKings": 1.833,
-    "theScore Bet": 1.833
+    "theScore Bet": 1.83,
+    "DraftKings": 1.83,
+    "FanDuel": 1.82
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707934&selectionId=3582723",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277675?outcomes=0ML87873705_1"
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=e1c26052-7120-4e8e-9383-3231446e9584&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873705_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930217&selectionId=3582723"
    },
    "open": [
     "2027-01-01T19:41:34+00:00",
@@ -5977,6 +6028,423 @@
      "2027-01-01T19:41:34+00:00",
      1.833,
      0.5219
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.83,
+     0.5224
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Drake Bulldogs @ Murray St Racers",
+   "pick": "Murray St Racers",
+   "opp": "Drake Bulldogs",
+   "start": "2027-01-01T21:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.06,
+   "prob": 0.933,
+   "edge": -0.011,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.07,
+   "tier": null,
+   "fair_odds": 1.07,
+   "why": [
+    "Sharp books give Murray St Racers a 93% chance to win.",
+    "Drake Bulldogs: 8-7, 1-3 on the road, 73.9 pts/game, top: Jon Carroll 17.1 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929855&selectionId=727605",
+   "prices": {
+    "FanDuel": 1.06,
+    "DraftKings": 1.06,
+    "theScore Bet": 1.05
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929855&selectionId=727605",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873704_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=42e23c7b-8db9-4155-bcd7-40c25c41c42e&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:42:35+00:00",
+    1.06,
+    0.933
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.06,
+     0.933
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NHL",
+   "event": "San Jose Sharks vs Philadelphia Flyers",
+   "pick": "San Jose Sharks",
+   "opp": "Philadelphia Flyers",
+   "start": "2027-01-01T21:10:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.87,
+   "prob": 0.5209,
+   "edge": -0.0259,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": "card",
+   "fair_odds": 1.92,
+   "why": [
+    "Sharp books give San Jose Sharks a 52% chance to win (Philadelphia Flyers 48%).",
+    "San Jose Sharks: 21-19-3, 11-7-1 at home, top: Will Smith 19 Goals.",
+    "Philadelphia Flyers: 15-19-7, 6-12-3 on the road, top: Matvei Michkov 16 Goals."
+   ],
+   "injuries": [
+    {
+     "team": "San Jose Sharks",
+     "list": [
+      "Michael Misa (C, day-to-day)",
+      "Zack Ostapchuk (C, Injured Reserve)"
+     ]
+    },
+    {
+     "team": "Philadelphia Flyers",
+     "list": [
+      "Owen Tippett (RW, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=af820054-bec7-4a86-9ef2-248da8d49413&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.85,
+    "FanDuel": 1.85,
+    "theScore Bet": 1.87
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856106_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376273&selectionId=25615",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=af820054-bec7-4a86-9ef2-248da8d49413&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:41:34+00:00",
+    1.87,
+    0.5207
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:41:34+00:00",
+     1.87,
+     0.5207
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NHL",
+   "event": "Anaheim Ducks vs New Jersey Devils",
+   "pick": "New Jersey Devils",
+   "opp": "Anaheim Ducks",
+   "start": "2027-01-01T21:10:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.69,
+   "prob": 0.5704,
+   "edge": -0.036,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.75,
+   "why": [
+    "Sharp books give New Jersey Devils a 57% chance to win (Anaheim Ducks 43%).",
+    "New Jersey Devils: 27-14-0, 11-8-0 on the road, top: Nico Hischier 20 Goals.",
+    "Anaheim Ducks: 19-19-3, 10-8-2 at home, top: Cutter Gauthier 32 Goals."
+   ],
+   "injuries": [
+    {
+     "team": "New Jersey Devils",
+     "list": [
+      "Anton Silaev (D, Injured Reserve)",
+      "Luke Hughes (D, day-to-day)",
+      "Brett Pesce (D, Injured Reserve)"
+     ]
+    },
+    {
+     "team": "Anaheim Ducks",
+     "list": [
+      "Ville Husso (G, Out)",
+      "Troy Terry (RW, Injured Reserve)",
+      "Jeff Malott (LW, Injured Reserve)",
+      "Tim Washe (C, Injured Reserve)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=44c811d7-4e54-4efe-9bc6-6076d4264a3b&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "DraftKings": 1.68,
+    "FanDuel": 1.67,
+    "theScore Bet": 1.69
+   },
+   "links": {
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856112_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376308&selectionId=25586",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=44c811d7-4e54-4efe-9bc6-6076d4264a3b&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:41:34+00:00",
+    1.69,
+    0.5693
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:41:34+00:00",
+     1.69,
+     0.5693
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Belmont Bruins vs UIC Flames",
+   "pick": "UIC Flames",
+   "opp": "Belmont Bruins",
+   "start": "2027-01-01T22:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.87,
+   "prob": 0.5346,
+   "edge": -0.0003,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 1.96,
+   "tier": "card",
+   "fair_odds": 1.87,
+   "why": [
+    "Sharp books give UIC Flames a 53% chance to win (Belmont Bruins 47%).",
+    "UIC Flames: 10-5, 2-2 on the road, 76.6 pts/game, top: Benny Gealer 14.5 PPG.",
+    "Belmont Bruins: 9-6, 6-1 at home, 70.8 pts/game, top: Jack Smiley 17.0 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 3,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929976&selectionId=42324447",
+   "prices": {
+    "FanDuel": 1.87,
+    "DraftKings": 1.83,
+    "theScore Bet": 1.8
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929976&selectionId=42324447",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873707_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=cf612d61-b8eb-4491-87c8-d5ed6829bcb5&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:41:34+00:00",
+    1.87,
+    0.5291
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:41:34+00:00",
+     1.87,
+     0.5291
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.87,
+     0.5346
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "COLLEGE BASKETBALL",
+   "event": "Longwood Lancers vs Charleston Southern Buccaneers",
+   "pick": "Longwood Lancers",
+   "opp": "Charleston Southern Buccaneers",
+   "start": "2027-01-01T22:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.54,
+   "prob": 0.6314,
+   "edge": -0.0277,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": "card",
+   "fair_odds": 1.58,
+   "why": [
+    "Sharp books give Longwood Lancers a 63% chance to win (Charleston Southern Buccaneers 37%).",
+    "Longwood Lancers: 9-7, 8-0 at home, 83.9 pts/game, top: Jaylen Benard 15.4 PPG.",
+    "Charleston Southern Buccaneers: 7-9, 1-8 on the road, 79.6 pts/game, top: Anthony Ruffolo 21.5 PPG."
+   ],
+   "injuries": [],
+   "n_sharp": 2,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b06fffde-d02c-4e3b-b593-10a89cae02d1&odds_numerator[0]=2&odds_denominator[0]=1",
+   "prices": {
+    "theScore Bet": 1.54,
+    "DraftKings": 1.52,
+    "FanDuel": 1.52
+   },
+   "links": {
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b06fffde-d02c-4e3b-b593-10a89cae02d1&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873706_1",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930535&selectionId=5145589"
+   },
+   "open": [
+    "2027-01-01T19:41:34+00:00",
+    1.541,
+    0.6244
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:41:34+00:00",
+     1.541,
+     0.6244
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.54,
+     0.6314
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Guiomar Maristany Zuleta de Reales vs Elyse Tse (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Guiomar Maristany Zuleta de Reales",
+   "opp": "Elyse Tse",
+   "start": "2027-01-01T22:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.059,
+   "prob": 0.9167,
+   "edge": -0.0292,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.09,
+   "why": [
+    "Sharp books give Guiomar Maristany Zuleta de Reales a 92% chance to win (Elyse Tse 6%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.054,
+    "theScore Bet": 1.059
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.059,
+    0.9167
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.059,
+     0.9167
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Anna-Lena Friedsam vs Anna Siskova (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Anna Siskova",
+   "opp": "Anna-Lena Friedsam",
+   "start": "2027-01-01T22:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.68,
+   "prob": 0.5736,
+   "edge": -0.0363,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.74,
+   "why": [
+    "Sharp books give Anna Siskova a 57% chance to win (Anna-Lena Friedsam 43%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.68,
+    "theScore Bet": 1.645
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.68,
+    0.5736
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.68,
+     0.5736
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Mary Stoiana vs Ekaterine Gorgodze (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Mary Stoiana",
+   "opp": "Ekaterine Gorgodze",
+   "start": "2027-01-01T22:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.22,
+   "prob": 0.7747,
+   "edge": -0.0549,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.29,
+   "why": [
+    "Sharp books give Mary Stoiana a 77% chance to win (Ekaterine Gorgodze 20%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.22,
+    "theScore Bet": 1.213
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.22,
+    0.7747
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.22,
+     0.7747
     ]
    ],
    "lag": false
@@ -5986,20 +6454,20 @@
    "event": "Washington Wizards vs San Antonio Spurs",
    "pick": "San Antonio Spurs",
    "opp": "Washington Wizards",
-   "start": "2027-01-01T22:00:00+00:00",
+   "start": "2027-01-01T22:10:00+00:00",
    "book": "DraftKings",
-   "odds": 1.187,
-   "prob": 0.8164,
-   "edge": -0.0309,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "odds": 1.19,
+   "prob": 0.8254,
+   "edge": -0.0177,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.21,
    "tier": null,
-   "fair_odds": 1.22,
+   "fair_odds": 1.21,
    "why": [
-    "Sharp books give San Antonio Spurs a 82% chance to win (Washington Wizards 16%).",
+    "Sharp books give San Antonio Spurs a 83% chance to win (Washington Wizards 15%).",
     "San Antonio Spurs: 30-6, 17-2 on the road, 115.6 pts/game, top: Victor Wembanyama 31.7 PPG.",
     "Washington Wizards: 12-22, 7-9 at home, 108.9 pts/game, top: Trae Young 17.4 PPG."
    ],
@@ -6024,15 +6492,16 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/event/35271285?outcomes=0ML87859490_3",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87859490_3",
    "prices": {
     "FanDuel": 1.17,
-    "DraftKings": 1.187,
-    "theScore Bet": 1.167
+    "DraftKings": 1.19,
+    "theScore Bet": 1.17
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541494&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35271285?outcomes=0ML87859490_3"
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672618&selectionId=237471",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87859490_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=099d2f19-09b8-4bc5-917e-fb58cbe6930c&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "open": [
     "2027-01-01T19:41:34+00:00",
@@ -6044,102 +6513,11 @@
      "2027-01-01T19:41:34+00:00",
      1.187,
      0.8164
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Belmont Bruins vs UIC Flames",
-   "pick": "UIC Flames",
-   "opp": "Belmont Bruins",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.87,
-   "prob": 0.5291,
-   "edge": -0.0106,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give UIC Flames a 53% chance to win (Belmont Bruins 47%).",
-    "UIC Flames: 10-5, 2-2 on the road, 76.6 pts/game, top: Benny Gealer 14.5 PPG.",
-    "Belmont Bruins: 9-6, 6-1 at home, 70.8 pts/game, top: Jack Smiley 17.0 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
-   "prices": {
-    "FanDuel": 1.87,
-    "DraftKings": 1.833,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277677?outcomes=0ML87873707_3"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.87,
-    0.5291
-   ],
-   "hist": [
+    ],
     [
-     "2027-01-01T19:41:34+00:00",
-     1.87,
-     0.5291
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Longwood Lancers vs Charleston Southern Buccaneers",
-   "pick": "Longwood Lancers",
-   "opp": "Charleston Southern Buccaneers",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.541,
-   "prob": 0.6244,
-   "edge": -0.0378,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.6,
-   "why": [
-    "Sharp books give Longwood Lancers a 62% chance to win (Charleston Southern Buccaneers 38%).",
-    "Longwood Lancers: 9-7, 8-0 at home, 83.9 pts/game, top: Jaylen Benard 15.4 PPG.",
-    "Charleston Southern Buccaneers: 7-9, 1-8 on the road, 79.6 pts/game, top: Anthony Ruffolo 21.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 4,
-   "link": null,
-   "prices": {
-    "FanDuel": 1.52,
-    "DraftKings": 1.524,
-    "theScore Bet": 1.541
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204708041&selectionId=5145589",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277676?outcomes=0ML87873706_1"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.541,
-    0.6244
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.541,
-     0.6244
+     "2027-01-01T19:42:35+00:00",
+     1.19,
+     0.8254
     ]
    ],
    "lag": false
@@ -6149,20 +6527,20 @@
    "event": "Pittsburgh Penguins vs Minnesota Wild",
    "pick": "Minnesota Wild",
    "opp": "Pittsburgh Penguins",
-   "start": "2027-01-01T23:00:00+00:00",
+   "start": "2027-01-01T23:10:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.444,
-   "prob": 0.675,
-   "edge": -0.0254,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "odds": 1.44,
+   "prob": 0.6795,
+   "edge": -0.0215,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.49,
    "tier": "card",
-   "fair_odds": 1.48,
+   "fair_odds": 1.47,
    "why": [
-    "Sharp books give Minnesota Wild a 67% chance to win (Pittsburgh Penguins 32%).",
+    "Sharp books give Minnesota Wild a 68% chance to win (Pittsburgh Penguins 31%).",
     "Minnesota Wild: 25-9-7, 11-4-4 at home, top: Kirill Kaprizov 23 Goals.",
     "Pittsburgh Penguins: 15-22-3, 9-10-2 at home, top: Sidney Crosby 14 Goals."
    ],
@@ -6184,16 +6562,17 @@
      ]
     }
    ],
-   "n_sharp": 5,
-   "link": null,
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
+    "DraftKings": 1.43,
     "FanDuel": 1.43,
-    "DraftKings": 1.435,
-    "theScore Bet": 1.444
+    "theScore Bet": 1.44
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362062&selectionId=25604",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269762?outcomes=0ML87856108_3"
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856108_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376287&selectionId=25604",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "open": [
     "2027-01-01T19:41:34+00:00",
@@ -6205,6 +6584,180 @@
      "2027-01-01T19:41:34+00:00",
      1.444,
      0.675
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.44,
+     0.6795
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Irene Burillo Escorihuela vs Mai Hontama (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Mai Hontama",
+   "opp": "Irene Burillo Escorihuela",
+   "start": "2027-01-01T23:10:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.317,
+   "prob": 0.7059,
+   "edge": -0.0703,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.42,
+   "why": [
+    "Sharp books give Mai Hontama a 71% chance to win (Irene Burillo Escorihuela 28%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.313,
+    "theScore Bet": 1.317
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.317,
+    0.7059
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.317,
+     0.7059
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Elizabeth Mandlik vs Veronika Erjavec (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Elizabeth Mandlik",
+   "opp": "Veronika Erjavec",
+   "start": "2027-01-01T23:10:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.69,
+   "prob": 0.5661,
+   "edge": -0.0433,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.77,
+   "why": [
+    "Sharp books give Elizabeth Mandlik a 57% chance to win (Veronika Erjavec 43%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.69,
+    "theScore Bet": 1.667
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.69,
+    0.5661
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.69,
+     0.5661
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Julia Grabher vs Yeon Woo Ku (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Yeon Woo Ku",
+   "opp": "Julia Grabher",
+   "start": "2027-01-01T23:10:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.588,
+   "prob": 0.6073,
+   "edge": -0.0357,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.65,
+   "why": [
+    "Sharp books give Yeon Woo Ku a 61% chance to win (Julia Grabher 39%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.588,
+    "theScore Bet": 1.571
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.588,
+    0.6073
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.588,
+     0.6073
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Diane Parry vs Emma Raducanu (United Cup)",
+   "pick": "Emma Raducanu",
+   "opp": "Diane Parry",
+   "start": "2027-01-01T23:30:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.481,
+   "prob": 0.65,
+   "edge": -0.0373,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.54,
+   "why": [
+    "Sharp books give Emma Raducanu a 65% chance to win (Diane Parry 35%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.481,
+    "FanDuel": 1.43,
+    "theScore Bet": 1.465
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.481,
+    0.65
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.481,
+     0.65
     ]
    ],
    "lag": false
@@ -6215,31 +6768,34 @@
    "pick": "Fairfield Stags",
    "opp": "Rider Broncs",
    "start": "2027-01-02T00:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.222,
-   "prob": 0.7954,
-   "edge": -0.028,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "book": "FanDuel",
+   "odds": 1.25,
+   "prob": 0.8169,
+   "edge": 0.0212,
+   "value": "value",
+   "value_txt": "Good price: pays more than its real chance",
+   "units": 2.0,
+   "stake": 9.0,
+   "to_win": 2.25,
    "tier": null,
-   "fair_odds": 1.26,
+   "fair_odds": 1.22,
    "why": [
-    "Sharp books give Fairfield Stags a 80% chance to win (Rider Broncs 18%).",
+    "Sharp books give Fairfield Stags a 82% chance to win (Rider Broncs 16%).",
     "Fairfield Stags: 9-5, 3-3 on the road, 69.1 pts/game, top: Declan Wucherpfennig 17.2 PPG.",
     "Rider Broncs: 3-11, 2-2 at home, 64.1 pts/game, top: Rich Brisco 12.2 PPG."
    ],
    "injuries": [],
-   "n_sharp": 4,
-   "link": "https://sportsbook.draftkings.com/event/35277678?outcomes=0ML87873708_3",
+   "n_sharp": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929883&selectionId=692684",
    "prices": {
-    "DraftKings": 1.222,
+    "FanDuel": 1.25,
+    "DraftKings": 1.22,
     "theScore Bet": 1.2
    },
    "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277678?outcomes=0ML87873708_3"
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929883&selectionId=692684",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87873708_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=8ef77b2e-ea6a-463d-85ea-4cd1df42b08d&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "open": [
     "2027-01-01T19:41:34+00:00",
@@ -6251,6 +6807,553 @@
      "2027-01-01T19:41:34+00:00",
      1.222,
      0.7954
+    ],
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.25,
+     0.8169
+    ]
+   ],
+   "lag": true
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Soonwoo Kwon vs Henrique Rocha (ATP Brisbane, Australia Men Singles)",
+   "pick": "Soonwoo Kwon",
+   "opp": "Henrique Rocha",
+   "start": "2027-01-02T00:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.455,
+   "prob": 0.6623,
+   "edge": -0.0363,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.51,
+   "why": [
+    "Sharp books give Soonwoo Kwon a 66% chance to win (Henrique Rocha 33%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.455,
+    "FanDuel": 1.43,
+    "theScore Bet": 1.455
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.455,
+    0.6623
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.455,
+     0.6623
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Marco Trungelliti vs Max Purcell (ATP Brisbane, Australia Men Singles)",
+   "pick": "Max Purcell",
+   "opp": "Marco Trungelliti",
+   "start": "2027-01-02T00:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.461,
+   "prob": 0.6554,
+   "edge": -0.0425,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.53,
+   "why": [
+    "Sharp books give Max Purcell a 66% chance to win (Marco Trungelliti 34%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.461,
+    "FanDuel": 1.43,
+    "theScore Bet": 1.417
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.461,
+    0.6554
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.461,
+     0.6554
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Toby Samuel vs Stefano Travaglia (ATP Brisbane, Australia Men Singles)",
+   "pick": "Toby Samuel",
+   "opp": "Stefano Travaglia",
+   "start": "2027-01-02T00:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.317,
+   "prob": 0.7263,
+   "edge": -0.0435,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.38,
+   "why": [
+    "Sharp books give Toby Samuel a 73% chance to win (Stefano Travaglia 26%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.317,
+    "FanDuel": 1.29,
+    "theScore Bet": 1.303
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.317,
+    0.7263
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.317,
+     0.7263
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Aliaksandra Sasnovich vs Lizette Cabrera (WTA Brisbane, Australia Women Singles)",
+   "pick": "Aliaksandra Sasnovich",
+   "opp": "Lizette Cabrera",
+   "start": "2027-01-02T00:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.08,
+   "prob": 0.8791,
+   "edge": -0.0505,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.14,
+   "why": [
+    "Sharp books give Aliaksandra Sasnovich a 88% chance to win (Lizette Cabrera 10%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.072,
+    "FanDuel": 1.07,
+    "theScore Bet": 1.08
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.08,
+    0.8791
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.08,
+     0.8791
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Olivia Gadecki vs Noma Noha Akugue (WTA Brisbane, Australia Women Singles)",
+   "pick": "Olivia Gadecki",
+   "opp": "Noma Noha Akugue",
+   "start": "2027-01-02T00:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.493,
+   "prob": 0.6499,
+   "edge": -0.0297,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.54,
+   "why": [
+    "Sharp books give Olivia Gadecki a 65% chance to win (Noma Noha Akugue 35%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.493,
+    "FanDuel": 1.45,
+    "theScore Bet": 1.465
+   },
+   "links": {},
+   "open": [
+    "2027-01-01T19:42:32+00:00",
+    1.493,
+    0.6499
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:32+00:00",
+     1.493,
+     0.6499
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Orlando Magic @ Detroit Pistons",
+   "pick": "Detroit Pistons",
+   "opp": "Orlando Magic",
+   "start": "2027-01-02T00:40:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.41,
+   "prob": 0.6924,
+   "edge": -0.0237,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.46,
+   "tier": "card",
+   "fair_odds": 1.44,
+   "why": [
+    "Sharp books give Detroit Pistons a 69% chance to win (Orlando Magic 30%).",
+    "Detroit Pistons: 20-13, 9-7 at home, 111.3 pts/game, top: Duncan Robinson 15.1 PPG.",
+    "Orlando Magic: 18-15, 13-6 on the road, 109.1 pts/game, top: Desmond Bane 19.3 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Detroit Pistons",
+     "list": [
+      "Ugonna Onyenso (C, day-to-day)",
+      "John Collins (F, Out)",
+      "Taurean Prince (F, Out)",
+      "Cade Cunningham (G, Out)"
+     ]
+    },
+    {
+     "team": "Orlando Magic",
+     "list": [
+      "Franz Wagner (F, Out)",
+      "Noah Penda (F, Out)",
+      "Jonathan Isaac (F, Out)",
+      "Paolo Banchero (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672630&selectionId=237474",
+   "prices": {
+    "FanDuel": 1.41,
+    "DraftKings": 1.39,
+    "theScore Bet": 1.4
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672630&selectionId=237474",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87859491_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=97066001-e44e-4a64-9748-c47b12c3b1aa&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:42:35+00:00",
+    1.41,
+    0.6924
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.41,
+     0.6924
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Los Angeles Clippers @ Toronto Raptors",
+   "pick": "Toronto Raptors",
+   "opp": "Los Angeles Clippers",
+   "start": "2027-01-02T00:40:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.26,
+   "prob": 0.7771,
+   "edge": -0.0209,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.29,
+   "tier": null,
+   "fair_odds": 1.29,
+   "why": [
+    "Sharp books give Toronto Raptors a 78% chance to win (Los Angeles Clippers 20%).",
+    "Toronto Raptors: 14-19, 9-8 at home, 110.4 pts/game, top: RJ Barrett 20.6 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Toronto Raptors",
+     "list": [
+      "Jakob Poeltl (C, day-to-day)",
+      "Immanuel Quickley (G, day-to-day)",
+      "Scottie Barnes (F, Out)",
+      "Trayce Jackson-Davis (F, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87859492_1",
+   "prices": {
+    "FanDuel": 1.25,
+    "DraftKings": 1.26,
+    "theScore Bet": 1.25
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672624&selectionId=237476",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87859492_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=b009cf62-aaba-4308-92b8-4547fdd4beaa&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:42:35+00:00",
+    1.26,
+    0.7771
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.26,
+     0.7771
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Philadelphia 76ers @ Milwaukee Bucks",
+   "pick": "Philadelphia 76ers",
+   "opp": "Milwaukee Bucks",
+   "start": "2027-01-02T01:10:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.17,
+   "prob": 0.8372,
+   "edge": -0.0205,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.19,
+   "tier": null,
+   "fair_odds": 1.19,
+   "why": [
+    "Sharp books give Philadelphia 76ers a 84% chance to win (Milwaukee Bucks 14%).",
+    "Philadelphia 76ers: 22-12, 11-6 on the road, 111.7 pts/game, top: Tyrese Maxey 24.8 PPG.",
+    "Milwaukee Bucks: 5-30, 4-13 at home, 108.6 pts/game, top: Tyler Herro 20.4 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Philadelphia 76ers",
+     "list": [
+      "Kentavious Caldwell-Pope (G, day-to-day)",
+      "VJ Edgecombe (G, day-to-day)",
+      "Ariel Hukporti (C, Out)"
+     ]
+    },
+    {
+     "team": "Milwaukee Bucks",
+     "list": [
+      "Ryan Rollins (G, day-to-day)",
+      "Kyle Kuzma (F, Out)",
+      "Jaime Jaquez Jr. (F, Out)",
+      "Myles Turner (C, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 4,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87859493_3",
+   "prices": {
+    "FanDuel": 1.15,
+    "theScore Bet": 1.15,
+    "DraftKings": 1.17
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672627&selectionId=40274538",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=6c0ef180-eb0b-4d6a-a22b-5c1f917eeb77&odds_numerator[0]=2&odds_denominator[0]=1",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87859493_3"
+   },
+   "open": [
+    "2027-01-01T19:42:35+00:00",
+    1.17,
+    0.8372
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.17,
+     0.8372
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Dallas Mavericks @ Houston Rockets",
+   "pick": "Houston Rockets",
+   "opp": "Dallas Mavericks",
+   "start": "2027-01-02T01:40:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.13,
+   "prob": 0.8616,
+   "edge": -0.0264,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.16,
+   "why": [
+    "Sharp books give Houston Rockets a 86% chance to win.",
+    "Houston Rockets: 22-11, 14-3 at home, 117.2 pts/game, top: Alperen Sengun 23.0 PPG.",
+    "Dallas Mavericks: 20-11, 8-6 on the road, 114.5 pts/game, top: Cooper Flagg 28.0 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Houston Rockets",
+     "list": [
+      "Marcus Smart (G, day-to-day)",
+      "Tari Eason (F, day-to-day)",
+      "Julian Phillips (F, day-to-day)"
+     ]
+    },
+    {
+     "team": "Dallas Mavericks",
+     "list": [
+      "Tobi Lawal (F, Out)",
+      "Cooper Flagg (F, day-to-day)",
+      "Caleb Martin (F, day-to-day)",
+      "Daniel Gafford (F, day-to-day)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672633&selectionId=237488",
+   "prices": {
+    "FanDuel": 1.13,
+    "DraftKings": 1.13,
+    "theScore Bet": 1.11
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672633&selectionId=237488",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87859494_1",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=2ee786ee-ccf6-429f-9e1b-91d18107c5cd&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:42:35+00:00",
+    1.13,
+    0.8616
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.13,
+     0.8616
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "NBA",
+   "event": "Boston Celtics @ Utah Jazz",
+   "pick": "Boston Celtics",
+   "opp": "Utah Jazz",
+   "start": "2027-01-02T02:40:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.34,
+   "prob": 0.7311,
+   "edge": -0.0204,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.38,
+   "tier": null,
+   "fair_odds": 1.37,
+   "why": [
+    "Sharp books give Boston Celtics a 73% chance to win (Utah Jazz 25%).",
+    "Boston Celtics: 25-8, 11-6 on the road, 114.8 pts/game, top: Paul George 18.8 PPG.",
+    "Utah Jazz: 9-25, 6-11 on the road, 111.7 pts/game, top: Keyonte George 20.2 PPG."
+   ],
+   "injuries": [
+    {
+     "team": "Boston Celtics",
+     "list": [
+      "Devin Carter (G, Out)",
+      "Mitchell Robinson (C, Out)",
+      "Jayson Tatum (F, Out)"
+     ]
+    },
+    {
+     "team": "Utah Jazz",
+     "list": [
+      "Josh Green (G, Out)",
+      "Ace Bailey (G, Out)",
+      "Jaxson Hayes (C, Out)",
+      "Jusuf Nurkic (C, Out)"
+     ]
+    }
+   ],
+   "n_sharp": 5,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672621&selectionId=60427",
+   "prices": {
+    "FanDuel": 1.34,
+    "DraftKings": 1.34,
+    "theScore Bet": 1.33
+   },
+   "links": {
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672621&selectionId=60427",
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87859495_3",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ad98ed1b-38a4-45cc-9216-b48414168cbe&odds_numerator[0]=2&odds_denominator[0]=1"
+   },
+   "open": [
+    "2027-01-01T19:42:35+00:00",
+    1.34,
+    0.7311
+   ],
+   "hist": [
+    [
+     "2027-01-01T19:42:35+00:00",
+     1.34,
+     0.7311
     ]
    ],
    "lag": false
@@ -6259,57 +7362,179 @@
  "big_parlays": [
   {
    "label": "Safest 4x+",
-   "book": "DraftKings",
+   "book": "FanDuel",
    "odds": 4.0,
-   "prob": 0.2117,
-   "ev": -0.1523,
+   "prob": 0.2315,
+   "ev": -0.0739,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.76,
+   "to_win": 6.75,
    "legs": [
     {
      "pick": "Fairfield Stags",
      "event": "Rider Broncs vs Fairfield Stags",
      "sport": "COLLEGE BASKETBALL",
-     "odds": 1.222,
-     "prob": 0.795,
+     "odds": 1.25,
+     "prob": 0.817,
      "start": "2027-01-02T00:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/event/35277678?outcomes=0ML87873708_3",
-     "sid": null
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929883&selectionId=692684",
+     "sid": [
+      null,
+      "692684",
+      "36488005"
+     ]
     },
     {
-     "pick": "Siena Saints",
-     "event": "Siena Saints vs Iona Gaels",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.283,
-     "prob": 0.749,
-     "start": "2027-01-01T20:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/event/35277673?outcomes=0ML87873703_1",
-     "sid": null
+     "pick": "Boston Celtics",
+     "event": "Boston Celtics @ Utah Jazz",
+     "sport": "NBA",
+     "odds": 1.34,
+     "prob": 0.731,
+     "start": "2027-01-02T02:40:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672621&selectionId=60427",
+     "sid": [
+      null,
+      "60427",
+      "36483908"
+     ]
     },
     {
-     "pick": "Longwood Lancers",
-     "event": "Longwood Lancers vs Charleston Southern Buccaneers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.524,
-     "prob": 0.624,
-     "start": "2027-01-01T22:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/event/35277676?outcomes=0ML87873706_1",
-     "sid": null
+     "pick": "Minnesota Wild",
+     "event": "Pittsburgh Penguins vs Minnesota Wild",
+     "sport": "NHL",
+     "odds": 1.43,
+     "prob": 0.68,
+     "start": "2027-01-01T23:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376287&selectionId=25604",
+     "sid": [
+      null,
+      "25604",
+      "36479807"
+     ]
     },
     {
      "pick": "New Jersey Devils",
      "event": "Anaheim Ducks vs New Jersey Devils",
      "sport": "NHL",
-     "odds": 1.676,
-     "prob": 0.569,
-     "start": "2027-01-01T21:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/event/35269760?outcomes=0ML87856112_3",
-     "sid": null
+     "odds": 1.67,
+     "prob": 0.57,
+     "start": "2027-01-01T21:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376308&selectionId=25586",
+     "sid": [
+      null,
+      "25586",
+      "36479811"
+     ]
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87873708_3+0ML87873703_1+0ML87873706_1+0ML87856112_3",
-   "alts": []
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637929883&selectionId[0]=692684&marketId[1]=42.637672621&selectionId[1]=60427&marketId[2]=42.637376287&selectionId[2]=25604&marketId[3]=42.637376308&selectionId[3]=25586",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.93,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87873708_3+0ML87859495_3+0ML87856108_3+0ML87856112_3"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.88,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=8ef77b2e-ea6a-463d-85ea-4cd1df42b08d&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=ad98ed1b-38a4-45cc-9216-b48414168cbe&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=44c811d7-4e54-4efe-9bc6-6076d4264a3b&odds_numerator[3]=2&odds_denominator[3]=1"
+    }
+   ]
+  },
+  {
+   "label": "Next safest 4x+",
+   "book": "FanDuel",
+   "odds": 4.01,
+   "prob": 0.2167,
+   "ev": -0.132,
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 6.76,
+   "legs": [
+    {
+     "pick": "Philadelphia 76ers",
+     "event": "Philadelphia 76ers @ Milwaukee Bucks",
+     "sport": "NBA",
+     "odds": 1.15,
+     "prob": 0.837,
+     "start": "2027-01-02T01:10:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672627&selectionId=40274538",
+     "sid": [
+      null,
+      "40274538",
+      "36483907"
+     ]
+    },
+    {
+     "pick": "Toronto Raptors",
+     "event": "Los Angeles Clippers @ Toronto Raptors",
+     "sport": "NBA",
+     "odds": 1.25,
+     "prob": 0.777,
+     "start": "2027-01-02T00:40:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672624&selectionId=237476",
+     "sid": [
+      null,
+      "237476",
+      "36483909"
+     ]
+    },
+    {
+     "pick": "Siena Saints",
+     "event": "Siena Saints vs Iona Gaels",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.3,
+     "prob": 0.762,
+     "start": "2027-01-01T20:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=276228",
+     "sid": [
+      null,
+      "276228",
+      "36488002"
+     ]
+    },
+    {
+     "pick": "Detroit Pistons",
+     "event": "Orlando Magic @ Detroit Pistons",
+     "sport": "NBA",
+     "odds": 1.41,
+     "prob": 0.692,
+     "start": "2027-01-02T00:40:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672630&selectionId=237474",
+     "sid": [
+      null,
+      "237474",
+      "36483906"
+     ]
+    },
+    {
+     "pick": "Longwood Lancers",
+     "event": "Longwood Lancers vs Charleston Southern Buccaneers",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.52,
+     "prob": 0.631,
+     "start": "2027-01-01T22:00:00+00:00",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930535&selectionId=5145589",
+     "sid": [
+      null,
+      "5145589",
+      "36488011"
+     ]
+    }
+   ],
+   "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637672627&selectionId[0]=40274538&marketId[1]=42.637672624&selectionId[1]=237476&marketId[2]=42.637929849&selectionId[2]=276228&marketId[3]=42.637672630&selectionId[3]=237474&marketId[4]=42.637930535&selectionId[4]=5145589",
+   "alts": [
+    {
+     "book": "DraftKings",
+     "odds": 3.99,
+     "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87859493_3+0ML87859492_1+0ML87873703_1+0ML87859491_1+0ML87873706_1"
+    },
+    {
+     "book": "theScore Bet",
+     "odds": 3.97,
+     "slip": "https://sportsbook.thescore.bet/?market_selection_id[0]=6c0ef180-eb0b-4d6a-a22b-5c1f917eeb77&odds_numerator[0]=2&odds_denominator[0]=1&market_selection_id[1]=b009cf62-aaba-4308-92b8-4547fdd4beaa&odds_numerator[1]=2&odds_denominator[1]=1&market_selection_id[2]=39cfe622-f78a-4f79-a376-6dcca00444f2&odds_numerator[2]=2&odds_denominator[2]=1&market_selection_id[3]=97066001-e44e-4a64-9748-c47b12c3b1aa&odds_numerator[3]=2&odds_denominator[3]=1&market_selection_id[4]=b06fffde-d02c-4e3b-b593-10a89cae02d1&odds_numerator[4]=2&odds_denominator[4]=1"
+    }
+   ]
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2027-01-01T23:46:49+00:00",
- "last_scan": "2027-01-01T22:25:13+00:00",
+ "updated": "2027-01-01T23:49:37+00:00",
+ "last_scan": "2027-01-01T23:49:37+00:00",
  "unit": 4.5,
  "bankroll": 218.62,
  "bank_start": 250.0,
@@ -164,64 +164,26 @@
    "pick": "Minnesota Wild",
    "book": "theScore Bet",
    "odds": 1.444,
-   "now_odds": 1.43,
+   "now_odds": null,
    "prob": 0.675,
    "edge": -0.0254,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.5,
-   "min_odds": 1.46,
+   "min_odds": 1.49,
    "start": "2027-01-01T23:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 4,
-   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2027-01-01T19:41:35+00:00",
-   "prices": {
-    "DraftKings": 1.43,
-    "FanDuel": 1.41,
-    "theScore Bet": 1.43
-   },
-   "links": {
-    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856108_3",
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376287&selectionId=25604",
-    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1"
-   },
-   "fair_odds": 1.46,
-   "now_edge": -0.0175,
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.444,
-    0.675
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.444,
-     0.675
-    ],
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.44,
-     0.6795
-    ],
-    [
-     "2027-01-01T20:27:40+00:00",
-     1.444,
-     0.674
-    ],
-    [
-     "2027-01-01T21:12:55+00:00",
-     1.435,
-     0.6769
-    ],
-    [
-     "2027-01-01T22:25:13+00:00",
-     1.43,
-     0.687
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.48,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -232,7 +194,7 @@
    "pick": "Detroit Pistons",
    "book": "FanDuel",
    "odds": 1.41,
-   "now_odds": 1.41,
+   "now_odds": 1.4,
    "prob": 0.6924,
    "edge": -0.0237,
    "units": 0.25,
@@ -247,7 +209,7 @@
    "flag": null,
    "posted_at": "2027-01-01T19:42:35+00:00",
    "prices": {
-    "FanDuel": 1.41,
+    "FanDuel": 1.39,
     "DraftKings": 1.39,
     "theScore Bet": 1.4
    },
@@ -257,7 +219,7 @@
     "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=97066001-e44e-4a64-9748-c47b12c3b1aa&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "fair_odds": 1.43,
-   "now_edge": -0.0162,
+   "now_edge": -0.0219,
    "open": [
     "2027-01-01T19:42:35+00:00",
     1.41,
@@ -273,6 +235,11 @@
      "2027-01-01T21:00:02+00:00",
      1.41,
      0.6978
+    ],
+    [
+     "2027-01-01T23:49:37+00:00",
+     1.4,
+     0.6986
     ]
    ],
    "injuries": [],
@@ -606,7 +573,7 @@
    "on": true
   }
  },
- "watching": 31,
+ "watching": 21,
  "history": [
   {
    "type": "lean",
@@ -5421,15 +5388,15 @@
     "edges": 6
    },
    {
-    "sport": "NBA",
-    "scans": 90,
-    "prices": 1060,
-    "edges": 0
-   },
-   {
     "sport": "SOCCER",
     "scans": 14,
     "prices": 87,
+    "edges": 0
+   },
+   {
+    "sport": "NBA",
+    "scans": 90,
+    "prices": 1048,
     "edges": 0
    },
    {
@@ -5673,8 +5640,8 @@
     "month": 0
    }
   ],
-  "checked": 1798846075.8406885,
-  "n_bets": 15
+  "checked": 1798847294.856963,
+  "n_bets": 14
  },
  "games": [
   {
@@ -5741,17 +5708,17 @@
    "start": "2027-01-02T00:00:00+00:00",
    "book": "DraftKings",
    "odds": 1.455,
-   "prob": 0.6623,
-   "edge": -0.0363,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "prob": 0.6737,
+   "edge": -0.0198,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.51,
    "tier": null,
-   "fair_odds": 1.51,
+   "fair_odds": 1.48,
    "why": [
-    "Sharp books give Soonwoo Kwon a 66% chance to win (Henrique Rocha 33%)."
+    "Sharp books give Soonwoo Kwon a 67% chance to win (Henrique Rocha 32%)."
    ],
    "injuries": [],
    "n_sharp": 1,
@@ -5759,7 +5726,7 @@
    "prices": {
     "DraftKings": 1.455,
     "FanDuel": 1.43,
-    "theScore Bet": 1.455
+    "theScore Bet": 1.435
    },
    "links": {},
    "open": [
@@ -5772,6 +5739,11 @@
      "2027-01-01T19:42:32+00:00",
      1.455,
      0.6623
+    ],
+    [
+     "2027-01-01T23:48:14+00:00",
+     1.455,
+     0.6737
     ]
    ],
    "lag": false
@@ -5783,16 +5755,16 @@
    "opp": "Marco Trungelliti",
    "start": "2027-01-02T00:00:00+00:00",
    "book": "DraftKings",
-   "odds": 1.461,
-   "prob": 0.6554,
-   "edge": -0.0425,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "odds": 1.493,
+   "prob": 0.6573,
+   "edge": -0.0186,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.55,
    "tier": null,
-   "fair_odds": 1.53,
+   "fair_odds": 1.52,
    "why": [
     "Sharp books give Max Purcell a 66% chance to win (Marco Trungelliti 34%)."
    ],
@@ -5800,9 +5772,9 @@
    "n_sharp": 1,
    "link": null,
    "prices": {
-    "DraftKings": 1.461,
+    "DraftKings": 1.493,
     "FanDuel": 1.43,
-    "theScore Bet": 1.417
+    "theScore Bet": 1.455
    },
    "links": {},
    "open": [
@@ -5815,6 +5787,11 @@
      "2027-01-01T19:42:32+00:00",
      1.461,
      0.6554
+    ],
+    [
+     "2027-01-01T23:48:14+00:00",
+     1.493,
+     0.6573
     ]
    ],
    "lag": false
@@ -5827,8 +5804,8 @@
    "start": "2027-01-02T00:00:00+00:00",
    "book": "DraftKings",
    "odds": 1.317,
-   "prob": 0.7263,
-   "edge": -0.0435,
+   "prob": 0.726,
+   "edge": -0.0439,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -5869,18 +5846,18 @@
    "opp": "Lizette Cabrera",
    "start": "2027-01-02T00:00:00+00:00",
    "book": "theScore Bet",
-   "odds": 1.08,
-   "prob": 0.8791,
-   "edge": -0.0505,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "odds": 1.091,
+   "prob": 0.8949,
+   "edge": -0.0237,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.1,
    "tier": null,
-   "fair_odds": 1.14,
+   "fair_odds": 1.12,
    "why": [
-    "Sharp books give Aliaksandra Sasnovich a 88% chance to win (Lizette Cabrera 10%)."
+    "Sharp books give Aliaksandra Sasnovich a 89% chance to win (Lizette Cabrera 8%)."
    ],
    "injuries": [],
    "n_sharp": 1,
@@ -5888,7 +5865,7 @@
    "prices": {
     "DraftKings": 1.072,
     "FanDuel": 1.07,
-    "theScore Bet": 1.08
+    "theScore Bet": 1.091
    },
    "links": {},
    "open": [
@@ -5901,6 +5878,11 @@
      "2027-01-01T19:42:32+00:00",
      1.08,
      0.8791
+    ],
+    [
+     "2027-01-01T23:48:14+00:00",
+     1.091,
+     0.8949
     ]
    ],
    "lag": false
@@ -5911,10 +5893,10 @@
    "pick": "Olivia Gadecki",
    "opp": "Noma Noha Akugue",
    "start": "2027-01-02T00:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.493,
-   "prob": 0.6515,
-   "edge": -0.0273,
+   "book": "theScore Bet",
+   "odds": 1.465,
+   "prob": 0.6537,
+   "edge": -0.0424,
    "value": "over",
    "value_txt": "Overpriced: the book is charging a lot here",
    "units": 0.0,
@@ -5929,8 +5911,8 @@
    "n_sharp": 1,
    "link": null,
    "prices": {
-    "DraftKings": 1.493,
-    "FanDuel": 1.45,
+    "DraftKings": 1.461,
+    "FanDuel": 1.44,
     "theScore Bet": 1.465
    },
    "links": {},
@@ -5944,6 +5926,11 @@
      "2027-01-01T19:42:32+00:00",
      1.493,
      0.6499
+    ],
+    [
+     "2027-01-01T23:48:14+00:00",
+     1.465,
+     0.6537
     ]
    ],
    "lag": false
@@ -5954,15 +5941,15 @@
    "pick": "Detroit Pistons",
    "opp": "Orlando Magic",
    "start": "2027-01-02T00:40:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.41,
-   "prob": 0.6978,
-   "edge": -0.0162,
+   "book": "theScore Bet",
+   "odds": 1.4,
+   "prob": 0.6986,
+   "edge": -0.0219,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.46,
+   "to_win": 0.45,
    "tier": "card",
    "fair_odds": 1.43,
    "why": [
@@ -5991,9 +5978,9 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672630&selectionId=237474",
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=97066001-e44e-4a64-9748-c47b12c3b1aa&odds_numerator[0]=2&odds_denominator[0]=1",
    "prices": {
-    "FanDuel": 1.41,
+    "FanDuel": 1.39,
     "DraftKings": 1.39,
     "theScore Bet": 1.4
    },
@@ -6017,6 +6004,11 @@
      "2027-01-01T21:00:02+00:00",
      1.41,
      0.6978
+    ],
+    [
+     "2027-01-01T23:49:37+00:00",
+     1.4,
+     0.6986
     ]
    ],
    "lag": false
@@ -6027,10 +6019,10 @@
    "pick": "Toronto Raptors",
    "opp": "Los Angeles Clippers",
    "start": "2027-01-02T00:40:00+00:00",
-   "book": "DraftKings",
+   "book": "FanDuel",
    "odds": 1.26,
-   "prob": 0.7753,
-   "edge": -0.0231,
+   "prob": 0.7752,
+   "edge": -0.0233,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -6054,9 +6046,9 @@
     }
    ],
    "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87859492_1",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672624&selectionId=237476",
    "prices": {
-    "FanDuel": 1.25,
+    "FanDuel": 1.26,
     "DraftKings": 1.26,
     "theScore Bet": 1.25
    },
@@ -6086,16 +6078,16 @@
    "opp": "Milwaukee Bucks",
    "start": "2027-01-02T01:10:00+00:00",
    "book": "DraftKings",
-   "odds": 1.18,
-   "prob": 0.8304,
-   "edge": -0.0201,
+   "odds": 1.19,
+   "prob": 0.8254,
+   "edge": -0.0178,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.2,
+   "to_win": 0.21,
    "tier": null,
-   "fair_odds": 1.2,
+   "fair_odds": 1.21,
    "why": [
     "Sharp books give Philadelphia 76ers a 83% chance to win (Milwaukee Bucks 15%).",
     "Philadelphia 76ers: 22-12, 11-6 on the road, 111.7 pts/game, top: Tyrese Maxey 24.8 PPG.",
@@ -6123,9 +6115,9 @@
    "n_sharp": 5,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87859493_3",
    "prices": {
-    "FanDuel": 1.17,
+    "FanDuel": 1.18,
     "theScore Bet": 1.17,
-    "DraftKings": 1.18
+    "DraftKings": 1.19
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672627&selectionId=40274538",
@@ -6147,6 +6139,11 @@
      "2027-01-01T21:00:02+00:00",
      1.18,
      0.8304
+    ],
+    [
+     "2027-01-01T23:49:37+00:00",
+     1.19,
+     0.8254
     ]
    ],
    "lag": false
@@ -6159,8 +6156,8 @@
    "start": "2027-01-02T01:40:00+00:00",
    "book": "FanDuel",
    "odds": 1.14,
-   "prob": 0.8588,
-   "edge": -0.021,
+   "prob": 0.8619,
+   "edge": -0.0175,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
@@ -6196,8 +6193,8 @@
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672633&selectionId=237488",
    "prices": {
     "FanDuel": 1.14,
-    "DraftKings": 1.14,
-    "theScore Bet": 1.12
+    "DraftKings": 1.13,
+    "theScore Bet": 1.11
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672633&selectionId=237488",
@@ -6230,18 +6227,18 @@
    "opp": "Utah Jazz",
    "start": "2027-01-02T02:40:00+00:00",
    "book": "DraftKings",
-   "odds": 1.34,
-   "prob": 0.7395,
-   "edge": -0.0091,
+   "odds": 1.31,
+   "prob": 0.7505,
+   "edge": -0.0168,
    "value": "slight",
    "value_txt": "A bit overpriced (books' cut)",
    "units": 0.25,
    "stake": 1.12,
-   "to_win": 0.38,
+   "to_win": 0.35,
    "tier": null,
-   "fair_odds": 1.35,
+   "fair_odds": 1.33,
    "why": [
-    "Sharp books give Boston Celtics a 74% chance to win (Utah Jazz 24%).",
+    "Sharp books give Boston Celtics a 75% chance to win (Utah Jazz 23%).",
     "Boston Celtics: 25-8, 11-6 on the road, 114.8 pts/game, top: Paul George 18.8 PPG.",
     "Utah Jazz: 9-25, 6-11 on the road, 111.7 pts/game, top: Keyonte George 20.2 PPG."
    ],
@@ -6267,9 +6264,9 @@
    "n_sharp": 5,
    "link": "https://sportsbook.draftkings.com/?outcomes=0ML87859495_3",
    "prices": {
-    "FanDuel": 1.31,
-    "DraftKings": 1.34,
-    "theScore Bet": 1.33
+    "FanDuel": 1.27,
+    "DraftKings": 1.31,
+    "theScore Bet": 1.29
    },
    "links": {
     "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637672621&selectionId=60427",
@@ -6291,6 +6288,11 @@
      "2027-01-01T21:00:02+00:00",
      1.34,
      0.7395
+    ],
+    [
+     "2027-01-01T23:49:37+00:00",
+     1.31,
+     0.7505
     ]
    ],
    "lag": false

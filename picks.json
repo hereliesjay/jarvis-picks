@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2027-01-01T21:46:44+00:00",
+ "updated": "2027-01-01T22:00:35+00:00",
  "last_scan": "2027-01-01T21:12:55+00:00",
  "unit": 4.5,
  "bankroll": 218.62,
@@ -112,7 +112,7 @@
    "to_win": 0.98,
    "min_odds": 1.9,
    "start": "2027-01-01T22:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
@@ -169,7 +169,7 @@
    "to_win": 0.61,
    "min_odds": 1.6,
    "start": "2027-01-01T22:00:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 4,
    "link": null,
@@ -5726,335 +5726,6 @@
  },
  "games": [
   {
-   "sport": "NBA",
-   "event": "Washington Wizards vs San Antonio Spurs",
-   "pick": "San Antonio Spurs",
-   "opp": "Washington Wizards",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.183,
-   "prob": 0.8164,
-   "edge": -0.0342,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.22,
-   "why": [
-    "Sharp books give San Antonio Spurs a 82% chance to win (Washington Wizards 16%).",
-    "San Antonio Spurs: 30-6, 17-2 on the road, 115.6 pts/game, top: Victor Wembanyama 31.7 PPG.",
-    "Washington Wizards: 12-22, 7-9 at home, 108.9 pts/game, top: Trae Young 17.4 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "San Antonio Spurs",
-     "list": [
-      "Julian Champagnie (F, Out)",
-      "Keldon Johnson (F, Out)",
-      "Stephon Castle (G, Out)",
-      "Jayden Quaintance (F, Out)"
-     ]
-    },
-    {
-     "team": "Washington Wizards",
-     "list": [
-      "Will Riley (G, Out)",
-      "Draymond Green (PF, Out)",
-      "Tristan Vukcevic (F, Out)",
-      "Kristaps Porzingis (C, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/event/35271285?outcomes=0ML87859490_3",
-   "prices": {
-    "FanDuel": 1.17,
-    "DraftKings": 1.183,
-    "theScore Bet": 1.154
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541494&selectionId=237471",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35271285?outcomes=0ML87859490_3"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.187,
-    0.8164
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.187,
-     0.8164
-    ],
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.19,
-     0.8254
-    ],
-    [
-     "2027-01-01T20:27:40+00:00",
-     1.187,
-     0.8152
-    ],
-    [
-     "2027-01-01T21:00:02+00:00",
-     1.18,
-     0.8266
-    ],
-    [
-     "2027-01-01T21:12:55+00:00",
-     1.183,
-     0.8164
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Belmont Bruins vs UIC Flames",
-   "pick": "UIC Flames",
-   "opp": "Belmont Bruins",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.87,
-   "prob": 0.5284,
-   "edge": -0.0119,
-   "value": "slight",
-   "value_txt": "A bit overpriced (books' cut)",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.89,
-   "why": [
-    "Sharp books give UIC Flames a 53% chance to win (Belmont Bruins 47%).",
-    "UIC Flames: 10-5, 2-2 on the road, 76.6 pts/game, top: Benny Gealer 14.5 PPG.",
-    "Belmont Bruins: 9-6, 6-1 at home, 70.8 pts/game, top: Jack Smiley 17.0 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
-   "prices": {
-    "FanDuel": 1.87,
-    "DraftKings": 1.82,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277677?outcomes=0ML87873707_3"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.87,
-    0.5291
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.87,
-     0.5291
-    ],
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.87,
-     0.5346
-    ],
-    [
-     "2027-01-01T21:12:55+00:00",
-     1.87,
-     0.5284
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "COLLEGE BASKETBALL",
-   "event": "Longwood Lancers vs Charleston Southern Buccaneers",
-   "pick": "Longwood Lancers",
-   "opp": "Charleston Southern Buccaneers",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.541,
-   "prob": 0.6251,
-   "edge": -0.0367,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.6,
-   "why": [
-    "Sharp books give Longwood Lancers a 63% chance to win (Charleston Southern Buccaneers 37%).",
-    "Longwood Lancers: 9-7, 8-0 at home, 83.9 pts/game, top: Jaylen Benard 15.4 PPG.",
-    "Charleston Southern Buccaneers: 7-9, 1-8 on the road, 79.6 pts/game, top: Anthony Ruffolo 21.5 PPG."
-   ],
-   "injuries": [],
-   "n_sharp": 4,
-   "link": null,
-   "prices": {
-    "FanDuel": 1.52,
-    "DraftKings": 1.524,
-    "theScore Bet": 1.541
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204708041&selectionId=5145589",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277676?outcomes=0ML87873706_1"
-   },
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.541,
-    0.6244
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.541,
-     0.6244
-    ],
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.54,
-     0.6314
-    ],
-    [
-     "2027-01-01T20:27:40+00:00",
-     1.541,
-     0.6244
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "TENNIS",
-   "event": "Guiomar Maristany Zuleta de Reales vs Elyse Tse (WTA Auckland, New Zealand Women Singles)",
-   "pick": "Guiomar Maristany Zuleta de Reales",
-   "opp": "Elyse Tse",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.059,
-   "prob": 0.9167,
-   "edge": -0.0292,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.09,
-   "why": [
-    "Sharp books give Guiomar Maristany Zuleta de Reales a 92% chance to win (Elyse Tse 6%)."
-   ],
-   "injuries": [],
-   "n_sharp": 1,
-   "link": null,
-   "prices": {
-    "DraftKings": 1.054,
-    "theScore Bet": 1.059
-   },
-   "links": {},
-   "open": [
-    "2027-01-01T19:42:32+00:00",
-    1.059,
-    0.9167
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:42:32+00:00",
-     1.059,
-     0.9167
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "TENNIS",
-   "event": "Anna-Lena Friedsam vs Anna Siskova (WTA Auckland, New Zealand Women Singles)",
-   "pick": "Anna Siskova",
-   "opp": "Anna-Lena Friedsam",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.68,
-   "prob": 0.5736,
-   "edge": -0.0363,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.74,
-   "why": [
-    "Sharp books give Anna Siskova a 57% chance to win (Anna-Lena Friedsam 43%)."
-   ],
-   "injuries": [],
-   "n_sharp": 1,
-   "link": null,
-   "prices": {
-    "DraftKings": 1.68,
-    "theScore Bet": 1.645
-   },
-   "links": {},
-   "open": [
-    "2027-01-01T19:42:32+00:00",
-    1.68,
-    0.5736
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:42:32+00:00",
-     1.68,
-     0.5736
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "TENNIS",
-   "event": "Mary Stoiana vs Ekaterine Gorgodze (WTA Auckland, New Zealand Women Singles)",
-   "pick": "Mary Stoiana",
-   "opp": "Ekaterine Gorgodze",
-   "start": "2027-01-01T22:00:00+00:00",
-   "book": "DraftKings",
-   "odds": 1.22,
-   "prob": 0.7747,
-   "edge": -0.0549,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.29,
-   "why": [
-    "Sharp books give Mary Stoiana a 77% chance to win (Ekaterine Gorgodze 20%)."
-   ],
-   "injuries": [],
-   "n_sharp": 1,
-   "link": null,
-   "prices": {
-    "DraftKings": 1.22,
-    "theScore Bet": 1.213
-   },
-   "links": {},
-   "open": [
-    "2027-01-01T19:42:32+00:00",
-    1.22,
-    0.7747
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:42:32+00:00",
-     1.22,
-     0.7747
-    ]
-   ],
-   "lag": false
-  },
-  {
    "sport": "NHL",
    "event": "Pittsburgh Penguins vs Minnesota Wild",
    "pick": "Minnesota Wild",
@@ -6926,13 +6597,37 @@
   {
    "label": "Safest 4x+",
    "book": "DraftKings",
-   "odds": 4.07,
-   "prob": 0.2183,
-   "ev": -0.1107,
+   "odds": 4.12,
+   "prob": 0.2149,
+   "ev": -0.1154,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 6.92,
+   "to_win": 7.01,
    "legs": [
+    {
+     "pick": "Fairfield Stags",
+     "event": "Rider Broncs vs Fairfield Stags",
+     "sport": "COLLEGE BASKETBALL",
+     "odds": 1.222,
+     "prob": 0.794,
+     "start": "2027-01-02T00:00:00+00:00",
+     "link": "https://sportsbook.draftkings.com/event/35277678?outcomes=0ML87873708_3",
+     "sid": null
+    },
+    {
+     "pick": "Toronto Raptors",
+     "event": "Los Angeles Clippers @ Toronto Raptors",
+     "sport": "NBA",
+     "odds": 1.26,
+     "prob": 0.775,
+     "start": "2027-01-02T00:40:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87859492_1",
+     "sid": [
+      null,
+      "0ML87859492_1",
+      "35271287"
+     ]
+    },
     {
      "pick": "Boston Celtics",
      "event": "Boston Celtics @ Utah Jazz",
@@ -6970,26 +6665,10 @@
      "start": "2027-01-01T23:00:00+00:00",
      "link": "https://sportsbook.draftkings.com/event/35269762?outcomes=0ML87856108_3",
      "sid": null
-    },
-    {
-     "pick": "Longwood Lancers",
-     "event": "Longwood Lancers vs Charleston Southern Buccaneers",
-     "sport": "COLLEGE BASKETBALL",
-     "odds": 1.524,
-     "prob": 0.625,
-     "start": "2027-01-01T22:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/event/35277676?outcomes=0ML87873706_1",
-     "sid": null
     }
    ],
-   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87859495_3+0ML87859491_1+0ML87856108_3+0ML87873706_1",
-   "alts": [
-    {
-     "book": "FanDuel",
-     "odds": 3.96,
-     "slip": "https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.637672621&selectionId[0]=60427&marketId[1]=42.637672630&selectionId[1]=237474&marketId[2]=734.204362062&selectionId[2]=25604&marketId[3]=734.204708041&selectionId[3]=5145589"
-    }
-   ]
+   "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87873708_3+0ML87859492_1+0ML87859495_3+0ML87859491_1+0ML87856108_3",
+   "alts": []
   }
  ]
 }

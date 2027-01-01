@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2027-01-01T22:06:05+00:00",
- "last_scan": "2027-01-01T21:12:55+00:00",
+ "updated": "2027-01-01T22:25:13+00:00",
+ "last_scan": "2027-01-01T22:25:13+00:00",
  "unit": 4.5,
  "bankroll": 218.62,
  "bank_start": 250.0,
@@ -104,7 +104,7 @@
    "pick": "UIC Flames",
    "book": "FanDuel",
    "odds": 1.87,
-   "now_odds": 1.87,
+   "now_odds": null,
    "prob": 0.5291,
    "edge": -0.0106,
    "units": 0.25,
@@ -114,43 +114,16 @@
    "start": "2027-01-01T22:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
+   "n_sharp": null,
+   "link": null,
    "flag": null,
    "posted_at": "2027-01-01T19:41:35+00:00",
-   "prices": {
-    "FanDuel": 1.87,
-    "DraftKings": 1.82,
-    "theScore Bet": 1.8
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204707749&selectionId=42324447",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277677?outcomes=0ML87873707_3"
-   },
+   "prices": {},
+   "links": {},
    "fair_odds": 1.89,
-   "now_edge": -0.0119,
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.87,
-    0.5291
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.87,
-     0.5291
-    ],
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.87,
-     0.5346
-    ],
-    [
-     "2027-01-01T21:12:55+00:00",
-     1.87,
-     0.5284
-    ]
-   ],
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -161,53 +134,26 @@
    "pick": "Longwood Lancers",
    "book": "theScore Bet",
    "odds": 1.54,
-   "now_odds": 1.541,
+   "now_odds": null,
    "prob": 0.6314,
    "edge": -0.0277,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.61,
-   "min_odds": 1.6,
+   "min_odds": 1.59,
    "start": "2027-01-01T22:00:00+00:00",
    "started": true,
    "status": "open",
-   "n_sharp": 4,
+   "n_sharp": null,
    "link": null,
    "flag": null,
    "posted_at": "2027-01-01T19:42:35+00:00",
-   "prices": {
-    "FanDuel": 1.52,
-    "DraftKings": 1.524,
-    "theScore Bet": 1.541
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204708041&selectionId=5145589",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35277676?outcomes=0ML87873706_1"
-   },
-   "fair_odds": 1.6,
-   "now_edge": -0.0367,
-   "open": [
-    "2027-01-01T19:41:34+00:00",
-    1.541,
-    0.6244
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:41:34+00:00",
-     1.541,
-     0.6244
-    ],
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.54,
-     0.6314
-    ],
-    [
-     "2027-01-01T20:27:40+00:00",
-     1.541,
-     0.6244
-    ]
-   ],
+   "prices": {},
+   "links": {},
+   "fair_odds": 1.58,
+   "now_edge": null,
+   "open": null,
+   "hist": [],
    "injuries": [],
    "lag": false
   },
@@ -218,31 +164,32 @@
    "pick": "Minnesota Wild",
    "book": "theScore Bet",
    "odds": 1.444,
-   "now_odds": 1.435,
+   "now_odds": 1.43,
    "prob": 0.675,
    "edge": -0.0254,
    "units": 0.25,
    "stake": 1.12,
    "to_win": 0.5,
-   "min_odds": 1.48,
+   "min_odds": 1.46,
    "start": "2027-01-01T23:00:00+00:00",
    "started": false,
    "status": "open",
-   "n_sharp": 5,
-   "link": null,
+   "n_sharp": 4,
+   "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1",
    "flag": null,
    "posted_at": "2027-01-01T19:41:35+00:00",
    "prices": {
+    "DraftKings": 1.43,
     "FanDuel": 1.41,
-    "DraftKings": 1.435,
-    "theScore Bet": 1.435
+    "theScore Bet": 1.43
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362062&selectionId=25604",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269762?outcomes=0ML87856108_3"
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856108_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376287&selectionId=25604",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1"
    },
-   "fair_odds": 1.48,
-   "now_edge": -0.0287,
+   "fair_odds": 1.46,
+   "now_edge": -0.0175,
    "open": [
     "2027-01-01T19:41:34+00:00",
     1.444,
@@ -268,6 +215,11 @@
      "2027-01-01T21:12:55+00:00",
      1.435,
      0.6769
+    ],
+    [
+     "2027-01-01T22:25:13+00:00",
+     1.43,
+     0.687
     ]
    ],
    "injuries": [],
@@ -654,7 +606,7 @@
    "on": true
   }
  },
- "watching": 43,
+ "watching": 31,
  "history": [
   {
    "type": "lean",
@@ -5469,12 +5421,6 @@
     "edges": 6
    },
    {
-    "sport": "NHL",
-    "scans": 83,
-    "prices": 992,
-    "edges": 0
-   },
-   {
     "sport": "NBA",
     "scans": 90,
     "prices": 1060,
@@ -5484,6 +5430,12 @@
     "sport": "SOCCER",
     "scans": 14,
     "prices": 87,
+    "edges": 0
+   },
+   {
+    "sport": "NHL",
+    "scans": 83,
+    "prices": 988,
     "edges": 0
    },
    {
@@ -5758,20 +5710,20 @@
    "event": "Pittsburgh Penguins vs Minnesota Wild",
    "pick": "Minnesota Wild",
    "opp": "Pittsburgh Penguins",
-   "start": "2027-01-01T23:00:00+00:00",
+   "start": "2027-01-01T23:10:00+00:00",
    "book": "DraftKings",
-   "odds": 1.435,
-   "prob": 0.6769,
-   "edge": -0.0287,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
+   "odds": 1.43,
+   "prob": 0.687,
+   "edge": -0.0175,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.48,
    "tier": "card",
-   "fair_odds": 1.48,
+   "fair_odds": 1.46,
    "why": [
-    "Sharp books give Minnesota Wild a 68% chance to win (Pittsburgh Penguins 32%).",
+    "Sharp books give Minnesota Wild a 69% chance to win (Pittsburgh Penguins 30%).",
     "Minnesota Wild: 25-9-7, 11-4-4 at home, top: Kirill Kaprizov 23 Goals.",
     "Pittsburgh Penguins: 15-22-3, 9-10-2 at home, top: Sidney Crosby 14 Goals."
    ],
@@ -5793,16 +5745,17 @@
      ]
     }
    ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.draftkings.com/event/35269762?outcomes=0ML87856108_3",
+   "n_sharp": 4,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856108_3",
    "prices": {
+    "DraftKings": 1.43,
     "FanDuel": 1.41,
-    "DraftKings": 1.435,
-    "theScore Bet": 1.435
+    "theScore Bet": 1.43
    },
    "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204362062&selectionId=25604",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35269762?outcomes=0ML87856108_3"
+    "DraftKings": "https://sportsbook.draftkings.com/?outcomes=0ML87856108_3",
+    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637376287&selectionId=25604",
+    "theScore Bet": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce24d045-90d6-4844-8572-b656b6f8ea8d&odds_numerator[0]=2&odds_denominator[0]=1"
    },
    "open": [
     "2027-01-01T19:41:34+00:00",
@@ -5829,6 +5782,11 @@
      "2027-01-01T21:12:55+00:00",
      1.435,
      0.6769
+    ],
+    [
+     "2027-01-01T22:25:13+00:00",
+     1.43,
+     0.687
     ]
    ],
    "lag": false
@@ -6625,12 +6583,12 @@
   {
    "label": "Safest 4x+",
    "book": "DraftKings",
-   "odds": 4.12,
-   "prob": 0.2149,
-   "ev": -0.1154,
+   "odds": 4.1,
+   "prob": 0.2182,
+   "ev": -0.1053,
    "units": 0.5,
    "stake": 2.25,
-   "to_win": 7.01,
+   "to_win": 6.98,
    "legs": [
     {
      "pick": "Fairfield Stags",
@@ -6688,11 +6646,15 @@
      "pick": "Minnesota Wild",
      "event": "Pittsburgh Penguins vs Minnesota Wild",
      "sport": "NHL",
-     "odds": 1.435,
-     "prob": 0.677,
-     "start": "2027-01-01T23:00:00+00:00",
-     "link": "https://sportsbook.draftkings.com/event/35269762?outcomes=0ML87856108_3",
-     "sid": null
+     "odds": 1.43,
+     "prob": 0.687,
+     "start": "2027-01-01T23:10:00+00:00",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0ML87856108_3",
+     "sid": [
+      null,
+      "0ML87856108_3",
+      "35269762"
+     ]
     }
    ],
    "slip": "https://sportsbook.draftkings.com/?outcomes=0ML87873708_3+0ML87859492_1+0ML87859495_3+0ML87859491_1+0ML87856108_3",

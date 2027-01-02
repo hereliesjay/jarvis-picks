@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2027-01-02T00:31:29+00:00",
+ "updated": "2027-01-02T00:40:33+00:00",
  "last_scan": "2027-01-02T00:16:00+00:00",
  "unit": 4.5,
  "bankroll": 218.62,
@@ -202,7 +202,7 @@
    "to_win": 0.46,
    "min_odds": 1.45,
    "start": "2027-01-02T00:40:00+00:00",
-   "started": false,
+   "started": true,
    "status": "open",
    "n_sharp": 5,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541525&selectionId=237474",
@@ -5643,68 +5643,6 @@
   "n_bets": 7
  },
  "games": [
-  {
-   "sport": "NBA",
-   "event": "Los Angeles Clippers @ Toronto Raptors",
-   "pick": "Toronto Raptors",
-   "opp": "Los Angeles Clippers",
-   "start": "2027-01-02T00:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 1.26,
-   "prob": 0.7626,
-   "edge": -0.0391,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 1.31,
-   "why": [
-    "Sharp books give Toronto Raptors a 76% chance to win (Los Angeles Clippers 20%).",
-    "Toronto Raptors: 14-19, 9-8 at home, 110.4 pts/game, top: RJ Barrett 20.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Toronto Raptors",
-     "list": [
-      "Jakob Poeltl (C, Out)",
-      "Scottie Barnes (F, Out)",
-      "Trayce Jackson-Davis (F, Out)",
-      "Kawhi Leonard (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541555&selectionId=237476",
-   "prices": {
-    "FanDuel": 1.26,
-    "DraftKings": 1.255,
-    "theScore Bet": 1.25
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541555&selectionId=237476",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35271287?outcomes=0ML87859492_1"
-   },
-   "open": [
-    "2027-01-01T19:42:35+00:00",
-    1.26,
-    0.7771
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.26,
-     0.7771
-    ],
-    [
-     "2027-01-02T00:16:00+00:00",
-     1.26,
-     0.7626
-    ]
-   ],
-   "lag": false
-  },
   {
    "sport": "NBA",
    "event": "Philadelphia 76ers @ Milwaukee Bucks",

@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2027-01-02T03:46:39+00:00",
- "last_scan": "2027-01-02T01:49:04+00:00",
+ "updated": "2027-01-02T03:49:38+00:00",
+ "last_scan": "2027-01-02T03:49:38+00:00",
  "unit": 4.5,
  "bankroll": 219.13,
  "bank_start": 250.0,
@@ -216,6 +216,50 @@
    "hist": [],
    "injuries": [],
    "lag": false
+  },
+  {
+   "tier": "lean",
+   "sport": "TENNIS",
+   "event": "Flavio Cobolli vs Holger Rune (United Cup)",
+   "pick": "Holger Rune",
+   "book": "FanDuel",
+   "odds": 1.74,
+   "now_odds": 1.74,
+   "prob": 0.5805,
+   "edge": 0.01,
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.83,
+   "min_odds": 1.73,
+   "start": "2027-01-02T04:00:00+00:00",
+   "started": false,
+   "status": "open",
+   "n_sharp": 1,
+   "link": null,
+   "flag": null,
+   "posted_at": "2027-01-02T03:49:38+00:00",
+   "prices": {
+    "DraftKings": 1.637,
+    "FanDuel": 1.74,
+    "theScore Bet": 1.667
+   },
+   "links": {},
+   "fair_odds": 1.72,
+   "now_edge": 0.01,
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.74,
+    0.5805
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.74,
+     0.5805
+    ]
+   ],
+   "injuries": [],
+   "lag": false
   }
  ],
  "parlays": [],
@@ -224,7 +268,7 @@
    "won": 50,
    "lost": 37,
    "push": 0,
-   "open": 11,
+   "open": 12,
    "units": -2.49,
    "dollars": -11.19,
    "clv": -0.0027,
@@ -545,7 +589,7 @@
    "on": true
   }
  },
- "watching": 18,
+ "watching": 27,
  "history": [
   {
    "type": "lean",
@@ -5348,6 +5392,20 @@
    "profit_u": 0.102,
    "clv": -0.0014,
    "start": "2027-01-02T00:40:00+00:00"
+  },
+  {
+   "type": "lean",
+   "sport": "TENNIS",
+   "pick": "Holger Rune",
+   "event": "Flavio Cobolli vs Holger Rune (United Cup)",
+   "book": "FanDuel",
+   "odds": 1.74,
+   "units": 0.25,
+   "edge": 0.01,
+   "status": "open",
+   "profit_u": 0.0,
+   "clv": null,
+   "start": "2027-01-02T04:00:00+00:00"
   }
  ],
  "arbs": [],
@@ -5615,6 +5673,614 @@
   "checked": 1798860851.180026,
   "n_bets": 9
  },
- "games": [],
+ "games": [
+  {
+   "sport": "TENNIS",
+   "event": "Justina Mikulskyte vs Emiliana Arango (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Emiliana Arango",
+   "opp": "Justina Mikulskyte",
+   "start": "2027-01-02T03:50:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.244,
+   "prob": 0.7734,
+   "edge": -0.0379,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.29,
+   "why": [
+    "Sharp books give Emiliana Arango a 77% chance to win (Justina Mikulskyte 21%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.218,
+    "FanDuel": 1.21,
+    "theScore Bet": 1.244
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.244,
+    0.7734
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.244,
+     0.7734
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Dane Sweeny vs Lloyd Harris (ATP Brisbane, Australia Men Singles)",
+   "pick": "Lloyd Harris",
+   "opp": "Dane Sweeny",
+   "start": "2027-01-02T03:50:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.5,
+   "prob": 0.6436,
+   "edge": -0.0346,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.55,
+   "why": [
+    "Sharp books give Lloyd Harris a 64% chance to win (Dane Sweeny 35%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.5,
+    "FanDuel": 1.45,
+    "theScore Bet": 1.465
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.5,
+    0.6436
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.5,
+     0.6436
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Shuai Zhang vs Elizara Yaneva (WTA Brisbane, Australia Women Singles)",
+   "pick": "Shuai Zhang",
+   "opp": "Elizara Yaneva",
+   "start": "2027-01-02T03:50:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.465,
+   "prob": 0.6562,
+   "edge": -0.0387,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.52,
+   "why": [
+    "Sharp books give Shuai Zhang a 66% chance to win (Elizara Yaneva 34%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.457,
+    "FanDuel": 1.45,
+    "theScore Bet": 1.465
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.465,
+    0.6562
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.465,
+     0.6562
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Maria Timofeeva vs Jil Teichmann (WTA Brisbane, Australia Women Singles)",
+   "pick": "Maria Timofeeva",
+   "opp": "Jil Teichmann",
+   "start": "2027-01-02T03:50:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.55,
+   "prob": 0.6102,
+   "edge": -0.0542,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.64,
+   "why": [
+    "Sharp books give Maria Timofeeva a 61% chance to win (Jil Teichmann 39%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.538,
+    "FanDuel": 1.55,
+    "theScore Bet": 1.541
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.55,
+    0.6102
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.55,
+     0.6102
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Titouan Droguet vs Philip Sekulic (ATP Brisbane, Australia Men Singles)",
+   "pick": "Titouan Droguet",
+   "opp": "Philip Sekulic",
+   "start": "2027-01-02T04:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.274,
+   "prob": 0.7669,
+   "edge": -0.0229,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.31,
+   "tier": null,
+   "fair_odds": 1.3,
+   "why": [
+    "Sharp books give Titouan Droguet a 77% chance to win (Philip Sekulic 21%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.258,
+    "FanDuel": 1.24,
+    "theScore Bet": 1.274
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.274,
+    0.7669
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.274,
+     0.7669
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Flavio Cobolli vs Holger Rune (United Cup)",
+   "pick": "Holger Rune",
+   "opp": "Flavio Cobolli",
+   "start": "2027-01-02T04:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.74,
+   "prob": 0.5805,
+   "edge": 0.01,
+   "value": "fair",
+   "value_txt": "Fair price",
+   "units": 0.5,
+   "stake": 2.25,
+   "to_win": 1.67,
+   "tier": "lean",
+   "fair_odds": 1.72,
+   "why": [
+    "Sharp books give Holger Rune a 58% chance to win (Flavio Cobolli 42%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.637,
+    "FanDuel": 1.74,
+    "theScore Bet": 1.667
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.74,
+    0.5805
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.74,
+     0.5805
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Aidan Mayo vs Benjamin Bonzi (ATP Brisbane, Australia Men Singles)",
+   "pick": "Benjamin Bonzi",
+   "opp": "Aidan Mayo",
+   "start": "2027-01-02T04:10:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.42,
+   "prob": 0.6647,
+   "edge": -0.0562,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.5,
+   "why": [
+    "Sharp books give Benjamin Bonzi a 66% chance to win (Aidan Mayo 33%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.403,
+    "FanDuel": 1.42,
+    "theScore Bet": 1.417
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.42,
+    0.6647
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.42,
+     0.6647
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Sho Shimabukuro vs Nishesh Basavareddy (ATP Brisbane, Australia Men Singles)",
+   "pick": "Nishesh Basavareddy",
+   "opp": "Sho Shimabukuro",
+   "start": "2027-01-02T05:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.31,
+   "prob": 0.7433,
+   "edge": -0.0263,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.35,
+   "why": [
+    "Sharp books give Nishesh Basavareddy a 74% chance to win (Sho Shimabukuro 24%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.273,
+    "FanDuel": 1.31,
+    "theScore Bet": 1.274
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.31,
+    0.7433
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.31,
+     0.7433
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Ethan Quinn vs Casey Hoole (ATP Brisbane, Australia Men Singles)",
+   "pick": "Ethan Quinn",
+   "opp": "Casey Hoole",
+   "start": "2027-01-02T05:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.357,
+   "prob": 0.729,
+   "edge": -0.0108,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.4,
+   "tier": null,
+   "fair_odds": 1.37,
+   "why": [
+    "Sharp books give Ethan Quinn a 73% chance to win (Casey Hoole 26%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.321,
+    "FanDuel": 1.34,
+    "theScore Bet": 1.357
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.357,
+    0.729
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.357,
+     0.729
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Ekaterina Yashina vs Sahaja Yamalapalli (Pune)",
+   "pick": "Sahaja Yamalapalli",
+   "opp": "Ekaterina Yashina",
+   "start": "2027-01-02T05:00:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.1,
+   "prob": 0.8693,
+   "edge": -0.0438,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.15,
+   "why": [
+    "Sharp books give Sahaja Yamalapalli a 87% chance to win (Ekaterina Yashina 11%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.05,
+    "FanDuel": 1.1,
+    "theScore Bet": 1.071
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.1,
+    0.8693
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.1,
+     0.8693
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Borna Gojo vs Otto Virtanen (ATP Brisbane, Australia Men Singles)",
+   "pick": "Otto Virtanen",
+   "opp": "Borna Gojo",
+   "start": "2027-01-02T05:20:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.68,
+   "prob": 0.5771,
+   "edge": -0.0305,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.73,
+   "why": [
+    "Sharp books give Otto Virtanen a 58% chance to win (Borna Gojo 42%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.68,
+    "FanDuel": 1.66,
+    "theScore Bet": 1.667
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.68,
+    0.5771
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.68,
+     0.5771
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Pellegrino A / Moratelli A vs Rune H / Tauson C (United Cup)",
+   "pick": "Rune H / Tauson C",
+   "opp": "Pellegrino A / Moratelli A",
+   "start": "2027-01-02T05:30:00+00:00",
+   "book": "FanDuel",
+   "odds": 1.67,
+   "prob": 0.5887,
+   "edge": -0.0169,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.75,
+   "tier": null,
+   "fair_odds": 1.7,
+   "why": [
+    "Sharp books give Rune H / Tauson C a 59% chance to win (Pellegrino A / Moratelli A 41%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.633,
+    "FanDuel": 1.67,
+    "theScore Bet": 1.645
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    1.67,
+    0.5887
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.67,
+     0.5887
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Linda Noskova vs Maria Sakkari (United Cup)",
+   "pick": "Maria Sakkari",
+   "opp": "Linda Noskova",
+   "start": "2027-01-02T06:30:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.213,
+   "prob": 0.7928,
+   "edge": -0.0383,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.26,
+   "why": [
+    "Sharp books give Maria Sakkari a 79% chance to win (Linda Noskova 68%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.204,
+    "FanDuel": 1.21,
+    "theScore Bet": 1.213
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    2.88,
+    0.3165
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     2.88,
+     0.3165
+    ],
+    [
+     "2027-01-02T03:49:38+00:00",
+     1.213,
+     0.7928
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Laura Samson vs Maria Sakkari (United Cup)",
+   "pick": "Laura Samson",
+   "opp": "vs Maria Sakkari (United Cup)",
+   "start": "2027-01-02T06:30:00+00:00",
+   "book": "DraftKings",
+   "odds": 4.6,
+   "prob": 0.1851,
+   "edge": -0.1485,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 5.4,
+   "why": [
+    "Sharp books give Laura Samson a 19% chance to win."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 4.6,
+    "FanDuel": 4.5,
+    "theScore Bet": 4.25
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T03:49:38+00:00",
+    4.6,
+    0.1851
+   ],
+   "hist": [
+    [
+     "2027-01-02T03:49:38+00:00",
+     4.6,
+     0.1851
+    ]
+   ],
+   "lag": false
+  }
+ ],
  "big_parlays": []
 }

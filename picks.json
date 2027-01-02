@@ -1,7 +1,7 @@
 {
  "version": 25,
- "updated": "2027-01-02T01:47:13+00:00",
- "last_scan": "2027-01-02T01:47:13+00:00",
+ "updated": "2027-01-02T01:50:05+00:00",
+ "last_scan": "2027-01-02T01:49:04+00:00",
  "unit": 4.5,
  "bankroll": 218.62,
  "bank_start": 250.0,
@@ -545,7 +545,7 @@
    "on": true
   }
  },
- "watching": 2,
+ "watching": 18,
  "history": [
   {
    "type": "lean",
@@ -5617,6 +5617,307 @@
  },
  "games": [
   {
+   "sport": "TENNIS",
+   "event": "Jacob Fearnley vs Alexandre Muller (ATP Brisbane, Australia Men Singles)",
+   "pick": "Jacob Fearnley",
+   "opp": "Alexandre Muller",
+   "start": "2027-01-02T02:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.361,
+   "prob": 0.7117,
+   "edge": -0.0314,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.41,
+   "why": [
+    "Sharp books give Jacob Fearnley a 71% chance to win (Alexandre Muller 28%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.361,
+    "FanDuel": 1.29,
+    "theScore Bet": 1.317
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.361,
+    0.7117
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.361,
+     0.7117
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Cruz Hewitt vs Yunchaokete Bu (ATP Brisbane, Australia Men Singles)",
+   "pick": "Yunchaokete Bu",
+   "opp": "Cruz Hewitt",
+   "start": "2027-01-02T02:00:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.303,
+   "prob": 0.7305,
+   "edge": -0.0481,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.37,
+   "why": [
+    "Sharp books give Yunchaokete Bu a 73% chance to win (Cruz Hewitt 25%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.299,
+    "FanDuel": 1.29,
+    "theScore Bet": 1.303
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.303,
+    0.7305
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.303,
+     0.7305
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Zachary Svajda vs Grigor Dimitrov (ATP Brisbane, Australia Men Singles)",
+   "pick": "Grigor Dimitrov",
+   "opp": "Zachary Svajda",
+   "start": "2027-01-02T02:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.763,
+   "prob": 0.5471,
+   "edge": -0.0354,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.83,
+   "why": [
+    "Sharp books give Grigor Dimitrov a 55% chance to win (Zachary Svajda 45%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.763,
+    "FanDuel": 1.74,
+    "theScore Bet": 1.741
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.763,
+    0.5471
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.763,
+     0.5471
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Rebecca Sramkova vs Lucia Bronzetti (WTA Brisbane, Australia Women Singles)",
+   "pick": "Rebecca Sramkova",
+   "opp": "Lucia Bronzetti",
+   "start": "2027-01-02T02:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.513,
+   "prob": 0.6562,
+   "edge": -0.0072,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.58,
+   "tier": null,
+   "fair_odds": 1.52,
+   "why": [
+    "Sharp books give Rebecca Sramkova a 66% chance to win (Lucia Bronzetti 34%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.513,
+    "FanDuel": 1.48,
+    "theScore Bet": 1.5
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.513,
+    0.6562
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.513,
+     0.6562
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Elisabetta Cocciaretto vs Clara Tauson (United Cup)",
+   "pick": "Clara Tauson",
+   "opp": "Elisabetta Cocciaretto",
+   "start": "2027-01-02T02:00:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.562,
+   "prob": 0.6262,
+   "edge": -0.0219,
+   "value": "slight",
+   "value_txt": "A bit overpriced (books' cut)",
+   "units": 0.25,
+   "stake": 1.12,
+   "to_win": 0.63,
+   "tier": null,
+   "fair_odds": 1.6,
+   "why": [
+    "Sharp books give Clara Tauson a 63% chance to win (Elisabetta Cocciaretto 37%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.562,
+    "FanDuel": 1.56,
+    "theScore Bet": 1.541
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.562,
+    0.6262
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.562,
+     0.6262
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Aishi Das vs Gabriela Knutson (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Gabriela Knutson",
+   "opp": "Aishi Das",
+   "start": "2027-01-02T02:10:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.118,
+   "prob": 0.8444,
+   "edge": -0.056,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.18,
+   "why": [
+    "Sharp books give Gabriela Knutson a 84% chance to win (Aishi Das 13%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.118,
+    "FanDuel": 1.1,
+    "theScore Bet": 1.118
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.118,
+    0.8444
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.118,
+     0.8444
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Lisa Pigato vs Sara Sorribes Tormo (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Sara Sorribes Tormo",
+   "opp": "Lisa Pigato",
+   "start": "2027-01-02T02:15:00+00:00",
+   "book": "DraftKings",
+   "odds": 1.855,
+   "prob": 0.5044,
+   "edge": -0.0643,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.98,
+   "why": [
+    "Sharp books give Sara Sorribes Tormo a 50% chance to win (Lisa Pigato 50%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.855,
+    "FanDuel": 1.82,
+    "theScore Bet": 1.8
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.855,
+    0.5044
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.855,
+     0.5044
+    ]
+   ],
+   "lag": false
+  },
+  {
    "sport": "NBA",
    "event": "Boston Celtics @ Utah Jazz",
    "pick": "Boston Celtics",
@@ -5698,6 +5999,49 @@
      "2027-01-02T01:01:47+00:00",
      1.298,
      0.744
+    ]
+   ],
+   "lag": false
+  },
+  {
+   "sport": "TENNIS",
+   "event": "Justina Mikulskyte vs Emiliana Arango (WTA Auckland, New Zealand Women Singles)",
+   "pick": "Emiliana Arango",
+   "opp": "Justina Mikulskyte",
+   "start": "2027-01-02T02:40:00+00:00",
+   "book": "theScore Bet",
+   "odds": 1.244,
+   "prob": 0.7734,
+   "edge": -0.0379,
+   "value": "over",
+   "value_txt": "Overpriced: the book is charging a lot here",
+   "units": 0.0,
+   "stake": 0.0,
+   "to_win": 0.0,
+   "tier": null,
+   "fair_odds": 1.29,
+   "why": [
+    "Sharp books give Emiliana Arango a 77% chance to win (Justina Mikulskyte 21%)."
+   ],
+   "injuries": [],
+   "n_sharp": 1,
+   "link": null,
+   "prices": {
+    "DraftKings": 1.227,
+    "FanDuel": 1.22,
+    "theScore Bet": 1.244
+   },
+   "links": {},
+   "open": [
+    "2027-01-02T01:49:04+00:00",
+    1.244,
+    0.7734
+   ],
+   "hist": [
+    [
+     "2027-01-02T01:49:04+00:00",
+     1.244,
+     0.7734
     ]
    ],
    "lag": false

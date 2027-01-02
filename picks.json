@@ -1,6 +1,6 @@
 {
  "version": 25,
- "updated": "2027-01-02T00:29:26+00:00",
+ "updated": "2027-01-02T00:31:29+00:00",
  "last_scan": "2027-01-02T00:16:00+00:00",
  "unit": 4.5,
  "bankroll": 218.62,
@@ -5645,83 +5645,6 @@
  "games": [
   {
    "sport": "NBA",
-   "event": "Orlando Magic @ Detroit Pistons",
-   "pick": "Detroit Pistons",
-   "opp": "Orlando Magic",
-   "start": "2027-01-02T00:30:00+00:00",
-   "book": "theScore Bet",
-   "odds": 1.4,
-   "prob": 0.6943,
-   "edge": -0.0279,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": "card",
-   "fair_odds": 1.44,
-   "why": [
-    "Sharp books give Detroit Pistons a 69% chance to win (Orlando Magic 30%).",
-    "Detroit Pistons: 20-13, 9-7 at home, 111.3 pts/game, top: Duncan Robinson 15.1 PPG.",
-    "Orlando Magic: 18-15, 13-6 on the road, 109.1 pts/game, top: Desmond Bane 19.3 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "Detroit Pistons",
-     "list": [
-      "Ugonna Onyenso (C, day-to-day)",
-      "John Collins (F, Out)",
-      "Taurean Prince (F, Out)",
-      "Cade Cunningham (G, Out)"
-     ]
-    },
-    {
-     "team": "Orlando Magic",
-     "list": [
-      "Franz Wagner (F, Out)",
-      "Noah Penda (F, Out)",
-      "Jonathan Isaac (F, Out)",
-      "Paolo Banchero (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": null,
-   "prices": {
-    "FanDuel": 1.39,
-    "DraftKings": 1.386,
-    "theScore Bet": 1.4
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541525&selectionId=237474",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35271286?outcomes=0ML87859491_1"
-   },
-   "open": [
-    "2027-01-01T19:42:35+00:00",
-    1.41,
-    0.6924
-   ],
-   "hist": [
-    [
-     "2027-01-01T19:42:35+00:00",
-     1.41,
-     0.6924
-    ],
-    [
-     "2027-01-01T21:00:02+00:00",
-     1.41,
-     0.6978
-    ],
-    [
-     "2027-01-01T23:49:37+00:00",
-     1.4,
-     0.6986
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
    "event": "Los Angeles Clippers @ Toronto Raptors",
    "pick": "Toronto Raptors",
    "opp": "Los Angeles Clippers",
@@ -5778,73 +5701,6 @@
      "2027-01-02T00:16:00+00:00",
      1.26,
      0.7626
-    ]
-   ],
-   "lag": false
-  },
-  {
-   "sport": "NBA",
-   "event": "Toronto Raptors vs LA Clippers",
-   "pick": "LA Clippers",
-   "opp": "Toronto Raptors vs",
-   "start": "2027-01-02T00:30:00+00:00",
-   "book": "FanDuel",
-   "odds": 4.1,
-   "prob": 0.218,
-   "edge": -0.106,
-   "value": "over",
-   "value_txt": "Overpriced: the book is charging a lot here",
-   "units": 0.0,
-   "stake": 0.0,
-   "to_win": 0.0,
-   "tier": null,
-   "fair_odds": 4.59,
-   "why": [
-    "Sharp books give LA Clippers a 22% chance to win.",
-    "LA Clippers: 6-27, 1-16 on the road, 109.1 pts/game, top: Brook Lopez 13.0 PPG.",
-    "Toronto Raptors vs: 14-19, 9-8 at home, 110.4 pts/game, top: RJ Barrett 20.6 PPG."
-   ],
-   "injuries": [
-    {
-     "team": "LA Clippers",
-     "list": [
-      "Baba Miller (F, Out)",
-      "Darius Garland (G, Out)",
-      "Bradley Beal (G, Out)",
-      "Jordan Miller (G, Out)"
-     ]
-    },
-    {
-     "team": "Toronto Raptors vs",
-     "list": [
-      "Jakob Poeltl (C, Out)",
-      "Scottie Barnes (F, Out)",
-      "Trayce Jackson-Davis (F, Out)",
-      "Kawhi Leonard (F, Out)"
-     ]
-    }
-   ],
-   "n_sharp": 5,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541555&selectionId=6023845",
-   "prices": {
-    "FanDuel": 4.1,
-    "DraftKings": 4.1,
-    "theScore Bet": 4.0
-   },
-   "links": {
-    "FanDuel": "https://sportsbook.fanduel.com/addToBetslip?marketId=734.204541555&selectionId=6023845",
-    "DraftKings": "https://sportsbook.draftkings.com/event/35271287?outcomes=0ML87859492_3"
-   },
-   "open": [
-    "2027-01-02T00:16:00+00:00",
-    4.1,
-    0.218
-   ],
-   "hist": [
-    [
-     "2027-01-02T00:16:00+00:00",
-     4.1,
-     0.218
     ]
    ],
    "lag": false
